@@ -55,11 +55,11 @@ tap_text "vamos praticar" && shot 07-licao-praticar 3
 tap_text "Sua resposta" && sleep 1 && adb shell input text "wohne" && adb shell input keyevent 66 && shot 08-exercicio-certo 2
 tap_text "Continuar" && sleep 1 && tap_text "Sua resposta" && sleep 1 && adb shell input text "heisst" && adb shell input keyevent 66 && shot 09-exercicio-errado 2
 crashed && exit 1
-adb shell input keyevent 4; sleep 1; adb shell input keyevent 4; sleep 1
-adb shell input keyevent 4; shot 10-voltou 2
+adb shell input keyevent 4; sleep 1; adb shell input keyevent 4; shot 10-voltou 3
 tap_text "Trilha" && shot 11-trilha 3
 tap_text "English" && shot 12-trilha-ingles 2
 tap_text "Progresso" && shot 13-progresso 3
+adb shell input swipe 540 1900 540 700 400; shot 13b-progresso-rolagem 2
 tap_text "Hoje" && sleep 2 && adb shell input swipe 900 1500 150 1500 300 && shot 14-hoje-terca 3
 # Inglês da terça: substitutos (cartões de vocabulário)
 adb shell input swipe 540 1900 540 600 400; sleep 1; adb shell input swipe 540 1900 540 600 400; shot 15-hoje-terca-ingles 2

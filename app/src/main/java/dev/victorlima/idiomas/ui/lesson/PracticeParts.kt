@@ -121,7 +121,7 @@ private fun Deck(
                 val target = when {
                     saved != null -> if (i < saved.correct) Palette.Ok else Palette.Line
                     i < results.size -> if (results[i]) Palette.Ok else Palette.Bad
-                    i == index -> accent
+                    i == index -> Palette.Ink
                     else -> Palette.Line
                 }
                 val c by animateColorAsState(target, tween(300), label = "seg")
