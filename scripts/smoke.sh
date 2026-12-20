@@ -12,6 +12,12 @@ shot() { sleep "${2:-2}"; adb exec-out screencap -p > "$OUT/$1.png"; echo "print
 tap_text() {
   adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1
   adb pull /sdcard/ui.xml /tmp/ui.xml >/dev/null 2>&1
+  # O emulador às vezes mostra "isn't responding" de outro app: toca em "Wait" e segue.
+  if grep -q "isn&apos;t responding\|isn't responding" /tmp/ui.xml; then
+    adb shell input keyevent 4; sleep 2
+    adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1
+    adb pull /sdcard/ui.xml /tmp/ui.xml >/dev/null 2>&1
+  fi
   local b
   b=$(python3 - "$1" <<'PY'
 import re,sys
@@ -41,6 +47,7 @@ crashed() {
 
 adb install -r "$APK" || exit 1
 adb logcat -c
+sleep 20
 adb shell am start -n $PKG/.MainActivity
 shot 01-hoje 8
 crashed && exit 1
