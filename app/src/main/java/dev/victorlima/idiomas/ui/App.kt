@@ -1,0 +1,160 @@
+package dev.victorlima.idiomas.ui
+
+import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.SharedTransitionLayout
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.scaleIn
+import androidx.compose.animation.scaleOut
+import androidx.compose.animation.slideInVertically
+import androidx.compose.animation.togetherWith
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.Icon
+import androidx.compose.material3.NavigationBar
+import androidx.compose.material3.NavigationBarItem
+import androidx.compose.material3.NavigationBarItemDefaults
+import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.hapticfeedback.HapticFeedbackType
+import androidx.compose.ui.platform.LocalHapticFeedback
+import androidx.lifecycle.viewmodel.compose.viewModel
+import androidx.navigation.compose.NavHost
+import androidx.navigation.compose.composable
+import androidx.navigation.compose.rememberNavController
+import androidx.navigation.toRoute
+import dev.victorlima.idiomas.AppViewModel
+import dev.victorlima.idiomas.data.BlockRef
+import dev.victorlima.idiomas.data.Lang
+import dev.victorlima.idiomas.ui.components.AppIcons
+import dev.victorlima.idiomas.ui.components.LocalNavAnimScope
+import dev.victorlima.idiomas.ui.components.LocalSharedScope
+import dev.victorlima.idiomas.ui.lesson.LessonScreen
+import dev.victorlima.idiomas.ui.path.PathScreen
+import dev.victorlima.idiomas.ui.progress.ProgressScreen
+import dev.victorlima.idiomas.ui.theme.Palette
+import dev.victorlima.idiomas.ui.today.TodayScreen
+import kotlinx.serialization.Serializable
+
+@Serializable
+object HomeRoute
+
+@Serializable
+data class LessonRoute(val lang: String, val date: String, val block: String, val origin: String)
+
+@Composable
+fun IdiomasApp(vm: AppViewModel = viewModel()) {
+    val nav = rememberNavController()
+    SharedTransitionLayout {
+        CompositionLocalProvider(LocalSharedScope provides this) {
+            NavHost(
+                navController = nav,
+                startDestination = HomeRoute,
+                enterTransition = { fadeIn(tween(300)) },
+                exitTransition = { fadeOut(tween(300)) },
+                popEnterTransition = { fadeIn(tween(300)) },
+                popExitTransition = { fadeOut(tween(300)) },
+            ) {
+                composable<HomeRoute> {
+                    CompositionLocalProvider(LocalNavAnimScope provides this) {
+                        HomeScreen(vm) { ref, origin ->
+                            nav.navigate(LessonRoute(ref.lang.code, ref.date, ref.blockId, origin)) { launchSingleTop = true }
+                        }
+                    }
+                }
+                composable<LessonRoute> { entry ->
+                    val r = entry.toRoute<LessonRoute>()
+                    CompositionLocalProvider(LocalNavAnimScope provides this) {
+                        LessonScreen(
+                            vm = vm,
+                            ref = BlockRef(Lang.of(r.lang), r.date, r.block),
+                            origin = r.origin,
+                            onClose = { nav.popBackStack() },
+                        )
+                    }
+                }
+            }
+        }
+    }
+}
+
+private enum class Tab(val label: String, val icon: ImageVector) {
+    TODAY("Hoje", AppIcons.Today),
+    PATH("Trilha", AppIcons.Path),
+    PROGRESS("Progresso", AppIcons.Chart),
+}
+
+@Composable
+private fun HomeScreen(vm: AppViewModel, onOpen: (BlockRef, String) -> Unit) {
+    var tab by rememberSaveable { mutableStateOf(Tab.TODAY) }
+    var date by rememberSaveable { mutableStateOf(vm.library.focusDate()) }
+    val haptics = LocalHapticFeedback.current
+    val progress by vm.progress.collectAsState()
+
+    Scaffold(
+        containerColor = Palette.Cream,
+        bottomBar = {
+            NavigationBar(containerColor = androidx.compose.ui.graphics.Color.White, tonalElevation = 0.dp) {
+                Tab.entries.forEach { t ->
+                    NavigationBarItem(
+                        selected = tab == t,
+                        onClick = {
+                            if (tab != t) haptics.performHapticFeedback(HapticFeedbackType.TextHandleMove)
+                            tab = t
+                        },
+                        icon = { Icon(t.icon, contentDescription = null) },
+                        label = { Text(t.label) },
+                        colors = NavigationBarItemDefaults.colors(
+                            selectedIconColor = Palette.Ink,
+                            selectedTextColor = Palette.Ink,
+                            indicatorColor = Palette.Sand,
+                            unselectedIconColor = Palette.Muted,
+                            unselectedTextColor = Palette.Muted,
+                        ),
+                    )
+                }
+            }
+        },
+    ) { pad ->
+        Box(Modifier.fillMaxSize().padding(bottom = pad.calculateBottomPadding())) {
+            AnimatedContent(
+                targetState = tab,
+                transitionSpec = {
+                    (fadeIn(tween(220, delayMillis = 60)) + scaleIn(initialScale = 0.98f, animationSpec = tween(260)) +
+                        slideInVertically(tween(260)) { it / 40 }) togetherWith
+                        (fadeOut(tween(120)) + scaleOut(targetScale = 0.99f, animationSpec = tween(120)))
+                },
+                label = "tabs",
+            ) { current ->
+                when (current) {
+                    Tab.TODAY -> TodayScreen(
+                        vm = vm,
+                        progress = progress,
+                        date = date,
+                        onDateChange = { date = it },
+                        onOpen = onOpen,
+                    )
+                    Tab.PATH -> PathScreen(
+                        vm = vm,
+                        progress = progress,
+                        onOpenDay = { d -> date = d; tab = Tab.TODAY },
+                    )
+                    Tab.PROGRESS -> ProgressScreen(vm = vm, progress = progress)
+                }
+            }
+        }
+    }
+}
+

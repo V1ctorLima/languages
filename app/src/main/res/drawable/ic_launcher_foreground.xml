@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dois balões de fala sobrepostos: vermelho (alemão) e azul (inglês). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#B0141F"
+        android:pathData="M34,36h26a8,8 0,0 1,8 8v14a8,8 0,0 1,-8 8H46l-8,7v-7h-4a8,8 0,0 1,-8 -8V44a8,8 0,0 1,8 -8z" />
+    <path
+        android:fillColor="#1D3FBF"
+        android:pathData="M52,48h22a8,8 0,0 1,8 8v12a8,8 0,0 1,-8 8h-2v7l-8,-7H52a8,8 0,0 1,-8 -8V56a8,8 0,0 1,8 -8z" />
+    <path
+        android:fillColor="#FAF9F5"
+        android:pathData="M54,60h18v3H54zM54,66h12v3H54z" />
+</vector>

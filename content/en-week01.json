@@ -1,0 +1,946 @@
+{
+  "language": "en",
+  "week": 1,
+  "title": "As 15 palavras que você mais repete",
+  "theme": "Tema: trabalho e carreira. Objetivo: trocar palavras genéricas por palavras precisas e usá-las de verdade.",
+  "hours": "cerca de 5h",
+  "tts": "en-GB",
+  "start": "2027-01-04",
+  "materials": [
+    {
+      "title": "3 artigos sobre trabalho e carreira (The Economist, seção Business, ou The Atlantic)",
+      "url": "https://www.economist.com/business"
+    },
+    {
+      "title": "2 episódios de The Intelligence, podcast diário da The Economist",
+      "url": "https://www.economist.com/podcasts"
+    },
+    {
+      "title": "Sábado: uma palestra ou entrevista sobre carreira, com Language Reactor e YouGlish",
+      "url": "https://www.languagereactor.com/"
+    },
+    {
+      "title": "Banco de palavras: 15 a 20 itens novos na semana, no Anki",
+      "url": null
+    }
+  ],
+  "genericWords": [
+    "good",
+    "bad",
+    "big",
+    "very",
+    "really",
+    "thing",
+    "things",
+    "get",
+    "got",
+    "make",
+    "do",
+    "a lot of",
+    "important",
+    "problem",
+    "think",
+    "show",
+    "nice"
+  ],
+  "targetWords": [
+    "solid",
+    "effective",
+    "valuable",
+    "poor",
+    "flawed",
+    "harmful",
+    "significant",
+    "major",
+    "substantial",
+    "highly",
+    "extremely",
+    "remarkably",
+    "genuinely",
+    "truly",
+    "issue",
+    "aspect",
+    "factor",
+    "obtain",
+    "receive",
+    "achieve",
+    "create",
+    "build",
+    "produce",
+    "carry out",
+    "handle",
+    "perform",
+    "plenty of",
+    "a great deal of",
+    "numerous",
+    "crucial",
+    "essential",
+    "key",
+    "issue",
+    "challenge",
+    "setback",
+    "believe",
+    "consider",
+    "reckon",
+    "demonstrate",
+    "reveal",
+    "highlight",
+    "pleasant",
+    "thoughtful",
+    "appealing"
+  ],
+  "days": [
+    {
+      "date": "2027-01-04",
+      "label": "Seg",
+      "title": "Segunda, 4 de janeiro",
+      "focus": "Revisar a lista das 15 palavras repetidas",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "A sua lista das 15 palavras",
+          "parts": [
+            {
+              "type": "text",
+              "html": "A lista real sai do teste de partida de domingo, 3 de janeiro (a AI conta as palavras que você mais repetiu na fala e no texto). Até lá, esta é uma lista de exemplo com as campeãs do nível B2:"
+            },
+            {
+              "type": "chips",
+              "items": [
+                "good",
+                "bad",
+                "big",
+                "very",
+                "really",
+                "thing",
+                "get",
+                "make",
+                "do",
+                "a lot of",
+                "important",
+                "problem",
+                "think",
+                "show",
+                "nice"
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Releia o seu texto do teste de partida e marque cada uma. Anote as 3 que mais aparecem:"
+            },
+            {
+              "type": "form",
+              "id": "en1f",
+              "fields": [
+                "Mais repetida",
+                "Segunda",
+                "Terceira"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "when": "Fim do dia",
+          "minutes": 20,
+          "title": "Artigo 1: trabalho e carreira",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Artigo 1 de 3:</b> escolha um texto de 1.000 a 2.000 palavras sobre trabalho ou carreira. Leia inteiro, depois marque o que você entende mas não diria. Responda de memória: qual é a tese, quais são os 2 argumentos e o que você discorda."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Economist: Business",
+                  "url": "https://www.economist.com/business"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Extraia até 5 itens com o filtro “eu usaria isso no trabalho?”"
+            },
+            {
+              "type": "form",
+              "id": "en1x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Anki do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do baralho de inglês."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "label": "Ter",
+      "title": "Terça, 5 de janeiro",
+      "focus": "2 ou 3 substitutos para cada palavra",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Substitutos para cada palavra",
+          "parts": [
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "good",
+                  "meaning": "solid, effective, valuable"
+                },
+                {
+                  "term": "bad",
+                  "meaning": "poor, flawed, harmful"
+                },
+                {
+                  "term": "big",
+                  "meaning": "significant, major, substantial"
+                },
+                {
+                  "term": "very",
+                  "meaning": "highly, extremely, remarkably"
+                },
+                {
+                  "term": "really",
+                  "meaning": "genuinely, truly (ou corte)"
+                },
+                {
+                  "term": "thing",
+                  "meaning": "issue, aspect, factor"
+                },
+                {
+                  "term": "get",
+                  "meaning": "obtain, receive, achieve"
+                },
+                {
+                  "term": "make",
+                  "meaning": "create, build, produce"
+                },
+                {
+                  "term": "do",
+                  "meaning": "carry out, handle, perform"
+                },
+                {
+                  "term": "a lot of",
+                  "meaning": "plenty of, a great deal of, numerous"
+                },
+                {
+                  "term": "important",
+                  "meaning": "crucial, essential, key"
+                },
+                {
+                  "term": "problem",
+                  "meaning": "issue, challenge, setback"
+                },
+                {
+                  "term": "think",
+                  "meaning": "believe, consider, reckon"
+                },
+                {
+                  "term": "show",
+                  "meaning": "demonstrate, reveal, highlight"
+                },
+                {
+                  "term": "nice",
+                  "meaning": "pleasant, thoughtful, appealing"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Exemplo até a sua lista do teste de partida. Antes de decorar, procure cada um no YouGlish."
+            },
+            {
+              "type": "text",
+              "html": "Agora escolha o substituto certo para cada contexto:"
+            },
+            {
+              "type": "choice",
+              "id": "en2m",
+              "items": [
+                {
+                  "prompt": "The project had a ___ impact on revenue. (big)",
+                  "options": [
+                    "significant",
+                    "major",
+                    "substantial"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "We need to ___ a full review before launch. (do)",
+                  "options": [
+                    "perform",
+                    "carry out",
+                    "handle"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Her feedback was ___: it changed our roadmap. (very important)",
+                  "options": [
+                    "crucial",
+                    "key",
+                    "highly"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "The main ___ is the lack of data. (problem)",
+                  "options": [
+                    "setback",
+                    "issue",
+                    "thing"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "The results ___ that the new process works. (show)",
+                  "options": [
+                    "demonstrate",
+                    "highlight",
+                    "reveal"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "We ___ approval from the board last week. (got)",
+                  "options": [
+                    "made",
+                    "received",
+                    "did"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "There is ___ evidence that this works. (a lot of)",
+                  "options": [
+                    "numerous",
+                    "plenty of",
+                    "a great many"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "It was a ___ gesture to stay late and help. (nice)",
+                  "options": [
+                    "pleasant",
+                    "appealing",
+                    "thoughtful"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pod",
+          "when": "Deslocamento",
+          "minutes": 20,
+          "title": "The Intelligence, episódio 1",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Sem legenda e sem pausar. Quando ouvir um dos substitutos da lista, repita em voz baixa."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Economist: podcasts",
+                  "url": "https://www.economist.com/podcasts"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sha",
+          "when": "Quando sobrar",
+          "minutes": 10,
+          "title": "Shadowing (opcional)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Ouça uma vez. Depois fale junto com o áudio, imitando ritmo e entonação, 3 vezes."
+            },
+            {
+              "type": "audio",
+              "text": "Last year, our team carried out a major review of how we work. The results were remarkably clear: we spent too much time in meetings and too little time building. So we made one crucial change. Every Wednesday became a day without calls. It sounds simple, but it had a significant impact on our output, and, honestly, on how much we enjoyed the job.",
+              "translation": null
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Anki do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do baralho de inglês."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "label": "Qua",
+      "title": "Quarta, 6 de janeiro",
+      "focus": "Duas frases suas com cada substituto",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Duas frases suas com cada substituto",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Escolha 8 substitutos e escreva 2 frases com cada um, sobre o seu trabalho de verdade. Sem AI até terminar."
+            },
+            {
+              "type": "write",
+              "id": "en3w",
+              "minWords": 16,
+              "placeholder": "Our team carried out…",
+              "detect": true
+            },
+            {
+              "type": "prompt",
+              "title": "Correção da naturalidade",
+              "text": "Sou B2 de inglês e quero chegar ao C1. Avalie a naturalidade destas frases: para cada uma, diga se um nativo diria assim, qual colocação soaria melhor e por quê, em uma linha. Não reescreva o parágrafo inteiro.\n\n[cole as frases aqui]"
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "when": "Fim do dia",
+          "minutes": 20,
+          "title": "Artigo 2: trabalho e carreira",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Artigo 2 de 3:</b> escolha um texto de 1.000 a 2.000 palavras sobre trabalho ou carreira. Leia inteiro, depois marque o que você entende mas não diria. Responda de memória: qual é a tese, quais são os 2 argumentos e o que você discorda."
+            },
+            {
+              "type": "form",
+              "id": "en3x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Anki do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do baralho de inglês."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "label": "Qui",
+      "title": "Quinta, 7 de janeiro",
+      "focus": "Cartões no Anki com as suas frases",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Criar os cartões no Anki",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Frente: a palavra genérica e o sentido em português. Verso: a <b>sua</b> frase de ontem, com lacuna no substituto. Nada entra no Anki sem frase. Substitutos da mesma palavra não entram no mesmo dia, para não se confundirem."
+            },
+            {
+              "type": "text",
+              "html": "Exemplo: <b>Frente</b> “big (impacto grande)” · <b>Verso</b> “The new pricing had a s_______ impact on churn.”"
+            },
+            {
+              "type": "text",
+              "html": "Copie as suas frases de quarta para o Anki (uma por linha)."
+            }
+          ]
+        },
+        {
+          "id": "pod",
+          "when": "Deslocamento",
+          "minutes": 20,
+          "title": "The Intelligence, episódio 2",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Mesmo protocolo de terça."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Economist: podcasts",
+                  "url": "https://www.economist.com/podcasts"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sha",
+          "when": "Quando sobrar",
+          "minutes": 10,
+          "title": "Shadowing (opcional)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Ouça uma vez. Depois fale junto com o áudio, imitando ritmo e entonação, 3 vezes."
+            },
+            {
+              "type": "audio",
+              "text": "Last year, our team carried out a major review of how we work. The results were remarkably clear: we spent too much time in meetings and too little time building. So we made one crucial change. Every Wednesday became a day without calls. It sounds simple, but it had a significant impact on our output, and, honestly, on how much we enjoyed the job.",
+              "translation": null
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Anki do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões e os cartões novos de hoje."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "label": "Sex",
+      "title": "Sexta, 8 de janeiro",
+      "focus": "Anki, artigo 3 e shadowing",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Anki: revisão do banco",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões. Depois, 5 min dizendo em voz alta uma frase nova com cada cartão que você errou."
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "when": "Fim do dia",
+          "minutes": 20,
+          "title": "Artigo 3: trabalho e carreira",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Artigo 3 de 3:</b> escolha um texto de 1.000 a 2.000 palavras sobre trabalho ou carreira. Leia inteiro, depois marque o que você entende mas não diria. Responda de memória: qual é a tese, quais são os 2 argumentos e o que você discorda."
+            },
+            {
+              "type": "form",
+              "id": "en5x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sha",
+          "when": "Quando sobrar",
+          "minutes": 10,
+          "title": "Shadowing (opcional)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Ouça uma vez. Depois fale junto com o áudio, imitando ritmo e entonação, 3 vezes."
+            },
+            {
+              "type": "audio",
+              "text": "Last year, our team carried out a major review of how we work. The results were remarkably clear: we spent too much time in meetings and too little time building. So we made one crucial change. Every Wednesday became a day without calls. It sounds simple, but it had a significant impact on our output, and, honestly, on how much we enjoyed the job.",
+              "translation": null
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Anki do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do baralho de inglês."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-09",
+      "label": "Sáb",
+      "title": "Sábado, 9 de janeiro",
+      "focus": "Vídeo, conversa com 8 itens e texto de 250 palavras",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "vid",
+          "when": "Bloco de 1h",
+          "minutes": 20,
+          "title": "Sessão de vídeo: palestra ou entrevista sobre carreira",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Escolha um vídeo de 10 a 15 min. Teste: se você entende 60 a 80% dos 2 primeiros minutos sem legenda, é o nível certo. Assista primeiro sem legenda; depois com o Language Reactor (legenda dupla), pausando no que não entendeu. Cada item novo vai para o YouGlish, para ouvir 3 nativos usando. Feche com uma frase sua por item."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Language Reactor",
+                  "url": "https://www.languagereactor.com/"
+                },
+                {
+                  "title": "YouGlish",
+                  "url": "https://youglish.com/"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en6v",
+              "fields": [
+                "Item novo 1",
+                "Item novo 2",
+                "Item novo 3",
+                "Item novo 4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "conv",
+          "when": "Bloco de 1h",
+          "minutes": 20,
+          "title": "Conversa por voz: apresentar o seu trabalho com 8 substitutos",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Antes de começar, escolha os 8 itens obrigatórios e deixe-os à vista."
+            },
+            {
+              "type": "form",
+              "id": "en6i",
+              "fields": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5",
+                "6",
+                "7",
+                "8"
+              ]
+            },
+            {
+              "type": "prompt",
+              "title": "Prompt da conversa",
+              "text": "Vamos conversar em inglês por 10 minutos. Você é um investidor curioso e eu vou apresentar o meu trabalho e a minha empresa. Faça perguntas difíceis e uma de cada vez. Eu preciso usar estes 8 itens: [cole os 8]. No fim, diga quantos eu usei corretamente, quais soaram artificiais e quais palavras genéricas (good, thing, very, get…) eu ainda usei."
+            }
+          ]
+        },
+        {
+          "id": "txt",
+          "when": "Bloco de 1h",
+          "minutes": 20,
+          "title": "Texto de 250 palavras: o seu ano de 2026",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Escreva sem AI. A página marca os substitutos que você usou e, em vermelho, as palavras genéricas que ainda aparecem. Esse texto é usado no check de domingo."
+            },
+            {
+              "type": "write",
+              "id": "en6w",
+              "minWords": 250,
+              "placeholder": "2026 was a year of…",
+              "detect": true
+            },
+            {
+              "type": "prompt",
+              "title": "Correção",
+              "text": "Corrija este texto de 250 palavras (meu nível: B2, meta C1). Liste: erros de gramática, colocações pouco naturais e cada palavra genérica que poderia ser mais precisa. Uma linha por item; não reescreva o texto inteiro.\n\n[cole o texto aqui]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-10",
+      "label": "Dom",
+      "title": "Domingo, 10 de janeiro",
+      "focus": "Avaliação: artigo longo e check semanal",
+      "evaluation": true,
+      "blocks": [
+        {
+          "id": "long",
+          "when": "Leitura longa",
+          "minutes": 40,
+          "title": "Artigo longo e coleta de palavras",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Um texto de 2.000 palavras ou mais (um ensaio da The Atlantic, por exemplo). Colete até 5 itens."
+            },
+            {
+              "type": "form",
+              "id": "en7x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "check",
+          "when": "Check semanal",
+          "minutes": 20,
+          "title": "Check da semana 1 (20 min, sem consulta)",
+          "parts": [
+            {
+              "type": "timer",
+              "id": "en7t",
+              "seconds": [
+                1200
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Uso: 15 itens do banco (10 min). Complete a palavra."
+            },
+            {
+              "type": "fill",
+              "id": "en7g",
+              "items": [
+                {
+                  "prompt": "The new policy had a s__________ effect on costs.",
+                  "answers": [
+                    "significant",
+                    "substantial"
+                  ]
+                },
+                {
+                  "prompt": "We will c____ o__ the tests next week.",
+                  "answers": [
+                    "carry out"
+                  ]
+                },
+                {
+                  "prompt": "Clear communication is c______ for remote teams.",
+                  "answers": [
+                    "crucial"
+                  ]
+                },
+                {
+                  "prompt": "The data r______ a clear pattern.",
+                  "answers": [
+                    "reveals"
+                  ]
+                },
+                {
+                  "prompt": "She is a h_____ skilled negotiator.",
+                  "answers": [
+                    "highly"
+                  ]
+                },
+                {
+                  "prompt": "One key a_____ of the plan is timing.",
+                  "answers": [
+                    "aspect"
+                  ]
+                },
+                {
+                  "prompt": "He o_______ a visa in two weeks.",
+                  "answers": [
+                    "obtained"
+                  ]
+                },
+                {
+                  "prompt": "They b____ a prototype in a month.",
+                  "answers": [
+                    "built"
+                  ]
+                },
+                {
+                  "prompt": "There were n_______ complaints about the app.",
+                  "answers": [
+                    "numerous"
+                  ]
+                },
+                {
+                  "prompt": "The main c________ is hiring fast enough.",
+                  "answers": [
+                    "challenge"
+                  ]
+                },
+                {
+                  "prompt": "I c_______ this the best option.",
+                  "answers": [
+                    "consider"
+                  ]
+                },
+                {
+                  "prompt": "The report h_________ three risks.",
+                  "answers": [
+                    "highlights"
+                  ]
+                },
+                {
+                  "prompt": "It was a p_______ surprise.",
+                  "answers": [
+                    "pleasant"
+                  ]
+                },
+                {
+                  "prompt": "Their approach was deeply f_____.",
+                  "answers": [
+                    "flawed"
+                  ]
+                },
+                {
+                  "prompt": "The delay was only a minor s______.",
+                  "answers": [
+                    "setback"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Agora use 5 desses itens em frases suas, sobre o seu trabalho:"
+            },
+            {
+              "type": "write",
+              "id": "en7w",
+              "minWords": 5,
+              "placeholder": "",
+              "detect": true
+            },
+            {
+              "type": "text",
+              "html": "Revisão espaçada: na semana 1 ainda não há banco antigo. A partir da semana 2, entram aqui 5 itens sorteados de semanas anteriores."
+            },
+            {
+              "type": "heading",
+              "text": "Palavras genéricas no texto de sábado"
+            },
+            {
+              "type": "wordstats",
+              "source": "en6w"
+            },
+            {
+              "type": "heading",
+              "text": "Fala de 1 min, gravada (4 min)"
+            },
+            {
+              "type": "text",
+              "html": "Tema: o que mudou no seu trabalho em 2026. Grave no celular; depois marque quantos dos 8 itens de sábado você usou."
+            },
+            {
+              "type": "timer",
+              "id": "en7f",
+              "seconds": [
+                60
+              ]
+            },
+            {
+              "type": "numbers",
+              "id": "en7n",
+              "fields": [
+                "Itens usados na fala (de 8)",
+                "Itens novos no banco esta semana"
+              ]
+            },
+            {
+              "type": "summary",
+              "groups": [
+                {
+                  "label": "Uso do vocabulário",
+                  "ids": [
+                    "en7g"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

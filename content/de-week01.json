@@ -1,0 +1,1903 @@
+{
+  "language": "de",
+  "week": 1,
+  "title": "Presente, sein e haben, perguntas com W",
+  "theme": "Tema: apresentação, família e números. Prova da semana: Hören A1.",
+  "hours": "cerca de 9h",
+  "tts": "de-DE",
+  "start": "2027-01-04",
+  "materials": [
+    {
+      "title": "Nicos Weg A1, episódios 1 a 19 (cerca de 4 por dia útil)",
+      "url": "https://learngerman.dw.com/en/nicos-weg/c-36519789"
+    },
+    {
+      "title": "Leitura graduada A1, capítulo 1 no sábado (por exemplo, a série Leo & Co., da Klett-Langenscheidt)",
+      "url": null
+    },
+    {
+      "title": "Goethe Start Deutsch 1, Übungssatz 01: Hören no domingo",
+      "url": "https://www.goethe.de/pro/relaunch/prf/materialien/A1_sd1/sd_1_uebungssatz01.pdf"
+    },
+    {
+      "title": "Anki: 20 palavras novas por dia (meta de janeiro: 600)",
+      "url": null
+    }
+  ],
+  "genericWords": [],
+  "targetWords": [],
+  "days": [
+    {
+      "date": "2027-01-04",
+      "label": "Seg",
+      "title": "Segunda, 4 de janeiro",
+      "focus": "Presente regular e verbo na posição 2",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "cafe",
+          "when": "Café",
+          "minutes": 5,
+          "title": "Anki: revisões do dia",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Só as revisões que o Anki mostrar. Cartões novos ficam para o intervalo entre séries."
+            }
+          ]
+        },
+        {
+          "id": "manha",
+          "when": "Bloco focado 1, manhã",
+          "minutes": 25,
+          "title": "Presente regular e verbo na posição 2",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> tudo o que você lembra do teste de partida de sábado (pronomes, verbos, frases)."
+            },
+            {
+              "type": "text",
+              "html": "O verbo muda a terminação conforme a pessoa. Tire o <b>-en</b> do infinitivo e ponha a terminação:"
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "ich",
+                  "wohn<b>e</b>",
+                  "wir",
+                  "wohn<b>en</b>"
+                ],
+                [
+                  "du",
+                  "wohn<b>st</b>",
+                  "ihr",
+                  "wohn<b>t</b>"
+                ],
+                [
+                  "er, sie, es",
+                  "wohn<b>t</b>",
+                  "sie, Sie",
+                  "wohn<b>en</b>"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Radical terminado em <b>-t</b> ou <b>-d</b> ganha um <b>e</b>: du arbeit<b>e</b>st, er arbeit<b>e</b>t. Terminado em -s, -ß ou -z, o du leva só <b>-t</b>: du heißt."
+            },
+            {
+              "type": "text",
+              "html": "<b>Verbo na posição 2:</b> o verbo conjugado é sempre o segundo elemento. <i>Ich lerne heute Deutsch.</i> → <i>Heute lerne ich Deutsch.</i>"
+            },
+            {
+              "type": "fill",
+              "id": "de1a",
+              "items": [
+                {
+                  "prompt": "Ich ___ in São Paulo. (wohnen)",
+                  "answers": [
+                    "wohne"
+                  ]
+                },
+                {
+                  "prompt": "Wie ___ du? (heißen)",
+                  "answers": [
+                    "heißt"
+                  ]
+                },
+                {
+                  "prompt": "Er ___ bei einer Bank. (arbeiten)",
+                  "answers": [
+                    "arbeitet"
+                  ]
+                },
+                {
+                  "prompt": "Wir ___ Deutsch. (lernen)",
+                  "answers": [
+                    "lernen"
+                  ]
+                },
+                {
+                  "prompt": "Ihr ___ gern Musik. (hören)",
+                  "answers": [
+                    "hört"
+                  ]
+                },
+                {
+                  "prompt": "Sie (eles) ___ aus Brasilien. (kommen)",
+                  "answers": [
+                    "kommen"
+                  ]
+                },
+                {
+                  "prompt": "Du ___ viel. (arbeiten)",
+                  "answers": [
+                    "arbeitest"
+                  ]
+                },
+                {
+                  "prompt": "Was ___ Sie? (machen)",
+                  "answers": [
+                    "machen"
+                  ]
+                },
+                {
+                  "prompt": "Comece com \"Heute\": ich / Deutsch / lerne",
+                  "answers": [
+                    "Heute lerne ich Deutsch"
+                  ]
+                },
+                {
+                  "prompt": "Comece com \"Am Abend\": ich / Musik / höre",
+                  "answers": [
+                    "Am Abend höre ich Musik"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "prompt",
+              "title": "Mais 10 exercícios",
+              "text": "Sou A1 de alemão. Gere 10 exercícios de lacuna sobre o presente regular (incluindo verbos com radical em -t/-d e -s/-ß) e 5 de ordem da frase com o verbo na posição 2. Não mostre as respostas até eu mandar as minhas."
+            }
+          ]
+        },
+        {
+          "id": "desloc",
+          "when": "Deslocamento e cardio",
+          "minutes": 30,
+          "title": "Áudio do dia: Ich heiße Lukas (escuta leve)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Ouça 3 a 4 vezes. Não traduza na hora; se perder o fio, siga em frente."
+            },
+            {
+              "type": "audio",
+              "text": "Hallo! Ich heiße Lukas Weber. Ich komme aus Hamburg, aber ich wohne jetzt in München. Ich bin 34 Jahre alt. Ich arbeite als Ingenieur bei einer Softwarefirma. Am Morgen trinke ich Kaffee und höre Radio. Am Abend lerne ich Spanisch, denn im Sommer reise ich nach Spanien. Und du? Wie heißt du? Woher kommst du?",
+              "translation": "Oi! Eu me chamo Lukas Weber. Sou de Hamburgo, mas moro agora em Munique. Tenho 34 anos. Trabalho como engenheiro numa empresa de software. De manhã tomo café e ouço rádio. À noite estudo espanhol, porque no verão viajo para a Espanha. E você? Como se chama? De onde você é?"
+            }
+          ]
+        },
+        {
+          "id": "series",
+          "when": "Entre séries",
+          "minutes": 10,
+          "title": "Anki: 20 cartões novos",
+          "parts": [
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "Guten Morgen",
+                  "meaning": "bom dia"
+                },
+                {
+                  "term": "Guten Tag",
+                  "meaning": "bom dia / boa tarde"
+                },
+                {
+                  "term": "Guten Abend",
+                  "meaning": "boa noite (chegando)"
+                },
+                {
+                  "term": "Tschüss",
+                  "meaning": "tchau"
+                },
+                {
+                  "term": "Auf Wiedersehen",
+                  "meaning": "até logo (formal)"
+                },
+                {
+                  "term": "heißen",
+                  "meaning": "chamar-se"
+                },
+                {
+                  "term": "wohnen",
+                  "meaning": "morar"
+                },
+                {
+                  "term": "kommen (aus)",
+                  "meaning": "vir (de)"
+                },
+                {
+                  "term": "arbeiten",
+                  "meaning": "trabalhar"
+                },
+                {
+                  "term": "lernen",
+                  "meaning": "aprender, estudar"
+                },
+                {
+                  "term": "machen",
+                  "meaning": "fazer"
+                },
+                {
+                  "term": "hören",
+                  "meaning": "ouvir"
+                },
+                {
+                  "term": "trinken",
+                  "meaning": "beber"
+                },
+                {
+                  "term": "spielen",
+                  "meaning": "jogar, tocar"
+                },
+                {
+                  "term": "der Name, -n",
+                  "meaning": "nome"
+                },
+                {
+                  "term": "die Stadt, Städte",
+                  "meaning": "cidade"
+                },
+                {
+                  "term": "das Land, Länder",
+                  "meaning": "país"
+                },
+                {
+                  "term": "die Arbeit, -en",
+                  "meaning": "trabalho"
+                },
+                {
+                  "term": "jetzt",
+                  "meaning": "agora"
+                },
+                {
+                  "term": "aber",
+                  "meaning": "mas"
+                }
+              ]
+            },
+            {
+              "type": "copy",
+              "label": "Copiar para importar no Anki",
+              "text": "Guten Morgen\tbom dia\nGuten Tag\tbom dia / boa tarde\nGuten Abend\tboa noite (chegando)\nTschüss\ttchau\nAuf Wiedersehen\taté logo (formal)\nheißen\tchamar-se\nwohnen\tmorar\nkommen (aus)\tvir (de)\narbeiten\ttrabalhar\nlernen\taprender, estudar\nmachen\tfazer\nhören\touvir\ntrinken\tbeber\nspielen\tjogar, tocar\nder Name, -n\tnome\ndie Stadt, Städte\tcidade\ndas Land, Länder\tpaís\ndie Arbeit, -en\ttrabalho\njetzt\tagora\naber\tmas",
+              "message": "Palavras copiadas: no Anki, Arquivo › Importar"
+            }
+          ]
+        },
+        {
+          "id": "noite",
+          "when": "Bloco focado 2, noite",
+          "minutes": 20,
+          "title": "Nicos Weg, episódios 1 a 4 + fala",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> o que você aprendeu de manhã: escreva a regra e 3 frases."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Nicos Weg A1: episódios 1 a 4, com os exercícios (12 min)",
+                  "url": "https://learngerman.dw.com/en/nicos-weg/c-36519789"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>5 min falando sozinho:</b> responda em voz alta às perguntas do Lukas: como você se chama, de onde vem, onde mora, o que faz. Use pelo menos 5 verbos diferentes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "label": "Ter",
+      "title": "Terça, 5 de janeiro",
+      "focus": "Presente irregular, sein e haben",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "cafe",
+          "when": "Café",
+          "minutes": 5,
+          "title": "Anki: revisões do dia",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Só as revisões que o Anki mostrar. Cartões novos ficam para o intervalo entre séries."
+            }
+          ]
+        },
+        {
+          "id": "manha",
+          "when": "Bloco focado 1, manhã",
+          "minutes": 25,
+          "title": "Presente irregular, sein e haben",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> as 6 terminações do presente e 5 frases suas de ontem."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "",
+                  "<b>sein</b>",
+                  "<b>haben</b>"
+                ],
+                [
+                  "ich",
+                  "bin",
+                  "habe"
+                ],
+                [
+                  "du",
+                  "bist",
+                  "hast"
+                ],
+                [
+                  "er, sie, es",
+                  "ist",
+                  "hat"
+                ],
+                [
+                  "wir",
+                  "sind",
+                  "haben"
+                ],
+                [
+                  "ihr",
+                  "seid",
+                  "habt"
+                ],
+                [
+                  "sie, Sie",
+                  "sind",
+                  "haben"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Alguns verbos mudam a vogal <b>só no du e no er/sie/es</b>:"
+            },
+            {
+              "type": "text",
+              "html": "<b>e → i</b>: sprechen (du sprichst, er spricht), essen (isst), geben (gibt), nehmen (nimmt)<br><b>e → ie</b>: lesen (liest), sehen (sieht)<br><b>a → ä</b>: fahren (fährt), schlafen (schläft)"
+            },
+            {
+              "type": "fill",
+              "id": "de2a",
+              "items": [
+                {
+                  "prompt": "Ich ___ 34 Jahre alt. (sein)",
+                  "answers": [
+                    "bin"
+                  ]
+                },
+                {
+                  "prompt": "Du ___ einen Bruder. (haben)",
+                  "answers": [
+                    "hast"
+                  ]
+                },
+                {
+                  "prompt": "Wir ___ aus Brasilien. (sein)",
+                  "answers": [
+                    "sind"
+                  ]
+                },
+                {
+                  "prompt": "Er ___ gut Deutsch. (sprechen)",
+                  "answers": [
+                    "spricht"
+                  ]
+                },
+                {
+                  "prompt": "___ du gern Pizza? (essen)",
+                  "answers": [
+                    "isst"
+                  ]
+                },
+                {
+                  "prompt": "Sie (ela) ___ ein Buch. (lesen)",
+                  "answers": [
+                    "liest"
+                  ]
+                },
+                {
+                  "prompt": "Du ___ mit dem Bus. (fahren)",
+                  "answers": [
+                    "fährst"
+                  ]
+                },
+                {
+                  "prompt": "Ihr ___ zwei Kinder. (haben)",
+                  "answers": [
+                    "habt"
+                  ]
+                },
+                {
+                  "prompt": "Das Baby ___ viel. (schlafen)",
+                  "answers": [
+                    "schläft"
+                  ]
+                },
+                {
+                  "prompt": "___ ihr müde? (sein)",
+                  "answers": [
+                    "seid"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "prompt",
+              "title": "Mais 10 exercícios",
+              "text": "Sou A1 de alemão. Gere 10 frases de lacuna misturando sein, haben e verbos com troca de vogal (e→i, e→ie, a→ä). Não mostre as respostas até eu mandar as minhas."
+            }
+          ]
+        },
+        {
+          "id": "desloc",
+          "when": "Deslocamento e cardio",
+          "minutes": 30,
+          "title": "Áudio do dia: Meine Familie (ativo)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Dia ativo:</b> depois de ouvir duas vezes, faça shadowing: repita junto com o áudio, frase a frase, em voz baixa."
+            },
+            {
+              "type": "audio",
+              "text": "Das ist meine Familie. Mein Vater heißt Paulo und meine Mutter heißt Ana. Sie sind 65 und 62 Jahre alt. Ich habe einen Bruder und eine Schwester. Mein Bruder heißt Rafael. Er ist Arzt und hat zwei Kinder. Meine Schwester Carla wohnt in Lissabon. Sie spricht Portugiesisch, Englisch und ein bisschen Deutsch. Am Sonntag essen wir oft zusammen. Mein Vater liest die Zeitung und meine Mutter kocht.",
+              "translation": "Esta é a minha família. Meu pai se chama Paulo e minha mãe se chama Ana. Eles têm 65 e 62 anos. Tenho um irmão e uma irmã. Meu irmão se chama Rafael. Ele é médico e tem dois filhos. Minha irmã Carla mora em Lisboa. Ela fala português, inglês e um pouco de alemão. No domingo comemos juntos com frequência. Meu pai lê o jornal e minha mãe cozinha."
+            }
+          ]
+        },
+        {
+          "id": "series",
+          "when": "Entre séries",
+          "minutes": 10,
+          "title": "Anki: 20 cartões novos",
+          "parts": [
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "die Familie, -n",
+                  "meaning": "família"
+                },
+                {
+                  "term": "der Vater, Väter",
+                  "meaning": "pai"
+                },
+                {
+                  "term": "die Mutter, Mütter",
+                  "meaning": "mãe"
+                },
+                {
+                  "term": "die Eltern (Pl.)",
+                  "meaning": "pais"
+                },
+                {
+                  "term": "der Bruder, Brüder",
+                  "meaning": "irmão"
+                },
+                {
+                  "term": "die Schwester, -n",
+                  "meaning": "irmã"
+                },
+                {
+                  "term": "die Geschwister (Pl.)",
+                  "meaning": "irmãos"
+                },
+                {
+                  "term": "der Sohn, Söhne",
+                  "meaning": "filho"
+                },
+                {
+                  "term": "die Tochter, Töchter",
+                  "meaning": "filha"
+                },
+                {
+                  "term": "das Kind, -er",
+                  "meaning": "criança, filho(a)"
+                },
+                {
+                  "term": "der Mann, Männer",
+                  "meaning": "homem, marido"
+                },
+                {
+                  "term": "die Frau, -en",
+                  "meaning": "mulher, esposa"
+                },
+                {
+                  "term": "verheiratet",
+                  "meaning": "casado"
+                },
+                {
+                  "term": "ledig",
+                  "meaning": "solteiro"
+                },
+                {
+                  "term": "sprechen (spricht)",
+                  "meaning": "falar"
+                },
+                {
+                  "term": "essen (isst)",
+                  "meaning": "comer"
+                },
+                {
+                  "term": "lesen (liest)",
+                  "meaning": "ler"
+                },
+                {
+                  "term": "fahren (fährt)",
+                  "meaning": "ir de veículo"
+                },
+                {
+                  "term": "schlafen (schläft)",
+                  "meaning": "dormir"
+                },
+                {
+                  "term": "alt",
+                  "meaning": "velho; idade"
+                }
+              ]
+            },
+            {
+              "type": "copy",
+              "label": "Copiar para importar no Anki",
+              "text": "die Familie, -n\tfamília\nder Vater, Väter\tpai\ndie Mutter, Mütter\tmãe\ndie Eltern (Pl.)\tpais\nder Bruder, Brüder\tirmão\ndie Schwester, -n\tirmã\ndie Geschwister (Pl.)\tirmãos\nder Sohn, Söhne\tfilho\ndie Tochter, Töchter\tfilha\ndas Kind, -er\tcriança, filho(a)\nder Mann, Männer\thomem, marido\ndie Frau, -en\tmulher, esposa\nverheiratet\tcasado\nledig\tsolteiro\nsprechen (spricht)\tfalar\nessen (isst)\tcomer\nlesen (liest)\tler\nfahren (fährt)\tir de veículo\nschlafen (schläft)\tdormir\nalt\tvelho; idade",
+              "message": "Palavras copiadas: no Anki, Arquivo › Importar"
+            }
+          ]
+        },
+        {
+          "id": "noite",
+          "when": "Bloco focado 2, noite",
+          "minutes": 20,
+          "title": "Nicos Weg, episódios 5 a 8 + fala",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> o que você aprendeu de manhã: escreva a regra e 3 frases."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Nicos Weg A1: episódios 5 a 8, com os exercícios (12 min)",
+                  "url": "https://learngerman.dw.com/en/nicos-weg/c-36519789"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>5 min falando sozinho:</b> apresente a sua família como no áudio: nomes, idades, onde moram, que línguas falam."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "label": "Qua",
+      "title": "Quarta, 6 de janeiro",
+      "focus": "Leitura: dois perfis no formato Lesen A1",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "cafe",
+          "when": "Café",
+          "minutes": 5,
+          "title": "Anki: revisões do dia",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Só as revisões que o Anki mostrar. Cartões novos ficam para o intervalo entre séries."
+            }
+          ]
+        },
+        {
+          "id": "manha",
+          "when": "Bloco focado 1, manhã",
+          "minutes": 25,
+          "title": "Leitura intensiva: dois perfis",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> sein e haben inteiros e os 7 verbos que trocam a vogal."
+            },
+            {
+              "type": "text",
+              "html": "1. Leia os dois perfis inteiros, sem parar, e diga em voz alta, numa frase, quem são. 2. Leia de novo marcando o que não entendeu e cada verbo no presente. 3. Responda sem olhar o texto."
+            },
+            {
+              "type": "audio",
+              "text": "Ich heiße Mia Schneider und bin 28 Jahre alt. Ich komme aus Österreich, aus Graz. Jetzt wohne ich in Berlin. Ich bin Lehrerin und arbeite an einer Schule. Ich spreche Deutsch, Englisch und Italienisch. In meiner Freizeit spiele ich Tennis. Ich bin nicht verheiratet, aber ich habe einen Freund. Er heißt Jonas.",
+              "translation": null
+            },
+            {
+              "type": "audio",
+              "text": "Mein Name ist Kemal Yıldız. Ich bin 41 und komme aus der Türkei. Ich wohne seit zehn Jahren in Köln. Ich bin Koch von Beruf und arbeite in einem Restaurant. Ich bin verheiratet und habe drei Kinder: zwei Töchter und einen Sohn. Am Wochenende fahre ich gern Fahrrad.",
+              "translation": null
+            },
+            {
+              "type": "choice",
+              "id": "de3a",
+              "items": [
+                {
+                  "prompt": "Mia kommt aus Deutschland.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Mia ist Lehrerin.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Mia hat einen Mann.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Kemal wohnt in Köln.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Kemal hat zwei Kinder.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Kemal arbeitet in einem Restaurant.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "4. Lote para a AI: cole só os trechos que você marcou e peça explicação com exemplos."
+            }
+          ]
+        },
+        {
+          "id": "desloc",
+          "when": "Deslocamento e cardio",
+          "minutes": 30,
+          "title": "Escuta leve: reouvir segunda e terça",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Reouça os áudios de segunda e terça (Lukas e Família). Material conhecido, mais rápido: isso é fluência."
+            },
+            {
+              "type": "text",
+              "html": "Os áudios estão nas páginas de segunda e terça."
+            }
+          ]
+        },
+        {
+          "id": "series",
+          "when": "Entre séries",
+          "minutes": 10,
+          "title": "Anki: 20 cartões novos",
+          "parts": [
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "der Beruf, -e",
+                  "meaning": "profissão"
+                },
+                {
+                  "term": "der Lehrer, - / die Lehrerin, -nen",
+                  "meaning": "professor(a)"
+                },
+                {
+                  "term": "der Ingenieur, -e",
+                  "meaning": "engenheiro"
+                },
+                {
+                  "term": "der Arzt, Ärzte / die Ärztin",
+                  "meaning": "médico(a)"
+                },
+                {
+                  "term": "der Koch, Köche",
+                  "meaning": "cozinheiro"
+                },
+                {
+                  "term": "die Schule, -n",
+                  "meaning": "escola"
+                },
+                {
+                  "term": "die Firma, Firmen",
+                  "meaning": "empresa"
+                },
+                {
+                  "term": "Deutschland",
+                  "meaning": "Alemanha"
+                },
+                {
+                  "term": "Österreich",
+                  "meaning": "Áustria"
+                },
+                {
+                  "term": "die Schweiz",
+                  "meaning": "Suíça"
+                },
+                {
+                  "term": "Brasilien",
+                  "meaning": "Brasil"
+                },
+                {
+                  "term": "Deutsch",
+                  "meaning": "alemão (língua)"
+                },
+                {
+                  "term": "Englisch",
+                  "meaning": "inglês"
+                },
+                {
+                  "term": "Portugiesisch",
+                  "meaning": "português"
+                },
+                {
+                  "term": "die Sprache, -n",
+                  "meaning": "língua"
+                },
+                {
+                  "term": "die Freizeit",
+                  "meaning": "tempo livre"
+                },
+                {
+                  "term": "das Wochenende, -n",
+                  "meaning": "fim de semana"
+                },
+                {
+                  "term": "gern",
+                  "meaning": "com gosto"
+                },
+                {
+                  "term": "seit",
+                  "meaning": "desde, há"
+                },
+                {
+                  "term": "der Freund, -e / die Freundin",
+                  "meaning": "amigo(a), namorado(a)"
+                }
+              ]
+            },
+            {
+              "type": "copy",
+              "label": "Copiar para importar no Anki",
+              "text": "der Beruf, -e\tprofissão\nder Lehrer, - / die Lehrerin, -nen\tprofessor(a)\nder Ingenieur, -e\tengenheiro\nder Arzt, Ärzte / die Ärztin\tmédico(a)\nder Koch, Köche\tcozinheiro\ndie Schule, -n\tescola\ndie Firma, Firmen\tempresa\nDeutschland\tAlemanha\nÖsterreich\tÁustria\ndie Schweiz\tSuíça\nBrasilien\tBrasil\nDeutsch\talemão (língua)\nEnglisch\tinglês\nPortugiesisch\tportuguês\ndie Sprache, -n\tlíngua\ndie Freizeit\ttempo livre\ndas Wochenende, -n\tfim de semana\ngern\tcom gosto\nseit\tdesde, há\nder Freund, -e / die Freundin\tamigo(a), namorado(a)",
+              "message": "Palavras copiadas: no Anki, Arquivo › Importar"
+            }
+          ]
+        },
+        {
+          "id": "noite",
+          "when": "Bloco focado 2, noite",
+          "minutes": 20,
+          "title": "Nicos Weg, episódios 9 a 12 + escrita curta",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> o que você aprendeu de manhã: escreva a regra e 3 frases."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Nicos Weg A1: episódios 9 a 12, com os exercícios (8 min)",
+                  "url": "https://learngerman.dw.com/en/nicos-weg/c-36519789"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>4 min escrevendo:</b> o seu perfil em 5 frases, no modelo da Mia e do Kemal."
+            },
+            {
+              "type": "write",
+              "id": "de3w",
+              "minWords": 5,
+              "placeholder": "Ich heiße …",
+              "detect": false
+            },
+            {
+              "type": "text",
+              "html": "<b>5 min falando:</b> leia o seu perfil em voz alta, depois conte de novo sem olhar."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "label": "Qui",
+      "title": "Quinta, 7 de janeiro",
+      "focus": "Perguntas com W e de sim ou não",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "cafe",
+          "when": "Café",
+          "minutes": 5,
+          "title": "Anki: revisões do dia",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Só as revisões que o Anki mostrar. Cartões novos ficam para o intervalo entre séries."
+            }
+          ]
+        },
+        {
+          "id": "manha",
+          "when": "Bloco focado 1, manhã",
+          "minutes": 25,
+          "title": "Perguntas com W, sim ou não, ordem da frase",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> o seu perfil de ontem, sem olhar, e 3 verbos irregulares conjugados."
+            },
+            {
+              "type": "text",
+              "html": "<b>Pergunta com W:</b> palavra W + verbo + sujeito. <i>Wo wohnst du?</i>"
+            },
+            {
+              "type": "text",
+              "html": "<b>Pergunta de sim ou não:</b> o verbo vem primeiro. <i>Wohnst du in Berlin?</i> → <i>Ja, ich wohne in Berlin. / Nein, ich wohne in Köln.</i>"
+            },
+            {
+              "type": "text",
+              "html": "wer (quem) · was (o quê) · wo (onde) · woher (de onde) · wohin (para onde) · wie (como) · wann (quando) · warum (por quê) · wie alt · wie viele"
+            },
+            {
+              "type": "fill",
+              "id": "de4a",
+              "items": [
+                {
+                  "prompt": "___ wohnst du? — In Berlin.",
+                  "answers": [
+                    "wo"
+                  ]
+                },
+                {
+                  "prompt": "___ kommst du? — Aus Brasilien.",
+                  "answers": [
+                    "woher"
+                  ]
+                },
+                {
+                  "prompt": "___ heißt du? — Victor.",
+                  "answers": [
+                    "wie"
+                  ]
+                },
+                {
+                  "prompt": "___ ist das? — Das ist mein Bruder.",
+                  "answers": [
+                    "wer"
+                  ]
+                },
+                {
+                  "prompt": "___ machst du? — Ich lerne.",
+                  "answers": [
+                    "was"
+                  ]
+                },
+                {
+                  "prompt": "___ alt bist du?",
+                  "answers": [
+                    "wie"
+                  ]
+                },
+                {
+                  "prompt": "___ Kinder hast du? — Zwei.",
+                  "answers": [
+                    "wie viele"
+                  ]
+                },
+                {
+                  "prompt": "Pergunta de sim ou não: du / Deutsch / sprichst",
+                  "answers": [
+                    "Sprichst du Deutsch"
+                  ]
+                },
+                {
+                  "prompt": "Pergunta com W: Sie / wohnen / wo",
+                  "answers": [
+                    "Wo wohnen Sie"
+                  ]
+                },
+                {
+                  "prompt": "Transforme em pergunta: \"Er arbeitet in München.\"",
+                  "answers": [
+                    "Arbeitet er in München"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "prompt",
+              "title": "Mais 10 exercícios",
+              "text": "Sou A1 de alemão. Me dê 10 respostas curtas em alemão (ex.: \"Aus Spanien.\") e eu escrevo a pergunta com W ou de sim/não que leva a cada uma. Corrija depois que eu mandar."
+            }
+          ]
+        },
+        {
+          "id": "desloc",
+          "when": "Deslocamento e cardio",
+          "minutes": 30,
+          "title": "Áudio do dia: Im Deutschkurs (ativo)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Dia ativo:</b> pause depois de cada pergunta e responda você, em voz baixa, antes de ouvir a resposta."
+            },
+            {
+              "type": "audio",
+              "text": "Hallo, ich bin Sara. Wie heißt du? — Ich heiße Tom. Woher kommst du, Sara? — Ich komme aus Spanien, aus Madrid. Und du? — Ich komme aus Kanada. Wohnst du hier in Frankfurt? — Ja, seit drei Monaten. Was machst du beruflich? — Ich bin Student. Ich studiere Informatik. Und du? — Ich arbeite als Designerin. Sprichst du Französisch? — Ja, ein bisschen. Meine Mutter kommt aus Québec.",
+              "translation": "Oi, eu sou a Sara. Como você se chama? — Eu me chamo Tom. De onde você é, Sara? — Sou da Espanha, de Madri. E você? — Sou do Canadá. Você mora aqui em Frankfurt? — Sim, há três meses. O que você faz profissionalmente? — Sou estudante. Estudo informática. E você? — Trabalho como designer. Você fala francês? — Sim, um pouco. Minha mãe é de Québec."
+            }
+          ]
+        },
+        {
+          "id": "series",
+          "when": "Entre séries",
+          "minutes": 10,
+          "title": "Anki: 20 cartões novos",
+          "parts": [
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "wer",
+                  "meaning": "quem"
+                },
+                {
+                  "term": "was",
+                  "meaning": "o quê"
+                },
+                {
+                  "term": "wo",
+                  "meaning": "onde"
+                },
+                {
+                  "term": "woher",
+                  "meaning": "de onde"
+                },
+                {
+                  "term": "wohin",
+                  "meaning": "para onde"
+                },
+                {
+                  "term": "wie",
+                  "meaning": "como"
+                },
+                {
+                  "term": "wann",
+                  "meaning": "quando"
+                },
+                {
+                  "term": "warum",
+                  "meaning": "por quê"
+                },
+                {
+                  "term": "wie viel / wie viele",
+                  "meaning": "quanto / quantos"
+                },
+                {
+                  "term": "wie alt",
+                  "meaning": "quantos anos"
+                },
+                {
+                  "term": "ja",
+                  "meaning": "sim"
+                },
+                {
+                  "term": "nein",
+                  "meaning": "não (resposta)"
+                },
+                {
+                  "term": "nicht",
+                  "meaning": "não (negação)"
+                },
+                {
+                  "term": "auch",
+                  "meaning": "também"
+                },
+                {
+                  "term": "hier",
+                  "meaning": "aqui"
+                },
+                {
+                  "term": "dort",
+                  "meaning": "lá"
+                },
+                {
+                  "term": "der Kurs, -e",
+                  "meaning": "curso"
+                },
+                {
+                  "term": "studieren",
+                  "meaning": "estudar (faculdade)"
+                },
+                {
+                  "term": "fragen",
+                  "meaning": "perguntar"
+                },
+                {
+                  "term": "antworten",
+                  "meaning": "responder"
+                }
+              ]
+            },
+            {
+              "type": "copy",
+              "label": "Copiar para importar no Anki",
+              "text": "wer\tquem\nwas\to quê\nwo\tonde\nwoher\tde onde\nwohin\tpara onde\nwie\tcomo\nwann\tquando\nwarum\tpor quê\nwie viel / wie viele\tquanto / quantos\nwie alt\tquantos anos\nja\tsim\nnein\tnão (resposta)\nnicht\tnão (negação)\nauch\ttambém\nhier\taqui\ndort\tlá\nder Kurs, -e\tcurso\nstudieren\testudar (faculdade)\nfragen\tperguntar\nantworten\tresponder",
+              "message": "Palavras copiadas: no Anki, Arquivo › Importar"
+            }
+          ]
+        },
+        {
+          "id": "noite",
+          "when": "Bloco focado 2, noite",
+          "minutes": 20,
+          "title": "Nicos Weg, episódios 13 a 16 + fala gravada",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> o que você aprendeu de manhã: escreva a regra e 3 frases."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Nicos Weg A1: episódios 13 a 16, com os exercícios (12 min)",
+                  "url": "https://learngerman.dw.com/en/nicos-weg/c-36519789"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>5 min de fala, gravada (gravação da semana):</b> grave no celular uma conversa imaginária: faça 5 perguntas a um colega novo e responda às mesmas perguntas sobre você. Transcreva e mande para correção."
+            },
+            {
+              "type": "prompt",
+              "title": "Correção da gravação",
+              "text": "Esta é a transcrição da minha fala em alemão (nível A1, semana 1: presente, sein/haben, perguntas com W). Rubrica: (1) gramática da semana, (2) vocabulário, (3) ordem da frase, (4) se dá para entender. Nota de 0 a 3 em cada. Liste os erros, explique em português em uma linha cada e NÃO me dê a versão corrigida inteira: eu vou reescrever as frases erradas sozinho.\n\n[cole a transcrição aqui]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "label": "Sex",
+      "title": "Sexta, 8 de janeiro",
+      "focus": "Números, preços, horas e datas em ditado",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "cafe",
+          "when": "Café",
+          "minutes": 5,
+          "title": "Anki: revisões do dia",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Só as revisões que o Anki mostrar. Cartões novos ficam para o intervalo entre séries."
+            }
+          ]
+        },
+        {
+          "id": "manha",
+          "when": "Bloco focado 1, manhã",
+          "minutes": 25,
+          "title": "Números, preços, horas e datas: ditado",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> as 10 palavras W e 3 perguntas de sim ou não."
+            },
+            {
+              "type": "text",
+              "html": "<b>13–19:</b> dreizehn, vierzehn, fünfzehn, <b>sechzehn</b>, <b>siebzehn</b>, achtzehn, neunzehn."
+            },
+            {
+              "type": "text",
+              "html": "<b>21–99: a unidade vem primeiro.</b> 47 = sieben<b>und</b>vierzig. 30 = drei<b>ß</b>ig."
+            },
+            {
+              "type": "text",
+              "html": "<b>Preço:</b> 3,90 € = drei Euro neunzig. <b>Horas:</b> halb acht = <b>7:30</b> (meia <i>para</i> as oito), Viertel nach drei = 3:15, Viertel vor zehn = 9:45."
+            },
+            {
+              "type": "text",
+              "html": "<b>Data:</b> der vierte Januar = 4/1. Ordinais: erste, zweite, dritte, vierte…"
+            },
+            {
+              "type": "dictation",
+              "id": "de5a",
+              "items": [
+                {
+                  "audio": "siebenundvierzig",
+                  "answers": [
+                    "47"
+                  ]
+                },
+                {
+                  "audio": "dreiundachtzig",
+                  "answers": [
+                    "83"
+                  ]
+                },
+                {
+                  "audio": "sechzehn",
+                  "answers": [
+                    "16"
+                  ]
+                },
+                {
+                  "audio": "neunhundertzwölf",
+                  "answers": [
+                    "912"
+                  ]
+                },
+                {
+                  "audio": "Das kostet drei Euro neunzig.",
+                  "answers": [
+                    "3,90",
+                    "3.90"
+                  ]
+                },
+                {
+                  "audio": "Das kostet zwölf Euro fünfzig.",
+                  "answers": [
+                    "12,50",
+                    "12.50"
+                  ]
+                },
+                {
+                  "audio": "Es ist halb acht.",
+                  "answers": [
+                    "7:30",
+                    "07:30",
+                    "19:30"
+                  ]
+                },
+                {
+                  "audio": "Es ist Viertel nach drei.",
+                  "answers": [
+                    "3:15",
+                    "03:15",
+                    "15:15"
+                  ]
+                },
+                {
+                  "audio": "Es ist Viertel vor zehn.",
+                  "answers": [
+                    "9:45",
+                    "09:45",
+                    "21:45"
+                  ]
+                },
+                {
+                  "audio": "Die Nummer ist vier, sieben, null, zwei, neun.",
+                  "answers": [
+                    "47029"
+                  ]
+                },
+                {
+                  "audio": "Heute ist der vierte Januar.",
+                  "answers": [
+                    "4/1",
+                    "04/01",
+                    "4,1",
+                    "04,01"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Revise os erros: ouça de novo cada item errado e escreva-o por extenso."
+            }
+          ]
+        },
+        {
+          "id": "desloc",
+          "when": "Deslocamento e cardio",
+          "minutes": 30,
+          "title": "Áudio do dia: Im Supermarkt (escuta leve)",
+          "parts": [
+            {
+              "type": "audio",
+              "text": "Im Supermarkt. Ein Brot kostet zwei Euro vierzig, ein Liter Milch kostet einen Euro zehn. Ich kaufe auch sechs Eier für zwei Euro neunzig. Zusammen sind das sechs Euro vierzig. Es ist Viertel nach sechs, und um sieben Uhr kommt meine Schwester zum Essen.",
+              "translation": "No supermercado. Um pão custa 2,40 €, um litro de leite custa 1,10 €. Compro também seis ovos por 2,90 €. No total são 6,40 €. São seis e quinze, e às sete horas minha irmã vem jantar."
+            }
+          ]
+        },
+        {
+          "id": "series",
+          "when": "Entre séries",
+          "minutes": 10,
+          "title": "Anki: 20 cartões novos",
+          "parts": [
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "null",
+                  "meaning": "zero"
+                },
+                {
+                  "term": "sechzehn",
+                  "meaning": "16"
+                },
+                {
+                  "term": "siebzehn",
+                  "meaning": "17"
+                },
+                {
+                  "term": "einundzwanzig",
+                  "meaning": "21"
+                },
+                {
+                  "term": "dreißig",
+                  "meaning": "30"
+                },
+                {
+                  "term": "hundert",
+                  "meaning": "100"
+                },
+                {
+                  "term": "tausend",
+                  "meaning": "1000"
+                },
+                {
+                  "term": "der Euro, -s",
+                  "meaning": "euro"
+                },
+                {
+                  "term": "der Cent, -s",
+                  "meaning": "centavo"
+                },
+                {
+                  "term": "kosten",
+                  "meaning": "custar"
+                },
+                {
+                  "term": "die Uhr, -en",
+                  "meaning": "relógio; horas"
+                },
+                {
+                  "term": "halb",
+                  "meaning": "meia (halb acht = 7:30)"
+                },
+                {
+                  "term": "das Viertel, -",
+                  "meaning": "quarto (de hora)"
+                },
+                {
+                  "term": "nach",
+                  "meaning": "depois de (horas)"
+                },
+                {
+                  "term": "vor",
+                  "meaning": "antes de (horas)"
+                },
+                {
+                  "term": "heute",
+                  "meaning": "hoje"
+                },
+                {
+                  "term": "das Datum, Daten",
+                  "meaning": "data"
+                },
+                {
+                  "term": "die Telefonnummer, -n",
+                  "meaning": "número de telefone"
+                },
+                {
+                  "term": "der Januar",
+                  "meaning": "janeiro"
+                },
+                {
+                  "term": "zusammen",
+                  "meaning": "junto; no total"
+                }
+              ]
+            },
+            {
+              "type": "copy",
+              "label": "Copiar para importar no Anki",
+              "text": "null\tzero\nsechzehn\t16\nsiebzehn\t17\neinundzwanzig\t21\ndreißig\t30\nhundert\t100\ntausend\t1000\nder Euro, -s\teuro\nder Cent, -s\tcentavo\nkosten\tcustar\ndie Uhr, -en\trelógio; horas\nhalb\tmeia (halb acht = 7:30)\ndas Viertel, -\tquarto (de hora)\nnach\tdepois de (horas)\nvor\tantes de (horas)\nheute\thoje\ndas Datum, Daten\tdata\ndie Telefonnummer, -n\tnúmero de telefone\nder Januar\tjaneiro\nzusammen\tjunto; no total",
+              "message": "Palavras copiadas: no Anki, Arquivo › Importar"
+            }
+          ]
+        },
+        {
+          "id": "noite",
+          "when": "Bloco focado 2, noite",
+          "minutes": 20,
+          "title": "Nicos Weg, episódios 17 a 19 + fala",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> o que você aprendeu de manhã: escreva a regra e 3 frases."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Nicos Weg A1: episódios 17 a 19, com os exercícios (12 min)",
+                  "url": "https://learngerman.dw.com/en/nicos-weg/c-36519789"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>5 min falando:</b> o seu dia com horários (Um halb sieben trinke ich Kaffee…) e o preço de 3 coisas que você comprou esta semana."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-09",
+      "label": "Sáb",
+      "title": "Sábado, 9 de janeiro",
+      "focus": "Escrita, fala 4/3/2, leitura graduada e Sprechen",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "anki",
+          "when": "Café",
+          "minutes": 10,
+          "title": "Anki: revisões, sem cartões novos",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Hoje não entram palavras novas: só as revisões."
+            }
+          ]
+        },
+        {
+          "id": "esc",
+          "when": "Manhã, bloco 1",
+          "minutes": 25,
+          "title": "Escrita: formulário e mensagem de apresentação",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Sem tradutor e sem AI até terminar. Primeiro o formulário:"
+            },
+            {
+              "type": "form",
+              "id": "de6f",
+              "fields": [
+                "Name",
+                "Vorname",
+                "Land",
+                "Wohnort",
+                "Alter",
+                "Beruf",
+                "Sprachen",
+                "Hobby"
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Aufgabe:</b> Schreiben Sie eine kurze Nachricht an Ihren neuen Deutschkurs. Wer sind Sie? Woher kommen Sie? Was machen Sie? (ca. 30 Wörter)"
+            },
+            {
+              "type": "write",
+              "id": "de6w",
+              "minWords": 30,
+              "placeholder": "Liebe Kursteilnehmer, …",
+              "detect": false
+            },
+            {
+              "type": "prompt",
+              "title": "Correção com a rubrica",
+              "text": "Corrija esta mensagem de apresentação (Schreiben A1, cerca de 30 palavras). Rubrica: (1) gramática da semana, (2) vocabulário, (3) ordem da frase, (4) se dá para entender. Nota de 0 a 3 em cada. Liste os erros, explique em português em uma linha cada e NÃO me dê a versão corrigida inteira: eu vou reescrever as frases erradas sozinho.\n\n[cole o texto aqui]"
+            }
+          ]
+        },
+        {
+          "id": "fala",
+          "when": "Manhã, bloco 1",
+          "minutes": 20,
+          "title": "Fala 4/3/2: Ich und meine Familie",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Conte a mesma história três vezes, cada vez mais rápido: 2 min, depois 1:30, depois 1 min. Repetir com menos tempo é o que dá fluência."
+            },
+            {
+              "type": "timer",
+              "id": "de6t",
+              "seconds": [
+                120,
+                90,
+                60
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lei",
+          "when": "Tarde, bloco 2",
+          "minutes": 20,
+          "title": "Leitura graduada A1, capítulo 1",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Escolha um livro A1 (por exemplo, da série Leo & Co., da Klett-Langenscheidt). Antes de começar, conte as palavras desconhecidas nas primeiras 100: <b>0 a 2</b>, livro certo; <b>3 ou mais</b>, escolha um mais fácil."
+            },
+            {
+              "type": "numbers",
+              "id": "de6n",
+              "fields": [
+                "Desconhecidas nas primeiras 100",
+                "Minutos lidos"
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Sem dicionário e sem extrair palavras: é leitura por prazer."
+            }
+          ]
+        },
+        {
+          "id": "spr",
+          "when": "Tarde, bloco 2",
+          "minutes": 25,
+          "title": "Sprechen A1, parte 1: apresentar-se, com a AI",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Converse por voz com a AI. Faça o role-play 2 ou 3 vezes seguidas."
+            },
+            {
+              "type": "prompt",
+              "title": "Prompt do role-play",
+              "text": "Você é examinador do Goethe-Zertifikat A1 (Start Deutsch 1), Sprechen Teil 1. Fale só alemão, devagar. Peça que eu me apresente usando as palavras-chave: Name, Alter, Land, Wohnort, Sprachen, Beruf, Hobby. Depois peça que eu soletre meu sobrenome e diga meu número de telefone. Faça uma pergunta extra sobre algo que eu disser. No fim, em português, me dê 3 correções e uma nota de 0 a 3 para conteúdo, gramática e pronúncia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-10",
+      "label": "Dom",
+      "title": "Domingo, 10 de janeiro",
+      "focus": "Avaliação: Hören A1 e check semanal",
+      "evaluation": true,
+      "blocks": [
+        {
+          "id": "horen",
+          "when": "Prova",
+          "minutes": 35,
+          "title": "Hören A1 cronometrado (Goethe Übungssatz 01)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Prova oficial de treino, nas condições da prova: cada áudio só as vezes que o enunciado permite, sem pausa. Anote a nota de 0 a 15."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Goethe Start Deutsch 1, Übungssatz 01 (PDF com o Hören e as respostas)",
+                  "url": "https://www.goethe.de/pro/relaunch/prf/materialien/A1_sd1/sd_1_uebungssatz01.pdf"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Os áudios ficam na página de materiais de treino do Start Deutsch 1 no site do Goethe."
+            },
+            {
+              "type": "numbers",
+              "id": "de7h",
+              "fields": [
+                "Hören: acertos (de 15)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "check",
+          "when": "Check semanal",
+          "minutes": 20,
+          "title": "Check da semana 1 (20 min, sem consulta)",
+          "parts": [
+            {
+              "type": "timer",
+              "id": "de7t",
+              "seconds": [
+                1200
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Gramática: 10 itens (5 min)"
+            },
+            {
+              "type": "fill",
+              "id": "de7g",
+              "items": [
+                {
+                  "prompt": "Wir ___ aus Brasilien. (sein)",
+                  "answers": [
+                    "sind"
+                  ]
+                },
+                {
+                  "prompt": "Er ___ eine Schwester. (haben)",
+                  "answers": [
+                    "hat"
+                  ]
+                },
+                {
+                  "prompt": "Du ___ sehr gut Deutsch. (sprechen)",
+                  "answers": [
+                    "sprichst"
+                  ]
+                },
+                {
+                  "prompt": "Ihr ___ in Köln. (wohnen)",
+                  "answers": [
+                    "wohnt"
+                  ]
+                },
+                {
+                  "prompt": "Sie (ela) ___ gern. (lesen)",
+                  "answers": [
+                    "liest"
+                  ]
+                },
+                {
+                  "prompt": "___ kommst du? — Aus Portugal.",
+                  "answers": [
+                    "woher"
+                  ]
+                },
+                {
+                  "prompt": "___ alt ist dein Vater?",
+                  "answers": [
+                    "wie"
+                  ]
+                },
+                {
+                  "prompt": "Pergunta de sim ou não: Sie / Englisch / sprechen",
+                  "answers": [
+                    "Sprechen Sie Englisch"
+                  ]
+                },
+                {
+                  "prompt": "Comece com \"Am Montag\": ich / arbeite / in Berlin",
+                  "answers": [
+                    "Am Montag arbeite ich in Berlin"
+                  ]
+                },
+                {
+                  "prompt": "Du ___ viel. (arbeiten)",
+                  "answers": [
+                    "arbeitest"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Revisão espaçada: 3 itens do início da semana (2 min)"
+            },
+            {
+              "type": "fill",
+              "id": "de7s",
+              "items": [
+                {
+                  "prompt": "Ich ___ Ana. (heißen)",
+                  "answers": [
+                    "heiße"
+                  ]
+                },
+                {
+                  "prompt": "Du ___ nach Hamburg. (fahren)",
+                  "answers": [
+                    "fährst"
+                  ]
+                },
+                {
+                  "prompt": "___ ihr müde? (sein)",
+                  "answers": [
+                    "seid"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Vocabulário: português → alemão, com artigo (4 min)"
+            },
+            {
+              "type": "fill",
+              "id": "de7v",
+              "items": [
+                {
+                  "prompt": "pai",
+                  "answers": [
+                    "der Vater"
+                  ]
+                },
+                {
+                  "prompt": "mãe",
+                  "answers": [
+                    "die Mutter"
+                  ]
+                },
+                {
+                  "prompt": "irmão",
+                  "answers": [
+                    "der Bruder"
+                  ]
+                },
+                {
+                  "prompt": "irmã",
+                  "answers": [
+                    "die Schwester"
+                  ]
+                },
+                {
+                  "prompt": "filho",
+                  "answers": [
+                    "der Sohn"
+                  ]
+                },
+                {
+                  "prompt": "filha",
+                  "answers": [
+                    "die Tochter"
+                  ]
+                },
+                {
+                  "prompt": "criança",
+                  "answers": [
+                    "das Kind"
+                  ]
+                },
+                {
+                  "prompt": "cidade",
+                  "answers": [
+                    "die Stadt"
+                  ]
+                },
+                {
+                  "prompt": "país",
+                  "answers": [
+                    "das Land"
+                  ]
+                },
+                {
+                  "prompt": "profissão",
+                  "answers": [
+                    "der Beruf"
+                  ]
+                },
+                {
+                  "prompt": "língua",
+                  "answers": [
+                    "die Sprache"
+                  ]
+                },
+                {
+                  "prompt": "trabalho",
+                  "answers": [
+                    "die Arbeit"
+                  ]
+                },
+                {
+                  "prompt": "fim de semana",
+                  "answers": [
+                    "das Wochenende"
+                  ]
+                },
+                {
+                  "prompt": "relógio, horas",
+                  "answers": [
+                    "die Uhr"
+                  ]
+                },
+                {
+                  "prompt": "pais (pai e mãe)",
+                  "answers": [
+                    "die Eltern"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Habilidade da semana, Hören: 5 perguntas (7 min). Cada áudio no máximo duas vezes."
+            },
+            {
+              "type": "choice",
+              "id": "de7l",
+              "items": [
+                {
+                  "prompt": "Wo wohnt Jana?",
+                  "options": [
+                    "Polen",
+                    "Leipzig",
+                    "Berlin"
+                  ],
+                  "answer": 1,
+                  "audio": "Hallo, ich bin Jana. Ich komme aus Polen, aber ich wohne in Leipzig."
+                },
+                {
+                  "prompt": "Quanto custa o café?",
+                  "options": [
+                    "2,18 €",
+                    "2,80 €",
+                    "8,20 €"
+                  ],
+                  "answer": 1,
+                  "audio": "Der Kaffee kostet zwei Euro achtzig."
+                },
+                {
+                  "prompt": "A que horas começa o curso?",
+                  "options": [
+                    "9:30",
+                    "8:30",
+                    "9:00"
+                  ],
+                  "answer": 1,
+                  "audio": "Der Kurs beginnt um halb neun."
+                },
+                {
+                  "prompt": "Quantos filhos tem o irmão?",
+                  "options": [
+                    "2",
+                    "3",
+                    "4"
+                  ],
+                  "answer": 1,
+                  "audio": "Mein Bruder ist Arzt und hat drei Kinder."
+                },
+                {
+                  "prompt": "Qual é o número?",
+                  "options": [
+                    "06942",
+                    "06924",
+                    "09642"
+                  ],
+                  "answer": 0,
+                  "audio": "Meine Telefonnummer ist null, sechs, neun, vier, zwei."
+                }
+              ]
+            },
+            {
+              "type": "summary",
+              "groups": [
+                {
+                  "label": "Gramática",
+                  "ids": [
+                    "de7g",
+                    "de7s"
+                  ]
+                },
+                {
+                  "label": "Vocabulário",
+                  "ids": [
+                    "de7v"
+                  ]
+                },
+                {
+                  "label": "Escuta",
+                  "ids": [
+                    "de7l"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "anki",
+          "when": "Check semanal",
+          "minutes": 2,
+          "title": "Números do Anki",
+          "parts": [
+            {
+              "type": "numbers",
+              "id": "de7a",
+              "fields": [
+                "Cartões maduros (21 dias ou mais)",
+                "Revisões atrasadas",
+                "Desconhecidas nas primeiras 100 (texto de quarta)",
+                "Minutos de leitura extensiva"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "retro",
+          "when": "Retro",
+          "minutes": 5,
+          "title": "Retro da semana",
+          "parts": [
+            {
+              "type": "form",
+              "id": "de7r",
+              "fields": [
+                "O que falhou",
+                "O que funcionou",
+                "Uma coisa que muda na semana 2"
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Isso entra no prompt de domingo à noite, que gera a semana 2."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
