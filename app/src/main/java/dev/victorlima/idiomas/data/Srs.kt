@@ -145,8 +145,9 @@ class Deck(private val library: Library) {
         }
 
     /** Um cartão novo fica disponível quando chega o dia da lição ou quando você abre a revisão a partir dela. */
-    private fun available(c: Card, p: Progress, today: String): Boolean =
-        c.custom || (c.date != null && c.date <= today) || (c.blockKey != null && c.blockKey in p.unlocked)
+    private fun available(c: Card, p: Progress, today: String, extraBlock: String? = null): Boolean =
+        c.custom || (c.date != null && c.date <= today) ||
+            (c.blockKey != null && (c.blockKey in p.unlocked || c.blockKey == extraBlock))
 
     data class Counts(val due: Int, val newAvailable: Int, val learned: Int, val mature: Int, val total: Int)
 
@@ -167,7 +168,7 @@ class Deck(private val library: Library) {
         val all = cards(lang, p)
         val due = all.filter { c -> p.cards[c.id]?.let { it.due <= now } == true }.sortedBy { p.cards[it.id]!!.due }
         val newLeft = (Srs.NEW_PER_DAY - (p.newIntroduced["$today|${lang.code}"] ?: 0)).coerceAtLeast(0)
-        val fresh = all.filter { it.id !in p.cards && available(it, p, today) }
+        val fresh = all.filter { it.id !in p.cards && available(it, p, today, preferBlock) }
             .sortedWith(compareBy<Card> { if (preferBlock != null && it.blockKey == preferBlock) 0 else 1 }.thenBy { it.date ?: "0" })
             .take(newLeft)
         return due + fresh
