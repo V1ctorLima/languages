@@ -42,20 +42,23 @@ jobs:
           name: idiomas-apk
           path: idiomas.apk
 
-      # Publica o APK numa release com link fixo, para baixar direto no celular.
-      - name: Publicar release "latest"
-        if: github.event_name != 'pull_request'
+      # Cada build na branch padrão vira uma release estável (v0.1.N) com o idiomas.apk.
+      # O Obtainium, no celular, acompanha essas releases e instala as atualizações.
+      - name: Publicar release
+        if: github.event_name == 'push' && github.ref_name == github.event.repository.default_branch
         env:
           GH_TOKEN: ${{ github.token }}
-          BRANCH: ${{ github.ref_name }}
         run: |
-          TAG="apk-${BRANCH//\//-}"
-          gh release delete "$TAG" --yes --cleanup-tag 2>/dev/null || true
+          TAG="v0.1.${GITHUB_RUN_NUMBER}"
           gh release create "$TAG" idiomas.apk \
             --target "$GITHUB_SHA" \
-            --title "Idiomas · ${BRANCH} · build ${GITHUB_RUN_NUMBER}" \
-            --notes "APK do commit ${GITHUB_SHA::7}. No celular: baixe idiomas.apk e toque para instalar." \
-            --prerelease
+            --title "Idiomas ${TAG}" \
+            --notes "$(git log -1 --pretty=%s)" \
+            --latest
+          # Mantém só as 10 releases mais recentes do app.
+          gh release list --limit 100 --json tagName --jq '.[].tagName' | grep '^v0\.1\.' | sort -t. -k3 -n -r | tail -n +11 | while read -r t; do
+            gh release delete "$t" --yes --cleanup-tag || true
+          done
 
   smoke:
     needs: build

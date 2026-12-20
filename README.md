@@ -4,14 +4,13 @@ App Android pessoal para estudar **alemão (A1 → B1, prova em jun/2027)** e **
 seguindo o plano do projeto: blocos curtos ao longo do dia, conteúdo antes dos exercícios, checks semanais,
 testes mensais e simulados trimestrais.
 
-## Instalar no celular
+## Instalar no celular (com atualização automática)
 
-1. Abra a página de [Releases](../../releases) no celular.
-2. Baixe `idiomas.apk` da release mais recente e toque para instalar
-   (na primeira vez o Android pede para permitir apps desta fonte).
-3. As próximas versões instalam por cima, sem perder o progresso.
+1. Instale o [Obtainium](https://github.com/ImranR98/Obtainium/releases/latest) (baixe o `app-arm64-v8a-release.apk`).
+2. No Obtainium, toque em **Adicionar app**, cole `https://github.com/V1ctorLima/languages` e confirme.
+3. Toque em **Instalar**. Daí em diante, cada build nova aparece como atualização (e, no Android 12+, pode instalar sozinha em segundo plano).
 
-Cada push gera um APK novo pelo GitHub Actions (`.github/workflows/android.yml`).
+Cada push na branch padrão gera uma release `v0.1.N` com o `idiomas.apk` pelo GitHub Actions (`.github/workflows/android.yml`).
 
 ## Como o app é organizado
 
