@@ -43,6 +43,14 @@ data class Progress(
     val minutes: Map<String, Int> = emptyMap(),
     /** Notas salvas no histórico (para copiar para o notas.json). */
     val grades: List<GradeEntry> = emptyList(),
+    /** Estado de cada cartão do baralho de revisão, por id do cartão. */
+    val cards: Map<String, CardState> = emptyMap(),
+    /** Cartões novos que entraram no baralho, por "data|idioma". */
+    val newIntroduced: Map<String, Int> = emptyMap(),
+    /** Blocos de lição cujas palavras já foram liberadas para a revisão. */
+    val unlocked: Set<String> = emptySet(),
+    /** Cartões criados por você. */
+    val customCards: List<CustomCard> = emptyList(),
 )
 
 class ProgressStore(private val context: Context) {

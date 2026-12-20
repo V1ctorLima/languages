@@ -20,7 +20,7 @@
       "url": "https://www.languagereactor.com/"
     },
     {
-      "title": "Banco de palavras: 15 a 20 itens novos na semana, no Anki",
+      "title": "Banco de palavras: 15 a 20 itens novos na semana, na revisão do app",
       "url": null
     }
   ],
@@ -182,11 +182,15 @@
           "id": "ank",
           "when": "Antes de dormir",
           "minutes": 5,
-          "title": "Anki do banco de inglês",
+          "title": "Revisão do banco de inglês",
           "parts": [
             {
               "type": "text",
-              "html": "Revisões do baralho de inglês."
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
             }
           ]
         }
@@ -408,11 +412,15 @@
           "id": "ank",
           "when": "Antes de dormir",
           "minutes": 5,
-          "title": "Anki do banco de inglês",
+          "title": "Revisão do banco de inglês",
           "parts": [
             {
               "type": "text",
-              "html": "Revisões do baralho de inglês."
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
             }
           ]
         }
@@ -476,11 +484,15 @@
           "id": "ank",
           "when": "Antes de dormir",
           "minutes": 5,
-          "title": "Anki do banco de inglês",
+          "title": "Revisão do banco de inglês",
           "parts": [
             {
               "type": "text",
-              "html": "Revisões do baralho de inglês."
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
             }
           ]
         }
@@ -490,26 +502,26 @@
       "date": "2027-01-07",
       "label": "Qui",
       "title": "Quinta, 7 de janeiro",
-      "focus": "Cartões no Anki com as suas frases",
+      "focus": "Cartões no app com as suas frases",
       "evaluation": false,
       "blocks": [
         {
           "id": "alm",
           "when": "Almoço",
           "minutes": 10,
-          "title": "Criar os cartões no Anki",
+          "title": "Criar os seus cartões",
           "parts": [
             {
               "type": "text",
-              "html": "Frente: a palavra genérica e o sentido em português. Verso: a <b>sua</b> frase de ontem, com lacuna no substituto. Nada entra no Anki sem frase. Substitutos da mesma palavra não entram no mesmo dia, para não se confundirem."
+              "html": "Frente: a palavra genérica e o sentido em português. Verso: a <b>sua</b> frase de ontem, com lacuna no substituto. Nada entra no banco sem frase. Substitutos da mesma palavra não entram no mesmo dia, para não se confundirem."
             },
             {
               "type": "text",
               "html": "Exemplo: <b>Frente</b> “big (impacto grande)” · <b>Verso</b> “The new pricing had a s_______ impact on churn.”"
             },
             {
-              "type": "text",
-              "html": "Copie as suas frases de quarta para o Anki (uma por linha)."
+              "type": "addcards",
+              "hint": "Frente: palavra genérica + sentido. Verso: a sua frase com lacuna."
             }
           ]
         },
@@ -555,11 +567,15 @@
           "id": "ank",
           "when": "Antes de dormir",
           "minutes": 5,
-          "title": "Anki do banco de inglês",
+          "title": "Revisão do banco de inglês",
           "parts": [
             {
               "type": "text",
-              "html": "Revisões e os cartões novos de hoje."
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
             }
           ]
         }
@@ -569,18 +585,22 @@
       "date": "2027-01-08",
       "label": "Sex",
       "title": "Sexta, 8 de janeiro",
-      "focus": "Anki, artigo 3 e shadowing",
+      "focus": "Revisão, artigo 3 e shadowing",
       "evaluation": false,
       "blocks": [
         {
           "id": "alm",
           "when": "Almoço",
           "minutes": 10,
-          "title": "Anki: revisão do banco",
+          "title": "Revisão do banco",
           "parts": [
             {
               "type": "text",
               "html": "Revisões. Depois, 5 min dizendo em voz alta uma frase nova com cada cartão que você errou."
+            },
+            {
+              "type": "review",
+              "newCards": false
             }
           ]
         },
@@ -628,11 +648,15 @@
           "id": "ank",
           "when": "Antes de dormir",
           "minutes": 5,
-          "title": "Anki do banco de inglês",
+          "title": "Revisão do banco de inglês",
           "parts": [
             {
               "type": "text",
-              "html": "Revisões do baralho de inglês."
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
             }
           ]
         }

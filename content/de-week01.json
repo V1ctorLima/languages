@@ -20,7 +20,7 @@
       "url": "https://www.goethe.de/pro/relaunch/prf/materialien/A1_sd1/sd_1_uebungssatz01.pdf"
     },
     {
-      "title": "Anki: 20 palavras novas por dia (meta de janeiro: 600)",
+      "title": "Revisão no app: 20 palavras novas por dia (meta de janeiro: 600)",
       "url": null
     }
   ],
@@ -38,11 +38,15 @@
           "id": "cafe",
           "when": "Café",
           "minutes": 5,
-          "title": "Anki: revisões do dia",
+          "title": "Revisão: cartões do dia",
           "parts": [
             {
               "type": "text",
-              "html": "Só as revisões que o Anki mostrar. Cartões novos ficam para o intervalo entre séries."
+              "html": "Só as revisões de hoje. As palavras novas ficam para o intervalo entre séries."
+            },
+            {
+              "type": "review",
+              "newCards": false
             }
           ]
         },
@@ -185,8 +189,12 @@
           "id": "series",
           "when": "Entre séries",
           "minutes": 10,
-          "title": "Anki: 20 cartões novos",
+          "title": "20 palavras novas",
           "parts": [
+            {
+              "type": "text",
+              "html": "Passe pelos cartões uma vez, ouvindo cada palavra. Depois comece a revisão: as 20 entram no seu baralho e voltam nos dias certos."
+            },
             {
               "type": "vocab",
               "items": [
@@ -273,10 +281,8 @@
               ]
             },
             {
-              "type": "copy",
-              "label": "Copiar para importar no Anki",
-              "text": "Guten Morgen\tbom dia\nGuten Tag\tbom dia / boa tarde\nGuten Abend\tboa noite (chegando)\nTschüss\ttchau\nAuf Wiedersehen\taté logo (formal)\nheißen\tchamar-se\nwohnen\tmorar\nkommen (aus)\tvir (de)\narbeiten\ttrabalhar\nlernen\taprender, estudar\nmachen\tfazer\nhören\touvir\ntrinken\tbeber\nspielen\tjogar, tocar\nder Name, -n\tnome\ndie Stadt, Städte\tcidade\ndas Land, Länder\tpaís\ndie Arbeit, -en\ttrabalho\njetzt\tagora\naber\tmas",
-              "message": "Palavras copiadas: no Anki, Arquivo › Importar"
+              "type": "review",
+              "newCards": true
             }
           ]
         },
@@ -318,11 +324,15 @@
           "id": "cafe",
           "when": "Café",
           "minutes": 5,
-          "title": "Anki: revisões do dia",
+          "title": "Revisão: cartões do dia",
           "parts": [
             {
               "type": "text",
-              "html": "Só as revisões que o Anki mostrar. Cartões novos ficam para o intervalo entre séries."
+              "html": "Só as revisões de hoje. As palavras novas ficam para o intervalo entre séries."
+            },
+            {
+              "type": "review",
+              "newCards": false
             }
           ]
         },
@@ -478,8 +488,12 @@
           "id": "series",
           "when": "Entre séries",
           "minutes": 10,
-          "title": "Anki: 20 cartões novos",
+          "title": "20 palavras novas",
           "parts": [
+            {
+              "type": "text",
+              "html": "Passe pelos cartões uma vez, ouvindo cada palavra. Depois comece a revisão: as 20 entram no seu baralho e voltam nos dias certos."
+            },
             {
               "type": "vocab",
               "items": [
@@ -566,10 +580,8 @@
               ]
             },
             {
-              "type": "copy",
-              "label": "Copiar para importar no Anki",
-              "text": "die Familie, -n\tfamília\nder Vater, Väter\tpai\ndie Mutter, Mütter\tmãe\ndie Eltern (Pl.)\tpais\nder Bruder, Brüder\tirmão\ndie Schwester, -n\tirmã\ndie Geschwister (Pl.)\tirmãos\nder Sohn, Söhne\tfilho\ndie Tochter, Töchter\tfilha\ndas Kind, -er\tcriança, filho(a)\nder Mann, Männer\thomem, marido\ndie Frau, -en\tmulher, esposa\nverheiratet\tcasado\nledig\tsolteiro\nsprechen (spricht)\tfalar\nessen (isst)\tcomer\nlesen (liest)\tler\nfahren (fährt)\tir de veículo\nschlafen (schläft)\tdormir\nalt\tvelho; idade",
-              "message": "Palavras copiadas: no Anki, Arquivo › Importar"
+              "type": "review",
+              "newCards": true
             }
           ]
         },
@@ -611,11 +623,15 @@
           "id": "cafe",
           "when": "Café",
           "minutes": 5,
-          "title": "Anki: revisões do dia",
+          "title": "Revisão: cartões do dia",
           "parts": [
             {
               "type": "text",
-              "html": "Só as revisões que o Anki mostrar. Cartões novos ficam para o intervalo entre séries."
+              "html": "Só as revisões de hoje. As palavras novas ficam para o intervalo entre séries."
+            },
+            {
+              "type": "review",
+              "newCards": false
             }
           ]
         },
@@ -729,8 +745,12 @@
           "id": "series",
           "when": "Entre séries",
           "minutes": 10,
-          "title": "Anki: 20 cartões novos",
+          "title": "20 palavras novas",
           "parts": [
+            {
+              "type": "text",
+              "html": "Passe pelos cartões uma vez, ouvindo cada palavra. Depois comece a revisão: as 20 entram no seu baralho e voltam nos dias certos."
+            },
             {
               "type": "vocab",
               "items": [
@@ -817,10 +837,8 @@
               ]
             },
             {
-              "type": "copy",
-              "label": "Copiar para importar no Anki",
-              "text": "der Beruf, -e\tprofissão\nder Lehrer, - / die Lehrerin, -nen\tprofessor(a)\nder Ingenieur, -e\tengenheiro\nder Arzt, Ärzte / die Ärztin\tmédico(a)\nder Koch, Köche\tcozinheiro\ndie Schule, -n\tescola\ndie Firma, Firmen\tempresa\nDeutschland\tAlemanha\nÖsterreich\tÁustria\ndie Schweiz\tSuíça\nBrasilien\tBrasil\nDeutsch\talemão (língua)\nEnglisch\tinglês\nPortugiesisch\tportuguês\ndie Sprache, -n\tlíngua\ndie Freizeit\ttempo livre\ndas Wochenende, -n\tfim de semana\ngern\tcom gosto\nseit\tdesde, há\nder Freund, -e / die Freundin\tamigo(a), namorado(a)",
-              "message": "Palavras copiadas: no Anki, Arquivo › Importar"
+              "type": "review",
+              "newCards": true
             }
           ]
         },
@@ -873,11 +891,15 @@
           "id": "cafe",
           "when": "Café",
           "minutes": 5,
-          "title": "Anki: revisões do dia",
+          "title": "Revisão: cartões do dia",
           "parts": [
             {
               "type": "text",
-              "html": "Só as revisões que o Anki mostrar. Cartões novos ficam para o intervalo entre séries."
+              "html": "Só as revisões de hoje. As palavras novas ficam para o intervalo entre séries."
+            },
+            {
+              "type": "review",
+              "newCards": false
             }
           ]
         },
@@ -997,8 +1019,12 @@
           "id": "series",
           "when": "Entre séries",
           "minutes": 10,
-          "title": "Anki: 20 cartões novos",
+          "title": "20 palavras novas",
           "parts": [
+            {
+              "type": "text",
+              "html": "Passe pelos cartões uma vez, ouvindo cada palavra. Depois comece a revisão: as 20 entram no seu baralho e voltam nos dias certos."
+            },
             {
               "type": "vocab",
               "items": [
@@ -1085,10 +1111,8 @@
               ]
             },
             {
-              "type": "copy",
-              "label": "Copiar para importar no Anki",
-              "text": "wer\tquem\nwas\to quê\nwo\tonde\nwoher\tde onde\nwohin\tpara onde\nwie\tcomo\nwann\tquando\nwarum\tpor quê\nwie viel / wie viele\tquanto / quantos\nwie alt\tquantos anos\nja\tsim\nnein\tnão (resposta)\nnicht\tnão (negação)\nauch\ttambém\nhier\taqui\ndort\tlá\nder Kurs, -e\tcurso\nstudieren\testudar (faculdade)\nfragen\tperguntar\nantworten\tresponder",
-              "message": "Palavras copiadas: no Anki, Arquivo › Importar"
+              "type": "review",
+              "newCards": true
             }
           ]
         },
@@ -1135,11 +1159,15 @@
           "id": "cafe",
           "when": "Café",
           "minutes": 5,
-          "title": "Anki: revisões do dia",
+          "title": "Revisão: cartões do dia",
           "parts": [
             {
               "type": "text",
-              "html": "Só as revisões que o Anki mostrar. Cartões novos ficam para o intervalo entre séries."
+              "html": "Só as revisões de hoje. As palavras novas ficam para o intervalo entre séries."
+            },
+            {
+              "type": "review",
+              "newCards": false
             }
           ]
         },
@@ -1275,8 +1303,12 @@
           "id": "series",
           "when": "Entre séries",
           "minutes": 10,
-          "title": "Anki: 20 cartões novos",
+          "title": "20 palavras novas",
           "parts": [
+            {
+              "type": "text",
+              "html": "Passe pelos cartões uma vez, ouvindo cada palavra. Depois comece a revisão: as 20 entram no seu baralho e voltam nos dias certos."
+            },
             {
               "type": "vocab",
               "items": [
@@ -1363,10 +1395,8 @@
               ]
             },
             {
-              "type": "copy",
-              "label": "Copiar para importar no Anki",
-              "text": "null\tzero\nsechzehn\t16\nsiebzehn\t17\neinundzwanzig\t21\ndreißig\t30\nhundert\t100\ntausend\t1000\nder Euro, -s\teuro\nder Cent, -s\tcentavo\nkosten\tcustar\ndie Uhr, -en\trelógio; horas\nhalb\tmeia (halb acht = 7:30)\ndas Viertel, -\tquarto (de hora)\nnach\tdepois de (horas)\nvor\tantes de (horas)\nheute\thoje\ndas Datum, Daten\tdata\ndie Telefonnummer, -n\tnúmero de telefone\nder Januar\tjaneiro\nzusammen\tjunto; no total",
-              "message": "Palavras copiadas: no Anki, Arquivo › Importar"
+              "type": "review",
+              "newCards": true
             }
           ]
         },
@@ -1408,11 +1438,15 @@
           "id": "anki",
           "when": "Café",
           "minutes": 10,
-          "title": "Anki: revisões, sem cartões novos",
+          "title": "Revisão: só os cartões do dia",
           "parts": [
             {
               "type": "text",
               "html": "Hoje não entram palavras novas: só as revisões."
+            },
+            {
+              "type": "review",
+              "newCards": false
             }
           ]
         },
@@ -1862,14 +1896,20 @@
           "id": "anki",
           "when": "Check semanal",
           "minutes": 2,
-          "title": "Números do Anki",
+          "title": "Números da semana",
           "parts": [
+            {
+              "type": "text",
+              "html": "Os números do baralho (cartões aprendidos, maduros e atrasados) aparecem na aba Revisar. Anote só o que o app não mede:"
+            },
+            {
+              "type": "review",
+              "newCards": false
+            },
             {
               "type": "numbers",
               "id": "de7a",
               "fields": [
-                "Cartões maduros (21 dias ou mais)",
-                "Revisões atrasadas",
                 "Desconhecidas nas primeiras 100 (texto de quarta)",
                 "Minutos de leitura extensiva"
               ]

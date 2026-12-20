@@ -5,6 +5,11 @@ import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import dev.victorlima.idiomas.audio.Speaker
 import dev.victorlima.idiomas.data.BlockRef
+import dev.victorlima.idiomas.data.Card
+import dev.victorlima.idiomas.data.CustomCard
+import dev.victorlima.idiomas.data.Deck
+import dev.victorlima.idiomas.data.Rating
+import dev.victorlima.idiomas.data.Srs
 import dev.victorlima.idiomas.data.GradeEntry
 import dev.victorlima.idiomas.data.Lang
 import dev.victorlima.idiomas.data.Library
@@ -21,6 +26,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     val library: Library = Library.load(app)
     private val store = ProgressStore(app)
     val speaker = Speaker(app)
+    val deck = Deck(library)
 
     val progress: StateFlow<Progress> =
         store.progress.stateIn(viewModelScope, SharingStarted.Eagerly, Progress())
@@ -59,6 +65,32 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     fun saveGrades(entries: List<GradeEntry>) = update { p ->
         val keys = entries.map { Triple(it.data, it.idioma, it.habilidade) }.toSet()
         p.copy(grades = p.grades.filterNot { Triple(it.data, it.idioma, it.habilidade) in keys } + entries)
+    }
+
+    /** Registra a resposta a um cartão e agenda a próxima revisão. */
+    fun rate(card: Card, rating: Rating) {
+        val now = System.currentTimeMillis()
+        val today = LocalDate.now().toString()
+        update { p ->
+            val old = p.cards[card.id]
+            val next = Srs.schedule(old, rating, now, today)
+            val key = "$today|${card.lang.code}"
+            p.copy(
+                cards = p.cards + (card.id to next),
+                newIntroduced = if (old == null) p.newIntroduced + (key to ((p.newIntroduced[key] ?: 0) + 1)) else p.newIntroduced,
+            )
+        }
+    }
+
+    fun unlock(blockKey: String) = update { p -> if (blockKey in p.unlocked) p else p.copy(unlocked = p.unlocked + blockKey) }
+
+    fun addCard(lang: Lang, front: String, back: String) = update { p ->
+        val id = "${lang.code}|custom|${System.currentTimeMillis()}"
+        p.copy(customCards = p.customCards + CustomCard(id, lang.code, front.trim(), back.trim(), LocalDate.now().toString()))
+    }
+
+    fun deleteCard(id: String) = update { p ->
+        p.copy(customCards = p.customCards.filterNot { it.id == id }, cards = p.cards - id)
     }
 
     fun ttsTag(lang: Lang): String = library.weeksOf(lang).firstOrNull()?.tts ?: if (lang == Lang.DE) "de-DE" else "en-GB"

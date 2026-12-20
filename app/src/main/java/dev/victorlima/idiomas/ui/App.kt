@@ -8,10 +8,13 @@ import androidx.compose.animation.fadeOut
 import androidx.compose.animation.scaleIn
 import androidx.compose.animation.scaleOut
 import androidx.compose.animation.slideInVertically
+import androidx.compose.animation.slideOutVertically
 import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.Badge
+import androidx.compose.material3.BadgedBox
 import androidx.compose.material3.Icon
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
@@ -40,6 +43,9 @@ import dev.victorlima.idiomas.data.BlockRef
 import dev.victorlima.idiomas.data.Lang
 import dev.victorlima.idiomas.ui.components.AppIcons
 import dev.victorlima.idiomas.ui.components.LocalNavAnimScope
+import dev.victorlima.idiomas.ui.components.LocalOpenReview
+import dev.victorlima.idiomas.ui.review.ReviewSession
+import dev.victorlima.idiomas.ui.review.ReviewTab
 import dev.victorlima.idiomas.ui.components.LocalSharedScope
 import dev.victorlima.idiomas.ui.lesson.LessonScreen
 import dev.victorlima.idiomas.ui.path.PathScreen
@@ -52,13 +58,17 @@ import kotlinx.serialization.Serializable
 object HomeRoute
 
 @Serializable
+data class ReviewRoute(val lang: String, val block: String = "")
+
+@Serializable
 data class LessonRoute(val lang: String, val date: String, val block: String, val origin: String)
 
 @Composable
 fun IdiomasApp(vm: AppViewModel = viewModel()) {
     val nav = rememberNavController()
+    val openReview: (Lang, String?) -> Unit = { l, b -> nav.navigate(ReviewRoute(l.code, b ?: "")) { launchSingleTop = true } }
     SharedTransitionLayout {
-        CompositionLocalProvider(LocalSharedScope provides this) {
+        CompositionLocalProvider(LocalSharedScope provides this, LocalOpenReview provides openReview) {
             NavHost(
                 navController = nav,
                 startDestination = HomeRoute,
@@ -73,6 +83,13 @@ fun IdiomasApp(vm: AppViewModel = viewModel()) {
                             nav.navigate(LessonRoute(ref.lang.code, ref.date, ref.blockId, origin)) { launchSingleTop = true }
                         }
                     }
+                }
+                composable<ReviewRoute>(
+                    enterTransition = { slideInVertically(tween(380)) { it / 3 } + fadeIn(tween(300)) },
+                    popExitTransition = { slideOutVertically(tween(300)) { it / 3 } + fadeOut(tween(250)) },
+                ) { entry ->
+                    val r = entry.toRoute<ReviewRoute>()
+                    ReviewSession(vm, Lang.of(r.lang), r.block.ifBlank { null }) { nav.popBackStack() }
                 }
                 composable<LessonRoute> { entry ->
                     val r = entry.toRoute<LessonRoute>()
@@ -92,12 +109,14 @@ fun IdiomasApp(vm: AppViewModel = viewModel()) {
 
 private enum class Tab(val label: String, val icon: ImageVector) {
     TODAY("Hoje", AppIcons.Today),
+    REVIEW("Revisar", AppIcons.Card),
     PATH("Trilha", AppIcons.Path),
     PROGRESS("Progresso", AppIcons.Chart),
 }
 
 @Composable
 private fun HomeScreen(vm: AppViewModel, onOpen: (BlockRef, String) -> Unit) {
+    val openReview = LocalOpenReview.current
     var tab by rememberSaveable { mutableStateOf(Tab.TODAY) }
     var date by rememberSaveable { mutableStateOf(vm.library.focusDate()) }
     val haptics = LocalHapticFeedback.current
@@ -114,7 +133,12 @@ private fun HomeScreen(vm: AppViewModel, onOpen: (BlockRef, String) -> Unit) {
                             if (tab != t) haptics.performHapticFeedback(HapticFeedbackType.TextHandleMove)
                             tab = t
                         },
-                        icon = { Icon(t.icon, contentDescription = null) },
+                        icon = {
+                            val due = if (t == Tab.REVIEW) Lang.entries.sumOf { vm.deck.counts(it, progress).let { c -> c.due + c.newAvailable } } else 0
+                            BadgedBox(badge = { if (due > 0) Badge(containerColor = Palette.Clay) { Text("$due") } }) {
+                                Icon(t.icon, contentDescription = null)
+                            }
+                        },
                         label = { Text(t.label) },
                         colors = NavigationBarItemDefaults.colors(
                             selectedIconColor = Palette.Ink,
@@ -146,6 +170,7 @@ private fun HomeScreen(vm: AppViewModel, onOpen: (BlockRef, String) -> Unit) {
                         onDateChange = { date = it },
                         onOpen = onOpen,
                     )
+                    Tab.REVIEW -> ReviewTab(vm, progress) { l -> openReview(l, null) }
                     Tab.PATH -> PathScreen(
                         vm = vm,
                         progress = progress,

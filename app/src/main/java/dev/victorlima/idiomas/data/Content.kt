@@ -143,6 +143,14 @@ data class WordStatsPart(val source: String) : Part {
     override val isPractice get() = true
 }
 
+/** Botão que abre a revisão de cartões no app. Com newCards, libera as palavras desta lição. */
+@Serializable @SerialName("review")
+data class ReviewPart(val newCards: Boolean = false) : Part
+
+/** Formulário para criar cartões próprios (frente e verso). */
+@Serializable @SerialName("addcards")
+data class AddCardsPart(val hint: String = "") : Part
+
 /** Divide um bloco em "Entender" (antes do primeiro exercício) e "Praticar" (do primeiro exercício em diante). */
 fun Block.phases(): Pair<List<Part>, List<Part>> {
     val first = parts.indexOfFirst { it.isPractice }

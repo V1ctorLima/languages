@@ -64,5 +64,17 @@ tap_text "Hoje" && sleep 2 && adb shell input swipe 900 1500 150 1500 300 && sho
 # Inglês da terça: substitutos (cartões de vocabulário)
 adb shell input swipe 540 1900 540 600 400; sleep 1; adb shell input swipe 540 1900 540 600 400; shot 15-hoje-terca-ingles 2
 crashed && exit 1
+# Revisão de vocabulário
+tap_text "Hoje" && sleep 2 && adb shell input swipe 150 1500 900 1500 300; sleep 2
+for i in 1 2 3; do adb shell input swipe 540 1900 540 900 400; sleep 1; done
+tap_text "20 palavras novas" && shot 16-licao-palavras 3
+adb shell input swipe 540 1900 540 700 400; shot 17-licao-palavras-rolagem 2
+tap_text "Começar a revisão" && shot 18-revisao-frente 3
+tap_text "Mostrar resposta" && shot 19-revisao-verso 2
+tap_text "Bom" && shot 20-revisao-proximo 2
+crashed && exit 1
+adb shell input keyevent 4; sleep 1; adb shell input keyevent 4; sleep 2
+tap_text "Revisar" && shot 21-aba-revisar 3
+crashed && exit 1
 echo "fail=$fail"
 exit 0

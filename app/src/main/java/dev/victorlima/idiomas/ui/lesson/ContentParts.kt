@@ -70,6 +70,10 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import dev.victorlima.idiomas.data.AudioPart
+import dev.victorlima.idiomas.data.AddCardsPart
+import dev.victorlima.idiomas.data.ReviewPart
+import dev.victorlima.idiomas.ui.components.LocalOpenReview
+import dev.victorlima.idiomas.ui.review.AddCardForm
 import dev.victorlima.idiomas.data.ChipsPart
 import dev.victorlima.idiomas.data.ChoicePart
 import dev.victorlima.idiomas.data.CopyPart
@@ -89,6 +93,7 @@ import dev.victorlima.idiomas.data.TimerPart
 import dev.victorlima.idiomas.data.VocabPart
 import dev.victorlima.idiomas.data.WordStatsPart
 import dev.victorlima.idiomas.data.WritePart
+import dev.victorlima.idiomas.data.Srs
 import dev.victorlima.idiomas.ui.components.AppIcons
 import dev.victorlima.idiomas.ui.theme.Palette
 import dev.victorlima.idiomas.ui.theme.ReadingStyle
@@ -117,6 +122,14 @@ fun PartView(part: Part, ctx: LessonCtx, progress: Progress) {
         is TimerPart -> TimerView(part, ctx)
         is SummaryPart -> SummaryView(part, ctx, progress)
         is WordStatsPart -> WordStatsView(part, ctx, progress)
+        is ReviewPart -> ReviewLauncher(part, ctx, progress)
+        is AddCardsPart -> PartCard {
+            Column {
+                Text("Novo cartão", fontWeight = FontWeight.SemiBold)
+                if (part.hint.isNotBlank()) Text(part.hint, color = Palette.Muted, fontSize = 13.sp, modifier = Modifier.padding(bottom = 10.dp))
+                AddCardForm(ctx.lang, frontLabel = "Frente", backLabel = "Verso") { f, b -> ctx.vm.addCard(ctx.lang, f, b) }
+            }
+        }
     }
 }
 
@@ -433,6 +446,44 @@ private fun LinksView(part: LinksPart) {
                     Text(l.title, modifier = Modifier.weight(1f), fontSize = 15.sp, color = if (l.url != null) Palette.Ink else Palette.Muted)
                 }
             }
+        }
+    }
+}
+
+@Composable
+private fun ReviewLauncher(part: ReviewPart, ctx: LessonCtx, progress: Progress) {
+    val open = LocalOpenReview.current
+    val counts = ctx.vm.deck.counts(ctx.lang, progress)
+    val blockCards = if (part.newCards) {
+        ctx.vm.deck.cards(ctx.lang, progress).count { it.blockKey == ctx.ref.key && it.id !in progress.cards }
+    } else 0
+    val n = counts.due + if (part.newCards) maxOf(counts.newAvailable, minOf(blockCards, Srs.NEW_PER_DAY)) else counts.newAvailable
+    val accent = ctx.lang.color()
+    Row(
+        Modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(20.dp))
+            .background(accent)
+            .clickable {
+                if (part.newCards) ctx.vm.unlock(ctx.ref.key)
+                open(ctx.lang, if (part.newCards) ctx.ref.key else null)
+            }
+            .padding(18.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Box(Modifier.size(48.dp).clip(CircleShape).background(Color.White.copy(alpha = 0.18f)), contentAlignment = Alignment.Center) {
+            Icon(AppIcons.Card, null, tint = Color.White)
+        }
+        Spacer(Modifier.width(14.dp))
+        Column(Modifier.weight(1f)) {
+            Text(
+                if (part.newCards) "Começar a revisão com as palavras novas" else "Revisar agora",
+                color = Color.White, fontWeight = FontWeight.SemiBold, fontSize = 16.sp,
+            )
+            Text(
+                if (n > 0) "$n cartões de ${ctx.lang.label.lowercase()} esperando" else "Nada pendente agora",
+                color = Color.White.copy(alpha = 0.85f), fontSize = 14.sp,
+            )
         }
     }
 }

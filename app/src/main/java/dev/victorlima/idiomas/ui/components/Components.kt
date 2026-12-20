@@ -55,6 +55,9 @@ import kotlin.random.Random
 val LocalSharedScope = compositionLocalOf<SharedTransitionScope?> { null }
 val LocalNavAnimScope = compositionLocalOf<AnimatedVisibilityScope?> { null }
 
+/** Abre a sessão de revisão de um idioma (com a chave do bloco da lição, se vier de uma). */
+val LocalOpenReview = compositionLocalOf<(Lang, String?) -> Unit> { { _, _ -> } }
+
 @Composable
 fun Modifier.sharedCard(key: String): Modifier {
     val shared = LocalSharedScope.current ?: return this
