@@ -16,6 +16,8 @@ import dev.victorlima.idiomas.data.Library
 import dev.victorlima.idiomas.data.Progress
 import dev.victorlima.idiomas.data.ProgressStore
 import dev.victorlima.idiomas.data.Score
+import dev.victorlima.idiomas.data.Settings
+import dev.victorlima.idiomas.data.AppJson
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.stateIn
@@ -31,8 +33,38 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     val progress: StateFlow<Progress> =
         store.progress.stateIn(viewModelScope, SharingStarted.Eagerly, Progress())
 
+    init {
+        // A voz e a velocidade escolhidas nas configurações valem para todo o app.
+        viewModelScope.launch {
+            progress.collect { p ->
+                speaker.preferredVoices = p.settings.voices
+                speaker.baseRate = p.settings.speechRate
+            }
+        }
+    }
+
     private fun update(t: (Progress) -> Progress) {
         viewModelScope.launch { store.update(t) }
+    }
+
+    fun updateSettings(t: (Settings) -> Settings) = update { it.copy(settings = t(it.settings)) }
+
+    /** Todo o progresso e as configurações, em JSON, para backup. */
+    fun exportJson(): String = progress.value.let { p ->
+        AppJson.encodeToString(Progress.serializer(), p.copy(settings = p.settings.copy(apiKey = "")))
+    }
+
+    /** Restaura um backup. Devolve false se o arquivo não for um backup válido. */
+    suspend fun importJson(json: String): Boolean {
+        val p = runCatching { AppJson.decodeFromString(Progress.serializer(), json) }.getOrNull() ?: return false
+        store.replace(p.copy(settings = p.settings.copy(apiKey = progress.value.settings.apiKey)))
+        return true
+    }
+
+    /** Apaga o progresso, mas mantém as configurações. */
+    fun resetProgress() {
+        val keep = progress.value.settings
+        viewModelScope.launch { store.replace(Progress(settings = keep)) }
     }
 
     fun setDone(ref: BlockRef, done: Boolean) {

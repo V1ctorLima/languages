@@ -24,13 +24,16 @@ jobs:
       - name: Validar as lições (JSON)
         run: for f in content/*.json; do python3 -m json.tool "$f" > /dev/null || exit 1; done
 
+      - name: Testes de unidade (revisão espaçada, correção, lições)
+        run: ./gradlew testDebugUnitTest --stacktrace 2>&1 | tee build.log; exit ${PIPESTATUS[0]}
+
       - name: Compilar o APK
-        run: ./gradlew assembleRelease --stacktrace 2>&1 | tee build.log; exit ${PIPESTATUS[0]}
+        run: ./gradlew assembleRelease --stacktrace 2>&1 | tee -a build.log; exit ${PIPESTATUS[0]}
 
       - name: Mostrar erros de compilação
         if: failure()
         run: |
-          grep -E '^e: |error:|What went wrong|FAILURE|Could not' build.log | head -60 | while IFS= read -r line; do
+          grep -E '^e: |error:|What went wrong|FAILURE|Could not|Test.*FAILED|AssertionError|expected' build.log | head -60 | while IFS= read -r line; do
             echo "::error::${line}"
           done
 

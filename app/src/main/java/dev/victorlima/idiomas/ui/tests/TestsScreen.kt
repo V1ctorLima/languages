@@ -27,6 +27,10 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import dev.victorlima.idiomas.ui.lesson.copyText
+import dev.victorlima.idiomas.ui.progress.gradesJson
+import dev.victorlima.idiomas.ui.progress.Grades
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -54,6 +58,7 @@ private data class WeeklyTest(val week: Int, val date: String, val items: List<P
 private data class Upcoming(val title: String, val date: String, val detail: String, val icon: ImageVector)
 
 private val upcoming = listOf(
+    Upcoming("Teste de partida", "2027-01-02", "Sábado e domingo, 2 e 3 jan · diagnóstico das 4 habilidades nos dois idiomas, antes da semana 1", AppIcons.Flag),
     Upcoming("Teste mensal de janeiro", "2027-01-30", "Sábado e domingo, 30 e 31 jan · leitura, escuta, escrita e fala, cronometrado", AppIcons.Flag),
     Upcoming("Teste mensal de fevereiro", "2027-02-27", "Sábado e domingo, 27 e 28 fev · 4 habilidades, cronometrado", AppIcons.Flag),
     Upcoming("Simulado trimestral", "2027-03-27", "Fim de março · prova oficial e nível estimado por habilidade", AppIcons.Trophy),
@@ -80,7 +85,14 @@ fun TestsScreen(vm: AppViewModel, progress: Progress, onOpen: (BlockRef) -> Unit
         })
     }
     val today = LocalDate.now()
-    val next = tests.firstOrNull { it.date >= today.toString() }
+    val nextWeekly = tests.firstOrNull { it.date >= today.toString() }
+    val nextBig = upcoming.firstOrNull { it.date >= today.toString() }
+    // O próximo teste pode ser um check semanal ou uma prova maior (partida, mensal, simulado).
+    val next: Pair<String, String>? = when {
+        nextWeekly == null && nextBig == null -> null
+        nextBig != null && (nextWeekly == null || nextBig.date < nextWeekly.date) -> nextBig.title to nextBig.date
+        else -> "Check da semana ${nextWeekly!!.week}" to nextWeekly.date
+    }
     LazyColumn(
         Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.statusBars),
         contentPadding = PaddingValues(20.dp),
@@ -92,7 +104,7 @@ fun TestsScreen(vm: AppViewModel, progress: Progress, onOpen: (BlockRef) -> Unit
         }
         if (next != null) {
             item {
-                val days = ChronoUnit.DAYS.between(today, LocalDate.parse(next.date))
+                val days = ChronoUnit.DAYS.between(today, LocalDate.parse(next.second))
                 Row(
                     Modifier.fillMaxWidth().clip(RoundedCornerShape(20.dp)).background(Palette.Ink).padding(18.dp),
                     verticalAlignment = Alignment.CenterVertically,
@@ -101,9 +113,9 @@ fun TestsScreen(vm: AppViewModel, progress: Progress, onOpen: (BlockRef) -> Unit
                     Spacer(Modifier.width(14.dp))
                     Column {
                         Text("PRÓXIMO TESTE", color = Color.White.copy(alpha = 0.7f), fontSize = 11.sp, fontWeight = FontWeight.Bold, letterSpacing = 1.sp)
-                        Text("Check da semana ${next.week}", color = Color.White, style = MaterialTheme.typography.titleLarge)
+                        Text(next.first, color = Color.White, style = MaterialTheme.typography.titleLarge)
                         Text(
-                            when (days) { 0L -> "Hoje"; 1L -> "Amanhã"; else -> "Em $days dias · ${fmtLongDate(next.date)}" },
+                            when (days) { 0L -> "Hoje"; 1L -> "Amanhã"; else -> "Em $days dias · ${fmtLongDate(next.second)}" },
                             color = Color.White.copy(alpha = 0.8f), fontSize = 14.sp,
                         )
                     }
@@ -153,6 +165,10 @@ fun TestsScreen(vm: AppViewModel, progress: Progress, onOpen: (BlockRef) -> Unit
                 }
             }
         }
+        item {
+            val context = LocalContext.current
+            Grades(progress.grades) { copyText(context, gradesJson(progress.grades), "JSON copiado: cole no notas.json") }
+        }
         item { Text("Provas maiores", style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(top = 4.dp)) }
         items(upcoming, key = { it.title }) { u ->
             Row(
@@ -164,7 +180,7 @@ fun TestsScreen(vm: AppViewModel, progress: Progress, onOpen: (BlockRef) -> Unit
                 Column(Modifier.weight(1f)) {
                     Text(u.title, fontWeight = FontWeight.SemiBold)
                     Text(u.detail, color = Palette.Muted, fontSize = 13.sp)
-                    Text("Entra no app na semana do teste.", color = Palette.Faint, fontSize = 12.sp)
+                    Text("${fmtLongDate(u.date)} · entra no app na semana do teste.", color = Palette.Faint, fontSize = 12.sp)
                 }
             }
         }

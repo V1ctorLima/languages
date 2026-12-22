@@ -55,11 +55,36 @@ data class Progress(
     val newPerDay: Map<String, Int> = emptyMap(),
     /** Minutos de shadowing por data. */
     val shadowing: Map<String, Int> = emptyMap(),
+    /** Suas preferências (tela de configurações). */
+    val settings: Settings = Settings(),
+)
+
+/** Preferências do app. Ficam junto do progresso, então vão no backup. */
+@Serializable
+data class Settings(
+    /** Como o app chama você. */
+    val name: String = "",
+    /** Meta de minutos por dia, mostrada no Hoje. */
+    val dailyGoal: Int = 60,
+    /** Voz escolhida por idioma (código do idioma → nome da voz do Android). */
+    val voices: Map<String, String> = emptyMap(),
+    /** Velocidade base da fala (multiplica as velocidades de cada tela). */
+    val speechRate: Float = 1f,
+    /** Vibração ao tocar e acertar. */
+    val haptics: Boolean = true,
+    /** Tocar o áudio sozinho ao virar um cartão. */
+    val autoPlay: Boolean = true,
+    /** Chave da API para a conversa com IA. Fica só no aparelho: não vai no backup. */
+    val apiKey: String = "",
 )
 
 class ProgressStore(private val context: Context) {
     val progress: Flow<Progress> = context.dataStore.data.map { prefs ->
         prefs[KEY]?.let { runCatching { AppJson.decodeFromString(Progress.serializer(), it) }.getOrNull() } ?: Progress()
+    }
+
+    suspend fun replace(p: Progress) {
+        context.dataStore.edit { prefs -> prefs[KEY] = AppJson.encodeToString(Progress.serializer(), p) }
     }
 
     suspend fun update(transform: (Progress) -> Progress) {

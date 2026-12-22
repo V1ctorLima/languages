@@ -21,6 +21,8 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.fadeIn
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.compositionLocalOf
 import androidx.compose.runtime.getValue
@@ -56,7 +58,8 @@ val LocalSharedScope = compositionLocalOf<SharedTransitionScope?> { null }
 val LocalNavAnimScope = compositionLocalOf<AnimatedVisibilityScope?> { null }
 
 /** Abre a sessão de revisão de um idioma (com a chave do bloco da lição, se vier de uma). */
-val LocalOpenReview = compositionLocalOf<(Lang, String?) -> Unit> { { _, _ -> } }
+/** Abre a revisão: idioma, bloco cujas palavras entram primeiro, e bloco a marcar como feito ao terminar. */
+val LocalOpenReview = compositionLocalOf<(Lang, String?, String?) -> Unit> { { _, _, _ -> } }
 
 /** Abre o shadowing de um texto. */
 val LocalOpenShadow = compositionLocalOf<(String) -> Unit> { { } }
@@ -66,9 +69,14 @@ fun Modifier.sharedCard(key: String): Modifier {
     val shared = LocalSharedScope.current ?: return this
     val anim = LocalNavAnimScope.current ?: return this
     return with(shared) {
+        // Fade-through: o conteúdo antigo some rápido antes do novo aparecer, para os textos não se sobreporem.
         this@sharedCard.sharedBounds(
             sharedContentState = rememberSharedContentState(key),
             animatedVisibilityScope = anim,
+            enter = fadeIn(tween(220, delayMillis = 90)),
+            exit = fadeOut(tween(90)),
+            boundsTransform = { _, _ -> spring(dampingRatio = 0.9f, stiffness = 380f) },
+            clipInOverlayDuringTransition = OverlayClip(RoundedCornerShape(22.dp)),
         )
     }
 }

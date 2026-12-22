@@ -13,6 +13,16 @@ val AppJson = Json {
 /** Uma referência estável para um bloco: idioma, data e id do bloco. */
 data class BlockRef(val lang: Lang, val date: String, val blockId: String) {
     val key: String get() = "${lang.code}/$date/$blockId"
+
+    companion object {
+        /** Lê uma chave "idioma/data/bloco"; null se vier vazia ou malformada. */
+        fun parse(key: String): BlockRef? {
+            val p = key.split('/')
+            if (p.size != 3) return null
+            val lang = Lang.entries.firstOrNull { it.code == p[0] } ?: return null
+            return BlockRef(lang, p[1], p[2])
+        }
+    }
 }
 
 class Library(val weeks: List<Week>) {

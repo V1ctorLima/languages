@@ -43,6 +43,8 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.material3.IconButton
+import androidx.compose.material.icons.outlined.Settings
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
@@ -90,6 +92,7 @@ fun TodayScreen(
     progress: Progress,
     date: String,
     onDateChange: (String) -> Unit,
+    onSettings: () -> Unit,
     onOpen: (BlockRef, String) -> Unit,
 ) {
     val dates = vm.library.dates
@@ -115,7 +118,7 @@ fun TodayScreen(
 
     val today = LocalDate.now()
     Column(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.statusBars)) {
-        Header(date, today, dates)
+        Header(date, today, dates, progress, onSettings)
         WeekStrip(
             dates = dates,
             selected = dates[pager.currentPage],
@@ -145,10 +148,28 @@ fun TodayScreen(
 }
 
 @Composable
-private fun Header(date: String, today: LocalDate, dates: List<String>) {
+private fun Header(date: String, today: LocalDate, dates: List<String>, progress: Progress, onSettings: () -> Unit) {
     val first = LocalDate.parse(dates.first())
     val daysToStart = ChronoUnit.DAYS.between(today, first)
-    Column(Modifier.padding(start = 20.dp, end = 20.dp, top = 20.dp, bottom = 8.dp)) {
+    val goal = progress.settings.dailyGoal.coerceAtLeast(1)
+    val todayMin = progress.minutes[today.toString()] ?: 0
+    Row(Modifier.fillMaxWidth().padding(start = 20.dp, end = 8.dp, top = 8.dp), verticalAlignment = Alignment.CenterVertically) {
+        Column(Modifier.weight(1f)) {
+            val name = progress.settings.name
+            val hour = java.time.LocalTime.now().hour
+            val hello = when (hour) { in 5..11 -> "Bom dia"; in 12..17 -> "Boa tarde"; else -> "Boa noite" }
+            Text(if (name.isBlank()) hello else "$hello, $name", style = MaterialTheme.typography.titleMedium)
+        }
+        // Meta do dia: anel que enche com os minutos de hoje
+        Box(contentAlignment = Alignment.Center) {
+            ProgressRing((todayMin.toFloat() / goal).coerceIn(0f, 1f), Palette.Clay, size = 36.dp, stroke = 4.dp)
+            Text("${todayMin.coerceAtMost(999)}", fontSize = 11.sp, fontWeight = FontWeight.SemiBold)
+        }
+        IconButton(onClick = onSettings) {
+            Icon(Icons.Outlined.Settings, contentDescription = "Configurações", tint = Palette.Ink)
+        }
+    }
+    Column(Modifier.padding(start = 20.dp, end = 20.dp, top = 8.dp, bottom = 8.dp)) {
         AnimatedVisibility(daysToStart > 0) {
             Row(
                 Modifier

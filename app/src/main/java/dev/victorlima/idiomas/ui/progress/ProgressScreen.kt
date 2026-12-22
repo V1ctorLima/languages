@@ -29,6 +29,9 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.material3.IconButton
+import androidx.compose.material.icons.outlined.Settings
+import androidx.compose.material.icons.Icons
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -69,7 +72,7 @@ private fun streak(progress: Progress, today: LocalDate): Int {
 }
 
 @Composable
-fun ProgressScreen(vm: AppViewModel, progress: Progress) {
+fun ProgressScreen(vm: AppViewModel, progress: Progress, onSettings: () -> Unit) {
     val context = LocalContext.current
     val today = LocalDate.now()
     val week = (0..6).map { today.minusDays((6 - it).toLong()) }
@@ -81,7 +84,14 @@ fun ProgressScreen(vm: AppViewModel, progress: Progress) {
         contentPadding = PaddingValues(20.dp),
         verticalArrangement = Arrangement.spacedBy(16.dp),
     ) {
-        item { Text("Progresso", style = MaterialTheme.typography.headlineLarge) }
+        item {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text("Progresso", style = MaterialTheme.typography.headlineLarge, modifier = Modifier.weight(1f))
+                IconButton(onClick = onSettings) {
+                    Icon(Icons.Outlined.Settings, contentDescription = "Configurações", tint = Palette.Ink)
+                }
+            }
+        }
         item {
             Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                 BigStat(st, "dias seguidos", AppIcons.Flame, Palette.Clay, Modifier.weight(1f))
@@ -92,22 +102,6 @@ fun ProgressScreen(vm: AppViewModel, progress: Progress) {
         item {
             Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                 Lang.entries.forEach { l -> LangCard(vm, progress, l, Modifier.weight(1f)) }
-            }
-        }
-        item { Grades(progress.grades) { copyText(context, gradesJson(progress.grades), "JSON copiado: cole no notas.json") } }
-        item {
-            Column(
-                Modifier.fillMaxWidth().clip(RoundedCornerShape(18.dp)).background(Palette.Sand).padding(16.dp),
-                verticalArrangement = Arrangement.spacedBy(8.dp),
-            ) {
-                Text("Voz do app", fontWeight = FontWeight.SemiBold)
-                Text(
-                    "O áudio usa a voz do próprio Android. Se o alemão soar estranho, baixe a voz alemã nas configurações de texto para fala.",
-                    color = Palette.Muted, fontSize = 14.sp,
-                )
-                Pill("Abrir configurações de voz", AppIcons.External) {
-                    runCatching { context.startActivity(Intent("com.android.settings.TTS_SETTINGS").addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) }
-                }
             }
         }
     }
@@ -194,11 +188,12 @@ private fun LangCard(vm: AppViewModel, progress: Progress, lang: Lang, modifier:
     }
 }
 
-private fun gradesJson(grades: List<GradeEntry>): String =
-    AppJson.encodeToString(ListSerializer(GradeEntry.serializer()), grades.sortedBy { it.data })
+/** Só testes mensais, simulados e diagnósticos vão para o notas.json; os checks semanais ficam no app. */
+internal fun gradesJson(grades: List<GradeEntry>): String =
+    AppJson.encodeToString(ListSerializer(GradeEntry.serializer()), grades.filter { it.tipo != "semanal" }.sortedBy { it.data })
 
 @Composable
-private fun Grades(grades: List<GradeEntry>, onCopy: () -> Unit) {
+internal fun Grades(grades: List<GradeEntry>, onCopy: () -> Unit) {
     Column(
         Modifier
             .fillMaxWidth()
@@ -210,7 +205,7 @@ private fun Grades(grades: List<GradeEntry>, onCopy: () -> Unit) {
         Text("Notas das avaliações", fontWeight = FontWeight.SemiBold, modifier = Modifier.padding(horizontal = 16.dp))
         if (grades.isEmpty()) {
             Text(
-                "Os resultados dos checks de domingo aparecem aqui. Depois é só copiar para o notas.json, que o Goals for Life lê.",
+                "Os resultados dos checks de domingo aparecem aqui. Os testes mensais e simulados também, e esses você copia para o notas.json, que o Goals for Life lê.",
                 color = Palette.Muted, fontSize = 14.sp,
                 modifier = Modifier.padding(horizontal = 16.dp, vertical = 6.dp),
             )
@@ -229,7 +224,11 @@ private fun Grades(grades: List<GradeEntry>, onCopy: () -> Unit) {
                 }
             }
             Box(Modifier.padding(horizontal = 16.dp, vertical = 6.dp)) {
-                Pill("Copiar JSON para o notas.json", AppIcons.Copy, onClick = onCopy)
+                if (grades.any { it.tipo != "semanal" }) {
+                    Pill("Copiar JSON para o notas.json", AppIcons.Copy, onClick = onCopy)
+                } else {
+                    Text("Checks semanais ficam só aqui. Os testes mensais e simulados vão para o notas.json.", color = Palette.Muted, fontSize = 13.sp)
+                }
             }
         }
     }

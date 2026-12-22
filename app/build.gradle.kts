@@ -36,7 +36,10 @@ android {
             signingConfig = signingConfigs.getByName("app")
         }
         release {
-            isMinifyEnabled = false
+            // R8: encolhe e otimiza o APK (recomendação oficial do Android).
+            isMinifyEnabled = true
+            isShrinkResources = true
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
             signingConfig = signingConfigs.getByName("app")
         }
     }
@@ -80,4 +83,6 @@ dependencies {
     implementation(libs.compose.animation)
     implementation(libs.compose.material.icons.core)
     debugImplementation(libs.compose.ui.tooling)
+
+    testImplementation(libs.junit)
 }

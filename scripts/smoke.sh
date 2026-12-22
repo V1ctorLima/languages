@@ -52,17 +52,19 @@ adb shell am start -n $PKG/.MainActivity
 shot 01-hoje 8
 crashed && exit 1
 
-tap_text "Começar" && shot 02-licao-anki 3
-tap_text "Concluir tarefa" && shot 03-comemoracao 1
-sleep 3
-shot 04-hoje-depois 1
-tap_text "Começar" && shot 05-licao-entender 3
+# A tarefa de revisão abre direto os cartões
+tap_text "Começar" && shot 02-revisao-direta 3
+adb shell input keyevent 4; sleep 2
+tap_text "Presente regular e verbo" && shot 05-licao-entender 3
 adb shell input swipe 540 1800 540 700 400; shot 06-licao-entender-rolagem 2
 tap_text "vamos praticar" && shot 07-licao-praticar 3
 tap_text "Sua resposta" && sleep 1 && adb shell input text "wohne" && adb shell input keyevent 66 && shot 08-exercicio-certo 2
 tap_text "Continuar" && sleep 1 && tap_text "Sua resposta" && sleep 1 && adb shell input text "heisst" && adb shell input keyevent 66 && shot 09-exercicio-errado 2
 crashed && exit 1
-adb shell input keyevent 4; sleep 1; adb shell input keyevent 4; shot 10-voltou 3
+adb shell input keyevent 4; sleep 1
+tap_text "Concluir tarefa" && shot 03-comemoracao 1
+sleep 3
+shot 04-hoje-depois 1
 tap_text "Trilha" && shot 11-trilha 3
 tap_text "English" && shot 12-trilha-ingles 2
 tap_text "Progresso" && shot 13-progresso 3
@@ -93,5 +95,11 @@ adb shell input keyevent 4; sleep 2
 tap_text "Testes" && shot 25-testes 3
 adb shell input swipe 540 1900 540 900 400; shot 26-testes-rolagem 2
 crashed && exit 1
+# Configurações
+tap_text "Hoje" && sleep 2 && tap_text "Configurações" && shot 27-config 3
+adb shell input swipe 540 1900 540 600 400; shot 28-config-rolagem 2
+adb shell input swipe 540 1900 540 600 400; shot 29-config-fim 2
+crashed && exit 1
+adb shell input keyevent 4; sleep 2
 echo "fail=$fail"
 exit 0

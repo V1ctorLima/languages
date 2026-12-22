@@ -165,3 +165,7 @@ enum class Lang(val code: String, val label: String, val native: String, val bad
         fun of(code: String) = entries.first { it.code == code }
     }
 }
+
+/** Tarefa que é só "revise os cartões" (texto curto + revisão de cartões já vistos): abre direto a revisão. */
+fun Block.isReviewOnly(): Boolean =
+    parts.any { it is ReviewPart && !it.newCards } && parts.all { it is TextPart || it is HeadingPart || (it is ReviewPart && !it.newCards) }

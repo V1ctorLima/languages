@@ -409,7 +409,7 @@ fun AddCardForm(lang: Lang, frontLabel: String? = null, backLabel: String? = nul
  * ------------------------------------------------------------------------- */
 
 @Composable
-fun ReviewSession(vm: AppViewModel, lang: Lang, preferBlock: String?, deckId: String?, onClose: () -> Unit) {
+fun ReviewSession(vm: AppViewModel, lang: Lang, preferBlock: String?, deckId: String?, onFinished: () -> Unit = {}, onClose: () -> Unit) {
     val tts = remember { vm.ttsTag(lang) }
     val queue = remember {
         mutableStateListOf<Card>().apply { addAll(vm.deck.queue(lang, vm.progress.value, preferBlock, deckId)) }
@@ -422,6 +422,7 @@ fun ReviewSession(vm: AppViewModel, lang: Lang, preferBlock: String?, deckId: St
     val progress by vm.progress.collectAsState()
     val haptics = LocalHapticFeedback.current
     val finished = pos >= queue.size
+    LaunchedEffect(finished) { if (finished) onFinished() }
 
     BackHandler { vm.speaker.stop(); onClose() }
 
@@ -449,7 +450,7 @@ fun ReviewSession(vm: AppViewModel, lang: Lang, preferBlock: String?, deckId: St
                 val state = progress.cards[card.id]
                 LaunchedEffect(pos) {
                     revealed = false
-                    if (card.speakFront) vm.speaker.speak(speakable(card.front), tts, "rv-${card.id}", 0.9f)
+                    if (card.speakFront && vm.progress.value.settings.autoPlay) vm.speaker.speak(speakable(card.front), tts, "rv-${card.id}", 0.9f)
                 }
                 AnimatedContent(
                     targetState = pos,

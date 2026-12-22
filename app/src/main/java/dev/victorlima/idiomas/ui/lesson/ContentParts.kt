@@ -473,7 +473,7 @@ private fun ReviewLauncher(part: ReviewPart, ctx: LessonCtx, progress: Progress)
             .background(accent)
             .clickable {
                 if (part.newCards) ctx.vm.unlock(ctx.ref.key)
-                open(ctx.lang, if (part.newCards) ctx.ref.key else null)
+                open(ctx.lang, if (part.newCards) ctx.ref.key else null, ctx.ref.key)
             }
             .padding(18.dp),
         verticalAlignment = Alignment.CenterVertically,

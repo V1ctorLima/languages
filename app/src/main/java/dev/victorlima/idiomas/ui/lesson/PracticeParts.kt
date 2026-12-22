@@ -658,7 +658,7 @@ fun SummaryView(part: SummaryPart, ctx: LessonCtx, progress: Progress) {
                     )
                 }
                 ctx.vm.saveGrades(entries)
-                android.widget.Toast.makeText(context, "Notas salvas em Progresso", android.widget.Toast.LENGTH_SHORT).show()
+                android.widget.Toast.makeText(context, "Notas salvas na aba Testes", android.widget.Toast.LENGTH_SHORT).show()
             }
             if (!complete) Text("Faça todos os exercícios acima para liberar.", color = Palette.Muted, fontSize = 13.sp)
         }

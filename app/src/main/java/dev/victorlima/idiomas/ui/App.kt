@@ -22,6 +22,12 @@ import androidx.compose.material3.NavigationBarItemDefaults
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import dev.victorlima.idiomas.data.isReviewOnly
+import dev.victorlima.idiomas.ui.settings.SettingsScreen
+import androidx.compose.ui.hapticfeedback.HapticFeedback
+import androidx.compose.runtime.remember
+import androidx.compose.animation.slideOutHorizontally
+import androidx.compose.animation.slideInHorizontally
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
@@ -63,7 +69,10 @@ import kotlinx.serialization.Serializable
 object HomeRoute
 
 @Serializable
-data class ReviewRoute(val lang: String, val block: String = "", val deck: String = "")
+data class ReviewRoute(val lang: String, val block: String = "", val deck: String = "", val doneKey: String = "")
+
+@Serializable
+object SettingsRoute
 
 @Serializable
 data class BrowseRoute(val lang: String)
@@ -77,23 +86,46 @@ data class LessonRoute(val lang: String, val date: String, val block: String, va
 @Composable
 fun IdiomasApp(vm: AppViewModel = viewModel()) {
     val nav = rememberNavController()
-    val openReview: (Lang, String?) -> Unit = { l, b -> nav.navigate(ReviewRoute(l.code, b ?: "")) { launchSingleTop = true } }
+    val openReview: (Lang, String?, String?) -> Unit = { l, b, done -> nav.navigate(ReviewRoute(l.code, b ?: "", "", done ?: "")) { launchSingleTop = true } }
+    val progress by vm.progress.collectAsState()
+    // Vibração pode ser desligada nas configurações: troca o feedback por um que não faz nada.
+    val systemHaptics = LocalHapticFeedback.current
+    val haptics = remember(progress.settings.haptics, systemHaptics) {
+        if (progress.settings.haptics) systemHaptics else object : HapticFeedback {
+            override fun performHapticFeedback(hapticFeedbackType: HapticFeedbackType) {}
+        }
+    }
     val openShadow: (String) -> Unit = { id -> nav.navigate(ShadowRoute(id)) { launchSingleTop = true } }
     SharedTransitionLayout {
-        CompositionLocalProvider(LocalSharedScope provides this, LocalOpenReview provides openReview, LocalOpenShadow provides openShadow) {
+        CompositionLocalProvider(
+            LocalSharedScope provides this,
+            LocalOpenReview provides openReview,
+            LocalOpenShadow provides openShadow,
+            LocalHapticFeedback provides haptics,
+        ) {
+            // Fade-through do Material: a tela que sai some rápido e só depois a nova aparece,
+            // assim as duas nunca ficam sobrepostas meio transparentes.
             NavHost(
                 navController = nav,
                 startDestination = HomeRoute,
-                enterTransition = { fadeIn(tween(300)) },
-                exitTransition = { fadeOut(tween(300)) },
-                popEnterTransition = { fadeIn(tween(300)) },
-                popExitTransition = { fadeOut(tween(300)) },
+                enterTransition = { fadeIn(tween(210, delayMillis = 90)) + scaleIn(tween(210, delayMillis = 90), initialScale = 0.96f) },
+                exitTransition = { fadeOut(tween(90)) },
+                popEnterTransition = { fadeIn(tween(210, delayMillis = 90)) },
+                popExitTransition = { fadeOut(tween(90)) + scaleOut(tween(150), targetScale = 0.96f) },
             ) {
                 composable<HomeRoute> {
                     CompositionLocalProvider(LocalNavAnimScope provides this) {
                         HomeScreen(
                             vm,
-                            onOpen = { ref, origin -> nav.navigate(LessonRoute(ref.lang.code, ref.date, ref.blockId, origin)) { launchSingleTop = true } },
+                            onOpen = { ref, origin ->
+                                // Tarefa que é só revisão de cartões: vai direto para os cartões e conclui sozinha no fim.
+                                if (vm.library.block(ref)?.isReviewOnly() == true) {
+                                    nav.navigate(ReviewRoute(ref.lang.code, "", "", ref.key)) { launchSingleTop = true }
+                                } else {
+                                    nav.navigate(LessonRoute(ref.lang.code, ref.date, ref.blockId, origin)) { launchSingleTop = true }
+                                }
+                            },
+                            onSettings = { nav.navigate(SettingsRoute) { launchSingleTop = true } },
                             onStudyDeck = { l, d -> nav.navigate(ReviewRoute(l.code, "", d ?: "")) { launchSingleTop = true } },
                             onBrowse = { l -> nav.navigate(BrowseRoute(l.code)) { launchSingleTop = true } },
                         )
@@ -104,7 +136,16 @@ fun IdiomasApp(vm: AppViewModel = viewModel()) {
                     popExitTransition = { slideOutVertically(tween(300)) { it / 3 } + fadeOut(tween(250)) },
                 ) { entry ->
                     val r = entry.toRoute<ReviewRoute>()
-                    ReviewSession(vm, Lang.of(r.lang), r.block.ifBlank { null }, r.deck.ifBlank { null }) { nav.popBackStack() }
+                    ReviewSession(
+                        vm, Lang.of(r.lang), r.block.ifBlank { null }, r.deck.ifBlank { null },
+                        onFinished = { BlockRef.parse(r.doneKey)?.let { vm.setDone(it, true) } },
+                    ) { nav.popBackStack() }
+                }
+                composable<SettingsRoute>(
+                    enterTransition = { slideInHorizontally(tween(320)) { it / 4 } + fadeIn(tween(240, delayMillis = 60)) },
+                    popExitTransition = { slideOutHorizontally(tween(260)) { it / 4 } + fadeOut(tween(160)) },
+                ) {
+                    SettingsScreen(vm) { nav.popBackStack() }
                 }
                 composable<BrowseRoute> { entry ->
                     BrowseScreen(vm, Lang.of(entry.toRoute<BrowseRoute>().lang)) { nav.popBackStack() }
@@ -145,6 +186,7 @@ private fun HomeScreen(
     onOpen: (BlockRef, String) -> Unit,
     onStudyDeck: (Lang, String?) -> Unit,
     onBrowse: (Lang) -> Unit,
+    onSettings: () -> Unit,
 ) {
     val openShadow = LocalOpenShadow.current
     var tab by rememberSaveable { mutableStateOf(Tab.TODAY) }
@@ -186,9 +228,8 @@ private fun HomeScreen(
             AnimatedContent(
                 targetState = tab,
                 transitionSpec = {
-                    (fadeIn(tween(220, delayMillis = 60)) + scaleIn(initialScale = 0.98f, animationSpec = tween(260)) +
-                        slideInVertically(tween(260)) { it / 40 }) togetherWith
-                        (fadeOut(tween(120)) + scaleOut(targetScale = 0.99f, animationSpec = tween(120)))
+                    (fadeIn(tween(210, delayMillis = 90)) + scaleIn(initialScale = 0.98f, animationSpec = tween(210, delayMillis = 90))) togetherWith
+                        fadeOut(tween(90))
                 },
                 label = "tabs",
             ) { current ->
@@ -198,6 +239,7 @@ private fun HomeScreen(
                         progress = progress,
                         date = date,
                         onDateChange = { date = it },
+                        onSettings = onSettings,
                         onOpen = onOpen,
                     )
                     Tab.REVIEW -> ReviewTab(vm, progress, onStudy = onStudyDeck, onBrowse = onBrowse, onShadow = openShadow)
@@ -207,7 +249,7 @@ private fun HomeScreen(
                         progress = progress,
                         onOpenDay = { d -> date = d; tab = Tab.TODAY },
                     )
-                    Tab.PROGRESS -> ProgressScreen(vm = vm, progress = progress)
+                    Tab.PROGRESS -> ProgressScreen(vm = vm, progress = progress, onSettings = onSettings)
                 }
             }
         }
