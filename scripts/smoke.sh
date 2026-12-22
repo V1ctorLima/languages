@@ -14,7 +14,10 @@ tap_text() {
   adb pull /sdcard/ui.xml /tmp/ui.xml >/dev/null 2>&1
   # O emulador às vezes mostra "isn't responding" de outro app: toca em "Wait" e segue.
   if grep -q "isn&apos;t responding\|isn't responding" /tmp/ui.xml; then
-    adb shell input keyevent 4; sleep 2
+    # Toca em "Wait" (o voltar nem sempre fecha esse aviso)
+    w=$(python3 -c "import re;x=open('/tmp/ui.xml',encoding='utf-8').read();m=re.search(r'text=\"Wait\"[^>]*bounds=\"\\[(\\d+),(\\d+)\\]\\[(\\d+),(\\d+)\\]',x);print('%d %d'%((int(m[1])+int(m[3]))//2,(int(m[2])+int(m[4]))//2) if m else '')")
+    if [ -n "$w" ]; then adb shell input tap $w; else adb shell input keyevent 4; fi
+    sleep 2
     adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1
     adb pull /sdcard/ui.xml /tmp/ui.xml >/dev/null 2>&1
   fi
@@ -48,6 +51,7 @@ crashed() {
 adb install -r "$APK" || exit 1
 adb logcat -c
 sleep 20
+adb shell settings put global hide_error_dialogs 1 || true
 adb shell am start -n $PKG/.MainActivity
 shot 01-hoje 8
 crashed && exit 1
