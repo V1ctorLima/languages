@@ -59,7 +59,7 @@ crashed && exit 1
 # A tarefa de revisão abre direto os cartões
 tap_text "Começar" && shot 02-revisao-direta 3
 adb shell input keyevent 4; sleep 2
-tap_text "Presente regular e verbo" && shot 05-licao-entender 3
+tap_text "Bloco focado 1, manhã" && shot 05-licao-entender 3
 adb shell input swipe 540 1800 540 700 400; shot 06-licao-entender-rolagem 2
 tap_text "vamos praticar" && shot 07-licao-praticar 3
 tap_text "Sua resposta" && sleep 1 && adb shell input text "wohne" && adb shell input keyevent 66 && shot 08-exercicio-certo 2
