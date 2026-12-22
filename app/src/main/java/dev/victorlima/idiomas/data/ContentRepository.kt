@@ -42,6 +42,12 @@ class Library(val weeks: List<Week>) {
         return dates.firstOrNull { it > t } ?: dates.lastOrNull() ?: t
     }
 
+    /** Começo do texto, para dar um nome único a cada áudio. */
+    private fun opening(text: String): String {
+        val words = text.trimStart('—', ' ').split(Regex("\\s+"))
+        return if (words.size <= 6) words.joinToString(" ") else words.take(6).joinToString(" ") + "…"
+    }
+
     /** Textos para shadowing: todos os áudios das lições, com o título da tarefa de onde vêm. */
     fun shadowTexts(lang: Lang): List<ShadowText> = weeksOf(lang).flatMap { w ->
         w.days.flatMap { d ->
@@ -50,8 +56,9 @@ class Library(val weeks: List<Week>) {
                     ShadowText(
                         id = "${lang.code}-" + Integer.toHexString(a.text.hashCode()),
                         lang = lang,
-                        title = b.title.substringAfter(": ").ifBlank { b.title },
-                        subtitle = "Semana ${w.week} · ${d.label} ${d.date.takeLast(2).trimStart('0')}/${d.date.substring(5, 7).trimStart('0')}",
+                        title = opening(a.text),
+                        subtitle = "Semana ${w.week} · ${d.label} ${d.date.takeLast(2).trimStart('0')}/${d.date.substring(5, 7).trimStart('0')} · " +
+                            b.title.substringAfter(": ").ifBlank { b.title },
                         text = a.text,
                         translation = a.translation,
                     )

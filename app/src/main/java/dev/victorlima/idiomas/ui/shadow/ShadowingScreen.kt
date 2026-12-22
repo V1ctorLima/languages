@@ -129,9 +129,9 @@ fun ShadowingScreen(vm: AppViewModel, textId: String, onClose: () -> Unit) {
                 }
             }
             Row(Modifier.padding(horizontal = 20.dp, vertical = 8.dp), verticalAlignment = Alignment.CenterVertically) {
-                Segmented(listOf("Frase a frase", "Texto inteiro"), mode, text.lang.color()) { mode = it; vm.speaker.stop(); recorder.stopPlaying() }
+                Segmented(listOf("Frases", "Texto todo"), mode, text.lang.color()) { mode = it; vm.speaker.stop(); recorder.stopPlaying() }
                 Spacer(Modifier.weight(1f))
-                Segmented(speeds.map { it.second }, speeds.indexOfFirst { it.first == speed }, Palette.Ink) { speed = speeds[it].first }
+                Segmented(speeds.map { it.second }, speeds.indexOfFirst { it.first == speed }, Palette.Ink, compact = true) { speed = speeds[it].first }
             }
             AnimatedContent(mode, label = "mode", modifier = Modifier.weight(1f), transitionSpec = { fadeIn(tween(250)) togetherWith fadeOut(tween(150)) }) { m ->
                 if (m == 0) SentenceMode(vm, text, speed, recorder, checker) else WholeMode(vm, text, speed, recorder)
@@ -141,13 +141,13 @@ fun ShadowingScreen(vm: AppViewModel, textId: String, onClose: () -> Unit) {
 }
 
 @Composable
-private fun Segmented(items: List<String>, selected: Int, accent: Color, onPick: (Int) -> Unit) {
+private fun Segmented(items: List<String>, selected: Int, accent: Color, compact: Boolean = false, onPick: (Int) -> Unit) {
     Row(Modifier.clip(RoundedCornerShape(20.dp)).background(Palette.Sand).padding(3.dp)) {
         items.forEachIndexed { i, s ->
             val bg by animateColorAsState(if (i == selected) accent else Color.Transparent, label = "seg")
             Text(
                 s, color = if (i == selected) Color.White else Palette.Ink, fontSize = 13.sp, fontWeight = FontWeight.SemiBold,
-                modifier = Modifier.clip(RoundedCornerShape(17.dp)).background(bg).clickable { onPick(i) }.padding(horizontal = 12.dp, vertical = 7.dp),
+                modifier = Modifier.clip(RoundedCornerShape(17.dp)).background(bg).clickable { onPick(i) }.padding(horizontal = if (compact) 8.dp else 12.dp, vertical = 7.dp),
             )
         }
     }

@@ -82,12 +82,12 @@ crashed && exit 1
 adb shell input keyevent 4; sleep 2
 tap_text "English" && sleep 1 && tap_text "Estudar" && sleep 2 && tap_text "Mostrar resposta" && sleep 1
 adb shell input swipe 540 1600 540 600 300; sleep 1
-tap_text "Essenciais" ; tap_text "Vocabulário ativo"; shot 21-revisao-ingles 2
+shot 21-revisao-ingles 2
 adb shell input keyevent 4; sleep 2
 # Shadowing
 tap_text "Deutsch" && sleep 1 && tap_text "Shadowing" && shot 22-shadowing-lista 2
 tap_text "Ich heiße Lukas" && shot 23-shadowing-frase 4
-tap_text "Texto inteiro" && shot 24-shadowing-texto 2
+tap_text "Texto todo" && shot 24-shadowing-texto 2
 crashed && exit 1
 adb shell input keyevent 4; sleep 2
 tap_text "Testes" && shot 25-testes 3
