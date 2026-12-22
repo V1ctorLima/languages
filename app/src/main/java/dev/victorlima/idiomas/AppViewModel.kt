@@ -42,6 +42,9 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     val progress: StateFlow<Progress> =
         store.progress.stateIn(viewModelScope, SharingStarted.Eagerly, Progress())
 
+    /** Posição e acertos de cada bloco de exercícios enquanto o app está aberto. */
+    val practiceState = mutableMapOf<String, Pair<Int, List<Boolean>>>()
+
     private val secrets = SecretStore(app)
     private val _apiKey = MutableStateFlow(runCatching { secrets.get("anthropic") }.getOrDefault(""))
     /** Chave da API do Claude, guardada cifrada só neste aparelho. */

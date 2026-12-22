@@ -105,8 +105,11 @@ private fun Deck(
     item: @Composable (index: Int, onNext: (Boolean) -> Unit) -> Unit,
 ) {
     val saved = progress.scores[id]
-    var index by rememberSaveable(id) { mutableIntStateOf(0) }
-    val results = remember(id) { mutableStateListOf<Boolean>() }
+    // O ponto onde você parou fica no ViewModel: voltar para "Entender" e retornar não recomeça do zero.
+    val kept = ctx.vm.practiceState[id]
+    var index by rememberSaveable(id) { mutableIntStateOf(kept?.first ?: 0) }
+    val results = remember(id) { mutableStateListOf<Boolean>().apply { kept?.second?.let { addAll(it) } } }
+    LaunchedEffect(index, results.size) { ctx.vm.practiceState[id] = index to results.toList() }
     val accent = ctx.lang.color()
 
     Column {

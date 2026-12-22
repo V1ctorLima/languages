@@ -65,7 +65,7 @@ tap_text "vamos praticar" && shot 07-licao-praticar 3
 tap_text "Sua resposta" && sleep 1 && adb shell input text "wohne" && adb shell input keyevent 66 && shot 08-exercicio-certo 2
 tap_text "Continuar" && sleep 1 && tap_text "Sua resposta" && sleep 1 && adb shell input text "heisst" && adb shell input keyevent 66 && shot 09-exercicio-errado 2
 crashed && exit 1
-adb shell input keyevent 4; sleep 1
+sleep 1
 { tap_text "Concluir tarefa" || adb shell input tap 540 2230; } && shot 03-comemoracao 1
 sleep 3
 shot 04-hoje-depois 1
