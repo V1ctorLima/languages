@@ -5,6 +5,7 @@ import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
 import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.map
 import kotlinx.serialization.Serializable
 
@@ -55,6 +56,8 @@ data class Progress(
     val newPerDay: Map<String, Int> = emptyMap(),
     /** Minutos de shadowing por data. */
     val shadowing: Map<String, Int> = emptyMap(),
+    /** Segundos de revisão de cartões por data (para o dia mínimo). */
+    val reviewSeconds: Map<String, Int> = emptyMap(),
     /** Suas preferências (tela de configurações). */
     val settings: Settings = Settings(),
 )
@@ -74,14 +77,21 @@ data class Settings(
     val haptics: Boolean = true,
     /** Tocar o áudio sozinho ao virar um cartão. */
     val autoPlay: Boolean = true,
-    /** Chave da API para a conversa com IA. Fica só no aparelho: não vai no backup. */
+    /** Não é mais usado: a chave fica cifrada no SecretStore. Mantido para ler backups antigos. */
     val apiKey: String = "",
+    /** Lembretes diários por momento do dia. */
+    val reminders: Boolean = false,
+    /** Horários dos lembretes, "HH:MM": café, almoço e noite. */
+    val reminderTimes: List<String> = listOf("07:30", "12:30", "21:00"),
 )
 
 class ProgressStore(private val context: Context) {
     val progress: Flow<Progress> = context.dataStore.data.map { prefs ->
         prefs[KEY]?.let { runCatching { AppJson.decodeFromString(Progress.serializer(), it) }.getOrNull() } ?: Progress()
     }
+
+    /** O progresso atual, uma vez (para lembretes, fora da tela). */
+    suspend fun snapshot(): Progress = progress.first()
 
     suspend fun replace(p: Progress) {
         context.dataStore.edit { prefs -> prefs[KEY] = AppJson.encodeToString(Progress.serializer(), p) }

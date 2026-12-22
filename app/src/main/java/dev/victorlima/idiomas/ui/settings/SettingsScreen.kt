@@ -1,5 +1,7 @@
 package dev.victorlima.idiomas.ui.settings
 
+import android.Manifest
+import android.app.TimePickerDialog
 import android.content.Intent
 import android.net.Uri
 import android.os.Build
@@ -69,6 +71,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import dev.victorlima.idiomas.AppViewModel
 import dev.victorlima.idiomas.audio.VoiceOption
+import dev.victorlima.idiomas.reminders.Reminders
 import dev.victorlima.idiomas.data.Lang
 import dev.victorlima.idiomas.ui.theme.color
 import dev.victorlima.idiomas.ui.components.AppIcons
@@ -93,6 +96,11 @@ fun SettingsScreen(vm: AppViewModel, onClose: () -> Unit) {
     var confirmReset by remember { mutableStateOf(false) }
 
     BackHandler(onBack = onClose)
+
+    val askNotify = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
+        if (granted) vm.updateSettings { it.copy(reminders = true) }
+        else Toast.makeText(context, "Sem permissão de notificação, os lembretes não aparecem", Toast.LENGTH_SHORT).show()
+    }
 
     val saveBackup = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("application/json")) { uri ->
         if (uri != null) {
@@ -205,20 +213,57 @@ fun SettingsScreen(vm: AppViewModel, onClose: () -> Unit) {
                 }
             }
 
+            item { SectionTitle("Lembretes") }
+            item {
+                Group {
+                    Toggle("Lembretes do dia", "Um aviso por momento: cartões no café, inglês no almoço e o bloco da noite. Se a tarefa já foi feita, não avisa.", s.reminders) { v ->
+                        if (v && !Reminders.canNotify(context) && Build.VERSION.SDK_INT >= 33) {
+                            askNotify.launch(Manifest.permission.POST_NOTIFICATIONS)
+                        } else {
+                            vm.updateSettings { it.copy(reminders = v) }
+                        }
+                    }
+                    if (s.reminders) {
+                        Reminders.slots.forEachIndexed { i, (label, lang, _) ->
+                            val time = s.reminderTimes.getOrElse(i) { "08:00" }
+                            Row(
+                                Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp)).clickable {
+                                    val (h, m) = time.split(":").map { it.toInt() }
+                                    TimePickerDialog(context, { _, hh, mm ->
+                                        val t = "%02d:%02d".format(hh, mm)
+                                        vm.updateSettings { st ->
+                                            val list = st.reminderTimes.toMutableList()
+                                            while (list.size <= i) list += "08:00"
+                                            list[i] = t
+                                            st.copy(reminderTimes = list)
+                                        }
+                                    }, h, m, true).show()
+                                }.padding(vertical = 10.dp),
+                                verticalAlignment = Alignment.CenterVertically,
+                            ) {
+                                Text(label, fontWeight = FontWeight.SemiBold, fontSize = 15.sp, modifier = Modifier.width(80.dp))
+                                Text(lang.label, color = lang.color(), fontSize = 13.sp, modifier = Modifier.weight(1f))
+                                Text(time, fontWeight = FontWeight.SemiBold, fontSize = 15.sp)
+                            }
+                        }
+                    }
+                }
+            }
+
             item { SectionTitle("Conversa com IA") }
             item {
                 Group {
-                    var key by remember { mutableStateOf(s.apiKey) }
+                    var key by remember { mutableStateOf(vm.apiKey.value) }
                     var show by remember { mutableStateOf(false) }
                     Text("Chave da API", fontWeight = FontWeight.SemiBold, fontSize = 15.sp)
                     Text(
-                        "Para o treino de conversa que vem nas próximas versões. Fica guardada só neste celular e não vai no backup.",
+                        "Para a conversa por turnos com o Claude. Fica cifrada só neste celular e não vai no backup. Crie em platform.claude.com e ponha um limite de gasto baixo.",
                         color = Palette.Muted, fontSize = 13.sp,
                     )
                     Spacer(Modifier.height(8.dp))
                     OutlinedTextField(
                         value = key,
-                        onValueChange = { key = it; vm.updateSettings { st -> st.copy(apiKey = it.trim()) } },
+                        onValueChange = { key = it; vm.setApiKey(it) },
                         placeholder = { Text("sk-ant-…") },
                         singleLine = true,
                         visualTransformation = if (show) VisualTransformation.None else PasswordVisualTransformation(),

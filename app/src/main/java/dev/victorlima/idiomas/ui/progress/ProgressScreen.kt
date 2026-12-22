@@ -63,21 +63,14 @@ import dev.victorlima.idiomas.ui.theme.color
 import kotlinx.serialization.builtins.ListSerializer
 import java.time.LocalDate
 
-private fun streak(progress: Progress, today: LocalDate): Int {
-    val days = progress.done.values.toSet()
-    var d = if (today.toString() in days) today else today.minusDays(1)
-    var n = 0
-    while (d.toString() in days) { n++; d = d.minusDays(1) }
-    return n
-}
-
 @Composable
 fun ProgressScreen(vm: AppViewModel, progress: Progress, onSettings: () -> Unit) {
     val context = LocalContext.current
     val today = LocalDate.now()
     val week = (0..6).map { today.minusDays((6 - it).toLong()) }
     val weekMinutes = week.sumOf { progress.minutes[it.toString()] ?: 0 }
-    val st = streak(progress, today)
+    val streak = remember(progress) { vm.streak() }
+    val st = streak.days
 
     LazyColumn(
         Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.statusBars),
@@ -94,7 +87,7 @@ fun ProgressScreen(vm: AppViewModel, progress: Progress, onSettings: () -> Unit)
         }
         item {
             Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                BigStat(st, "dias seguidos", AppIcons.Flame, Palette.Clay, Modifier.weight(1f))
+                BigStat(st, "dias seguidos · ${streak.freezesLeft} folga${if (streak.freezesLeft == 1) "" else "s"} no mês", AppIcons.Flame, Palette.Clay, Modifier.weight(1f))
                 BigStat(weekMinutes, "min nos últimos 7 dias", AppIcons.Timer, Palette.Ink, Modifier.weight(1f))
             }
         }

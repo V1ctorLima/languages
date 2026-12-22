@@ -56,6 +56,7 @@ import androidx.compose.material3.OutlinedTextFieldDefaults
 import androidx.compose.material3.Text
 import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
@@ -422,6 +423,7 @@ fun ReviewSession(vm: AppViewModel, lang: Lang, preferBlock: String?, deckId: St
     val progress by vm.progress.collectAsState()
     val haptics = LocalHapticFeedback.current
     val finished = pos >= queue.size
+    val lastTick = remember { mutableLongStateOf(System.currentTimeMillis()) }
     LaunchedEffect(finished) { if (finished) onFinished() }
 
     BackHandler { vm.speaker.stop(); onClose() }
@@ -494,6 +496,10 @@ fun ReviewSession(vm: AppViewModel, lang: Lang, preferBlock: String?, deckId: St
                                                 haptics.performHapticFeedback(if (r == Rating.AGAIN) HapticFeedbackType.LongPress else HapticFeedbackType.TextHandleMove)
                                                 val next = Srs.schedule(state, r, now, today)
                                                 vm.rate(card, r)
+                                                // Tempo neste cartão, até 60 s (se ficou parado, não conta tudo).
+                                                val tick = System.currentTimeMillis()
+                                                vm.addReviewTime((((tick - lastTick.longValue) / 1000).toInt()).coerceIn(1, 60))
+                                                lastTick.longValue = tick
                                                 answered++
                                                 if (r != Rating.AGAIN) right++
                                                 // Cartões que voltam em minutos entram de novo no fim da sessão.

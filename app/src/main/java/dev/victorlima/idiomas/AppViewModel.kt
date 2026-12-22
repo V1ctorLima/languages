@@ -18,6 +18,14 @@ import dev.victorlima.idiomas.data.ProgressStore
 import dev.victorlima.idiomas.data.Score
 import dev.victorlima.idiomas.data.Settings
 import dev.victorlima.idiomas.data.AppJson
+import dev.victorlima.idiomas.data.AudioPart
+import dev.victorlima.idiomas.data.Habit
+import dev.victorlima.idiomas.data.SecretStore
+import dev.victorlima.idiomas.reminders.Reminders
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.drop
+import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.stateIn
@@ -33,6 +41,16 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     val progress: StateFlow<Progress> =
         store.progress.stateIn(viewModelScope, SharingStarted.Eagerly, Progress())
 
+    private val secrets = SecretStore(app)
+    private val _apiKey = MutableStateFlow(runCatching { secrets.get("anthropic") }.getOrDefault(""))
+    /** Chave da API do Claude, guardada cifrada só neste aparelho. */
+    val apiKey: StateFlow<String> = _apiKey
+
+    fun setApiKey(value: String) {
+        _apiKey.value = value.trim()
+        runCatching { secrets.set("anthropic", value.trim()) }
+    }
+
     init {
         // A voz e a velocidade escolhidas nas configurações valem para todo o app.
         viewModelScope.launch {
@@ -40,6 +58,43 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
                 speaker.preferredVoices = p.settings.voices
                 speaker.baseRate = p.settings.speechRate
             }
+        }
+        // Lembretes: reagenda quando liga, desliga ou muda horário.
+        viewModelScope.launch {
+            progress.drop(1).map { it.settings.reminders to it.settings.reminderTimes }.distinctUntilChanged().collect { (on, times) ->
+                Reminders.schedule(app, on, times)
+            }
+        }
+        // Migra a chave antiga (que ficava no progresso) para o cofre.
+        viewModelScope.launch {
+            val old = store.snapshot().settings.apiKey
+            if (old.isNotBlank()) {
+                if (_apiKey.value.isBlank()) setApiKey(old)
+                store.update { it.copy(settings = it.settings.copy(apiKey = "")) }
+            }
+        }
+    }
+
+    /** Tarefa de áudio: bloco com uma parte de áudio (escuta, shadowing). */
+    fun isAudioBlock(key: String): Boolean =
+        BlockRef.parse(key)?.let { library.block(it) }?.parts?.any { it is AudioPart } == true
+
+    fun habitDay(date: String = LocalDate.now().toString()): Habit.Day = Habit.day(progress.value, date, ::isAudioBlock)
+
+    fun streak(): Habit.Streak = Habit.streak(progress.value, LocalDate.now(), ::isAudioBlock)
+
+    /** Soma o tempo passado revisando cartões (conta para o dia mínimo e para os minutos do dia). */
+    fun addReviewTime(seconds: Int) {
+        if (seconds <= 0) return
+        val today = LocalDate.now().toString()
+        update { p ->
+            val before = p.reviewSeconds[today] ?: 0
+            val after = before + seconds
+            val addMin = after / 60 - before / 60
+            p.copy(
+                reviewSeconds = p.reviewSeconds + (today to after),
+                minutes = if (addMin > 0) p.minutes + (today to ((p.minutes[today] ?: 0) + addMin)) else p.minutes,
+            )
         }
     }
 

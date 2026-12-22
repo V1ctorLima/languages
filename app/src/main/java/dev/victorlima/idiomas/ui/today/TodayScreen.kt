@@ -43,6 +43,7 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import dev.victorlima.idiomas.data.Habit
 import androidx.compose.material3.IconButton
 import androidx.compose.material.icons.outlined.Settings
 import androidx.compose.runtime.LaunchedEffect
@@ -118,7 +119,7 @@ fun TodayScreen(
 
     val today = LocalDate.now()
     Column(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.statusBars)) {
-        Header(date, today, dates, progress, onSettings)
+        Header(date, today, dates, progress, vm, onSettings)
         WeekStrip(
             dates = dates,
             selected = dates[pager.currentPage],
@@ -148,7 +149,9 @@ fun TodayScreen(
 }
 
 @Composable
-private fun Header(date: String, today: LocalDate, dates: List<String>, progress: Progress, onSettings: () -> Unit) {
+private fun Header(date: String, today: LocalDate, dates: List<String>, progress: Progress, vm: AppViewModel, onSettings: () -> Unit) {
+    val habit = remember(progress) { vm.habitDay() }
+    val streak = remember(progress) { vm.streak() }
     val first = LocalDate.parse(dates.first())
     val daysToStart = ChronoUnit.DAYS.between(today, first)
     val goal = progress.settings.dailyGoal.coerceAtLeast(1)
@@ -160,6 +163,17 @@ private fun Header(date: String, today: LocalDate, dates: List<String>, progress
             val hello = when (hour) { in 5..11 -> "Bom dia"; in 12..17 -> "Boa tarde"; else -> "Boa noite" }
             Text(if (name.isBlank()) hello else "$hello, $name", style = MaterialTheme.typography.titleMedium)
         }
+        // Sequência: chama acesa quando o dia de hoje já conta
+        Row(
+            Modifier.clip(RoundedCornerShape(18.dp)).background(if (habit.done) Palette.Clay.copy(alpha = 0.14f) else Palette.Sand)
+                .padding(horizontal = 10.dp, vertical = 6.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Icon(AppIcons.Flame, null, tint = if (habit.done) Palette.Clay else Palette.Faint, modifier = Modifier.size(18.dp))
+            Spacer(Modifier.width(4.dp))
+            Text("${streak.days}", fontWeight = FontWeight.Bold, fontSize = 14.sp)
+        }
+        Spacer(Modifier.width(8.dp))
         // Meta do dia: anel que enche com os minutos de hoje
         Box(contentAlignment = Alignment.Center) {
             ProgressRing((todayMin.toFloat() / goal).coerceIn(0f, 1f), Palette.Clay, size = 36.dp, stroke = 4.dp)
@@ -167,6 +181,21 @@ private fun Header(date: String, today: LocalDate, dates: List<String>, progress
         }
         IconButton(onClick = onSettings) {
             Icon(Icons.Outlined.Settings, contentDescription = "Configurações", tint = Palette.Ink)
+        }
+    }
+    AnimatedVisibility(!habit.done) {
+        Row(
+            Modifier.padding(start = 20.dp, end = 20.dp, top = 4.dp).fillMaxWidth().clip(RoundedCornerShape(12.dp))
+                .background(Color.White).border(1.dp, Palette.Line, RoundedCornerShape(12.dp)).padding(horizontal = 12.dp, vertical = 8.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Text("Dia mínimo", fontWeight = FontWeight.SemiBold, fontSize = 13.sp)
+            Spacer(Modifier.width(10.dp))
+            Text(
+                "cartões ${habit.cardMinutes.coerceAtMost(Habit.MIN_CARD_MINUTES)}/${Habit.MIN_CARD_MINUTES} min · áudio ${if (habit.audio) "✓" else "—"}",
+                color = Palette.Muted, fontSize = 13.sp, modifier = Modifier.weight(1f),
+            )
+            Text("ou ${habit.goal} min", color = Palette.Faint, fontSize = 12.sp)
         }
     }
     Column(Modifier.padding(start = 20.dp, end = 20.dp, top = 8.dp, bottom = 8.dp)) {

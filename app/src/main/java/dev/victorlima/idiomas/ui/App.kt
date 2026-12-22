@@ -22,6 +22,7 @@ import androidx.compose.material3.NavigationBarItemDefaults
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import dev.victorlima.idiomas.data.isReviewOnly
 import dev.victorlima.idiomas.ui.settings.SettingsScreen
 import androidx.compose.ui.hapticfeedback.HapticFeedback
@@ -84,8 +85,22 @@ data class ShadowRoute(val id: String)
 data class LessonRoute(val lang: String, val date: String, val block: String, val origin: String)
 
 @Composable
-fun IdiomasApp(vm: AppViewModel = viewModel()) {
+fun IdiomasApp(vm: AppViewModel = viewModel(), openBlock: String? = null, onOpenedBlock: () -> Unit = {}) {
     val nav = rememberNavController()
+    // Abre uma tarefa: revisão pura vai direto para os cartões (e conclui sozinha); o resto abre a lição.
+    val openTask: (BlockRef, String) -> Unit = { ref, origin ->
+        if (vm.library.block(ref)?.isReviewOnly() == true) {
+            nav.navigate(ReviewRoute(ref.lang.code, "", "", ref.key)) { launchSingleTop = true }
+        } else {
+            nav.navigate(LessonRoute(ref.lang.code, ref.date, ref.blockId, origin)) { launchSingleTop = true }
+        }
+    }
+    // Lembrete tocado: abre a tarefa dele.
+    LaunchedEffect(openBlock) {
+        val ref = openBlock?.let { BlockRef.parse(it) } ?: return@LaunchedEffect
+        if (vm.library.block(ref) != null) openTask(ref, "reminder")
+        onOpenedBlock()
+    }
     val openReview: (Lang, String?, String?) -> Unit = { l, b, done -> nav.navigate(ReviewRoute(l.code, b ?: "", "", done ?: "")) { launchSingleTop = true } }
     val progress by vm.progress.collectAsState()
     // Vibração pode ser desligada nas configurações: troca o feedback por um que não faz nada.
@@ -117,14 +132,7 @@ fun IdiomasApp(vm: AppViewModel = viewModel()) {
                     CompositionLocalProvider(LocalNavAnimScope provides this) {
                         HomeScreen(
                             vm,
-                            onOpen = { ref, origin ->
-                                // Tarefa que é só revisão de cartões: vai direto para os cartões e conclui sozinha no fim.
-                                if (vm.library.block(ref)?.isReviewOnly() == true) {
-                                    nav.navigate(ReviewRoute(ref.lang.code, "", "", ref.key)) { launchSingleTop = true }
-                                } else {
-                                    nav.navigate(LessonRoute(ref.lang.code, ref.date, ref.blockId, origin)) { launchSingleTop = true }
-                                }
-                            },
+                            onOpen = openTask,
                             onSettings = { nav.navigate(SettingsRoute) { launchSingleTop = true } },
                             onStudyDeck = { l, d -> nav.navigate(ReviewRoute(l.code, "", d ?: "")) { launchSingleTop = true } },
                             onBrowse = { l -> nav.navigate(BrowseRoute(l.code)) { launchSingleTop = true } },
