@@ -1,0 +1,813 @@
+{
+ "id": "de-a1-essenciais",
+ "language": "de",
+ "title": "Essenciais A1",
+ "description": "As palavras mais usadas do nível A1, com frase de exemplo.",
+ "direction": "recognize",
+ "cards": [
+  {
+   "front": "ich",
+   "back": "eu",
+   "example": "Ich bin Victor.",
+   "exampleTranslation": "Eu sou o Victor."
+  },
+  {
+   "front": "du",
+   "back": "você (informal)",
+   "example": "Bist du müde?",
+   "exampleTranslation": "Você está cansado?"
+  },
+  {
+   "front": "Sie",
+   "back": "o senhor, a senhora (formal)",
+   "example": "Woher kommen Sie?",
+   "exampleTranslation": "De onde o senhor vem?"
+  },
+  {
+   "front": "wir",
+   "back": "nós",
+   "example": "Wir lernen Deutsch.",
+   "exampleTranslation": "Nós estudamos alemão."
+  },
+  {
+   "front": "sein (ist)",
+   "back": "ser, estar",
+   "example": "Das ist mein Bruder.",
+   "exampleTranslation": "Este é o meu irmão."
+  },
+  {
+   "front": "haben (hat)",
+   "back": "ter",
+   "example": "Ich habe zwei Kinder.",
+   "exampleTranslation": "Tenho dois filhos."
+  },
+  {
+   "front": "werden (wird)",
+   "back": "tornar-se, ficar",
+   "example": "Es wird kalt.",
+   "exampleTranslation": "Está ficando frio."
+  },
+  {
+   "front": "können (kann)",
+   "back": "poder, saber (fazer)",
+   "example": "Kannst du mir helfen?",
+   "exampleTranslation": "Você pode me ajudar?"
+  },
+  {
+   "front": "müssen (muss)",
+   "back": "ter que, precisar",
+   "example": "Ich muss heute arbeiten.",
+   "exampleTranslation": "Preciso trabalhar hoje."
+  },
+  {
+   "front": "wollen (will)",
+   "back": "querer",
+   "example": "Wir wollen ins Kino gehen.",
+   "exampleTranslation": "Queremos ir ao cinema."
+  },
+  {
+   "front": "möchten",
+   "back": "gostaria de",
+   "example": "Ich möchte einen Kaffee.",
+   "exampleTranslation": "Eu gostaria de um café."
+  },
+  {
+   "front": "gehen",
+   "back": "ir (a pé)",
+   "example": "Ich gehe nach Hause.",
+   "exampleTranslation": "Vou para casa."
+  },
+  {
+   "front": "sehen (sieht)",
+   "back": "ver",
+   "example": "Siehst du das Haus?",
+   "exampleTranslation": "Você vê a casa?"
+  },
+  {
+   "front": "geben (gibt)",
+   "back": "dar",
+   "example": "Gib mir bitte das Buch.",
+   "exampleTranslation": "Me dá o livro, por favor."
+  },
+  {
+   "front": "nehmen (nimmt)",
+   "back": "pegar, tomar",
+   "example": "Ich nehme den Bus.",
+   "exampleTranslation": "Pego o ônibus."
+  },
+  {
+   "front": "kaufen",
+   "back": "comprar",
+   "example": "Wir kaufen Brot.",
+   "exampleTranslation": "Compramos pão."
+  },
+  {
+   "front": "brauchen",
+   "back": "precisar de",
+   "example": "Ich brauche Hilfe.",
+   "exampleTranslation": "Preciso de ajuda."
+  },
+  {
+   "front": "finden",
+   "back": "achar, encontrar",
+   "example": "Ich finde den Schlüssel nicht.",
+   "exampleTranslation": "Não acho a chave."
+  },
+  {
+   "front": "wissen (weiß)",
+   "back": "saber (um fato)",
+   "example": "Ich weiß es nicht.",
+   "exampleTranslation": "Eu não sei."
+  },
+  {
+   "front": "kennen",
+   "back": "conhecer",
+   "example": "Kennst du Anna?",
+   "exampleTranslation": "Você conhece a Anna?"
+  },
+  {
+   "front": "sagen",
+   "back": "dizer",
+   "example": "Was sagst du?",
+   "exampleTranslation": "O que você está dizendo?"
+  },
+  {
+   "front": "helfen (hilft)",
+   "back": "ajudar",
+   "example": "Kann ich Ihnen helfen?",
+   "exampleTranslation": "Posso ajudar o senhor?"
+  },
+  {
+   "front": "bleiben",
+   "back": "ficar, permanecer",
+   "example": "Wir bleiben zu Hause.",
+   "exampleTranslation": "Ficamos em casa."
+  },
+  {
+   "front": "schreiben",
+   "back": "escrever",
+   "example": "Ich schreibe eine E-Mail.",
+   "exampleTranslation": "Estou escrevendo um e-mail."
+  },
+  {
+   "front": "kochen",
+   "back": "cozinhar",
+   "example": "Mein Vater kocht gern.",
+   "exampleTranslation": "Meu pai gosta de cozinhar."
+  },
+  {
+   "front": "bezahlen",
+   "back": "pagar",
+   "example": "Ich möchte bezahlen, bitte.",
+   "exampleTranslation": "Gostaria de pagar, por favor."
+  },
+  {
+   "front": "suchen",
+   "back": "procurar",
+   "example": "Ich suche eine Wohnung.",
+   "exampleTranslation": "Procuro um apartamento."
+  },
+  {
+   "front": "verstehen",
+   "back": "entender",
+   "example": "Ich verstehe das nicht.",
+   "exampleTranslation": "Não entendo isso."
+  },
+  {
+   "front": "öffnen",
+   "back": "abrir",
+   "example": "Öffnen Sie bitte das Fenster.",
+   "exampleTranslation": "Abra a janela, por favor."
+  },
+  {
+   "front": "schließen",
+   "back": "fechar",
+   "example": "Der Laden schließt um acht.",
+   "exampleTranslation": "A loja fecha às oito."
+  },
+  {
+   "front": "beginnen",
+   "back": "começar",
+   "example": "Der Kurs beginnt um neun.",
+   "exampleTranslation": "O curso começa às nove."
+  },
+  {
+   "front": "warten",
+   "back": "esperar",
+   "example": "Ich warte auf den Bus.",
+   "exampleTranslation": "Estou esperando o ônibus."
+  },
+  {
+   "front": "fliegen",
+   "back": "voar, ir de avião",
+   "example": "Wir fliegen nach Berlin.",
+   "exampleTranslation": "Vamos de avião para Berlim."
+  },
+  {
+   "front": "reisen",
+   "back": "viajar",
+   "example": "Im Sommer reise ich nach Spanien.",
+   "exampleTranslation": "No verão viajo para a Espanha."
+  },
+  {
+   "front": "besuchen",
+   "back": "visitar",
+   "example": "Ich besuche meine Oma.",
+   "exampleTranslation": "Visito minha avó."
+  },
+  {
+   "front": "mögen (mag)",
+   "back": "gostar de",
+   "example": "Ich mag Schokolade.",
+   "exampleTranslation": "Gosto de chocolate."
+  },
+  {
+   "front": "das Haus, Häuser",
+   "back": "a casa",
+   "example": "Das Haus ist groß.",
+   "exampleTranslation": "A casa é grande."
+  },
+  {
+   "front": "die Wohnung, -en",
+   "back": "o apartamento",
+   "example": "Die Wohnung hat drei Zimmer.",
+   "exampleTranslation": "O apartamento tem três cômodos."
+  },
+  {
+   "front": "das Zimmer, -",
+   "back": "o quarto, o cômodo",
+   "example": "Mein Zimmer ist klein.",
+   "exampleTranslation": "Meu quarto é pequeno."
+  },
+  {
+   "front": "die Küche, -n",
+   "back": "a cozinha",
+   "example": "Wir essen in der Küche.",
+   "exampleTranslation": "Comemos na cozinha."
+  },
+  {
+   "front": "das Bad, Bäder",
+   "back": "o banheiro",
+   "example": "Das Bad ist links.",
+   "exampleTranslation": "O banheiro fica à esquerda."
+  },
+  {
+   "front": "der Tisch, -e",
+   "back": "a mesa",
+   "example": "Das Buch liegt auf dem Tisch.",
+   "exampleTranslation": "O livro está na mesa."
+  },
+  {
+   "front": "der Stuhl, Stühle",
+   "back": "a cadeira",
+   "example": "Nimm einen Stuhl.",
+   "exampleTranslation": "Pegue uma cadeira."
+  },
+  {
+   "front": "das Bett, -en",
+   "back": "a cama",
+   "example": "Ich gehe ins Bett.",
+   "exampleTranslation": "Vou para a cama."
+  },
+  {
+   "front": "die Tür, -en",
+   "back": "a porta",
+   "example": "Mach bitte die Tür zu.",
+   "exampleTranslation": "Feche a porta, por favor."
+  },
+  {
+   "front": "das Fenster, -",
+   "back": "a janela",
+   "example": "Das Fenster ist offen.",
+   "exampleTranslation": "A janela está aberta."
+  },
+  {
+   "front": "die Straße, -n",
+   "back": "a rua",
+   "example": "Ich wohne in der Goethestraße.",
+   "exampleTranslation": "Moro na rua Goethe."
+  },
+  {
+   "front": "der Bahnhof, Bahnhöfe",
+   "back": "a estação de trem",
+   "example": "Wo ist der Bahnhof?",
+   "exampleTranslation": "Onde fica a estação?"
+  },
+  {
+   "front": "der Zug, Züge",
+   "back": "o trem",
+   "example": "Der Zug kommt um zehn.",
+   "exampleTranslation": "O trem chega às dez."
+  },
+  {
+   "front": "der Bus, -se",
+   "back": "o ônibus",
+   "example": "Der Bus ist voll.",
+   "exampleTranslation": "O ônibus está cheio."
+  },
+  {
+   "front": "das Auto, -s",
+   "back": "o carro",
+   "example": "Mein Auto ist rot.",
+   "exampleTranslation": "Meu carro é vermelho."
+  },
+  {
+   "front": "das Fahrrad, Fahrräder",
+   "back": "a bicicleta",
+   "example": "Ich fahre mit dem Fahrrad.",
+   "exampleTranslation": "Vou de bicicleta."
+  },
+  {
+   "front": "der Flughafen, Flughäfen",
+   "back": "o aeroporto",
+   "example": "Der Flughafen ist weit.",
+   "exampleTranslation": "O aeroporto é longe."
+  },
+  {
+   "front": "die Fahrkarte, -n",
+   "back": "a passagem",
+   "example": "Eine Fahrkarte nach Köln, bitte.",
+   "exampleTranslation": "Uma passagem para Colônia, por favor."
+  },
+  {
+   "front": "das Wasser",
+   "back": "a água",
+   "example": "Ein Glas Wasser, bitte.",
+   "exampleTranslation": "Um copo de água, por favor."
+  },
+  {
+   "front": "der Kaffee",
+   "back": "o café",
+   "example": "Der Kaffee ist heiß.",
+   "exampleTranslation": "O café está quente."
+  },
+  {
+   "front": "der Tee",
+   "back": "o chá",
+   "example": "Trinkst du Tee?",
+   "exampleTranslation": "Você toma chá?"
+  },
+  {
+   "front": "die Milch",
+   "back": "o leite",
+   "example": "Ich trinke Kaffee mit Milch.",
+   "exampleTranslation": "Tomo café com leite."
+  },
+  {
+   "front": "das Brot, -e",
+   "back": "o pão",
+   "example": "Das Brot ist frisch.",
+   "exampleTranslation": "O pão está fresco."
+  },
+  {
+   "front": "das Brötchen, -",
+   "back": "o pãozinho",
+   "example": "Zwei Brötchen, bitte.",
+   "exampleTranslation": "Dois pãezinhos, por favor."
+  },
+  {
+   "front": "der Käse",
+   "back": "o queijo",
+   "example": "Ich esse gern Käse.",
+   "exampleTranslation": "Gosto de comer queijo."
+  },
+  {
+   "front": "das Fleisch",
+   "back": "a carne",
+   "example": "Er isst kein Fleisch.",
+   "exampleTranslation": "Ele não come carne."
+  },
+  {
+   "front": "das Gemüse",
+   "back": "os legumes, as verduras",
+   "example": "Gemüse ist gesund.",
+   "exampleTranslation": "Legumes são saudáveis."
+  },
+  {
+   "front": "das Obst",
+   "back": "as frutas",
+   "example": "Ich kaufe Obst auf dem Markt.",
+   "exampleTranslation": "Compro frutas na feira."
+  },
+  {
+   "front": "der Apfel, Äpfel",
+   "back": "a maçã",
+   "example": "Der Apfel ist grün.",
+   "exampleTranslation": "A maçã é verde."
+  },
+  {
+   "front": "das Ei, -er",
+   "back": "o ovo",
+   "example": "Ich esse zwei Eier.",
+   "exampleTranslation": "Como dois ovos."
+  },
+  {
+   "front": "das Frühstück",
+   "back": "o café da manhã",
+   "example": "Das Frühstück ist um acht.",
+   "exampleTranslation": "O café da manhã é às oito."
+  },
+  {
+   "front": "das Mittagessen",
+   "back": "o almoço",
+   "example": "Was gibt es zum Mittagessen?",
+   "exampleTranslation": "O que tem para o almoço?"
+  },
+  {
+   "front": "das Abendessen",
+   "back": "o jantar",
+   "example": "Wir machen Abendessen.",
+   "exampleTranslation": "Estamos fazendo o jantar."
+  },
+  {
+   "front": "das Restaurant, -s",
+   "back": "o restaurante",
+   "example": "Das Restaurant ist gut.",
+   "exampleTranslation": "O restaurante é bom."
+  },
+  {
+   "front": "die Rechnung, -en",
+   "back": "a conta",
+   "example": "Die Rechnung, bitte.",
+   "exampleTranslation": "A conta, por favor."
+  },
+  {
+   "front": "der Supermarkt, Supermärkte",
+   "back": "o supermercado",
+   "example": "Der Supermarkt ist um die Ecke.",
+   "exampleTranslation": "O supermercado fica na esquina."
+  },
+  {
+   "front": "das Geld",
+   "back": "o dinheiro",
+   "example": "Ich habe kein Geld.",
+   "exampleTranslation": "Não tenho dinheiro."
+  },
+  {
+   "front": "die Zeit",
+   "back": "o tempo (cronológico)",
+   "example": "Hast du Zeit?",
+   "exampleTranslation": "Você tem tempo?"
+  },
+  {
+   "front": "der Tag, -e",
+   "back": "o dia",
+   "example": "Guten Tag!",
+   "exampleTranslation": "Bom dia!"
+  },
+  {
+   "front": "die Woche, -n",
+   "back": "a semana",
+   "example": "Die Woche hat sieben Tage.",
+   "exampleTranslation": "A semana tem sete dias."
+  },
+  {
+   "front": "der Monat, -e",
+   "back": "o mês",
+   "example": "Ich lerne seit einem Monat.",
+   "exampleTranslation": "Estudo há um mês."
+  },
+  {
+   "front": "das Jahr, -e",
+   "back": "o ano",
+   "example": "Ich bin 34 Jahre alt.",
+   "exampleTranslation": "Tenho 34 anos."
+  },
+  {
+   "front": "der Morgen",
+   "back": "a manhã",
+   "example": "Am Morgen trinke ich Kaffee.",
+   "exampleTranslation": "De manhã tomo café."
+  },
+  {
+   "front": "der Abend, -e",
+   "back": "a noite (início)",
+   "example": "Am Abend lese ich.",
+   "exampleTranslation": "À noite eu leio."
+  },
+  {
+   "front": "die Nacht, Nächte",
+   "back": "a noite",
+   "example": "Gute Nacht!",
+   "exampleTranslation": "Boa noite (ao dormir)!"
+  },
+  {
+   "front": "morgen",
+   "back": "amanhã",
+   "example": "Morgen habe ich frei.",
+   "exampleTranslation": "Amanhã estou de folga."
+  },
+  {
+   "front": "gestern",
+   "back": "ontem",
+   "example": "Gestern war ich müde.",
+   "exampleTranslation": "Ontem eu estava cansado."
+  },
+  {
+   "front": "immer",
+   "back": "sempre",
+   "example": "Er kommt immer zu spät.",
+   "exampleTranslation": "Ele sempre chega atrasado."
+  },
+  {
+   "front": "oft",
+   "back": "com frequência",
+   "example": "Wir gehen oft spazieren.",
+   "exampleTranslation": "Passeamos com frequência."
+  },
+  {
+   "front": "manchmal",
+   "back": "às vezes",
+   "example": "Manchmal koche ich.",
+   "exampleTranslation": "Às vezes eu cozinho."
+  },
+  {
+   "front": "nie",
+   "back": "nunca",
+   "example": "Ich rauche nie.",
+   "exampleTranslation": "Nunca fumo."
+  },
+  {
+   "front": "schon",
+   "back": "já",
+   "example": "Bist du schon fertig?",
+   "exampleTranslation": "Você já terminou?"
+  },
+  {
+   "front": "noch",
+   "back": "ainda",
+   "example": "Ich bin noch müde.",
+   "exampleTranslation": "Ainda estou cansado."
+  },
+  {
+   "front": "bald",
+   "back": "em breve",
+   "example": "Bis bald!",
+   "exampleTranslation": "Até breve!"
+  },
+  {
+   "front": "gleich",
+   "back": "já, daqui a pouco",
+   "example": "Ich komme gleich.",
+   "exampleTranslation": "Já vou."
+  },
+  {
+   "front": "gut",
+   "back": "bom, bem",
+   "example": "Das Essen ist gut.",
+   "exampleTranslation": "A comida está boa."
+  },
+  {
+   "front": "schlecht",
+   "back": "ruim, mal",
+   "example": "Das Wetter ist schlecht.",
+   "exampleTranslation": "O tempo está ruim."
+  },
+  {
+   "front": "groß",
+   "back": "grande",
+   "example": "Berlin ist groß.",
+   "exampleTranslation": "Berlim é grande."
+  },
+  {
+   "front": "klein",
+   "back": "pequeno",
+   "example": "Das Zimmer ist klein.",
+   "exampleTranslation": "O quarto é pequeno."
+  },
+  {
+   "front": "neu",
+   "back": "novo",
+   "example": "Ich habe ein neues Handy.",
+   "exampleTranslation": "Tenho um celular novo."
+  },
+  {
+   "front": "schön",
+   "back": "bonito",
+   "example": "Die Stadt ist schön.",
+   "exampleTranslation": "A cidade é bonita."
+  },
+  {
+   "front": "teuer",
+   "back": "caro",
+   "example": "Das ist zu teuer.",
+   "exampleTranslation": "Isso é caro demais."
+  },
+  {
+   "front": "billig",
+   "back": "barato",
+   "example": "Die Jacke ist billig.",
+   "exampleTranslation": "A jaqueta é barata."
+  },
+  {
+   "front": "schnell",
+   "back": "rápido",
+   "example": "Der Zug ist schnell.",
+   "exampleTranslation": "O trem é rápido."
+  },
+  {
+   "front": "langsam",
+   "back": "devagar",
+   "example": "Sprechen Sie bitte langsam.",
+   "exampleTranslation": "Fale devagar, por favor."
+  },
+  {
+   "front": "müde",
+   "back": "cansado",
+   "example": "Ich bin sehr müde.",
+   "exampleTranslation": "Estou muito cansado."
+  },
+  {
+   "front": "krank",
+   "back": "doente",
+   "example": "Mein Sohn ist krank.",
+   "exampleTranslation": "Meu filho está doente."
+  },
+  {
+   "front": "glücklich",
+   "back": "feliz",
+   "example": "Sie ist glücklich.",
+   "exampleTranslation": "Ela está feliz."
+  },
+  {
+   "front": "kalt",
+   "back": "frio",
+   "example": "Das Wasser ist kalt.",
+   "exampleTranslation": "A água está fria."
+  },
+  {
+   "front": "warm",
+   "back": "quente, morno",
+   "example": "Heute ist es warm.",
+   "exampleTranslation": "Hoje está quente."
+  },
+  {
+   "front": "richtig",
+   "back": "certo, correto",
+   "example": "Das ist richtig.",
+   "exampleTranslation": "Isso está certo."
+  },
+  {
+   "front": "falsch",
+   "back": "errado",
+   "example": "Die Antwort ist falsch.",
+   "exampleTranslation": "A resposta está errada."
+  },
+  {
+   "front": "links",
+   "back": "à esquerda",
+   "example": "Gehen Sie links.",
+   "exampleTranslation": "Vá pela esquerda."
+  },
+  {
+   "front": "rechts",
+   "back": "à direita",
+   "example": "Das Café ist rechts.",
+   "exampleTranslation": "O café fica à direita."
+  },
+  {
+   "front": "geradeaus",
+   "back": "em frente",
+   "example": "Gehen Sie geradeaus.",
+   "exampleTranslation": "Siga em frente."
+  },
+  {
+   "front": "mit",
+   "back": "com",
+   "example": "Ich fahre mit dem Bus.",
+   "exampleTranslation": "Vou de ônibus."
+  },
+  {
+   "front": "ohne",
+   "back": "sem",
+   "example": "Kaffee ohne Zucker, bitte.",
+   "exampleTranslation": "Café sem açúcar, por favor."
+  },
+  {
+   "front": "für",
+   "back": "para",
+   "example": "Das Geschenk ist für dich.",
+   "exampleTranslation": "O presente é para você."
+  },
+  {
+   "front": "in",
+   "back": "em, dentro de",
+   "example": "Ich wohne in Berlin.",
+   "exampleTranslation": "Moro em Berlim."
+  },
+  {
+   "front": "zu",
+   "back": "para (lugar/pessoa)",
+   "example": "Ich gehe zum Arzt.",
+   "exampleTranslation": "Vou ao médico."
+  },
+  {
+   "front": "und",
+   "back": "e",
+   "example": "Ich trinke Kaffee und Tee.",
+   "exampleTranslation": "Tomo café e chá."
+  },
+  {
+   "front": "oder",
+   "back": "ou",
+   "example": "Kaffee oder Tee?",
+   "exampleTranslation": "Café ou chá?"
+  },
+  {
+   "front": "weil",
+   "back": "porque",
+   "example": "Ich bleibe zu Hause, weil ich krank bin.",
+   "exampleTranslation": "Fico em casa porque estou doente."
+  },
+  {
+   "front": "bitte",
+   "back": "por favor; de nada",
+   "example": "Bitte schön!",
+   "exampleTranslation": "De nada!"
+  },
+  {
+   "front": "danke",
+   "back": "obrigado",
+   "example": "Danke für die Hilfe!",
+   "exampleTranslation": "Obrigado pela ajuda!"
+  },
+  {
+   "front": "Entschuldigung",
+   "back": "com licença; desculpe",
+   "example": "Entschuldigung, wo ist die Toilette?",
+   "exampleTranslation": "Com licença, onde fica o banheiro?"
+  },
+  {
+   "front": "Wie geht's?",
+   "back": "Como vai?",
+   "example": "Hallo, wie geht's?",
+   "exampleTranslation": "Oi, como vai?"
+  },
+  {
+   "front": "Es tut mir leid.",
+   "back": "Sinto muito.",
+   "example": "Es tut mir leid, ich bin zu spät.",
+   "exampleTranslation": "Desculpe, estou atrasado."
+  },
+  {
+   "front": "Ich verstehe nicht.",
+   "back": "Não entendo.",
+   "example": "Ich verstehe nicht. Noch einmal, bitte.",
+   "exampleTranslation": "Não entendo. Mais uma vez, por favor."
+  },
+  {
+   "front": "Wie bitte?",
+   "back": "Como? (pedir para repetir)",
+   "example": "Wie bitte? Ich habe das nicht gehört.",
+   "exampleTranslation": "Como? Não ouvi."
+  },
+  {
+   "front": "das Wetter",
+   "back": "o tempo (clima)",
+   "example": "Wie ist das Wetter?",
+   "exampleTranslation": "Como está o tempo?"
+  },
+  {
+   "front": "die Sonne",
+   "back": "o sol",
+   "example": "Die Sonne scheint.",
+   "exampleTranslation": "O sol está brilhando."
+  },
+  {
+   "front": "der Regen",
+   "back": "a chuva",
+   "example": "Es gibt heute Regen.",
+   "exampleTranslation": "Hoje vai chover."
+  },
+  {
+   "front": "das Handy, -s",
+   "back": "o celular",
+   "example": "Mein Handy ist kaputt.",
+   "exampleTranslation": "Meu celular quebrou."
+  },
+  {
+   "front": "der Termin, -e",
+   "back": "o compromisso, a consulta",
+   "example": "Ich habe einen Termin beim Arzt.",
+   "exampleTranslation": "Tenho consulta no médico."
+  },
+  {
+   "front": "die Hilfe",
+   "back": "a ajuda",
+   "example": "Ich brauche Hilfe.",
+   "exampleTranslation": "Preciso de ajuda."
+  },
+  {
+   "front": "der Hunger",
+   "back": "a fome",
+   "example": "Ich habe Hunger.",
+   "exampleTranslation": "Estou com fome."
+  },
+  {
+   "front": "der Durst",
+   "back": "a sede",
+   "example": "Hast du Durst?",
+   "exampleTranslation": "Você está com sede?"
+  }
+ ]
+}

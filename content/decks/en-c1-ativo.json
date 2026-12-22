@@ -1,0 +1,369 @@
+{
+ "id": "en-c1-ativo",
+ "language": "en",
+ "title": "Vocabulário ativo C1",
+ "description": "Palavras precisas e colocações para trocar as genéricas. Você vê o sentido e fala a palavra em inglês.",
+ "direction": "produce",
+ "cards": [
+  {
+   "front": "realizar (uma análise, um teste) — em vez de \"do\"",
+   "back": "carry out",
+   "example": "We carried out a full review of the process.",
+   "exampleTranslation": "Fizemos uma revisão completa do processo."
+  },
+  {
+   "front": "grande, significativo — em vez de \"big\"",
+   "back": "significant",
+   "example": "The change had a significant impact on costs.",
+   "exampleTranslation": "A mudança teve um impacto significativo nos custos."
+  },
+  {
+   "front": "crucial — em vez de \"very important\"",
+   "back": "crucial",
+   "example": "Clear communication is crucial for remote teams.",
+   "exampleTranslation": "Comunicação clara é crucial para times remotos."
+  },
+  {
+   "front": "revelar, mostrar — em vez de \"show\"",
+   "back": "reveal",
+   "example": "The data reveals a clear pattern.",
+   "exampleTranslation": "Os dados revelam um padrão claro."
+  },
+  {
+   "front": "destacar — em vez de \"show\"",
+   "back": "highlight",
+   "example": "The report highlights three risks.",
+   "exampleTranslation": "O relatório destaca três riscos."
+  },
+  {
+   "front": "demonstrar — em vez de \"show\"",
+   "back": "demonstrate",
+   "example": "The results demonstrate that it works.",
+   "exampleTranslation": "Os resultados demonstram que funciona."
+  },
+  {
+   "front": "obter — em vez de \"get\"",
+   "back": "obtain",
+   "example": "He obtained a visa in two weeks.",
+   "exampleTranslation": "Ele obteve um visto em duas semanas."
+  },
+  {
+   "front": "conseguir, alcançar — em vez de \"get\"",
+   "back": "achieve",
+   "example": "We achieved our goal ahead of time.",
+   "exampleTranslation": "Alcançamos nossa meta antes do prazo."
+  },
+  {
+   "front": "desafio — em vez de \"problem\"",
+   "back": "challenge",
+   "example": "The main challenge is hiring fast enough.",
+   "exampleTranslation": "O principal desafio é contratar rápido o bastante."
+  },
+  {
+   "front": "revés, contratempo — em vez de \"problem\"",
+   "back": "setback",
+   "example": "The delay was only a minor setback.",
+   "exampleTranslation": "O atraso foi só um pequeno contratempo."
+  },
+  {
+   "front": "falho, com defeitos — em vez de \"bad\"",
+   "back": "flawed",
+   "example": "Their approach was deeply flawed.",
+   "exampleTranslation": "A abordagem deles era muito falha."
+  },
+  {
+   "front": "prejudicial — em vez de \"bad\"",
+   "back": "harmful",
+   "example": "Long hours can be harmful to productivity.",
+   "exampleTranslation": "Jornadas longas podem prejudicar a produtividade."
+  },
+  {
+   "front": "sólido — em vez de \"good\"",
+   "back": "solid",
+   "example": "She has a solid track record.",
+   "exampleTranslation": "Ela tem um histórico sólido."
+  },
+  {
+   "front": "valioso — em vez de \"good\"",
+   "back": "valuable",
+   "example": "Your feedback was extremely valuable.",
+   "exampleTranslation": "Seu feedback foi extremamente valioso."
+  },
+  {
+   "front": "eficaz — em vez de \"good\"",
+   "back": "effective",
+   "example": "It's the most effective way to learn.",
+   "exampleTranslation": "É a forma mais eficaz de aprender."
+  },
+  {
+   "front": "numerosos — em vez de \"a lot of\"",
+   "back": "numerous",
+   "example": "There were numerous complaints about the app.",
+   "exampleTranslation": "Houve inúmeras reclamações sobre o app."
+  },
+  {
+   "front": "bastante, de sobra — em vez de \"a lot of\"",
+   "back": "plenty of",
+   "example": "We have plenty of time.",
+   "exampleTranslation": "Temos tempo de sobra."
+  },
+  {
+   "front": "altamente — em vez de \"very\"",
+   "back": "highly",
+   "example": "She is a highly skilled negotiator.",
+   "exampleTranslation": "Ela é uma negociadora altamente habilidosa."
+  },
+  {
+   "front": "notavelmente — em vez de \"very\"",
+   "back": "remarkably",
+   "example": "The results were remarkably clear.",
+   "exampleTranslation": "Os resultados foram notavelmente claros."
+  },
+  {
+   "front": "considerar — em vez de \"think\"",
+   "back": "consider",
+   "example": "I consider this the best option.",
+   "exampleTranslation": "Considero esta a melhor opção."
+  },
+  {
+   "front": "acreditar — em vez de \"think\"",
+   "back": "believe",
+   "example": "I believe we can finish by Friday.",
+   "exampleTranslation": "Acredito que conseguimos terminar até sexta."
+  },
+  {
+   "front": "aspecto — em vez de \"thing\"",
+   "back": "aspect",
+   "example": "One key aspect of the plan is timing.",
+   "exampleTranslation": "Um aspecto-chave do plano é o timing."
+  },
+  {
+   "front": "fator — em vez de \"thing\"",
+   "back": "factor",
+   "example": "Price is the deciding factor.",
+   "exampleTranslation": "O preço é o fator decisivo."
+  },
+  {
+   "front": "construir, criar — em vez de \"make\"",
+   "back": "build",
+   "example": "They built a prototype in a month.",
+   "exampleTranslation": "Construíram um protótipo em um mês."
+  },
+  {
+   "front": "lidar com — em vez de \"do/deal\"",
+   "back": "handle",
+   "example": "She handles all client escalations.",
+   "exampleTranslation": "Ela lida com todas as escalações de clientes."
+  },
+  {
+   "front": "agradável — em vez de \"nice\"",
+   "back": "pleasant",
+   "example": "It was a pleasant surprise.",
+   "exampleTranslation": "Foi uma surpresa agradável."
+  },
+  {
+   "front": "atencioso — em vez de \"nice\"",
+   "back": "thoughtful",
+   "example": "That was a thoughtful gesture.",
+   "exampleTranslation": "Foi um gesto atencioso."
+  },
+  {
+   "front": "tomar uma decisão",
+   "back": "make a decision",
+   "example": "We need to make a decision by Monday.",
+   "exampleTranslation": "Precisamos tomar uma decisão até segunda."
+  },
+  {
+   "front": "progredir",
+   "back": "make progress",
+   "example": "We're making steady progress.",
+   "exampleTranslation": "Estamos progredindo de forma constante."
+  },
+  {
+   "front": "fazer um esforço",
+   "back": "make an effort",
+   "example": "He made an effort to include everyone.",
+   "exampleTranslation": "Ele se esforçou para incluir todos."
+  },
+  {
+   "front": "cumprir um prazo",
+   "back": "meet a deadline",
+   "example": "We managed to meet the deadline.",
+   "exampleTranslation": "Conseguimos cumprir o prazo."
+  },
+  {
+   "front": "levantar uma questão",
+   "back": "raise a concern",
+   "example": "She raised a concern about security.",
+   "exampleTranslation": "Ela levantou uma preocupação sobre segurança."
+  },
+  {
+   "front": "abordar (um problema)",
+   "back": "address an issue",
+   "example": "We need to address this issue now.",
+   "exampleTranslation": "Precisamos tratar dessa questão agora."
+  },
+  {
+   "front": "assumir a responsabilidade",
+   "back": "take ownership",
+   "example": "He took ownership of the project.",
+   "exampleTranslation": "Ele assumiu a responsabilidade pelo projeto."
+  },
+  {
+   "front": "priorizar",
+   "back": "prioritise",
+   "example": "We should prioritise the biggest risks.",
+   "exampleTranslation": "Devemos priorizar os maiores riscos."
+  },
+  {
+   "front": "simplificar, otimizar (processo)",
+   "back": "streamline",
+   "example": "We streamlined the onboarding process.",
+   "exampleTranslation": "Simplificamos o processo de onboarding."
+  },
+  {
+   "front": "reduzir gradualmente",
+   "back": "scale back",
+   "example": "They scaled back the launch plans.",
+   "exampleTranslation": "Eles reduziram os planos de lançamento."
+  },
+  {
+   "front": "acompanhar, dar seguimento",
+   "back": "follow up on",
+   "example": "I'll follow up on this tomorrow.",
+   "exampleTranslation": "Vou dar seguimento a isso amanhã."
+  },
+  {
+   "front": "apresentar, expor (ideia)",
+   "back": "put forward",
+   "example": "She put forward a new proposal.",
+   "exampleTranslation": "Ela apresentou uma nova proposta."
+  },
+  {
+   "front": "lidar com, enfrentar",
+   "back": "tackle",
+   "example": "Let's tackle the hardest task first.",
+   "exampleTranslation": "Vamos encarar a tarefa mais difícil primeiro."
+  },
+  {
+   "front": "superar (expectativas)",
+   "back": "exceed",
+   "example": "Sales exceeded our expectations.",
+   "exampleTranslation": "As vendas superaram nossas expectativas."
+  },
+  {
+   "front": "avaliar",
+   "back": "assess",
+   "example": "We need to assess the impact first.",
+   "exampleTranslation": "Precisamos avaliar o impacto primeiro."
+  },
+  {
+   "front": "implementar",
+   "back": "implement",
+   "example": "The team implemented the changes quickly.",
+   "exampleTranslation": "O time implementou as mudanças rapidamente."
+  },
+  {
+   "front": "alinhado com",
+   "back": "aligned with",
+   "example": "The plan is aligned with our strategy.",
+   "exampleTranslation": "O plano está alinhado com nossa estratégia."
+  },
+  {
+   "front": "viável",
+   "back": "feasible",
+   "example": "Is this timeline feasible?",
+   "exampleTranslation": "Esse cronograma é viável?"
+  },
+  {
+   "front": "relevante, pertinente",
+   "back": "relevant",
+   "example": "That's not relevant to this discussion.",
+   "exampleTranslation": "Isso não é relevante para esta discussão."
+  },
+  {
+   "front": "consistente, constante",
+   "back": "consistent",
+   "example": "We need consistent results.",
+   "exampleTranslation": "Precisamos de resultados consistentes."
+  },
+  {
+   "front": "sustentável",
+   "back": "sustainable",
+   "example": "This pace isn't sustainable.",
+   "exampleTranslation": "Esse ritmo não é sustentável."
+  },
+  {
+   "front": "detalhado, minucioso",
+   "back": "thorough",
+   "example": "She did a thorough analysis.",
+   "exampleTranslation": "Ela fez uma análise minuciosa."
+  },
+  {
+   "front": "mais ou menos, aproximadamente",
+   "back": "roughly",
+   "example": "It will take roughly two weeks.",
+   "exampleTranslation": "Vai levar mais ou menos duas semanas."
+  },
+  {
+   "front": "no entanto",
+   "back": "however",
+   "example": "It's expensive. However, it's worth it.",
+   "exampleTranslation": "É caro. No entanto, vale a pena."
+  },
+  {
+   "front": "portanto",
+   "back": "therefore",
+   "example": "We lost the client; therefore, revenue fell.",
+   "exampleTranslation": "Perdemos o cliente; portanto, a receita caiu."
+  },
+  {
+   "front": "apesar de",
+   "back": "despite",
+   "example": "Despite the delay, we launched on time.",
+   "exampleTranslation": "Apesar do atraso, lançamos no prazo."
+  },
+  {
+   "front": "além disso",
+   "back": "moreover",
+   "example": "Moreover, the costs are lower.",
+   "exampleTranslation": "Além disso, os custos são menores."
+  },
+  {
+   "front": "em vez de",
+   "back": "instead of",
+   "example": "Let's call instead of writing.",
+   "exampleTranslation": "Vamos ligar em vez de escrever."
+  },
+  {
+   "front": "no longo prazo",
+   "back": "in the long run",
+   "example": "It will save money in the long run.",
+   "exampleTranslation": "Vai economizar dinheiro no longo prazo."
+  },
+  {
+   "front": "sinceramente",
+   "back": "honestly",
+   "example": "Honestly, I didn't expect that.",
+   "exampleTranslation": "Sinceramente, eu não esperava isso."
+  },
+  {
+   "front": "na verdade",
+   "back": "actually",
+   "example": "Actually, I agree with you.",
+   "exampleTranslation": "Na verdade, concordo com você."
+  },
+  {
+   "front": "depender de",
+   "back": "depend on",
+   "example": "It depends on the budget.",
+   "exampleTranslation": "Depende do orçamento."
+  },
+  {
+   "front": "concentrar-se em",
+   "back": "focus on",
+   "example": "Let's focus on the main goal.",
+   "exampleTranslation": "Vamos focar no objetivo principal."
+  }
+ ]
+}

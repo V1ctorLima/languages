@@ -45,6 +45,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Delete
+import androidx.compose.material.icons.filled.Search
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -79,6 +80,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import dev.victorlima.idiomas.AppViewModel
 import dev.victorlima.idiomas.data.Card
+import dev.victorlima.idiomas.data.CardPhase
 import dev.victorlima.idiomas.data.Lang
 import dev.victorlima.idiomas.data.Progress
 import dev.victorlima.idiomas.data.Rating
@@ -103,42 +105,116 @@ fun speakable(term: String) = term.substringBefore(",").substringBefore("(").sub
  * ------------------------------------------------------------------------- */
 
 @Composable
-fun ReviewTab(vm: AppViewModel, progress: Progress, onStudy: (Lang) -> Unit) {
+fun ReviewTab(
+    vm: AppViewModel,
+    progress: Progress,
+    onStudy: (Lang, String?) -> Unit,
+    onBrowse: (Lang) -> Unit,
+    onShadow: (String) -> Unit,
+) {
     var adding by remember { mutableStateOf<Lang?>(null) }
+    var langCode by rememberSaveable { mutableStateOf(Lang.DE.code) }
+    var section by rememberSaveable { mutableIntStateOf(0) }
+    val lang = Lang.of(langCode)
     LazyColumn(
         Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.statusBars),
         contentPadding = PaddingValues(20.dp),
-        verticalArrangement = Arrangement.spacedBy(16.dp),
+        verticalArrangement = Arrangement.spacedBy(14.dp),
     ) {
         item {
-            Text("Revisar", style = MaterialTheme.typography.headlineLarge)
-            Text(
-                "Repetição espaçada: cada palavra volta no dia certo, antes de você esquecer.",
-                color = Palette.Muted,
-            )
+            Text("Praticar", style = MaterialTheme.typography.headlineLarge)
+            Spacer(Modifier.height(12.dp))
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
+                Lang.entries.forEach { l ->
+                    val sel = l == lang
+                    val bg by animateColorAsState(if (sel) l.color() else Color.Transparent, label = "lbg")
+                    Text(
+                        l.native, color = if (sel) Color.White else Palette.Ink, fontWeight = FontWeight.Bold, fontSize = 14.sp,
+                        modifier = Modifier.clip(RoundedCornerShape(18.dp)).background(bg)
+                            .border(1.5.dp, if (sel) Color.Transparent else Palette.Line, RoundedCornerShape(18.dp))
+                            .clickable { langCode = l.code }.padding(horizontal = 16.dp, vertical = 9.dp),
+                    )
+                }
+            }
+            Spacer(Modifier.height(12.dp))
+            Row(Modifier.clip(RoundedCornerShape(20.dp)).background(Palette.Sand).padding(3.dp)) {
+                listOf("Cartões", "Shadowing").forEachIndexed { i, t ->
+                    val bg by animateColorAsState(if (section == i) Color.White else Color.Transparent, label = "sec")
+                    Text(
+                        t, fontWeight = FontWeight.SemiBold, fontSize = 14.sp,
+                        modifier = Modifier.clip(RoundedCornerShape(17.dp)).background(bg).clickable { section = i }.padding(horizontal = 18.dp, vertical = 8.dp),
+                    )
+                }
+            }
         }
-        items(Lang.entries) { l -> DeckCard(vm, progress, l, onStudy = { onStudy(l) }, onAdd = { adding = l }) }
-        val mine = progress.customCards
-        if (mine.isNotEmpty()) {
-            item { Text("Seus cartões", style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(top = 4.dp)) }
-            item {
-                Column(
+        if (section == 0) {
+            item { StudyCard(vm, progress, lang, onStudy = { onStudy(lang, null) }, onAdd = { adding = lang }, onBrowse = { onBrowse(lang) }) }
+            item { Text("Baralhos", style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(top = 4.dp)) }
+            items(vm.deck.decks(lang, progress), key = { it.id }) { d ->
+                val c = vm.deck.counts(lang, progress, d.id)
+                Row(
                     Modifier.fillMaxWidth().clip(RoundedCornerShape(18.dp)).background(Color.White)
-                        .border(1.dp, Palette.Line, RoundedCornerShape(18.dp)),
+                        .border(1.dp, Palette.Line, RoundedCornerShape(18.dp))
+                        .clickable(enabled = c.due + c.newAvailable > 0) { onStudy(lang, d.id) }.padding(16.dp),
+                    verticalAlignment = Alignment.CenterVertically,
                 ) {
-                    mine.reversed().forEachIndexed { i, c ->
-                        if (i > 0) HorizontalDivider(color = Palette.Sand)
-                        Row(Modifier.padding(start = 14.dp, top = 6.dp, bottom = 6.dp), verticalAlignment = Alignment.CenterVertically) {
-                            LangBadge(Lang.of(c.lang))
-                            Spacer(Modifier.width(10.dp))
-                            Column(Modifier.weight(1f)) {
-                                Text(c.front, fontWeight = FontWeight.Medium)
-                                Text(c.back, color = Palette.Muted, fontSize = 13.sp)
-                            }
-                            IconButton(onClick = { vm.deleteCard(c.id) }) {
-                                Icon(Icons.Filled.Delete, "Apagar cartão", tint = Palette.Faint)
+                    ProgressRing(if (c.total == 0) 0f else c.learned.toFloat() / c.total, lang.color(), size = 40.dp, stroke = 4.dp)
+                    Spacer(Modifier.width(14.dp))
+                    Column(Modifier.weight(1f)) {
+                        Text(d.title, fontWeight = FontWeight.SemiBold)
+                        Text("${c.total} cartões · ${c.learned} no baralho", color = Palette.Muted, fontSize = 13.sp)
+                    }
+                    if (c.due > 0) CountChip("${c.due}", Palette.English)
+                    if (c.newAvailable > 0) { Spacer(Modifier.width(6.dp)); CountChip("${c.newAvailable}", Palette.Ok) }
+                }
+            }
+            item {
+                Text("Azul: para revisar · verde: novos hoje. Toque num baralho para estudar só ele.", color = Palette.Muted, fontSize = 12.sp)
+            }
+            val mine = progress.customCards.filter { it.lang == lang.code }
+            if (mine.isNotEmpty()) {
+                item { Text("Seus cartões", style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(top = 4.dp)) }
+                item {
+                    Column(
+                        Modifier.fillMaxWidth().clip(RoundedCornerShape(18.dp)).background(Color.White)
+                            .border(1.dp, Palette.Line, RoundedCornerShape(18.dp)),
+                    ) {
+                        mine.reversed().forEachIndexed { i, c ->
+                            if (i > 0) HorizontalDivider(color = Palette.Sand)
+                            Row(Modifier.padding(start = 14.dp, top = 6.dp, bottom = 6.dp), verticalAlignment = Alignment.CenterVertically) {
+                                Column(Modifier.weight(1f)) {
+                                    Text(c.front, fontWeight = FontWeight.Medium)
+                                    Text(c.back, color = Palette.Muted, fontSize = 13.sp)
+                                }
+                                IconButton(onClick = { vm.deleteCard(c.id) }) {
+                                    Icon(Icons.Filled.Delete, "Apagar cartão", tint = Palette.Faint)
+                                }
                             }
                         }
+                    }
+                }
+            }
+        } else {
+            item {
+                Text(
+                    "Shadowing: ouça uma frase e repita junto, imitando ritmo e entonação. Grave a sua voz, compare com o modelo e cheque a pronúncia.",
+                    color = Palette.Muted,
+                )
+            }
+            val texts = vm.library.shadowTexts(lang)
+            items(texts, key = { it.id }) { t ->
+                Row(
+                    Modifier.fillMaxWidth().clip(RoundedCornerShape(18.dp)).background(Color.White)
+                        .border(1.dp, Palette.Line, RoundedCornerShape(18.dp)).clickable { onShadow(t.id) }.padding(16.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    Box(Modifier.size(44.dp).clip(CircleShape).background(lang.soft()), contentAlignment = Alignment.Center) {
+                        Icon(AppIcons.Wave, null, tint = lang.color())
+                    }
+                    Spacer(Modifier.width(14.dp))
+                    Column(Modifier.weight(1f)) {
+                        Text(t.title, fontWeight = FontWeight.SemiBold)
+                        Text("${t.subtitle} · ${t.sentences.size} frases", color = Palette.Muted, fontSize = 13.sp)
                     }
                 }
             }
@@ -148,9 +224,18 @@ fun ReviewTab(vm: AppViewModel, progress: Progress, onStudy: (Lang) -> Unit) {
 }
 
 @Composable
-private fun DeckCard(vm: AppViewModel, progress: Progress, lang: Lang, onStudy: () -> Unit, onAdd: () -> Unit) {
+private fun CountChip(text: String, color: Color) {
+    Text(
+        text, color = Color.White, fontWeight = FontWeight.Bold, fontSize = 12.sp,
+        modifier = Modifier.clip(RoundedCornerShape(10.dp)).background(color).padding(horizontal = 8.dp, vertical = 3.dp),
+    )
+}
+
+@Composable
+private fun StudyCard(vm: AppViewModel, progress: Progress, lang: Lang, onStudy: () -> Unit, onAdd: () -> Unit, onBrowse: () -> Unit) {
     val c = vm.deck.counts(lang, progress)
     val todo = c.due + c.newAvailable
+    val perDay = vm.deck.newPerDay(lang, progress)
     Column(
         Modifier
             .fillMaxWidth()
@@ -159,13 +244,6 @@ private fun DeckCard(vm: AppViewModel, progress: Progress, lang: Lang, onStudy: 
             .border(1.dp, Palette.Line, RoundedCornerShape(24.dp))
             .padding(18.dp),
     ) {
-        Row(verticalAlignment = Alignment.CenterVertically) {
-            LangBadge(lang)
-            Spacer(Modifier.width(10.dp))
-            Text(lang.label, style = MaterialTheme.typography.titleLarge, modifier = Modifier.weight(1f))
-            ProgressRing(if (c.total == 0) 0f else c.learned.toFloat() / c.total, lang.color(), size = 40.dp, stroke = 4.dp)
-        }
-        Spacer(Modifier.height(14.dp))
         Row {
             Stat("${c.due}", "para revisar", Modifier.weight(1f))
             Stat("${c.newAvailable}", "novos hoje", Modifier.weight(1f))
@@ -196,11 +274,81 @@ private fun DeckCard(vm: AppViewModel, progress: Progress, lang: Lang, onStudy: 
                 Modifier.size(50.dp).clip(CircleShape).background(Palette.Sand).clickable(onClick = onAdd),
                 contentAlignment = Alignment.Center,
             ) { Icon(Icons.Filled.Add, "Adicionar cartão") }
+            Box(
+                Modifier.size(50.dp).clip(CircleShape).background(Palette.Sand).clickable(onClick = onBrowse),
+                contentAlignment = Alignment.Center,
+            ) { Icon(Icons.Filled.Search, "Ver todos os cartões") }
         }
-        if (c.total > 0 && c.learned == 0 && c.newAvailable == 0 && c.due == 0) {
-            Spacer(Modifier.height(8.dp))
-            Text("As palavras novas entram no dia de cada lição.", color = Palette.Muted, fontSize = 13.sp)
+        Spacer(Modifier.height(12.dp))
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Text("Novos por dia", color = Palette.Muted, fontSize = 14.sp, modifier = Modifier.weight(1f))
+            Pill("−") { vm.setNewPerDay(lang, perDay - 5) }
+            Text("$perDay", fontWeight = FontWeight.Bold, modifier = Modifier.width(44.dp), textAlign = TextAlign.Center)
+            Pill("+") { vm.setNewPerDay(lang, perDay + 5) }
         }
+    }
+}
+
+/** Lista de todos os cartões de um idioma, com busca e o estado de cada um. */
+@Composable
+fun BrowseScreen(vm: AppViewModel, lang: Lang, onClose: () -> Unit) {
+    val progress by vm.progress.collectAsState()
+    var query by rememberSaveable { mutableStateOf("") }
+    val tts = remember { vm.ttsTag(lang) }
+    val now = System.currentTimeMillis()
+    val all = vm.deck.decks(lang, progress).flatMap { d -> d.cards.map { it to d.title } }
+    val shown = if (query.isBlank()) all else all.filter { (c, _) ->
+        c.front.contains(query, ignoreCase = true) || c.back.contains(query, ignoreCase = true)
+    }
+    BackHandler { onClose() }
+    Column(Modifier.fillMaxSize().background(Palette.Cream)) {
+        Row(
+            Modifier.windowInsetsPadding(WindowInsets.statusBars).padding(start = 4.dp, end = 16.dp, top = 4.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            IconButton(onClick = onClose) { Icon(Icons.Filled.Close, "Fechar") }
+            Text("Cartões de ${lang.label.lowercase()} · ${all.size}", style = MaterialTheme.typography.titleMedium)
+        }
+        OutlinedTextField(
+            query, { query = it }, placeholder = { Text("Buscar palavra ou tradução") }, singleLine = true,
+            leadingIcon = { Icon(Icons.Filled.Search, null) },
+            shape = RoundedCornerShape(16.dp),
+            colors = OutlinedTextFieldDefaults.colors(focusedBorderColor = lang.color(), unfocusedBorderColor = Palette.Line, focusedContainerColor = Color.White, unfocusedContainerColor = Color.White),
+            modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 8.dp),
+        )
+        LazyColumn(contentPadding = PaddingValues(start = 16.dp, end = 16.dp, bottom = 24.dp)) {
+            items(shown, key = { it.first.id }) { (c, deck) ->
+                val st = progress.cards[c.id]
+                val status = when {
+                    st == null -> "nova" to Palette.Ok
+                    st.phase != CardPhase.REVIEW -> "aprendendo" to Palette.Warn
+                    st.due <= now -> "para revisar" to Palette.English
+                    else -> "volta em ${fmtDue(st.due - now)}" to Palette.Muted
+                }
+                Row(
+                    Modifier.fillMaxWidth().clickable { vm.speaker.speak(speakable(if (c.speakFront) c.front else c.back), tts, "br-${c.id}", 0.9f) }
+                        .padding(vertical = 10.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    Column(Modifier.weight(1f)) {
+                        Text(c.front, fontWeight = FontWeight.Medium)
+                        Text(c.back, color = Palette.Muted, fontSize = 13.sp)
+                        Text(deck, color = Palette.Faint, fontSize = 11.sp)
+                    }
+                    Text(status.first, color = status.second, fontSize = 12.sp, fontWeight = FontWeight.SemiBold)
+                }
+                HorizontalDivider(color = Palette.Sand)
+            }
+        }
+    }
+}
+
+private fun fmtDue(ms: Long): String {
+    val d = ms / 86_400_000L
+    return when {
+        d >= 30 -> "${d / 30} m"
+        d >= 1 -> "$d d"
+        else -> "${(ms / 3_600_000L).coerceAtLeast(1)} h"
     }
 }
 
@@ -260,10 +408,10 @@ fun AddCardForm(lang: Lang, frontLabel: String? = null, backLabel: String? = nul
  * ------------------------------------------------------------------------- */
 
 @Composable
-fun ReviewSession(vm: AppViewModel, lang: Lang, preferBlock: String?, onClose: () -> Unit) {
+fun ReviewSession(vm: AppViewModel, lang: Lang, preferBlock: String?, deckId: String?, onClose: () -> Unit) {
     val tts = remember { vm.ttsTag(lang) }
     val queue = remember {
-        mutableStateListOf<Card>().apply { addAll(vm.deck.queue(lang, vm.progress.value, preferBlock)) }
+        mutableStateListOf<Card>().apply { addAll(vm.deck.queue(lang, vm.progress.value, preferBlock, deckId)) }
     }
     val initial = remember { queue.size }
     var pos by rememberSaveable { mutableIntStateOf(0) }
@@ -300,7 +448,7 @@ fun ReviewSession(vm: AppViewModel, lang: Lang, preferBlock: String?, onClose: (
                 val state = progress.cards[card.id]
                 LaunchedEffect(pos) {
                     revealed = false
-                    if (!card.custom) vm.speaker.speak(speakable(card.front), tts, "rv-${card.id}", 0.9f)
+                    if (card.speakFront) vm.speaker.speak(speakable(card.front), tts, "rv-${card.id}", 0.9f)
                 }
                 AnimatedContent(
                     targetState = pos,
@@ -371,7 +519,7 @@ fun ReviewSession(vm: AppViewModel, lang: Lang, preferBlock: String?, onClose: (
 private fun FlipCard(card: Card, lang: Lang, revealed: Boolean, isNew: Boolean, tts: String, vm: AppViewModel, onTap: () -> Unit) {
     val rot by animateFloatAsState(if (revealed) 180f else 0f, tween(420, easing = FastOutSlowInEasing), label = "flip")
     LaunchedEffect(revealed) {
-        if (revealed && card.custom) vm.speaker.speak(card.back, tts, "rvb-${card.id}", 0.95f)
+        if (revealed && !card.speakFront) vm.speaker.speak(speakable(card.back), tts, "rvb-${card.id}", 0.95f)
     }
     Box(Modifier.fillMaxSize().padding(horizontal = 20.dp, vertical = 16.dp), contentAlignment = Alignment.Center) {
         Box(
@@ -397,7 +545,8 @@ private fun FlipCard(card: Card, lang: Lang, revealed: Boolean, isNew: Boolean, 
                     }
                     Text(card.front, style = MaterialTheme.typography.headlineMedium, textAlign = TextAlign.Center)
                     Spacer(Modifier.height(20.dp))
-                    SpeakButton(lang) { vm.speaker.speak(speakable(card.front), tts, "rv-${card.id}", 0.85f) }
+                    if (card.speakFront) SpeakButton(lang) { vm.speaker.speak(speakable(card.front), tts, "rv-${card.id}", 0.85f) }
+                    else Text("Diga em ${lang.label.lowercase()}", color = lang.color(), fontWeight = FontWeight.SemiBold)
                     Spacer(Modifier.height(24.dp))
                     Text("Tente lembrar, depois toque", color = Palette.Faint, fontSize = 13.sp)
                 }
@@ -410,8 +559,20 @@ private fun FlipCard(card: Card, lang: Lang, revealed: Boolean, isNew: Boolean, 
                     Text(card.back, style = ReadingStyle.copy(fontSize = 24.sp, lineHeight = 32.sp), textAlign = TextAlign.Center)
                     Spacer(Modifier.height(20.dp))
                     SpeakButton(lang) {
-                        if (card.custom) vm.speaker.speak(card.back, tts, "rvb-${card.id}", 0.9f)
-                        else vm.speaker.speak(speakable(card.front), tts, "rv-${card.id}", 0.85f)
+                        if (card.speakFront) vm.speaker.speak(speakable(card.front), tts, "rv-${card.id}", 0.85f)
+                        else vm.speaker.speak(speakable(card.back), tts, "rvb-${card.id}", 0.9f)
+                    }
+                    if (card.example != null) {
+                        Spacer(Modifier.height(20.dp))
+                        Column(
+                            Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)).background(Color.White.copy(alpha = 0.7f))
+                                .clickable { vm.speaker.speak(card.example, tts, "rve-${card.id}", 0.9f) }.padding(14.dp),
+                            horizontalAlignment = Alignment.CenterHorizontally,
+                        ) {
+                            Text(card.example, style = ReadingStyle.copy(fontSize = 17.sp, lineHeight = 25.sp), textAlign = TextAlign.Center)
+                            if (card.exampleTranslation != null) Text(card.exampleTranslation, color = Palette.Muted, fontSize = 14.sp, textAlign = TextAlign.Center)
+                            Text("toque para ouvir a frase", color = Palette.Faint, fontSize = 11.sp, modifier = Modifier.padding(top = 4.dp))
+                        }
                     }
                 }
             }

@@ -26,7 +26,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     val library: Library = Library.load(app)
     private val store = ProgressStore(app)
     val speaker = Speaker(app)
-    val deck = Deck(library)
+    val deck = Deck(library, Deck.loadFiles(app))
 
     val progress: StateFlow<Progress> =
         store.progress.stateIn(viewModelScope, SharingStarted.Eagerly, Progress())
@@ -91,6 +91,15 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
 
     fun deleteCard(id: String) = update { p ->
         p.copy(customCards = p.customCards.filterNot { it.id == id }, cards = p.cards - id)
+    }
+
+    fun setNewPerDay(lang: Lang, n: Int) = update { it.copy(newPerDay = it.newPerDay + (lang.code to n.coerceIn(0, 100))) }
+
+    fun addShadowing(seconds: Int) {
+        val today = LocalDate.now().toString()
+        val m = (seconds + 30) / 60
+        if (m <= 0) return
+        update { it.copy(shadowing = it.shadowing + (today to ((it.shadowing[today] ?: 0) + m)), minutes = it.minutes + (today to ((it.minutes[today] ?: 0) + m))) }
     }
 
     fun ttsTag(lang: Lang): String = library.weeksOf(lang).firstOrNull()?.tts ?: if (lang == Lang.DE) "de-DE" else "en-GB"

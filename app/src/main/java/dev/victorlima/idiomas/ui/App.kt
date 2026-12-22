@@ -30,6 +30,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.platform.LocalHapticFeedback
@@ -45,6 +46,10 @@ import dev.victorlima.idiomas.ui.components.AppIcons
 import dev.victorlima.idiomas.ui.components.LocalNavAnimScope
 import dev.victorlima.idiomas.ui.components.LocalOpenReview
 import dev.victorlima.idiomas.ui.review.ReviewSession
+import dev.victorlima.idiomas.ui.review.BrowseScreen
+import dev.victorlima.idiomas.ui.shadow.ShadowingScreen
+import dev.victorlima.idiomas.ui.tests.TestsScreen
+import dev.victorlima.idiomas.ui.components.LocalOpenShadow
 import dev.victorlima.idiomas.ui.review.ReviewTab
 import dev.victorlima.idiomas.ui.components.LocalSharedScope
 import dev.victorlima.idiomas.ui.lesson.LessonScreen
@@ -58,7 +63,13 @@ import kotlinx.serialization.Serializable
 object HomeRoute
 
 @Serializable
-data class ReviewRoute(val lang: String, val block: String = "")
+data class ReviewRoute(val lang: String, val block: String = "", val deck: String = "")
+
+@Serializable
+data class BrowseRoute(val lang: String)
+
+@Serializable
+data class ShadowRoute(val id: String)
 
 @Serializable
 data class LessonRoute(val lang: String, val date: String, val block: String, val origin: String)
@@ -67,8 +78,9 @@ data class LessonRoute(val lang: String, val date: String, val block: String, va
 fun IdiomasApp(vm: AppViewModel = viewModel()) {
     val nav = rememberNavController()
     val openReview: (Lang, String?) -> Unit = { l, b -> nav.navigate(ReviewRoute(l.code, b ?: "")) { launchSingleTop = true } }
+    val openShadow: (String) -> Unit = { id -> nav.navigate(ShadowRoute(id)) { launchSingleTop = true } }
     SharedTransitionLayout {
-        CompositionLocalProvider(LocalSharedScope provides this, LocalOpenReview provides openReview) {
+        CompositionLocalProvider(LocalSharedScope provides this, LocalOpenReview provides openReview, LocalOpenShadow provides openShadow) {
             NavHost(
                 navController = nav,
                 startDestination = HomeRoute,
@@ -79,9 +91,12 @@ fun IdiomasApp(vm: AppViewModel = viewModel()) {
             ) {
                 composable<HomeRoute> {
                     CompositionLocalProvider(LocalNavAnimScope provides this) {
-                        HomeScreen(vm) { ref, origin ->
-                            nav.navigate(LessonRoute(ref.lang.code, ref.date, ref.blockId, origin)) { launchSingleTop = true }
-                        }
+                        HomeScreen(
+                            vm,
+                            onOpen = { ref, origin -> nav.navigate(LessonRoute(ref.lang.code, ref.date, ref.blockId, origin)) { launchSingleTop = true } },
+                            onStudyDeck = { l, d -> nav.navigate(ReviewRoute(l.code, "", d ?: "")) { launchSingleTop = true } },
+                            onBrowse = { l -> nav.navigate(BrowseRoute(l.code)) { launchSingleTop = true } },
+                        )
                     }
                 }
                 composable<ReviewRoute>(
@@ -89,7 +104,16 @@ fun IdiomasApp(vm: AppViewModel = viewModel()) {
                     popExitTransition = { slideOutVertically(tween(300)) { it / 3 } + fadeOut(tween(250)) },
                 ) { entry ->
                     val r = entry.toRoute<ReviewRoute>()
-                    ReviewSession(vm, Lang.of(r.lang), r.block.ifBlank { null }) { nav.popBackStack() }
+                    ReviewSession(vm, Lang.of(r.lang), r.block.ifBlank { null }, r.deck.ifBlank { null }) { nav.popBackStack() }
+                }
+                composable<BrowseRoute> { entry ->
+                    BrowseScreen(vm, Lang.of(entry.toRoute<BrowseRoute>().lang)) { nav.popBackStack() }
+                }
+                composable<ShadowRoute>(
+                    enterTransition = { slideInVertically(tween(380)) { it / 3 } + fadeIn(tween(300)) },
+                    popExitTransition = { slideOutVertically(tween(300)) { it / 3 } + fadeOut(tween(250)) },
+                ) { entry ->
+                    ShadowingScreen(vm, entry.toRoute<ShadowRoute>().id) { nav.popBackStack() }
                 }
                 composable<LessonRoute> { entry ->
                     val r = entry.toRoute<LessonRoute>()
@@ -109,14 +133,20 @@ fun IdiomasApp(vm: AppViewModel = viewModel()) {
 
 private enum class Tab(val label: String, val icon: ImageVector) {
     TODAY("Hoje", AppIcons.Today),
-    REVIEW("Revisar", AppIcons.Card),
+    REVIEW("Praticar", AppIcons.Card),
+    TESTS("Testes", AppIcons.Timer),
     PATH("Trilha", AppIcons.Path),
     PROGRESS("Progresso", AppIcons.Chart),
 }
 
 @Composable
-private fun HomeScreen(vm: AppViewModel, onOpen: (BlockRef, String) -> Unit) {
-    val openReview = LocalOpenReview.current
+private fun HomeScreen(
+    vm: AppViewModel,
+    onOpen: (BlockRef, String) -> Unit,
+    onStudyDeck: (Lang, String?) -> Unit,
+    onBrowse: (Lang) -> Unit,
+) {
+    val openShadow = LocalOpenShadow.current
     var tab by rememberSaveable { mutableStateOf(Tab.TODAY) }
     var date by rememberSaveable { mutableStateOf(vm.library.focusDate()) }
     val haptics = LocalHapticFeedback.current
@@ -139,7 +169,7 @@ private fun HomeScreen(vm: AppViewModel, onOpen: (BlockRef, String) -> Unit) {
                                 Icon(t.icon, contentDescription = null)
                             }
                         },
-                        label = { Text(t.label) },
+                        label = { Text(t.label, maxLines = 1, fontSize = 11.sp) },
                         colors = NavigationBarItemDefaults.colors(
                             selectedIconColor = Palette.Ink,
                             selectedTextColor = Palette.Ink,
@@ -170,7 +200,8 @@ private fun HomeScreen(vm: AppViewModel, onOpen: (BlockRef, String) -> Unit) {
                         onDateChange = { date = it },
                         onOpen = onOpen,
                     )
-                    Tab.REVIEW -> ReviewTab(vm, progress) { l -> openReview(l, null) }
+                    Tab.REVIEW -> ReviewTab(vm, progress, onStudy = onStudyDeck, onBrowse = onBrowse, onShadow = openShadow)
+                    Tab.TESTS -> TestsScreen(vm, progress) { ref -> onOpen(ref, "test") }
                     Tab.PATH -> PathScreen(
                         vm = vm,
                         progress = progress,

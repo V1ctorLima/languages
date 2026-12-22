@@ -42,6 +42,26 @@ class Library(val weeks: List<Week>) {
         return dates.firstOrNull { it > t } ?: dates.lastOrNull() ?: t
     }
 
+    /** Textos para shadowing: todos os áudios das lições, com o título da tarefa de onde vêm. */
+    fun shadowTexts(lang: Lang): List<ShadowText> = weeksOf(lang).flatMap { w ->
+        w.days.flatMap { d ->
+            d.blocks.flatMap { b ->
+                b.parts.filterIsInstance<AudioPart>().map { a ->
+                    ShadowText(
+                        id = "${lang.code}-" + Integer.toHexString(a.text.hashCode()),
+                        lang = lang,
+                        title = b.title.substringAfter(": ").ifBlank { b.title },
+                        subtitle = "Semana ${w.week} · ${d.label} ${d.date.takeLast(2).trimStart('0')}/${d.date.substring(5, 7).trimStart('0')}",
+                        text = a.text,
+                        translation = a.translation,
+                    )
+                }
+            }
+        }
+    }.distinctBy { it.id }
+
+    fun shadowText(id: String): ShadowText? = Lang.entries.flatMap { shadowTexts(it) }.firstOrNull { it.id == id }
+
     companion object {
         fun load(context: Context): Library {
             val files = context.assets.list("")?.filter { it.endsWith(".json") && it.contains("week") } ?: emptyList()
@@ -53,5 +73,19 @@ class Library(val weeks: List<Week>) {
             }
             return Library(weeks)
         }
+    }
+}
+
+data class ShadowText(
+    val id: String,
+    val lang: Lang,
+    val title: String,
+    val subtitle: String,
+    val text: String,
+    val translation: String?,
+) {
+    /** Frases do texto, para praticar uma de cada vez. */
+    val sentences: List<String> by lazy {
+        Regex("(?<=[.!?])\\s+(?=[A-ZÄÖÜ—\"„])").split(text.trim()).map { it.trim().removePrefix("—").trim() }.filter { it.isNotEmpty() }
     }
 }

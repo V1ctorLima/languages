@@ -16,12 +16,35 @@ data class Card(
     val lang: Lang,
     val front: String,
     val back: String,
-    /** Data da lição que apresenta o cartão; null para cartões criados por você. */
-    val date: String?,
+    /** Baralho de origem. */
+    val deckId: String,
+    /** Data da lição que apresenta o cartão; null nos baralhos prontos e nos seus. */
+    val date: String? = null,
     /** Chave do bloco da lição (BlockRef.key) que apresenta o cartão. */
-    val blockKey: String?,
+    val blockKey: String? = null,
+    val example: String? = null,
+    val exampleTranslation: String? = null,
+    /** Qual lado está no idioma estudado (é o que a voz lê). */
+    val speakFront: Boolean = true,
     val custom: Boolean = false,
 )
+
+/** Um baralho pronto, em content/decks/<id>.json. */
+@Serializable
+data class DeckFile(
+    val id: String,
+    val language: String,
+    val title: String,
+    val description: String = "",
+    /** "recognize": a frente está no idioma estudado; "produce": a frente é o sentido e você produz a palavra. */
+    val direction: String = "recognize",
+    val cards: List<DeckFileCard>,
+)
+
+@Serializable
+data class DeckFileCard(val front: String, val back: String, val example: String? = null, val exampleTranslation: String? = null)
+
+data class DeckInfo(val id: String, val lang: Lang, val title: String, val description: String, val cards: List<Card>)
 
 @Serializable
 data class CustomCard(val id: String, val lang: String, val front: String, val back: String, val added: String)
@@ -114,63 +137,96 @@ object Srs {
     fun isMature(s: CardState) = s.phase == CardPhase.REVIEW && s.interval >= 21
 }
 
-/** Monta o baralho e as filas de revisão a partir das lições e do progresso. */
-class Deck(private val library: Library) {
+/** Monta os baralhos e as filas de revisão a partir das lições, dos baralhos prontos e do progresso. */
+class Deck(private val library: Library, private val files: List<DeckFile>) {
 
-    private val contentCards: List<Card> by lazy {
-        library.weeks.flatMap { w ->
+    private val lessonDecks: List<DeckInfo> by lazy {
+        library.weeks.sortedBy { it.week }.map { w ->
             val lang = Lang.of(w.language)
-            w.days.flatMap { d ->
+            val id = "lessons-${lang.code}-${w.week}"
+            val cards = w.days.flatMap { d ->
                 d.blocks.flatMap { b ->
                     b.parts.filterIsInstance<VocabPart>().flatMap { v ->
                         v.items.map { item ->
                             Card(
                                 id = "${lang.code}|${item.term}",
-                                lang = lang,
-                                front = item.term,
-                                back = item.meaning,
-                                date = d.date,
-                                blockKey = BlockRef(lang, d.date, b.id).key,
+                                lang = lang, front = item.term, back = item.meaning, deckId = id,
+                                date = d.date, blockKey = BlockRef(lang, d.date, b.id).key,
                             )
                         }
                     }
                 }
-            }
-        }.distinctBy { it.id }
+            }.distinctBy { it.id }
+            DeckInfo(id, lang, "Lições · semana ${w.week}", "As palavras das lições da semana, na ordem dos dias.", cards)
+        }
     }
 
-    fun cards(lang: Lang, p: Progress): List<Card> =
-        contentCards.filter { it.lang == lang } + p.customCards.filter { it.lang == lang.code }.map {
-            Card(it.id, lang, it.front, it.back, null, null, custom = true)
+    private val fileDecks: List<DeckInfo> by lazy {
+        files.map { f ->
+            val lang = Lang.of(f.language)
+            val produce = f.direction == "produce"
+            DeckInfo(
+                f.id, lang, f.title, f.description,
+                f.cards.map { c ->
+                    Card(
+                        id = "${lang.code}|${f.id}|${c.front}",
+                        lang = lang, front = c.front, back = c.back, deckId = f.id,
+                        example = c.example, exampleTranslation = c.exampleTranslation,
+                        speakFront = !produce,
+                    )
+                },
+            )
         }
+    }
 
-    /** Um cartão novo fica disponível quando chega o dia da lição ou quando você abre a revisão a partir dela. */
-    private fun available(c: Card, p: Progress, today: String, extraBlock: String? = null): Boolean =
-        c.custom || (c.date != null && c.date <= today) ||
-            (c.blockKey != null && (c.blockKey in p.unlocked || c.blockKey == extraBlock))
+    fun decks(lang: Lang, p: Progress): List<DeckInfo> {
+        val mine = p.customCards.filter { it.lang == lang.code }.map {
+            Card(it.id, lang, it.front, it.back, "mine-${lang.code}", speakFront = lang != Lang.EN, custom = true)
+        }
+        val base = (lessonDecks + fileDecks).filter { it.lang == lang }
+        return if (mine.isEmpty()) base else base + DeckInfo("mine-${lang.code}", lang, "Meus cartões", "Os cartões que você criou.", mine)
+    }
+
+    fun cards(lang: Lang, p: Progress): List<Card> = decks(lang, p).flatMap { it.cards }.distinctBy { it.id }
+
+    fun newPerDay(lang: Lang, p: Progress) = p.newPerDay[lang.code] ?: Srs.NEW_PER_DAY
+
+    private fun newLeft(lang: Lang, p: Progress, today: String) =
+        (newPerDay(lang, p) - (p.newIntroduced["$today|${lang.code}"] ?: 0)).coerceAtLeast(0)
 
     data class Counts(val due: Int, val newAvailable: Int, val learned: Int, val mature: Int, val total: Int)
 
-    fun counts(lang: Lang, p: Progress, now: Long = System.currentTimeMillis(), today: String = LocalDate.now().toString()): Counts {
-        val all = cards(lang, p)
+    fun counts(lang: Lang, p: Progress, deckId: String? = null, now: Long = System.currentTimeMillis(), today: String = LocalDate.now().toString()): Counts {
+        val all = if (deckId == null) cards(lang, p) else decks(lang, p).firstOrNull { it.id == deckId }?.cards.orEmpty()
         val states = all.mapNotNull { c -> p.cards[c.id] }
         val due = states.count { it.due <= now }
-        val newLeft = (Srs.NEW_PER_DAY - (p.newIntroduced["$today|${lang.code}"] ?: 0)).coerceAtLeast(0)
-        val fresh = all.count { it.id !in p.cards && available(it, p, today) }
-        return Counts(due, minOf(fresh, newLeft), states.size, states.count { Srs.isMature(it) }, all.size)
+        val fresh = all.count { it.id !in p.cards }
+        return Counts(due, minOf(fresh, newLeft(lang, p, today)), states.size, states.count { Srs.isMature(it) }, all.size)
     }
 
     /**
-     * Fila da sessão: primeiro os cartões vencidos (mais atrasados antes), depois os novos do dia.
-     * [preferBlock] coloca na frente os cartões novos de uma lição específica.
+     * Fila da sessão: primeiro os cartões vencidos (mais atrasados antes), depois os novos do dia,
+     * na ordem dos baralhos. [preferBlock] põe na frente os novos de uma lição; [deckId] limita a um baralho.
      */
-    fun queue(lang: Lang, p: Progress, preferBlock: String? = null, now: Long = System.currentTimeMillis(), today: String = LocalDate.now().toString()): List<Card> {
-        val all = cards(lang, p)
+    fun queue(lang: Lang, p: Progress, preferBlock: String? = null, deckId: String? = null, now: Long = System.currentTimeMillis(), today: String = LocalDate.now().toString()): List<Card> {
+        val all = if (deckId == null) cards(lang, p) else decks(lang, p).firstOrNull { it.id == deckId }?.cards.orEmpty()
         val due = all.filter { c -> p.cards[c.id]?.let { it.due <= now } == true }.sortedBy { p.cards[it.id]!!.due }
-        val newLeft = (Srs.NEW_PER_DAY - (p.newIntroduced["$today|${lang.code}"] ?: 0)).coerceAtLeast(0)
-        val fresh = all.filter { it.id !in p.cards && available(it, p, today, preferBlock) }
-            .sortedWith(compareBy<Card> { if (preferBlock != null && it.blockKey == preferBlock) 0 else 1 }.thenBy { it.date ?: "0" })
-            .take(newLeft)
+        val fresh = all.withIndex()
+            .filter { it.value.id !in p.cards }
+            .sortedWith(compareBy<IndexedValue<Card>>({ if (preferBlock != null && it.value.blockKey == preferBlock) 0 else 1 }, { it.index }))
+            .map { it.value }
+            .take(newLeft(lang, p, today))
         return due + fresh
+    }
+
+    companion object {
+        fun loadFiles(context: android.content.Context): List<DeckFile> {
+            val names = context.assets.list("decks")?.filter { it.endsWith(".json") } ?: emptyList()
+            return names.mapNotNull { n ->
+                runCatching {
+                    AppJson.decodeFromString(DeckFile.serializer(), context.assets.open("decks/$n").bufferedReader().use { it.readText() })
+                }.getOrNull()
+            }
+        }
     }
 }

@@ -73,6 +73,7 @@ import dev.victorlima.idiomas.data.AudioPart
 import dev.victorlima.idiomas.data.AddCardsPart
 import dev.victorlima.idiomas.data.ReviewPart
 import dev.victorlima.idiomas.ui.components.LocalOpenReview
+import dev.victorlima.idiomas.ui.components.LocalOpenShadow
 import dev.victorlima.idiomas.ui.review.AddCardForm
 import dev.victorlima.idiomas.data.ChipsPart
 import dev.victorlima.idiomas.data.ChoicePart
@@ -230,6 +231,12 @@ private fun AudioView(part: AudioPart, ctx: LessonCtx) {
                     Text(if (active) "Acompanhe o texto" else "Toque para ouvir", color = Palette.Muted, fontSize = 13.sp)
                 }
                 Pill("Devagar", AppIcons.Slow) { ctx.vm.speaker.speak(part.text, ctx.tts, id, 0.7f) }
+            }
+            Spacer(Modifier.height(10.dp))
+            val openShadow = LocalOpenShadow.current
+            Pill("Fazer shadowing deste texto", AppIcons.Mic, filled = true, accent = Palette.Ink) {
+                ctx.vm.speaker.stop()
+                openShadow("${ctx.lang.code}-" + Integer.toHexString(part.text.hashCode()))
             }
             Spacer(Modifier.height(14.dp))
             val s = speaking

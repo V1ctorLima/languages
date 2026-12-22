@@ -71,17 +71,27 @@ tap_text "Hoje" && sleep 2 && adb shell input swipe 900 1500 150 1500 300 && sho
 # Inglês da terça: substitutos (cartões de vocabulário)
 adb shell input swipe 540 1900 540 600 400; sleep 1; adb shell input swipe 540 1900 540 600 400; shot 15-hoje-terca-ingles 2
 crashed && exit 1
-# Revisão de vocabulário
-tap_text "Hoje" && sleep 2 && adb shell input swipe 150 1500 900 1500 300; sleep 2
-for i in 1 2 3; do adb shell input swipe 540 1900 540 900 400; sleep 1; done
-tap_text "20 palavras novas" && shot 16-licao-palavras 3
-adb shell input swipe 540 1900 540 700 400; shot 17-licao-palavras-rolagem 2
-tap_text "Começar a revisão" && shot 18-revisao-frente 3
+# Praticar: baralho
+tap_text "Praticar" && shot 16-praticar 3
+adb shell input swipe 540 1900 540 900 400; shot 17-praticar-baralhos 2
+adb shell input swipe 540 900 540 1900 400; sleep 1
+tap_text "Estudar" && shot 18-revisao-frente 3
 tap_text "Mostrar resposta" && shot 19-revisao-verso 2
 tap_text "Bom" && shot 20-revisao-proximo 2
 crashed && exit 1
-adb shell input keyevent 4; sleep 1; adb shell input keyevent 4; sleep 2
-tap_text "Revisar" && shot 21-aba-revisar 3
+adb shell input keyevent 4; sleep 2
+tap_text "English" && sleep 1 && tap_text "Estudar" && sleep 2 && tap_text "Mostrar resposta" && sleep 1
+adb shell input swipe 540 1600 540 600 300; sleep 1
+tap_text "Essenciais" ; tap_text "Vocabulário ativo"; shot 21-revisao-ingles 2
+adb shell input keyevent 4; sleep 2
+# Shadowing
+tap_text "Deutsch" && sleep 1 && tap_text "Shadowing" && shot 22-shadowing-lista 2
+tap_text "Ich heiße Lukas" && shot 23-shadowing-frase 4
+tap_text "Texto inteiro" && shot 24-shadowing-texto 2
+crashed && exit 1
+adb shell input keyevent 4; sleep 2
+tap_text "Testes" && shot 25-testes 3
+adb shell input swipe 540 1900 540 900 400; shot 26-testes-rolagem 2
 crashed && exit 1
 echo "fail=$fail"
 exit 0

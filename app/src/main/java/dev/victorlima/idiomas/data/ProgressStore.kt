@@ -51,6 +51,10 @@ data class Progress(
     val unlocked: Set<String> = emptySet(),
     /** Cartões criados por você. */
     val customCards: List<CustomCard> = emptyList(),
+    /** Limite de cartões novos por dia, por idioma. */
+    val newPerDay: Map<String, Int> = emptyMap(),
+    /** Minutos de shadowing por data. */
+    val shadowing: Map<String, Int> = emptyMap(),
 )
 
 class ProgressStore(private val context: Context) {

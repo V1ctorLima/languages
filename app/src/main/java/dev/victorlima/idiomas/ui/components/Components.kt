@@ -58,6 +58,9 @@ val LocalNavAnimScope = compositionLocalOf<AnimatedVisibilityScope?> { null }
 /** Abre a sessão de revisão de um idioma (com a chave do bloco da lição, se vier de uma). */
 val LocalOpenReview = compositionLocalOf<(Lang, String?) -> Unit> { { _, _ -> } }
 
+/** Abre o shadowing de um texto. */
+val LocalOpenShadow = compositionLocalOf<(String) -> Unit> { { } }
+
 @Composable
 fun Modifier.sharedCard(key: String): Modifier {
     val shared = LocalSharedScope.current ?: return this
@@ -219,5 +222,9 @@ object AppIcons {
     val Trophy = icon("trophy", "M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4")
     val Pen = icon("pen", "M4 20h4L19 9l-4-4L4 16zM14 6l4 4")
     val Card = icon("card", "M3 6h18v12H3zM3 10h18")
+    val Mic = icon("mic", "M12 3a3 3 0 0 1 3 3v6a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5 11a7 7 0 0 0 14 0M12 18v3")
+    val Play = icon("play", "M7 5v14l12-7z", filled = true)
+    val Compare = icon("compare", "M4 8h12l-3-3M20 16H8l3 3")
+    val Wave = icon("wave", "M3 12h2M7 8v8M11 5v14M15 8v8M19 11v2")
     val Shuffle = icon("shuffle", "M3 7h4l10 10h4M3 17h4l3-3M14 10l3-3h4M18 4l3 3-3 3M18 14l3 3-3 3")
 }
