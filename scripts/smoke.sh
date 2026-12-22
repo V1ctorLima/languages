@@ -99,6 +99,11 @@ adb shell input keyevent 4; sleep 2
 tap_text "Testes" && shot 25-testes 3
 adb shell input swipe 540 1900 540 900 400; shot 26-testes-rolagem 2
 crashed && exit 1
+# Conversa (sem chave: mostra o pedido da chave)
+tap_text "Praticar" && sleep 2 && tap_text "Conversa" && shot 30-conversa-aba 2
+tap_text "Conversa com o Claude" && shot 31-conversa-intro 3
+crashed && exit 1
+adb shell input keyevent 4; sleep 2
 # Configurações
 tap_text "Hoje" && sleep 2 && tap_text "Configurações" && shot 27-config 3
 adb shell input swipe 540 1900 540 600 400; shot 28-config-rolagem 2
