@@ -19,6 +19,7 @@ import dev.victorlima.idiomas.data.Score
 import dev.victorlima.idiomas.data.Settings
 import dev.victorlima.idiomas.data.AppJson
 import dev.victorlima.idiomas.data.AudioPart
+import dev.victorlima.idiomas.data.VocabPart
 import dev.victorlima.idiomas.data.Habit
 import dev.victorlima.idiomas.data.SecretStore
 import dev.victorlima.idiomas.reminders.Reminders
@@ -72,6 +73,37 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
                 if (_apiKey.value.isBlank()) setApiKey(old)
                 store.update { it.copy(settings = it.settings.copy(apiKey = "")) }
             }
+        }
+    }
+
+    /** Tema e palavras-alvo da conversa: vêm da semana atual do idioma. */
+    fun conversationSetup(lang: Lang): Pair<String, List<String>> {
+        val date = library.focusDate()
+        val week = library.weekOf(lang, date) ?: library.weeksOf(lang).firstOrNull()
+        val theme = week?.theme?.removePrefix("Tema: ")?.substringBefore(". ")?.trim()?.ifBlank { null } ?: week?.title ?: ""
+        val fromWeek = week?.targetWords.orEmpty().ifEmpty {
+            week?.days.orEmpty().flatMap { d -> d.blocks.flatMap { b -> b.parts.filterIsInstance<VocabPart>().flatMap { v -> v.items.map { it.term } } } }
+        }
+        val seed = LocalDate.now().toEpochDay()
+        return theme to fromWeek.distinct().shuffled(java.util.Random(seed)).take(8)
+    }
+
+    /** Guarda o resultado da conversa (fica no app, não vai para o notas.json) e transforma as correções em cartões. */
+    fun saveConversation(lang: Lang, percent: Int, minutes: Int, corrections: List<Pair<String, String>>) {
+        val today = LocalDate.now().toString()
+        update { p ->
+            val cards = corrections.mapIndexed { i, (front, back) ->
+                CustomCard("${lang.code}|custom|${System.currentTimeMillis()}-$i", lang.code, front.trim(), back.trim(), today)
+            }
+            val entry = GradeEntry(
+                data = today, idioma = if (lang == Lang.DE) "alemao" else "ingles", tipo = "conversa", habilidade = "fala",
+                nota = percent, obs = "Conversa com o Claude",
+            )
+            p.copy(
+                customCards = p.customCards + cards,
+                grades = p.grades + entry,
+                minutes = if (minutes > 0) p.minutes + (today to ((p.minutes[today] ?: 0) + minutes)) else p.minutes,
+            )
         }
     }
 

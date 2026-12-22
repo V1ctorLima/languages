@@ -31,6 +31,15 @@ android {
         }
     }
 
+    packaging {
+        resources {
+            excludes += setOf(
+                "/META-INF/{AL2.0,LGPL2.1}", "META-INF/DEPENDENCIES", "META-INF/LICENSE*", "META-INF/NOTICE*",
+                "META-INF/INDEX.LIST", "META-INF/*.kotlin_module", "META-INF/versions/**", "META-INF/FastDoubleParser-*",
+            )
+        }
+    }
+
     buildTypes {
         debug {
             signingConfig = signingConfigs.getByName("app")
@@ -83,6 +92,10 @@ dependencies {
     implementation(libs.compose.animation)
     implementation(libs.compose.material.icons.core)
     debugImplementation(libs.compose.ui.tooling)
+
+    // SDK oficial da Anthropic (Java/Kotlin) para a conversa com o Claude
+    implementation(libs.anthropic.java)
+    implementation("org.jetbrains.kotlin:kotlin-reflect:2.2.0")
 
     testImplementation(libs.junit)
 }

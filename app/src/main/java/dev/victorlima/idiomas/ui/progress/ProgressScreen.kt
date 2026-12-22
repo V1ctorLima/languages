@@ -181,9 +181,12 @@ private fun LangCard(vm: AppViewModel, progress: Progress, lang: Lang, modifier:
     }
 }
 
+/** Tipos que o notas.json aceita. Checks semanais e conversas ficam só no app. */
+internal val NOTAS_TIPOS = setOf("mensal", "simulado", "diagnostico")
+
 /** Só testes mensais, simulados e diagnósticos vão para o notas.json; os checks semanais ficam no app. */
 internal fun gradesJson(grades: List<GradeEntry>): String =
-    AppJson.encodeToString(ListSerializer(GradeEntry.serializer()), grades.filter { it.tipo != "semanal" }.sortedBy { it.data })
+    AppJson.encodeToString(ListSerializer(GradeEntry.serializer()), grades.filter { it.tipo in NOTAS_TIPOS }.sortedBy { it.data })
 
 @Composable
 internal fun Grades(grades: List<GradeEntry>, onCopy: () -> Unit) {
@@ -217,7 +220,7 @@ internal fun Grades(grades: List<GradeEntry>, onCopy: () -> Unit) {
                 }
             }
             Box(Modifier.padding(horizontal = 16.dp, vertical = 6.dp)) {
-                if (grades.any { it.tipo != "semanal" }) {
+                if (grades.any { it.tipo in NOTAS_TIPOS }) {
                     Pill("Copiar JSON para o notas.json", AppIcons.Copy, onClick = onCopy)
                 } else {
                     Text("Checks semanais ficam só aqui. Os testes mensais e simulados vão para o notas.json.", color = Palette.Muted, fontSize = 13.sp)

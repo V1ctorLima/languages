@@ -22,6 +22,7 @@ import androidx.compose.material3.NavigationBarItemDefaults
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import dev.victorlima.idiomas.ui.conversation.ConversationScreen
 import androidx.compose.runtime.LaunchedEffect
 import dev.victorlima.idiomas.data.isReviewOnly
 import dev.victorlima.idiomas.ui.settings.SettingsScreen
@@ -74,6 +75,9 @@ data class ReviewRoute(val lang: String, val block: String = "", val deck: Strin
 
 @Serializable
 object SettingsRoute
+
+@Serializable
+data class ConversationRoute(val lang: String)
 
 @Serializable
 data class BrowseRoute(val lang: String)
@@ -136,6 +140,7 @@ fun IdiomasApp(vm: AppViewModel = viewModel(), openBlock: String? = null, onOpen
                             onSettings = { nav.navigate(SettingsRoute) { launchSingleTop = true } },
                             onStudyDeck = { l, d -> nav.navigate(ReviewRoute(l.code, "", d ?: "")) { launchSingleTop = true } },
                             onBrowse = { l -> nav.navigate(BrowseRoute(l.code)) { launchSingleTop = true } },
+                            onConversation = { l -> nav.navigate(ConversationRoute(l.code)) { launchSingleTop = true } },
                         )
                     }
                 }
@@ -148,6 +153,16 @@ fun IdiomasApp(vm: AppViewModel = viewModel(), openBlock: String? = null, onOpen
                         vm, Lang.of(r.lang), r.block.ifBlank { null }, r.deck.ifBlank { null },
                         onFinished = { BlockRef.parse(r.doneKey)?.let { vm.setDone(it, true) } },
                     ) { nav.popBackStack() }
+                }
+                composable<ConversationRoute>(
+                    enterTransition = { slideInVertically(tween(380)) { it / 3 } + fadeIn(tween(300)) },
+                    popExitTransition = { slideOutVertically(tween(300)) { it / 3 } + fadeOut(tween(250)) },
+                ) { entry ->
+                    ConversationScreen(
+                        vm, Lang.of(entry.toRoute<ConversationRoute>().lang),
+                        onClose = { nav.popBackStack() },
+                        onSettings = { nav.navigate(SettingsRoute) { launchSingleTop = true } },
+                    )
                 }
                 composable<SettingsRoute>(
                     enterTransition = { slideInHorizontally(tween(320)) { it / 4 } + fadeIn(tween(240, delayMillis = 60)) },
@@ -195,6 +210,7 @@ private fun HomeScreen(
     onStudyDeck: (Lang, String?) -> Unit,
     onBrowse: (Lang) -> Unit,
     onSettings: () -> Unit,
+    onConversation: (Lang) -> Unit,
 ) {
     val openShadow = LocalOpenShadow.current
     var tab by rememberSaveable { mutableStateOf(Tab.TODAY) }
@@ -250,7 +266,7 @@ private fun HomeScreen(
                         onSettings = onSettings,
                         onOpen = onOpen,
                     )
-                    Tab.REVIEW -> ReviewTab(vm, progress, onStudy = onStudyDeck, onBrowse = onBrowse, onShadow = openShadow)
+                    Tab.REVIEW -> ReviewTab(vm, progress, onStudy = onStudyDeck, onBrowse = onBrowse, onShadow = openShadow, onConversation = onConversation)
                     Tab.TESTS -> TestsScreen(vm, progress) { ref -> onOpen(ref, "test") }
                     Tab.PATH -> PathScreen(
                         vm = vm,

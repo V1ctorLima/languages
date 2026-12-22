@@ -71,6 +71,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import dev.victorlima.idiomas.AppViewModel
 import dev.victorlima.idiomas.audio.VoiceOption
+import dev.victorlima.idiomas.ai.CoachModel
 import dev.victorlima.idiomas.reminders.Reminders
 import dev.victorlima.idiomas.data.Lang
 import dev.victorlima.idiomas.ui.theme.color
@@ -274,6 +275,24 @@ fun SettingsScreen(vm: AppViewModel, onClose: () -> Unit) {
                         colors = fieldColors(),
                         modifier = Modifier.fillMaxWidth(),
                     )
+                    Spacer(Modifier.height(14.dp))
+                    Text("Modelo", fontWeight = FontWeight.SemiBold, fontSize = 15.sp)
+                    CoachModel.entries.forEach { m ->
+                        val sel = s.coachModel == m.id
+                        Row(
+                            Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp))
+                                .background(if (sel) Palette.Sand else Color.Transparent)
+                                .clickable { vm.updateSettings { it.copy(coachModel = m.id) } }
+                                .padding(horizontal = 10.dp, vertical = 10.dp),
+                            verticalAlignment = Alignment.CenterVertically,
+                        ) {
+                            Column(Modifier.weight(1f)) {
+                                Text(m.label, fontSize = 15.sp)
+                                Text(m.cost, color = Palette.Muted, fontSize = 12.sp)
+                            }
+                            if (sel) Icon(Icons.Filled.Check, null, tint = Palette.Ink, modifier = Modifier.size(20.dp))
+                        }
+                    }
                 }
             }
 

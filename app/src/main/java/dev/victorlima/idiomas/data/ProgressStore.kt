@@ -81,6 +81,8 @@ data class Settings(
     val apiKey: String = "",
     /** Lembretes diários por momento do dia. */
     val reminders: Boolean = false,
+    /** Modelo da conversa com o Claude (id da API). */
+    val coachModel: String = "claude-opus-5-6",
     /** Horários dos lembretes, "HH:MM": café, almoço e noite. */
     val reminderTimes: List<String> = listOf("07:30", "12:30", "21:00"),
 )

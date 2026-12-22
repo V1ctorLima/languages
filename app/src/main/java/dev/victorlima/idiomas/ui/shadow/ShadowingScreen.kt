@@ -155,7 +155,7 @@ private fun Segmented(items: List<String>, selected: Int, accent: Color, compact
 
 /** Pede o microfone quando precisa; devolve uma função que roda a ação depois da permissão. */
 @Composable
-private fun rememberMic(): ((() -> Unit) -> Unit) {
+fun rememberMic(): ((() -> Unit) -> Unit) {
     val context = LocalContext.current
     var pending by remember { mutableStateOf<(() -> Unit)?>(null) }
     val launcher = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { ok ->

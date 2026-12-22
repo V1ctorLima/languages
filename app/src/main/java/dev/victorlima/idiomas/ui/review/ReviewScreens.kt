@@ -113,6 +113,7 @@ fun ReviewTab(
     onStudy: (Lang, String?) -> Unit,
     onBrowse: (Lang) -> Unit,
     onShadow: (String) -> Unit,
+    onConversation: (Lang) -> Unit = {},
 ) {
     var adding by remember { mutableStateOf<Lang?>(null) }
     var langCode by rememberSaveable { mutableStateOf(Lang.DE.code) }
@@ -140,7 +141,7 @@ fun ReviewTab(
             }
             Spacer(Modifier.height(12.dp))
             Row(Modifier.clip(RoundedCornerShape(20.dp)).background(Palette.Sand).padding(3.dp)) {
-                listOf("Cartões", "Shadowing").forEachIndexed { i, t ->
+                listOf("Cartões", "Shadowing", "Conversa").forEachIndexed { i, t ->
                     val bg by animateColorAsState(if (section == i) Color.White else Color.Transparent, label = "sec")
                     Text(
                         t, fontWeight = FontWeight.SemiBold, fontSize = 14.sp,
@@ -195,6 +196,26 @@ fun ReviewTab(
                         }
                     }
                 }
+            }
+        } else if (section == 2) {
+            item {
+                Column(
+                    Modifier.fillMaxWidth().clip(RoundedCornerShape(20.dp)).background(lang.color()).clickable { onConversation(lang) }.padding(20.dp),
+                ) {
+                    Icon(AppIcons.Mic, null, tint = Color.White, modifier = Modifier.size(28.dp))
+                    Spacer(Modifier.height(10.dp))
+                    Text("Conversa com o Claude", color = Color.White, style = MaterialTheme.typography.titleLarge)
+                    Text(
+                        "5 a 10 minutos sobre o tema da semana. Você fala, ele responde em voz alta. No fim: 3 correções, palavras-alvo e nota de fala.",
+                        color = Color.White.copy(alpha = 0.85f), fontSize = 14.sp,
+                    )
+                }
+            }
+            item {
+                Text(
+                    "Use também no check semanal de inglês (3 minutos). As notas ficam na aba Testes e não vão para o notas.json.",
+                    color = Palette.Muted, fontSize = 13.sp,
+                )
             }
         } else {
             item {
