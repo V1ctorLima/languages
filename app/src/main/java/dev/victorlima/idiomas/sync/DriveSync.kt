@@ -21,7 +21,7 @@ import androidx.work.WorkManager
 import androidx.work.WorkerParameters
 import com.google.android.gms.auth.api.identity.AuthorizationRequest
 import com.google.android.gms.auth.api.identity.AuthorizationResult
-import com.google.android.gms.auth.api.identity.ClearTokenRequest
+import com.google.android.gms.auth.GoogleAuthUtil
 import com.google.android.gms.auth.api.identity.Identity
 import com.google.android.gms.common.api.ApiException
 import com.google.android.gms.common.api.Scope
@@ -176,7 +176,7 @@ object DriveSync {
         } catch (e: HttpError) {
             if (e.code != 401) throw e
             // Acesso vencido no cache: limpa e tenta uma vez com um novo.
-            Identity.getAuthorizationClient(app).clearToken(ClearTokenRequest.builder().setToken(token).build()).await()
+            withContext(Dispatchers.IO) { runCatching { GoogleAuthUtil.clearToken(app, token) } }
             val auth = authorize(context)
             if (auth.hasResolution()) return Outcome.NeedsConsent(auth.pendingIntent!!)
             upload(app, auth.accessToken ?: throw e, body)
