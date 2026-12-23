@@ -8,6 +8,7 @@ import android.os.Build
 import android.widget.Toast
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.IntentSenderRequest
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.animation.animateContentSize
 import androidx.compose.foundation.background
@@ -37,6 +38,9 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -73,6 +77,7 @@ import dev.victorlima.idiomas.AppViewModel
 import dev.victorlima.idiomas.audio.VoiceOption
 import dev.victorlima.idiomas.ai.CoachModel
 import dev.victorlima.idiomas.reminders.Reminders
+import dev.victorlima.idiomas.sync.DriveSync
 import dev.victorlima.idiomas.data.Lang
 import dev.victorlima.idiomas.ui.theme.color
 import dev.victorlima.idiomas.ui.components.AppIcons
@@ -296,6 +301,9 @@ fun SettingsScreen(vm: AppViewModel, onClose: () -> Unit) {
                 }
             }
 
+            item { SectionTitle("Google Drive") }
+            item { DriveSection() }
+
             item { SectionTitle("Dados") }
             item {
                 LinkRow("Salvar backup", "Progresso, cartões e configurações num arquivo .json") {
@@ -508,5 +516,82 @@ private fun About(context: android.content.Context) {
             runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(RELEASES)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) }
         }
         Spacer(Modifier.height(4.dp).windowInsetsPadding(WindowInsets.navigationBars))
+    }
+}
+
+/** Envia o resumo diário (idiomas.json) para o Drive, que o Goals for Life lê. */
+@Composable
+private fun DriveSection() {
+    val context = LocalContext.current
+    val scope = rememberCoroutineScope()
+    val status by remember { DriveSync.status(context) }.collectAsState()
+
+    fun after(o: DriveSync.Outcome) {
+        val msg = when (o) {
+            is DriveSync.Outcome.Sent -> "Progresso enviado ao Drive"
+            is DriveSync.Outcome.Unchanged -> "Nada novo para enviar"
+            is DriveSync.Outcome.Failed -> o.message
+            is DriveSync.Outcome.NeedsConsent -> null
+        }
+        if (msg != null) Toast.makeText(context, msg, Toast.LENGTH_LONG).show()
+    }
+
+    val consent = rememberLauncherForActivityResult(ActivityResultContracts.StartIntentSenderForResult()) { res ->
+        scope.launch {
+            val token = runCatching { DriveSync.resultFromIntent(context, res.data).accessToken }
+                .onFailure { Toast.makeText(context, DriveSync.describe(it), Toast.LENGTH_LONG).show() }.getOrNull()
+            if (token != null) {
+                DriveSync.setEnabled(context, true)
+                after(DriveSync.run(context, force = true, token = token))
+            }
+        }
+    }
+
+    fun connect() = scope.launch {
+        runCatching { DriveSync.authorize(context) }
+            .onFailure { Toast.makeText(context, DriveSync.describe(it), Toast.LENGTH_LONG).show() }
+            .onSuccess { r ->
+                val pi = r.pendingIntent
+                if (r.hasResolution() && pi != null) consent.launch(IntentSenderRequest.Builder(pi.intentSender).build())
+                else {
+                    DriveSync.setEnabled(context, true)
+                    after(DriveSync.run(context, force = true, token = r.accessToken))
+                }
+            }
+    }
+
+    Group {
+        Text(
+            if (status.enabled) "Conectado" else "Não conectado",
+            fontWeight = FontWeight.SemiBold, fontSize = 15.sp,
+        )
+        val sub = when {
+            status.running -> "Enviando…"
+            status.enabled && status.lastSync > 0 -> "Último envio: " + java.text.DateFormat.getDateTimeInstance(java.text.DateFormat.SHORT, java.text.DateFormat.SHORT).format(java.util.Date(status.lastSync))
+            status.enabled -> "Ainda não enviou"
+            else -> "Envia um resumo diário (idiomas.json) para o seu Drive. O app só vê os arquivos que ele mesmo cria."
+        }
+        Text(sub, color = Palette.Muted, fontSize = 13.sp)
+        status.error?.takeIf { status.enabled }?.let { Text(it, color = Palette.Bad, fontSize = 13.sp, modifier = Modifier.padding(top = 4.dp)) }
+        Spacer(Modifier.height(12.dp))
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            if (!status.enabled || status.error != null) {
+                Button(
+                    onClick = { connect() }, enabled = !status.running,
+                    colors = ButtonDefaults.buttonColors(containerColor = Palette.Ink),
+                ) { Text(if (status.enabled) "Reconectar" else "Conectar") }
+            }
+            if (status.enabled) {
+                OutlinedButton(onClick = {
+                    scope.launch {
+                        val o = DriveSync.run(context, force = true)
+                        if (o is DriveSync.Outcome.NeedsConsent) consent.launch(IntentSenderRequest.Builder(o.intent.intentSender).build()) else after(o)
+                    }
+                }, enabled = !status.running) { Text("Sincronizar agora", color = Palette.Ink) }
+            }
+        }
+        if (status.enabled) {
+            TextButton(onClick = { DriveSync.setEnabled(context, false) }) { Text("Desconectar", color = Palette.Muted) }
+        }
     }
 }

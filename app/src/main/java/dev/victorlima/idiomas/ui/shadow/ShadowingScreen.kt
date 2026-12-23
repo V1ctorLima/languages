@@ -108,7 +108,7 @@ fun ShadowingScreen(vm: AppViewModel, textId: String, onClose: () -> Unit) {
     DisposableEffect(Unit) {
         onDispose {
             recorder.release(); checker.cancel(); vm.speaker.stop()
-            vm.addShadowing(seconds.coerceAtMost(30 * 60))
+            text?.let { vm.addShadowing(seconds.coerceAtMost(30 * 60), it.lang) }
         }
     }
     BackHandler { onClose() }

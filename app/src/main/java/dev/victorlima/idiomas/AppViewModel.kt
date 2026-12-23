@@ -22,6 +22,8 @@ import dev.victorlima.idiomas.data.AudioPart
 import dev.victorlima.idiomas.data.VocabPart
 import dev.victorlima.idiomas.data.Habit
 import dev.victorlima.idiomas.data.SecretStore
+import dev.victorlima.idiomas.data.addLang
+import dev.victorlima.idiomas.sync.DriveSync
 import dev.victorlima.idiomas.reminders.Reminders
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.distinctUntilChanged
@@ -69,6 +71,12 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
                 Reminders.schedule(app, on, times)
             }
         }
+        // Drive: depois de estudar, envia o resumo alguns minutos depois da última mudança.
+        viewModelScope.launch {
+            progress.drop(1).map { listOf(it.done, it.minutes, it.byLang, it.reviewSeconds, it.shadowing, it.settings.dailyGoal) }
+                .distinctUntilChanged().collect { DriveSync.scheduleSoon(app) }
+        }
+        if (DriveSync.isEnabled(app)) DriveSync.scheduleDaily(app)
         // Migra a chave antiga (que ficava no progresso) para o cofre.
         viewModelScope.launch {
             val old = store.snapshot().settings.apiKey
@@ -106,7 +114,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
                 customCards = p.customCards + cards,
                 grades = p.grades + entry,
                 minutes = if (minutes > 0) p.minutes + (today to ((p.minutes[today] ?: 0) + minutes)) else p.minutes,
-            )
+            ).addLang(today, lang) { it.copy(minutes = it.minutes + minutes.coerceAtLeast(0)) }
         }
     }
 
@@ -119,7 +127,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     fun streak(): Habit.Streak = Habit.streak(progress.value, LocalDate.now(), ::isAudioBlock)
 
     /** Soma o tempo passado revisando cartões (conta para o dia mínimo e para os minutos do dia). */
-    fun addReviewTime(seconds: Int) {
+    fun addReviewTime(seconds: Int, lang: Lang) {
         if (seconds <= 0) return
         val today = LocalDate.now().toString()
         update { p ->
@@ -129,7 +137,10 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
             p.copy(
                 reviewSeconds = p.reviewSeconds + (today to after),
                 minutes = if (addMin > 0) p.minutes + (today to ((p.minutes[today] ?: 0) + addMin)) else p.minutes,
-            )
+            ).addLang(today, lang) {
+                val s = it.reviewSeconds + seconds
+                it.copy(reviewSeconds = s, minutes = it.minutes + (s / 60 - it.reviewSeconds / 60))
+            }
         }
     }
 
@@ -167,7 +178,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
             p.copy(
                 done = if (done) p.done + (ref.key to today) else p.done - ref.key,
                 minutes = p.minutes + (today to m.coerceAtLeast(0)),
-            )
+            ).addLang(today, ref.lang) { it.copy(minutes = (it.minutes + if (done) minutes else -minutes).coerceAtLeast(0)) }
         }
     }
 
@@ -217,11 +228,14 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
 
     fun setNewPerDay(lang: Lang, n: Int) = update { it.copy(newPerDay = it.newPerDay + (lang.code to n.coerceIn(0, 100))) }
 
-    fun addShadowing(seconds: Int) {
+    fun addShadowing(seconds: Int, lang: Lang) {
         val today = LocalDate.now().toString()
         val m = (seconds + 30) / 60
         if (m <= 0) return
-        update { it.copy(shadowing = it.shadowing + (today to ((it.shadowing[today] ?: 0) + m)), minutes = it.minutes + (today to ((it.minutes[today] ?: 0) + m))) }
+        update {
+            it.copy(shadowing = it.shadowing + (today to ((it.shadowing[today] ?: 0) + m)), minutes = it.minutes + (today to ((it.minutes[today] ?: 0) + m)))
+                .addLang(today, lang) { d -> d.copy(minutes = d.minutes + m, shadowMinutes = d.shadowMinutes + m) }
+        }
     }
 
     fun ttsTag(lang: Lang): String = library.weeksOf(lang).firstOrNull()?.tts ?: if (lang == Lang.DE) "de-DE" else "en-GB"

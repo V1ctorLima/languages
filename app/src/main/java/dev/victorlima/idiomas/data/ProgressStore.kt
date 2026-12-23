@@ -58,9 +58,25 @@ data class Progress(
     val shadowing: Map<String, Int> = emptyMap(),
     /** Segundos de revisão de cartões por data (para o dia mínimo). */
     val reviewSeconds: Map<String, Int> = emptyMap(),
+    /** Tempo por dia e idioma, chave "AAAA-MM-DD|de" (para o resumo no Drive). */
+    val byLang: Map<String, LangDay> = emptyMap(),
     /** Suas preferências (tela de configurações). */
     val settings: Settings = Settings(),
 )
+
+/** O que foi feito num idioma num dia. */
+@Serializable
+data class LangDay(
+    val minutes: Int = 0,
+    val reviewSeconds: Int = 0,
+    val shadowMinutes: Int = 0,
+)
+
+/** Soma ao dia e idioma de [date]. */
+fun Progress.addLang(date: String, lang: Lang, t: (LangDay) -> LangDay): Progress {
+    val key = "$date|${lang.code}"
+    return copy(byLang = byLang + (key to t(byLang[key] ?: LangDay())))
+}
 
 /** Preferências do app. Ficam junto do progresso, então vão no backup. */
 @Serializable

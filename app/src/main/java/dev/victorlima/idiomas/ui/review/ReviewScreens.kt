@@ -519,7 +519,7 @@ fun ReviewSession(vm: AppViewModel, lang: Lang, preferBlock: String?, deckId: St
                                                 vm.rate(card, r)
                                                 // Tempo neste cartão, até 60 s (se ficou parado, não conta tudo).
                                                 val tick = System.currentTimeMillis()
-                                                vm.addReviewTime((((tick - lastTick.longValue) / 1000).toInt()).coerceIn(1, 60))
+                                                vm.addReviewTime((((tick - lastTick.longValue) / 1000).toInt()).coerceIn(1, 60), card.lang)
                                                 lastTick.longValue = tick
                                                 answered++
                                                 if (r != Rating.AGAIN) right++

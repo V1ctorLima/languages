@@ -95,6 +95,8 @@ dependencies {
 
     // SDK oficial da Anthropic (Java/Kotlin) para a conversa com o Claude
     implementation(libs.anthropic.java)
+    implementation(libs.play.services.auth)
+    implementation(libs.work.runtime.ktx)
     implementation("org.jetbrains.kotlin:kotlin-reflect:2.2.0")
 
     testImplementation(libs.junit)
