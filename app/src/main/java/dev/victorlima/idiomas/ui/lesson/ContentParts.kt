@@ -1,5 +1,13 @@
 package dev.victorlima.idiomas.ui.lesson
 
+import dev.victorlima.idiomas.ui.components.LocalOpenReading
+
+import dev.victorlima.idiomas.data.ReadingCapture
+
+import dev.victorlima.idiomas.data.ReadingStatsPart
+
+import dev.victorlima.idiomas.data.RealReadingPart
+
 import android.content.ActivityNotFoundException
 import android.content.ClipData
 import android.content.ClipboardManager
@@ -124,12 +132,51 @@ fun PartView(part: Part, ctx: LessonCtx, progress: Progress) {
         is SummaryPart -> SummaryView(part, ctx, progress)
         is WordStatsPart -> WordStatsView(part, ctx, progress)
         is ReviewPart -> ReviewLauncher(part, ctx, progress)
+        is RealReadingPart -> RealReadingLauncher(part, ctx, progress)
+        is ReadingStatsPart -> PartCard {
+            val to = ctx.ref.date
+            val from = java.time.LocalDate.parse(to).minusDays((part.days - 1).toLong()).toString()
+            val avg = ReadingCapture.average(progress, ctx.lang, from, to)
+            Column {
+                Text("Leitura real da semana", fontWeight = FontWeight.SemiBold)
+                Text(
+                    if (avg == null) "Nenhuma leitura registrada de $from a $to."
+                    else "${avg.second} ${if (avg.second == 1) "leitura" else "leituras"}, palpite médio ${"%.1f".format(avg.first)} de 3",
+                    color = Palette.Muted, fontSize = 14.sp,
+                )
+            }
+        }
         is AddCardsPart -> PartCard {
             Column {
                 Text("Novo cartão", fontWeight = FontWeight.SemiBold)
                 if (part.hint.isNotBlank()) Text(part.hint, color = Palette.Muted, fontSize = 13.sp, modifier = Modifier.padding(bottom = 10.dp))
                 AddCardForm(ctx.lang, frontLabel = "Frente", backLabel = "Verso") { f, b -> ctx.vm.addCard(ctx.lang, f, b) }
             }
+        }
+    }
+}
+
+@Composable
+private fun RealReadingLauncher(part: RealReadingPart, ctx: LessonCtx, progress: Progress) {
+    val open = LocalOpenReading.current
+    val accent = ctx.lang.color()
+    val done = progress.readings.filter { it.block == ctx.ref.key }
+    PartCard {
+        Column {
+            Text("Leitura real", fontWeight = FontWeight.SemiBold)
+            if (part.hint.isNotBlank()) Text(html(part.hint), color = Palette.Muted, fontSize = 14.sp, modifier = Modifier.padding(top = 4.dp))
+            if (done.isNotEmpty()) {
+                Text(
+                    "Feita: ${done.size} ${if (done.size == 1) "post" else "posts"}, palpite ${done.joinToString(" · ") { "${it.score}/3" }}",
+                    color = Palette.Ok, fontSize = 13.sp, modifier = Modifier.padding(top = 6.dp),
+                )
+            }
+            Spacer(Modifier.height(12.dp))
+            Box(
+                Modifier.fillMaxWidth().height(48.dp).clip(RoundedCornerShape(24.dp)).background(accent)
+                    .clickable { open(ctx.lang, ctx.ref.key) },
+                contentAlignment = Alignment.Center,
+            ) { Text(if (done.isEmpty()) "Começar a leitura" else "Ler outro post", color = Color.White, fontWeight = FontWeight.SemiBold) }
         }
     }
 }

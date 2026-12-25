@@ -27,6 +27,13 @@ data class Card(
     /** Qual lado está no idioma estudado (é o que a voz lê). */
     val speakFront: Boolean = true,
     val custom: Boolean = false,
+    /** Frase onde a palavra apareceu (cartões guardados de uma leitura). */
+    val context: String? = null,
+    /** Seu palpite do significado, antes de conferir. */
+    val guess: String? = null,
+    /** O verso ainda é só o seu palpite: falta conferir o significado. */
+    val unchecked: Boolean = false,
+    val note: String? = null,
 )
 
 /** Um baralho pronto, em content/decks/<id>.json. */
@@ -47,7 +54,27 @@ data class DeckFileCard(val front: String, val back: String, val example: String
 data class DeckInfo(val id: String, val lang: Lang, val title: String, val description: String, val cards: List<Card>)
 
 @Serializable
-data class CustomCard(val id: String, val lang: String, val front: String, val back: String, val added: String)
+data class CustomCard(
+    val id: String,
+    val lang: String,
+    val front: String,
+    val back: String,
+    val added: String,
+    /** Frase onde a palavra apareceu. */
+    val context: String = "",
+    /** Seu palpite, guardado mesmo depois de conferir. */
+    val guess: String = "",
+    /** De onde veio: "" (criado à mão) ou "leitura". */
+    val source: String = "",
+    /** false enquanto o verso for só o seu palpite. */
+    val checked: Boolean = true,
+    /** Dica curta sobre a palavra (vem da conferência com o Claude). */
+    val note: String = "",
+) {
+    companion object {
+        const val READING = "leitura"
+    }
+}
 
 @Serializable
 enum class CardPhase { LEARNING, REVIEW, RELEARNING }
@@ -180,11 +207,22 @@ class Deck(private val library: Library, private val files: List<DeckFile>) {
     }
 
     fun decks(lang: Lang, p: Progress): List<DeckInfo> {
-        val mine = p.customCards.filter { it.lang == lang.code }.map {
+        val (reading, mine) = p.customCards.filter { it.lang == lang.code }.partition { it.source == CustomCard.READING }
+        val mineCards = mine.map {
             Card(it.id, lang, it.front, it.back, "mine-${lang.code}", speakFront = lang != Lang.EN, custom = true)
         }
-        val base = (lessonDecks + fileDecks).filter { it.lang == lang }
-        return if (mine.isEmpty()) base else base + DeckInfo("mine-${lang.code}", lang, "Meus cartões", "Os cartões que você criou.", mine)
+        // Da leitura: a frente é a palavra no idioma estudado, com a frase onde ela apareceu.
+        val readCards = reading.map {
+            Card(
+                it.id, lang, it.front, it.back, "read-${lang.code}", speakFront = true, custom = true,
+                context = it.context.ifBlank { null }, guess = it.guess.ifBlank { null }, unchecked = !it.checked,
+                note = it.note.ifBlank { null },
+            )
+        }
+        var all = (lessonDecks + fileDecks).filter { it.lang == lang }
+        if (readCards.isNotEmpty()) all = all + DeckInfo("read-${lang.code}", lang, "Da leitura", "Palavras que você guardou lendo coisas reais.", readCards)
+        if (mineCards.isNotEmpty()) all = all + DeckInfo("mine-${lang.code}", lang, "Meus cartões", "Os cartões que você criou.", mineCards)
+        return all
     }
 
     fun cards(lang: Lang, p: Progress): List<Card> = decks(lang, p).flatMap { it.cards }.distinctBy { it.id }

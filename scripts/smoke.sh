@@ -110,5 +110,24 @@ adb shell input swipe 540 1900 540 600 400; shot 28-config-rolagem 2
 adb shell input swipe 540 1900 540 600 400; shot 29-config-fim 2
 crashed && exit 1
 adb shell input keyevent 4; sleep 2
+# Leitura real: post compartilhado de outro app
+adb shell "am start -a android.intent.action.SEND -t text/plain -n $PKG/.ui.reading.CaptureActivity --es android.intent.extra.TEXT 'Wie findet ihr eure Wohnung? Ich habe gestern endlich eine Zusage bekommen! Die Miete ist aber ziemlich hoch.'"
+shot 32-leitura-post 4
+tap_text "Zusage" && tap_text "ziemlich" && shot 33-leitura-palavras 2
+tap_text "Escrever o que entendi" && sleep 1 && tap_text "Em 1 ou 2 frases" && sleep 1 && adb shell input text "Ele%sconseguiu%sum%sapartamento%scaro" && sleep 1 && adb shell input keyevent 4 && shot 34-leitura-palpite 2
+tap_text "Agora traduzir" && shot 35-leitura-nota 2
+tap_text "Quase tudo" && tap_text "Salvar leitura" && sleep 2
+crashed && exit 1
+# Uma palavra selecionada noutro app
+adb shell "am start -a android.intent.action.PROCESS_TEXT -t text/plain -n $PKG/.ui.reading.CaptureActivity --es android.intent.extra.PROCESS_TEXT 'Miete'"
+shot 36-leitura-palavra 4
+tap_text "O que você acha que significa" && sleep 1 && adb shell input text "aluguel" && adb shell input keyevent 4 && sleep 1 && tap_text "Guardar no baralho" && sleep 2
+crashed && exit 1
+# O baralho da leitura na revisão
+adb shell am start -n $PKG/.MainActivity; sleep 3
+tap_text "Praticar" && sleep 2 && tap_text "Cartões" && sleep 1 && shot 37-praticar-leitura 2
+adb shell input swipe 540 1900 540 900 400; tap_text "Da leitura" && shot 38-leitura-frente 3
+tap_text "Mostrar resposta" && shot 39-leitura-verso 2
+crashed && exit 1
 echo "fail=$fail"
 exit 0

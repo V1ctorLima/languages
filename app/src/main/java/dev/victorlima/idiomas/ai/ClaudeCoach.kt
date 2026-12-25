@@ -56,6 +56,10 @@ data class Feedback(
     val percent: Int get() = if (criteria.isEmpty()) 0 else (criteria.sumOf { it.score.coerceIn(0, 5) } * 100) / (criteria.size * 5)
 }
 
+/** Significado de uma palavra no contexto em que apareceu. */
+@Serializable
+data class Meaning(val lemma: String, val meaning: String, val note: String)
+
 class CoachException(message: String) : Exception(message)
 
 /**
@@ -156,6 +160,36 @@ class ClaudeCoach(apiKey: String, private val model: CoachModel) {
             ?: throw CoachException("A avaliação veio vazia. Tente de novo.")
         runCatching { AppJson.decodeFromString(Feedback.serializer(), json) }
             .getOrElse { throw CoachException("Não consegui ler a avaliação. Tente de novo.") }
+    }
+
+    /** Significado da palavra na frase onde você a encontrou, em português. Resposta curta e barata. */
+    suspend fun meaning(lang: Lang, word: String, context: String, guess: String): Meaning = call {
+        val prompt = """
+            Um brasileiro estudando ${lang.native} encontrou esta palavra numa leitura real.
+            Palavra: $word
+            Frase: ${context.ifBlank { "(sem frase)" }}
+            Palpite dele: ${guess.ifBlank { "(nenhum)" }}
+            Devolva:
+            - lemma: a forma de dicionário${if (lang == Lang.DE) ", com o artigo se for substantivo (ex.: \"die Erfahrung\") e o infinitivo se for verbo" else ""}.
+            - meaning: o sentido nesta frase, em português do Brasil, em até 6 palavras.
+            - note: uma frase curta em português. Diga se o palpite estava certo, perto ou errado, e dê uma dica útil (separável, falso cognato, gíria, registro).
+        """.trimIndent()
+        val schema = obj("lemma" to "string", "meaning" to "string", "note" to "string")
+        val format = BetaJsonOutputFormat.builder()
+            .schema(BetaJsonOutputFormat.Schema.builder().apply { schema.forEach { (k, v) -> putAdditionalProperty(k, JsonValue.from(v)) } }.build())
+            .build()
+        val params = MessageCreateParams.builder()
+            .common()
+            .maxTokens(2000L)
+            .outputConfig(BetaOutputConfig.builder().effort(BetaOutputConfig.Effort.LOW).format(format).build())
+            .addUserMessage(prompt)
+            .build()
+        val msg = client.beta().messages().create(params)
+        check(msg)
+        val json = msg.content().mapNotNull { it.text().orElse(null)?.text() }.lastOrNull()
+            ?: throw CoachException("A resposta veio vazia. Tente de novo.")
+        runCatching { AppJson.decodeFromString(Meaning.serializer(), json) }
+            .getOrElse { throw CoachException("Não consegui ler a resposta. Tente de novo.") }
     }
 
     private fun obj(vararg fields: Pair<String, String>) = mapOf(

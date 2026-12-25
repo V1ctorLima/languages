@@ -58,6 +58,8 @@ import dev.victorlima.idiomas.ui.review.BrowseScreen
 import dev.victorlima.idiomas.ui.shadow.ShadowingScreen
 import dev.victorlima.idiomas.ui.tests.TestsScreen
 import dev.victorlima.idiomas.ui.components.LocalOpenShadow
+import dev.victorlima.idiomas.ui.components.LocalOpenReading
+import dev.victorlima.idiomas.ui.reading.ReadingScreen
 import dev.victorlima.idiomas.ui.review.ReviewTab
 import dev.victorlima.idiomas.ui.components.LocalSharedScope
 import dev.victorlima.idiomas.ui.lesson.LessonScreen
@@ -84,6 +86,9 @@ data class BrowseRoute(val lang: String)
 
 @Serializable
 data class ShadowRoute(val id: String)
+
+@Serializable
+data class ReadingRoute(val lang: String, val block: String = "")
 
 @Serializable
 data class LessonRoute(val lang: String, val date: String, val block: String, val origin: String)
@@ -115,11 +120,13 @@ fun IdiomasApp(vm: AppViewModel = viewModel(), openBlock: String? = null, onOpen
         }
     }
     val openShadow: (String) -> Unit = { id -> nav.navigate(ShadowRoute(id)) { launchSingleTop = true } }
+    val openReading: (Lang, String) -> Unit = { l, b -> nav.navigate(ReadingRoute(l.code, b)) { launchSingleTop = true } }
     SharedTransitionLayout {
         CompositionLocalProvider(
             LocalSharedScope provides this,
             LocalOpenReview provides openReview,
             LocalOpenShadow provides openShadow,
+            LocalOpenReading provides openReading,
             LocalHapticFeedback provides haptics,
         ) {
             // Fade-through do Material: a tela que sai some rápido e só depois a nova aparece,
@@ -178,6 +185,13 @@ fun IdiomasApp(vm: AppViewModel = viewModel(), openBlock: String? = null, onOpen
                     popExitTransition = { slideOutVertically(tween(300)) { it / 3 } + fadeOut(tween(250)) },
                 ) { entry ->
                     ShadowingScreen(vm, entry.toRoute<ShadowRoute>().id) { nav.popBackStack() }
+                }
+                composable<ReadingRoute>(
+                    enterTransition = { slideInVertically(tween(380)) { it / 3 } + fadeIn(tween(300)) },
+                    popExitTransition = { slideOutVertically(tween(300)) { it / 3 } + fadeOut(tween(250)) },
+                ) { entry ->
+                    val r = entry.toRoute<ReadingRoute>()
+                    ReadingScreen(vm, Lang.of(r.lang), r.block) { nav.popBackStack() }
                 }
                 composable<LessonRoute> { entry ->
                     val r = entry.toRoute<LessonRoute>()

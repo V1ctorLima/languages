@@ -148,6 +148,14 @@ data class WordStatsPart(val source: String) : Part {
 data class ReviewPart(val newCards: Boolean = false) : Part
 
 /** Formulário para criar cartões próprios (frente e verso). */
+/** Abre a leitura real (post do Reddit etc.): ler, palpite, traduzir, nota de 0 a 3 e palavras com a frase. */
+@Serializable @SerialName("reading")
+data class RealReadingPart(val hint: String = "") : Part
+
+/** Média da nota dos palpites de leitura real nos últimos [days] dias (para o check semanal). */
+@Serializable @SerialName("readingstats")
+data class ReadingStatsPart(val days: Int = 7) : Part
+
 @Serializable @SerialName("addcards")
 data class AddCardsPart(val hint: String = "") : Part
 

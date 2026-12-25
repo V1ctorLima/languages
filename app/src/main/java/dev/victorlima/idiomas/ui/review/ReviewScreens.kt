@@ -81,6 +81,8 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import dev.victorlima.idiomas.AppViewModel
+import dev.victorlima.idiomas.ui.components.LocalOpenReading
+import dev.victorlima.idiomas.data.ReadingCapture
 import dev.victorlima.idiomas.data.Card
 import dev.victorlima.idiomas.data.CardPhase
 import dev.victorlima.idiomas.data.Lang
@@ -98,6 +100,16 @@ import dev.victorlima.idiomas.ui.theme.ReadingStyle
 import dev.victorlima.idiomas.ui.theme.color
 import dev.victorlima.idiomas.ui.theme.soft
 import java.time.LocalDate
+import dev.victorlima.idiomas.ui.reading.openTranslator
+import kotlinx.coroutines.launch
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.material3.TextButton
+import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.ui.text.withStyle
+import androidx.compose.ui.text.buildAnnotatedString
+import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.AnnotatedString
 
 /** Remove plural e observações para a voz ler só a palavra. */
 fun speakable(term: String) = term.substringBefore(",").substringBefore("(").substringBefore("/").trim()
@@ -152,6 +164,28 @@ fun ReviewTab(
         }
         if (section == 0) {
             item { StudyCard(vm, progress, lang, onStudy = { onStudy(lang, null) }, onAdd = { adding = lang }, onBrowse = { onBrowse(lang) }) }
+            item {
+                val openReading = LocalOpenReading.current
+                val avg = ReadingCapture.average(progress, lang, LocalDate.now().minusDays(6).toString(), LocalDate.now().toString())
+                Row(
+                    Modifier.fillMaxWidth().clip(RoundedCornerShape(18.dp)).background(Color.White)
+                        .border(1.dp, Palette.Line, RoundedCornerShape(18.dp)).clickable { openReading(lang, "") }.padding(16.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    Box(Modifier.size(44.dp).clip(CircleShape).background(lang.soft()), contentAlignment = Alignment.Center) {
+                        Icon(AppIcons.Book, null, tint = lang.color())
+                    }
+                    Spacer(Modifier.width(14.dp))
+                    Column(Modifier.weight(1f)) {
+                        Text("Leitura real", fontWeight = FontWeight.SemiBold)
+                        Text(
+                            if (avg == null) "Cole um post, toque nas palavras novas e dê nota ao seu palpite."
+                            else "Nesta semana: ${avg.second} ${if (avg.second == 1) "leitura" else "leituras"}, palpite médio ${"%.1f".format(avg.first)} de 3",
+                            color = Palette.Muted, fontSize = 13.sp,
+                        )
+                    }
+                }
+            }
             item { Text("Baralhos", style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(top = 4.dp)) }
             items(vm.deck.decks(lang, progress), key = { it.id }) { d ->
                 val c = vm.deck.counts(lang, progress, d.id)
@@ -573,6 +607,14 @@ private fun FlipCard(card: Card, lang: Lang, revealed: Boolean, isNew: Boolean, 
                         Spacer(Modifier.height(16.dp))
                     }
                     Text(card.front, style = MaterialTheme.typography.headlineMedium, textAlign = TextAlign.Center)
+                    if (card.context != null) {
+                        Spacer(Modifier.height(14.dp))
+                        Text(
+                            highlight(card.context, card.front, lang.color()),
+                            style = ReadingStyle.copy(fontSize = 16.sp, lineHeight = 24.sp, color = Palette.Muted),
+                            textAlign = TextAlign.Center, maxLines = 6, overflow = TextOverflow.Ellipsis,
+                        )
+                    }
                     Spacer(Modifier.height(20.dp))
                     if (card.speakFront) SpeakButton(lang) { vm.speaker.speak(speakable(card.front), tts, "rv-${card.id}", 0.85f) }
                     else Text("Diga em ${lang.label.lowercase()}", color = lang.color(), fontWeight = FontWeight.SemiBold)
@@ -585,7 +627,11 @@ private fun FlipCard(card: Card, lang: Lang, revealed: Boolean, isNew: Boolean, 
                     Spacer(Modifier.height(14.dp))
                     Box(Modifier.width(40.dp).height(2.dp).background(lang.color().copy(alpha = 0.4f)))
                     Spacer(Modifier.height(14.dp))
-                    Text(card.back, style = ReadingStyle.copy(fontSize = 24.sp, lineHeight = 32.sp), textAlign = TextAlign.Center)
+                    if (card.unchecked || card.context != null) {
+                        ReadingBack(card, lang, vm)
+                    } else {
+                        Text(card.back, style = ReadingStyle.copy(fontSize = 24.sp, lineHeight = 32.sp), textAlign = TextAlign.Center)
+                    }
                     Spacer(Modifier.height(20.dp))
                     SpeakButton(lang) {
                         if (card.speakFront) vm.speaker.speak(speakable(card.front), tts, "rv-${card.id}", 0.85f)
@@ -607,6 +653,91 @@ private fun FlipCard(card: Card, lang: Lang, revealed: Boolean, isNew: Boolean, 
             }
         }
     }
+}
+
+/** A frase com a palavra destacada. */
+private fun highlight(sentence: String, word: String, color: Color): AnnotatedString = buildAnnotatedString {
+    val i = sentence.indexOf(word, ignoreCase = true)
+    if (i < 0) { append(sentence); return@buildAnnotatedString }
+    append(sentence.substring(0, i))
+    withStyle(SpanStyle(color = color, fontWeight = FontWeight.Bold)) { append(sentence.substring(i, i + word.length)) }
+    append(sentence.substring(i + word.length))
+}
+
+/**
+ * Verso de um cartão guardado de uma leitura: primeiro o seu palpite; se ainda não conferiu,
+ * dá para perguntar ao Claude, abrir o tradutor ou escrever o significado.
+ */
+@Composable
+private fun ReadingBack(card: Card, lang: Lang, vm: AppViewModel) {
+    val context = LocalContext.current
+    val scope = rememberCoroutineScope()
+    val apiKey by vm.apiKey.collectAsState()
+    var meaning by remember(card.id) { mutableStateOf(if (card.unchecked) null else card.back) }
+    var note by remember(card.id) { mutableStateOf(card.note) }
+    var loading by remember(card.id) { mutableStateOf(false) }
+    var error by remember(card.id) { mutableStateOf<String?>(null) }
+    var typing by remember(card.id) { mutableStateOf(false) }
+    var typed by remember(card.id) { mutableStateOf("") }
+
+    Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.fillMaxWidth()) {
+        if (meaning != null) {
+            Text(meaning!!, style = ReadingStyle.copy(fontSize = 24.sp, lineHeight = 32.sp), textAlign = TextAlign.Center)
+        }
+        if (!card.guess.isNullOrBlank()) {
+            Text(
+                "Seu palpite: ${card.guess}", color = Palette.Muted, fontSize = 14.sp, textAlign = TextAlign.Center,
+                modifier = Modifier.padding(top = 6.dp),
+            )
+        } else if (meaning == null) {
+            Text("Você não deu palpite. Pense agora, antes de conferir.", color = Palette.Muted, fontSize = 14.sp, textAlign = TextAlign.Center)
+        }
+        note?.let { Text(it, color = lang.color(), fontSize = 13.sp, textAlign = TextAlign.Center, modifier = Modifier.padding(top = 8.dp)) }
+        if (meaning == null) {
+            Spacer(Modifier.height(14.dp))
+            when {
+                loading -> CircularProgressIndicator(Modifier.size(22.dp), strokeWidth = 2.dp, color = lang.color())
+                typing -> Row(verticalAlignment = Alignment.CenterVertically) {
+                    OutlinedTextField(
+                        typed, { typed = it }, Modifier.weight(1f), singleLine = true, placeholder = { Text("Significado") },
+                        colors = OutlinedTextFieldDefaults.colors(focusedBorderColor = lang.color(), unfocusedBorderColor = Palette.Line, focusedContainerColor = Color.White, unfocusedContainerColor = Color.White),
+                    )
+                    TextButton(onClick = {
+                        if (typed.isNotBlank()) { vm.setMeaning(card.id, typed); meaning = typed.trim(); typing = false }
+                    }) { Text("Salvar", color = lang.color()) }
+                }
+                else -> Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    if (apiKey.isNotBlank()) {
+                        SmallAction("Conferir com o Claude", lang.color(), filled = true) {
+                            loading = true; error = null
+                            scope.launch {
+                                runCatching { vm.lookUpMeaning(card) }
+                                    .onSuccess { m ->
+                                        meaning = if (m.lemma.isNotBlank() && !m.lemma.equals(card.front, true)) "${m.lemma} · ${m.meaning}" else m.meaning
+                                        note = m.note
+                                    }
+                                    .onFailure { error = it.message }
+                                loading = false
+                            }
+                        }
+                    }
+                    SmallAction("Tradutor", lang.color()) { openTranslator(context, card.context ?: card.front, lang); typing = true }
+                    if (apiKey.isBlank()) SmallAction("Escrever", lang.color()) { typing = true }
+                }
+            }
+            error?.let { Text(it, color = Palette.Bad, fontSize = 13.sp, textAlign = TextAlign.Center, modifier = Modifier.padding(top = 6.dp)) }
+        }
+    }
+}
+
+@Composable
+private fun SmallAction(label: String, color: Color, filled: Boolean = false, onClick: () -> Unit) {
+    Text(
+        label, color = if (filled) Color.White else color, fontWeight = FontWeight.SemiBold, fontSize = 13.sp,
+        modifier = Modifier.clip(RoundedCornerShape(16.dp)).background(if (filled) color else Color.White)
+            .border(1.dp, color.copy(alpha = 0.4f), RoundedCornerShape(16.dp)).clickable(onClick = onClick)
+            .padding(horizontal = 12.dp, vertical = 8.dp),
+    )
 }
 
 @Composable

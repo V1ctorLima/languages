@@ -64,6 +64,9 @@ val LocalOpenReview = compositionLocalOf<(Lang, String?, String?) -> Unit> { { _
 /** Abre o shadowing de um texto. */
 val LocalOpenShadow = compositionLocalOf<(String) -> Unit> { { } }
 
+/** Abre a leitura real: idioma e, se vier de uma lição, a chave do bloco. */
+val LocalOpenReading = compositionLocalOf<(Lang, String) -> Unit> { { _, _ -> } }
+
 @Composable
 fun Modifier.sharedCard(key: String): Modifier {
     val shared = LocalSharedScope.current ?: return this

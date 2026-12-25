@@ -222,6 +222,27 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         p.copy(customCards = p.customCards + CustomCard(id, lang.code, front.trim(), back.trim(), LocalDate.now().toString()))
     }
 
+    /** Leitura real: cartões das palavras escolhidas e o registro do palpite. */
+    fun saveReading(r: dev.victorlima.idiomas.data.ReadingCapture.Result) = update { p ->
+        dev.victorlima.idiomas.data.ReadingCapture.save(p, r, LocalDate.now().toString(), System.currentTimeMillis())
+    }
+
+    /** Grava o significado conferido de um cartão da leitura (mantém o seu palpite guardado). */
+    fun setMeaning(id: String, meaning: String, note: String = "") = update { p ->
+        p.copy(customCards = p.customCards.map { if (it.id == id) it.copy(back = meaning.trim(), note = note.trim(), checked = true) else it })
+    }
+
+    /** Pergunta ao Claude o sentido da palavra na frase. Lança CoachException com uma mensagem pronta. */
+    suspend fun lookUpMeaning(card: Card): dev.victorlima.idiomas.ai.Meaning {
+        val key = apiKey.value
+        if (key.isBlank()) throw dev.victorlima.idiomas.ai.CoachException("Sem chave da API do Claude em Configurações.")
+        val coach = dev.victorlima.idiomas.ai.ClaudeCoach(key, dev.victorlima.idiomas.ai.CoachModel.of(progress.value.settings.coachModel))
+        val m = coach.meaning(card.lang, card.front, card.context.orEmpty(), card.guess.orEmpty())
+        val back = if (m.lemma.isNotBlank() && !m.lemma.equals(card.front, ignoreCase = true)) "${m.lemma} · ${m.meaning}" else m.meaning
+        setMeaning(card.id, back, m.note)
+        return m
+    }
+
     fun deleteCard(id: String) = update { p ->
         p.copy(customCards = p.customCards.filterNot { it.id == id }, cards = p.cards - id)
     }

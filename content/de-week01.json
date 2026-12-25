@@ -1517,8 +1517,12 @@
           "id": "lei",
           "when": "Tarde, bloco 2",
           "minutes": 20,
-          "title": "Leitura graduada A1, capítulo 1",
+          "title": "Leitura: 10 min de graduada + 1 post do Reddit em alemão",
           "parts": [
+            {
+              "type": "heading",
+              "text": "1. Leitura graduada (10 min)"
+            },
             {
               "type": "text",
               "html": "Escolha um livro A1 (por exemplo, da série Leo & Co., da Klett-Langenscheidt). Antes de começar, conte as palavras desconhecidas nas primeiras 100: <b>0 a 2</b>, livro certo; <b>3 ou mais</b>, escolha um mais fácil."
@@ -1534,6 +1538,18 @@
             {
               "type": "text",
               "html": "Sem dicionário e sem extrair palavras: é leitura por prazer."
+            },
+            {
+              "type": "heading",
+              "text": "2. Leitura real: 1 post do Reddit (10 min)"
+            },
+            {
+              "type": "text",
+              "html": "Escolha um post curto em <b>r/fragreddit</b> ou <b>r/de</b>. No app do Reddit, toque em Compartilhar e escolha <b>Guardar no Idiomas</b>, ou copie o texto e cole abaixo."
+            },
+            {
+              "type": "reading",
+              "hint": "Ler sem tradutor → escrever em 1 ou 2 frases o que acha que o post diz → só então traduzir e dar nota ao palpite (0 a 3). Toque em no máximo <b>5 palavras</b>; elas vão para o baralho com a frase do post."
             }
           ]
         },
@@ -1889,6 +1905,10 @@
                   ]
                 }
               ]
+            },
+            {
+              "type": "readingstats",
+              "days": 7
             }
           ]
         },

@@ -58,10 +58,28 @@ data class Progress(
     val shadowing: Map<String, Int> = emptyMap(),
     /** Segundos de revisão de cartões por data (para o dia mínimo). */
     val reviewSeconds: Map<String, Int> = emptyMap(),
+    /** Leituras reais (posts do Reddit etc.): palpite e nota de 0 a 3. */
+    val readings: List<ReadingLog> = emptyList(),
     /** Tempo por dia e idioma, chave "AAAA-MM-DD|de" (para o resumo no Drive). */
     val byLang: Map<String, LangDay> = emptyMap(),
     /** Suas preferências (tela de configurações). */
     val settings: Settings = Settings(),
+)
+
+/** Uma leitura real: o que você achou que o texto dizia e quanto acertou. */
+@Serializable
+data class ReadingLog(
+    val date: String,
+    val lang: String,
+    /** Começo do texto, para reconhecer a leitura depois. */
+    val excerpt: String,
+    val url: String = "",
+    val guess: String = "",
+    /** 0 a 3: quanto o palpite acertou depois de traduzir. */
+    val score: Int = 0,
+    val words: List<String> = emptyList(),
+    /** Bloco da lição em que foi feita, se foi. */
+    val block: String = "",
 )
 
 /** O que foi feito num idioma num dia. */
