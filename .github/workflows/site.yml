@@ -1,0 +1,25 @@
+name: Site Kiez
+
+on:
+  push:
+    paths: ["site/**", ".github/workflows/site.yml"]
+  pull_request:
+    paths: ["site/**", ".github/workflows/site.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Dicionário completo e dados gerados em dia
+        run: |
+          python3 site/scripts/build_words.py
+          git diff --exit-code site/data
+      - name: Todos os áudios e imagens existem
+        run: python3 site/scripts/check_files.py
+      - name: JavaScript válido
+        run: node --check site/js/app.js

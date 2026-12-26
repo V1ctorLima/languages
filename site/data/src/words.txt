@@ -1,0 +1,791 @@
+# lema | tradução | formas | nota   (forma com # na frente = chave usada só em marcação {assim})
+sein | ser, estar | ist,sind,bin,bist,sei,sein,war,waren,wäre,wärt,seien | ich bin, du bist, er ist
+neu | novo | neu,neue,neuen
+in | em | in
+sie | ela | sie | Com verbo no plural, sie também é eles ou elas.
+sie-pl > sie | eles, elas | #
+kommen | vir | kommt,kommen,komme,komm,gekommen,kam | Perfekt: ist gekommen
+aus | de (origem) | aus | Pede dativo.
+heute | hoje | heute
+stehen | estar em pé, estar (num lugar) | steht,stehen
+vor | em frente a | vor
+der | o, a (artigo) | der,die,das,den,dem | der masculino, die feminino, das neutro. Den é acusativo e dem é dativo. No meio da frase também é o relativo que.
+das-isso > das | isso, este | #
+das Haus, die Häuser | casa, prédio | Haus
+die Nummer, die Nummern | número | Nummer
+acht | oito | acht
+ein | um, uma | ein,eine,einen,einem,einer | Einen é o acusativo masculino.
+der Mann, die Männer | homem | Mann
+öffnen | abrir | öffnet,geöffnet,öffnen
+die Tür, die Türen | porta | Tür,Türen
+der Tag, die Tage | dia | Tag,Tagen | Guten Tag é bom dia ou boa tarde.
+gut | bom, bem | gut,guten,gute,gutes
+wer | quem | wer
+Sie | o senhor, a senhora | Sie | Forma de respeito, sempre com maiúscula.
+hallo | oi, alô | hallo
+ich | eu | ich
+heißen | chamar-se | heiße
+wohnen | morar | wohne,wohnt
+jetzt | agora | jetzt
+hier | aqui | hier
+ach so | ah, entendi | ach
+so | tão, assim | so
+der Herr, die Herren | senhor | Herr,Herrn | Herrn no acusativo e no dativo.
+woher | de onde | woher
+lernen | aprender, estudar | lerne,lernen,lernt,gelernt
+das Deutsch | alemão (língua) | Deutsch | Usa-se quase sempre sem artigo.
+und | e | und
+was | o que | was
+machen | fazer | machen,mache,gemacht,macht | Perfekt: hat gemacht
+arbeiten | trabalhar | arbeite,arbeiten,arbeitet
+das Museum, die Museen | museu | Museum
+sehr | muito | sehr
+das Wort, die Wörter | palavra | Wort
+willkommen | bem-vindo | willkommen
+danke | obrigado | danke
+die Wohnung, die Wohnungen | apartamento | Wohnung
+haben | ter | hat,habe,haben,hast,hatte,hätte,hätten | ich habe, du hast, er hat. Também forma o Perfekt.
+das Zimmer, die Zimmer | quarto, cômodo | Zimmer
+die Küche, die Küchen | cozinha | Küche
+das Bad, die Bäder | banheiro | Bad
+schön | bonito | schön
+aber | mas | aber
+leer | vazio | leer,leere
+kein | nenhum, não | kein,keinen,keine,keinem | Nega substantivos: kein Bett, keinen Tisch.
+der Tisch, die Tische | mesa | Tisch
+der Stuhl, die Stühle | cadeira | Stuhl
+das Bett, die Betten | cama | Bett
+am | no, na, perto de (an + dem) | am | Com dias e partes do dia: am Montag, am Abend.
+das Fenster, die Fenster | janela | Fenster
+nur | só, apenas | nur
+der Karton, die Kartons | caixa de papelão | Karton
+sprechen | falar | spricht,sprechen
+die Hilfe | ajuda, socorro | Hilfe
+da | aí, lá | da
+da-dann > da | aí, então | #
+sehen | ver | sieht,gesehen,sehen | Perfekt: hat gesehen
+der Papagei, die Papageien | papagaio | Papagei
+der Zettel, die Zettel | bilhete | Zettel
+brauchen | precisar de | brauche,braucht,brauchen
+es | isso, ele, ela (neutro) | es | Em es ist fünf Uhr, não se traduz.
+fünf | cinco | fünf
+die Uhr, die Uhren | hora, relógio | Uhr
+wollen | querer | will,wollte,wollen | ich will, du willst, er will
+schlafen | dormir | schlafen,schläft,schlafe
+der Morgen, die Morgen | manhã | Morgen | Guten Morgen é bom dia, só de manhã.
+nein | não | nein
+müssen | ter que, precisar | muss,musst,müssen,musste,müsste
+erst | só, somente (ainda cedo) | erst
+um | às (hora) | um
+um-ort > um | em volta de | # | Pede acusativo.
+sieben | sete | sieben
+aufstehen | levantar-se | aufstehen,aufgestanden | Perfekt: ist aufgestanden
+können | poder, conseguir | kann,können,konnte,könnte,könnten,könntest | ich kann, du kannst, er kann
+nicht | não | nicht | Nega verbos e adjetivos.
+leise | baixo, quieto | leise
+sechs | seis | sechs
+singen | cantar | singt,singe
+er | ele | er
+halb-uhr > halb | meia hora antes de | # | Halb sieben é seis e meia.
+halb | meio | halb,halben
+spielen | brincar, jogar, tocar | spielt,spiele,spielen,gespielt
+das Telefon, die Telefone | telefone | Telefon
+ring | trim (som do telefone) | ring
+mehr | mais | mehr | Nicht mehr é não mais.
+na-gut > na gut | tá bom | #
+der Kaffee, die Kaffees | café | Kaffee
+möchten | querer (com educação) | möchtest,möchten,möchte
+du | você | du
+dürfen | poder, ter permissão | darfst,darf,durften,dürfen
+trinken | beber | trinken
+das Wasser | água | Wasser
+neun | nove | neun
+im | no, na (in + dem) | im
+müde | cansado, com sono | müde
+drei | três | drei
+das Brötchen, die Brötchen | pãozinho | Brötchen
+bitte | por favor | bitte
+der Samstag, die Samstage | sábado | Samstag
+einkaufen | fazer compras | # | Separável: kauft ... ein
+mitkommen | ir junto | # | Separável: kommt ... mit
+die Bäckerei, die Bäckereien | padaria | Bäckerei
+aufmachen | abrir | aufmacht | Separável: macht ... auf
+nehmen | pegar, levar | nehme,nimm,genommen
+zehn | dez | zehn
+der Hunger | fome | Hunger
+der Kuchen, die Kuchen | bolo | Kuchen
+die Frau, die Frauen | senhora, mulher | Frau
+lachen | rir | lacht,gelacht,lachen | Perfekt: hat gelacht
+einpacken | embrulhar | # | Separável: packt ... ein
+das Stück, die Stücke | pedaço | Stück
+das-macht > das macht | dá, custa (total) | #
+zwei | dois | zwei
+der Euro, die Euros | euro | Euro
+vierzig | quarenta | vierzig
+das Geschenk, die Geschenke | presente | Geschenk
+viel | muito | vielen,viel,viele,vieles
+der Dank | agradecimento | Dank | Vielen Dank é muito obrigado.
+wiederkommen | voltar | # | Separável: kommt ... wieder
+bald | logo, em breve | bald
+tschüs | tchau | tschüs
+gehen | ir, andar | geht,gehe,gehen,gegangen,ging | Es geht mir gut é estou bem.
+der Kopf, die Köpfe | cabeça | Kopf
+wehtun | doer | # | Separável: tut ... weh
+ihr | para ela; dela, deles | ihr,ihrer,ihre
+mein | meu | mein,meinen,meine
+der Hals, die Hälse | pescoço, garganta | Hals
+mir | me, para mim | mir | Dativo de ich.
+auch | também | auch
+zur | à, para a (zu + der) | zur
+die Ärztin, die Ärztinnen | médica | Ärztin | Médico é der Arzt.
+fahren | ir (com veículo) | fährt,gefahren,fahren | Perfekt: ist gefahren
+mit | com, de (transporte) | mit | Pede dativo.
+der Bus, die Busse | ônibus | Bus
+sitzen | estar sentado | sitzt,sitzen
+auf | em cima de, em | auf
+die Schulter, die Schultern | ombro | Schulter
+fehlen | faltar | fehlt | Was fehlt Ihnen? é a pergunta do médico: o que você tem?
+Ihnen | ao senhor, à senhora | Ihnen | Dativo de Sie.
+der Husten | tosse | Husten
+ein bisschen | um pouco | bisschen
+das Fieber | febre | Fieber
+hust | cof (som da tosse) | hust
+oh | ah, oh | oh
+gesund | saudável | gesund
+nachmachen | imitar | # | Separável: macht ... nach
+alles | tudo | alles
+der Tee, die Tees | chá | Tee
+der Honig | mel | Honig
+bleiben | ficar | bleiben,bleibt
+der Abend, die Abende | noite (até dormir) | Abend
+bringen | trazer, levar | bringt,bringen
+die Nachbarin, die Nachbarinnen | vizinha | Nachbarin
+die Suppe, die Suppen | sopa | Suppe
+helfen | ajudar | hilft,helfen | Pede dativo: hilft mir.
+offen | aberto | offen
+weg | sumido, embora | weg
+wo | onde | wo
+laufen | correr, andar | läuft
+durch | através de, por | durch | Pede acusativo.
+die Straße, die Straßen | rua | Straße
+der Park, die Parks | parque | Park
+die Entschuldigung, die Entschuldigungen | desculpa, com licença | Entschuldigung
+suchen | procurar | suche,sucht
+geradeaus | em frente, reto | geradeaus
+bis | até | bis
+die Ampel, die Ampeln | semáforo | Ampel
+dann | depois, então | dann
+nach | para (cidade, direção) | nach | Pede dativo.
+nach-zeit > nach | depois de | # | Pede dativo.
+links | à esquerda | links
+an | em, junto a | an
+treffen | encontrar | trifft,getroffen | Perfekt: hat getroffen
+fliegen | voar | fliegt
+immer | sempre | immer
+zum | ao, para o (zu + dem) | zum
+der Markt, die Märkte | feira, mercado | Markt
+gegenüber | em frente a, do outro lado | gegenüber | Pede dativo.
+die Kirche, die Kirchen | igreja | Kirche
+dort | lá | dort
+hören | ouvir | hört,gehört,hören | Perfekt: hat gehört
+die Stimme, die Stimmen | voz | Stimme
+der Apfel, die Äpfel | maçã | Äpfel
+frisch | fresco | frische
+bei | com, junto a, na casa de | bei | Pede dativo.
+der Verkäufer, die Verkäufer | vendedor | Verkäufer
+verkaufen | vender | verkauft,verkaufen
+nach-hause > nach Hause | para casa | # | Estar em casa é zu Hause.
+ohne | sem | ohne | Pede acusativo.
+der Montag, die Montage | segunda-feira | Montag
+das Wochenende, die Wochenenden | fim de semana | Wochenende
+der Freund, die Freunde | amigo | Freunde
+wir | nós | wir
+grillen | fazer churrasco | gegrillt | Perfekt: hat gegrillt
+die Musik | música | Musik
+der Sonntag, die Sonntage | domingo | Sonntag
+das Buch, die Bücher | livro | Buch
+lesen | ler | gelesen,Lesen | Perfekt: hat gelesen
+falsch | errado | falsch,falsche
+sagen | dizer | sagt,sagen
+ganz | inteiro; bem (ganz ruhig) | ganzen,ganz,ganze
+die Serie, die Serien | série | Serien
+die Schokolade, die Schokoladen | chocolate | Schokolade
+essen | comer | gegessen,essen | Perfekt: hat gegessen
+alle | todos | alle,allen
+früh | cedo | früh,frühen
+der Bahnhof, die Bahnhöfe | estação de trem | Bahnhof
+der Zug, die Züge | trem | Zug
+dreißig | trinta | dreißig
+die Minute, die Minuten | minuto | Minuten
+die Verspätung, die Verspätungen | atraso | Verspätung
+die Bank, die Bänke | banco (de sentar) | Bank | O banco de dinheiro também é die Bank, com plural die Banken.
+einschlafen | adormecer | eingeschlafen | Perfekt: ist eingeschlafen
+die Stunde, die Stunden | hora (duração) | Stunde,Stunden
+ankommen | chegar | angekommen | Perfekt: ist angekommen
+aufwachen | acordar | aufgewacht | Perfekt: ist aufgewacht
+schnell | rápido | schnell,schnellsten,schnelle
+einsteigen | embarcar, entrar | eingestiegen | Perfekt: ist eingestiegen
+der Mittag, die Mittage | meio-dia | Mittag
+der Wecker, die Wecker | despertador | Wecker
+best- | melhor | bester,beste
+# Semanas 9 a 13
+endlich | finalmente | endlich
+die Möbel | móveis | Möbel | Quase sempre no plural.
+kaufen | comprar | gekauft | Perfekt: hat gekauft
+das Sofa, die Sofas | sofá | Sofa
+zusammen | juntos | zusammen
+tragen | carregar, vestir | tragen,trägt | Perfekt: hat getragen
+puh | ufa | puh
+schwer | pesado, difícil | schwer
+wohin | para onde | wohin
+stellen | pôr (em pé) | stellen | Movimento: wohin? Já posto: stehen.
+die Wand, die Wände | parede | Wand
+unter | embaixo de | unter
+das Bild, die Bilder | quadro, imagem | Bild,Bilder
+die Lampe, die Lampen | abajur, luminária | Lampe
+schauen | olhar | schaut,schauen,schau
+ans | na, junto a (an + das) | ans
+legen | pôr (deitado) | legt | Movimento: wohin? Já posto: liegen.
+das Kissen, die Kissen | almofada, travesseiro | Kissen
+hängen | pendurar, estar pendurado | hängen
+über | acima de, sobre | über
+der Teppich, die Teppiche | tapete | Teppich
+zwischen | entre | zwischen
+fertig | pronto | fertig
+liegen | estar deitado, estar (sobre algo) | liegt,liegen,lag
+hinter | atrás de | hinter
+verstehen | entender | verstehe,versteht,verstehen,verstanden | Perfekt: hat verstanden
+scheinen | brilhar | scheint
+die Sonne, die Sonnen | sol | Sonne
+sein-dele > sein | dele | #
+der Platz, die Plätze | lugar, vaga | Platz,Plätzen,Plätze
+mitnehmen | levar junto | # | Separável: nimmt ... mit
+weil | porque | weil | O verbo vai para o fim.
+allein | sozinho | allein
+wenn | se, quando | wenn | O verbo vai para o fim.
+das Büro, die Büros | escritório | Büro
+die Chefin, die Chefinnen | chefe (mulher) | Chefin
+mögen | gostar de | mag
+das Tier, die Tiere | animal | Tiere
+glauben | acreditar, achar | glaubt,glaube,glauben
+deshalb | por isso | deshalb | O verbo vem logo depois.
+dass | que | dass | O verbo vai para o fim.
+jemand | alguém | jemand
+interessant | interessante | interessant
+warum | por que | warum
+die Nuss, die Nüsse | noz | Nüsse
+laut | alto (som), barulhento | laut,lauten,lautesten
+finden | achar, encontrar | finde,finden,gefunden | Perfekt: hat gefunden
+das Kind, die Kinder | criança, filho | Kind,Kinder
+sicher | com certeza, seguro | sicher,sichere
+gern | com prazer, de bom grado | gern | Ich singe gern é gosto de cantar.
+das-heisst > das heißt | isso quer dizer | #
+ja | sim | ja
+pünktlich | pontual | pünktlich
+vor-zeit > vor | há (tempo atrás) | # | Pede dativo: vor einem Jahr.
+das Jahr, die Jahre | ano | Jahr,Jahren
+die Angst, die Ängste | medo | Angst
+angst-vor > Angst vor | medo de | # | Pede dativo.
+jeder | cada, todo | jedem,jeden,jedes,jeder
+das Gespräch, die Gespräche | conversa | Gespräch,Gesprächs
+das Handy, die Handys | celular | Handy,Handys
+benutzen | usar | benutzen,benutzt
+besser | melhor | besser,bessere,besseren | Comparativo de gut.
+als | do que; quando (no passado) | als | Als Kind é quando criança.
+früher | antes, antigamente | früher
+zweimal | duas vezes | zweimal
+pro | por | pro
+die Woche, die Wochen | semana | Woche,Wochen
+der Kurs, die Kurse | curso | Kurs,Kurse
+wie | como, quanto | wie
+anfangen | começar | anfangen | Separável: fängt ... an
+anstrengend | cansativo | anstrengend
+die Arbeit, die Arbeiten | trabalho, obra | Arbeit,Arbeiten
+die Pause, die Pausen | pausa, intervalo | Pause,Pausen
+fast | quase | fast
+perfekt | perfeito | perfekt
+dieser | este, esse | diese,diesem,diesen
+die Aussprache, die Aussprachen | pronúncia | Aussprache
+deutlich | claro, nítido | deutlicher
+weniger | menos | weniger
+schreiben | escrever | schreibt,schreiben,geschrieben | Perfekt: hat geschrieben
+der Satz, die Sätze | frase | Sätze
+die Tafel, die Tafeln | quadro, lousa | Tafel
+klug | inteligente | Klügste
+sondern | mas sim | sondern
+üben | praticar | übt,geübt
+leider | infelizmente | leider
+fleißig | aplicado, esforçado | fleißig
+die Maschine, die Maschinen | máquina | Maschine
+nachts | de noite, de madrugada | nachts
+der Freitag, die Freitage | sexta-feira | Freitag
+groß | grande | großes,großer,größte
+das Paket, die Pakete | pacote | Paket
+die Haustür, die Haustüren | porta do prédio | Haustür
+der Name, die Namen | nome | Namen
+bestellen | encomendar, pedir | bestellt
+nichts | nada | nichts
+vielleicht | talvez | vielleicht
+gehören | pertencer, ser de | gehören | Pede dativo: Das gehört mir.
+riechen | cheirar | riecht
+danach | depois disso | danach
+die Post | correio | Post
+fragen | perguntar | fragt,gefragt
+wissen | saber | wissen,weiß
+zerbrechlich | frágil | zerbrechlich
+warten | esperar | warten,wartet
+sich | se | sich | Reflexivo de er, sie, es e Sie.
+sich-melden > sich melden | entrar em contato | meldet
+die Mutter, die Mütter | mãe | Mutter
+anrufen | ligar (telefone) | angerufen,anzurufen | Separável: ruft ... an
+schon | já | schon
+dir | te, para você | dir | Dativo de du.
+die Tasse, die Tassen | xícara | Tasse
+schicken | enviar | geschickt,schicken
+die Mama, die Mamas | mamãe, mãe | Mama
+vergessen | esquecer | vergessen | Perfekt: hat vergessen
+zu | para, a; demais | zu | Com infinitivo, liga os verbos. Com adjetivo, é demais: zu viel.
+kaputt | quebrado | kaputt
+der Frühling, die Frühlinge | primavera | Frühling
+feiern | comemorar, festejar | feiert,feiern
+der Kiez, die Kieze | bairro, a vizinhança | Kiez | Palavra de Berlim.
+das Fest, die Feste | festa | Fest
+sich-freuen > sich freuen | alegrar-se, estar animado | freuen,freue,freut | auf: algo que vem. über: algo que já é.
+darauf | nisso, por isso | darauf
+mich | me | mich | Acusativo de ich.
+sollen | dever (o que se espera) | soll,sollte,sollten
+anziehen | vestir | anziehen | Separável: zieht ... an
+sich-anziehen > sich anziehen | vestir-se | #
+warm | quente, morno | warm,warmen
+abends | à noite | abends
+werden | tornar-se, ficar | wird,werde,wirst,werden,wurde,wurden,geworden | Forma também o futuro e o Passiv.
+kalt | frio | kalt
+sich-treffen > sich treffen | encontrar-se | #
+die Leute | pessoas, gente | Leuten,Leute | Só no plural.
+sich-interessieren > sich interessieren | interessar-se | interessieren | für + acusativo
+für | para, por | für | Pede acusativo.
+gleich | já já; igual | gleich
+die Band, die Bands | banda | Band
+die Sängerin, die Sängerinnen | cantora | Sängerin
+krank | doente | krank
+sich-erkaelten > sich erkälten | resfriar-se | erkältet
+sich-aergern > sich ärgern | irritar-se | ärgern
+eigentlich | na verdade, aliás | eigentlich
+die Bühne, die Bühnen | palco | Bühne
+direkt | direto, bem | direkt
+das Mikrofon, die Mikrofone | microfone | Mikrofon
+das Lied, die Lieder | canção | Lieder
+das Radio, die Radios | rádio | Radio
+kennen | conhecer | kennt,kennen,kenne,kannte
+tanzen | dançar | tanzen
+lange | por muito tempo | lange,lang,länger
+sich-unterhalten > sich unterhalten | divertir-se; conversar | unterhalten
+sich-erinnern > sich erinnern | lembrar-se | erinnere,erinnern | an + acusativo. Sem sich, é lembrar alguém.
+erste | primeiro | ersten,erstes
+damals | naquela época | damals
+niemand | ninguém | niemanden,niemand
+Ihr | seu, sua (formal) | Ihr,Ihren,Ihre
+# Semanas 14 a 17
+fest | fixo, firme | feste,fest
+die Stelle, die Stellen | vaga, lugar | Stelle | An deiner Stelle é no seu lugar.
+frei | livre, disponível | frei,freie
+unbedingt | de qualquer jeito, muito | unbedingt
+sich-bewerben > sich bewerben | candidatar-se | bewerben | um + acusativo
+des | do (genitivo) | des
+blau | azul | blauen,blaues
+der Mantel, die Mäntel | casaco | Mantel
+der Schuh, die Schuhe | sapato | Schuhe
+platz-nehmen > Platz nehmen | sentar-se | #
+jung | jovem | jungen,junge,jung
+der Besucher, die Besucher | visitante | Besuchern,Besucher
+die Besucherin, die Besucherinnen | visitante (mulher) | Besucherinnen
+außerdem | além disso | außerdem | O verbo vem logo depois.
+die Sammlung, die Sammlungen | coleção, acervo | Sammlung
+bisher | até agora | bisher
+die Herausforderung, die Herausforderungen | desafio | Herausforderung
+deutsch | alemão (adjetivo) | deutsche
+die Sprache, die Sprachen | língua | Sprache,Sprachen
+der Anfang, die Anfänge | começo | Anfang
+einfach | simples, fácil | einfachsten
+die Frage, die Fragen | pergunta | Fragen
+schwierig | difícil | schwierige,schwierig
+das Problem, die Probleme | problema | Problem
+lösen | resolver | gelöst,löst
+nett | simpático | netten
+der Nachbar, die Nachbarn | vizinho | Nachbarn
+würde | faria (forma o condicional) | würden,würde,würdet
+die Position, die Positionen | cargo, posição | Position
+zuerst | primeiro | zuerst
+ändern | mudar | ändern
+kurz | curto, breve | kurze,kurzes
+die Führung, die Führungen | visita guiada | Führungen
+leicht | fácil, leve | leichten
+anbieten | oferecer | anbieten,angeboten | Separável: bietet ... an
+damit | para que; com isso | damit | Para que: o verbo vai para o fim.
+alt | velho, antigo | alten,altes
+etwas | algo, alguma coisa | etwas
+klein | pequeno | kleine,kleinen
+das Heft, die Hefte | caderno | Heft
+klopfen | bater (à porta) | klopft
+grün | verde | grüne,grün
+der Bewerber, die Bewerber | candidato | Bewerber
+das Zeugnis, die Zeugnisse | diploma, certificado | Zeugnis
+ab | a partir de | ab
+sofort | imediatamente | sofort
+freundlich | gentil, simpático | freundliche,freundlichen
+die Person, die Personen | pessoa | Person
+umfassen | abranger | umfasst
+planen | planejar | planen,plant
+täglich | diário | täglichen
+beantworten | responder | beantworten
+die Deutschkenntnisse | conhecimentos de alemão | Deutschkenntnisse | Só no plural.
+wichtig | importante | wichtig
+weitere | outros, mais | weitere
+der Vorteil, die Vorteile | vantagem | Vorteil
+die Erfahrung, die Erfahrungen | experiência | Erfahrung
+nötig | necessário | nötig,nötigen
+denn | pois, porque | denn | Não muda a ordem da frase.
+einarbeiten | treinar (colega novo) | # | Separável: arbeitet ... ein
+der Kollege, die Kollegen | colega | Kollegen
+gründlich | a fundo, bem | gründlich
+der Lebenslauf, die Lebensläufe | currículo | Lebenslauf
+zwanzigste | vigésimo, dia vinte | zwanzigsten
+der April | abril | April
+per | por | per
+die E-Mail, die E-Mails | e-mail | E-Mail
+die Bewerbung, die Bewerbungen | candidatura | Bewerbungen
+das Papier, die Papiere | papel | Papier
+annehmen | aceitar | annehmen | Separável: nimmt ... an
+der Vertrag, die Verträge | contrato | Vertrag
+aktuell | atual | aktuelle
+die Bescheinigung, die Bescheinigungen | declaração, comprovante | Bescheinigung
+vom | do, da (von + dem) | vom
+das Bürgeramt, die Bürgerämter | repartição de atendimento ao cidadão | Bürgeramt
+der Termin, die Termine | horário marcado | Termin
+bekommen | receber, conseguir | bekommen | Falso amigo: não é become.
+trotzdem | mesmo assim | trotzdem | O verbo vem logo depois.
+siebenundvierzig | quarenta e sete | siebenundvierzig
+der Arbeitgeber, die Arbeitgeber | empregador | Arbeitgeber
+gültig | válido | gültigen
+der Ausweis, die Ausweise | documento de identidade | Ausweis
+ausgefüllt | preenchido | ausgefülltes
+das Formular, die Formulare | formulário | Formular
+dabei-haben > dabeihaben | ter consigo | dabei
+brasilianisch | brasileiro | brasilianischer
+der Pass, die Pässe | passaporte | Pass
+nächste | próximo | nächste,nächsten
+der Quatsch | bobagem | Quatsch
+das Wartezimmer, die Wartezimmer | sala de espera | Wartezimmer
+plötzlich | de repente | plötzlich
+zwanzig | vinte | zwanzig
+der Mensch, die Menschen | pessoa, ser humano | Menschen
+zufällig | por acaso | zufällig
+noch | ainda | noch
+letzte | último | letztes,letzten
+die Schublade, die Schubladen | gaveta | Schublade
+das Herz, die Herzen | coração | Herz
+ehrlich | sincero | ehrlichen
+lieb | querido, caro | liebe
+dringend | urgente | dringenden,dringende
+der Fall, die Fälle | caso | Fällen
+bedienen | atender | bedienen
+online | on-line | online
+oder | ou; né? | oder
+der Automat, die Automaten | terminal, máquina | Automaten
+das Erdgeschoss, die Erdgeschosse | térreo | Erdgeschoss
+mitbringen | trazer junto | mitbringen | Separável: bringt ... mit
+die Unterlagen | documentos, papelada | Unterlagen | Quase sempre no plural.
+das Original, die Originale | original | Original
+unvollständig | incompleto | unvollständigen
+vereinbaren | marcar, combinar | vereinbaren
+der Mittwoch, die Mittwoche | quarta-feira | Mittwoch
+das Amt, die Ämter | repartição pública | Amt
+schließen | fechar | schließen,geschlossen,geschlossenen | Perfekt: hat geschlossen
+telefonisch | por telefone | telefonisch
+von | de, por | von | Pede dativo.
+zwölf | doze | zwölf
+seit | há, desde | seit | Pede dativo e o verbo no presente.
+das Geräusch, die Geräusche | barulho, ruído | Geräusche
+das Fahrrad, die Fahrräder | bicicleta | Fahrräder
+der Hof, die Höfe | pátio | Hof
+höflich | educado | höflichen
+kleben | colar | klebt
+klingeln | tocar a campainha | klingelt
+die Trommel, die Trommeln | tambor | Trommel
+der Arm, die Arme | braço | Arm
+genau | exato, isso mesmo | genau
+entschuldigen | desculpar | entschuldige
+der Job, die Jobs | emprego | Job
+leidtun | lamentar | # | Das tut mir leid é sinto muito.
+das Konzert, die Konzerte | show, concerto | Konzert
+geben | dar | gibt,gab,gäbe | Es gibt é há, existe. Pede acusativo.
+morgens | de manhã | morgens
+trommeln | tocar tambor | trommelt
+beide | ambos, os dois | beiden,beide
+ruhig | calmo, silencioso | ruhig
+bumm | bum | bumm
+tschak | tchá | tschak
+der Rhythmus, die Rhythmen | ritmo | Rhythmus
+ihn | o, ele (acusativo) | ihn
+erfinden | inventar | erfunden | Perfekt: hat erfunden
+geehrt | prezado | geehrte | Sehr geehrte abre cartas formais.
+die Mieterin, die Mieterinnen | inquilina | Mieterinnen
+der Mieter, die Mieter | inquilino | Mieter
+mehrere | vários | mehrere
+die Beschwerde, die Beschwerden | reclamação | Beschwerden
+der Lärm | barulho alto | Lärm
+die Hausordnung, die Hausordnungen | regras do prédio | Hausordnung
+zweiundzwanzig | vinte e dois | zweiundzwanzig
+gelten | valer | gilt
+die Nachtruhe | silêncio noturno | Nachtruhe
+das Musikinstrument, die Musikinstrumente | instrumento musical | Musikinstrumente
+höchstens | no máximo | höchstens
+der Hausflur, die Hausflure | corredor do prédio | Hausflur
+der Keller, die Keller | porão | Keller
+der Mai | maio | Mai
+die Heizung, die Heizungen | aquecimento | Heizung
+reparieren | consertar | repariert
+der Winter, die Winter | inverno | Winter
+oft | frequentemente | oft
+die Firma, die Firmen | empresa | Firma
+beauftragen | contratar, encarregar | beauftragt
+der Gruß, die Grüße | saudação | Grüßen
+die Hausverwaltung, die Hausverwaltungen | administração do prédio | Hausverwaltung
+das Café, die Cafés | café (lugar) | Café
+die Zukunft | futuro | Zukunft
+der Plan, die Pläne | plano | Pläne,Plan
+der Sommer, die Sommer | verão | Sommer
+vorhaben | pretender | # | Separável: hat ... vor
+der Juni | junho | Juni
+die Prüfung, die Prüfungen | prova | Prüfung
+einladen | convidar | einladen,eingeladen | Separável: lädt ... ein
+die Lust | vontade | Lust | Lust haben, com zu e infinitivo.
+schaffen | conseguir, dar conta | schaffen,geschafft
+man | a gente, se (sujeito geral) | man | Verbo no singular: man sagt.
+leben | viver | lebt,leben
+hereinkommen | entrar | herein | Separável: kommt ... herein
+die Zeitung, die Zeitungen | jornal | Zeitung
+die Hand, die Hände | mão | Hand
+die Stadt, die Städte | cidade | Stadt
+unser | nosso | unseren,unser,unsere
+wahr | verdadeiro | wahr
+bauen | construir | bauen
+der Parkplatz, die Parkplätze | estacionamento, vaga | Parkplatz,Parkplätze
+dreihundert | trezentos | dreihundert
+das Auto, die Autos | carro | Autos,Auto
+der Herbst, die Herbste | outono | Herbst
+beginnen | começar | beginnen
+die Zeit, die Zeiten | tempo | Zeit
+tun | fazer | tun,tut | Das tut mir leid é sinto muito.
+kämpfen | lutar | kämpfen
+versprechen | prometer | verspreche | Perfekt: hat versprochen
+morgen | amanhã | morgen
+aufhoeren > aufhören | parar de | # | Separável: hört ... auf
+erleben | vivenciar | erlebt
+der Süden | sul | Süden
+das Viertel, die Viertel | bairro | Viertels,Viertel
+entstehen | surgir | entstehen
+die Sprecherin, die Sprecherinnen | porta-voz | Sprecherin
+erklären | explicar, declarar | erklärte
+sei | seja (relato de outro) | #
+die Gegend, die Gegenden | região | Gegend
+der Anwohner, die Anwohner | morador | Anwohner
+dagegen | contra (isso) | dagegen
+befürchten | temer, recear | befürchten
+der Verkehr | trânsito | Verkehr
+zunehmen | aumentar | zunehmen | Separável: nimmt ... zu
+das Ende, die Enden | fim | Ende
+der Bürger, die Bürger | cidadão | Bürger
+die Möglichkeit, die Möglichkeiten | possibilidade | Möglichkeit
+die Meinung, die Meinungen | opinião | Meinung
+# Semanas 18 a 21
+die Eiche, die Eichen | carvalho | Eiche
+der Bürgermeister, die Bürgermeister | prefeito | Bürgermeister
+der Baum, die Bäume | árvore | Bäume,Baum
+pflanzen | plantar | pflanzen,gepflanzt
+heiß | muito quente | heißer
+die Luft, die Lüfte | ar | Luft
+die Unterschrift, die Unterschriften | assinatura | Unterschriften
+sammeln | coletar, juntar | sammeln
+uns | nos, para nós | uns
+zuhören | ouvir com atenção | zuhören | Separável: hört ... zu. Pede dativo.
+zeigen | mostrar | zeigen
+die Biene, die Bienen | abelha | Bienen
+der Vogel, die Vögel | pássaro | Vögel
+der Igel, die Igel | ouriço | Igel
+die Biologin, die Biologinnen | bióloga | Biologin
+die Nachbarschaft, die Nachbarschaften | vizinhança | Nachbarschaft
+zweiundvierzig | quarenta e dois | zweiundvierzig
+dreiundvierzig | quarenta e três | dreiundvierzig
+die Vogelart, die Vogelarten | espécie de pássaro | Vogelarten
+zählen | contar (números) | gezählt
+stimmen | estar certo | stimmt | Stimmt! sozinho é verdade!
+ihm | a ele, com ele | ihm | Dativo de er.
+das Video, die Videos | vídeo | Video
+drehen | gravar, girar | drehen
+funktionieren | funcionar | funktionieren
+dein | teu, seu | deiner
+erwarten | esperar (expectativa) | erwarten
+nie | nunca | nie
+halten | segurar | hält | hochhalten é erguer.
+hoch | alto, para cima | hoch
+still | quieto, em silêncio | still
+natürlich | claro, naturalmente | natürlich
+die Verbindung, die Verbindungen | conexão | Verbindungen
+bedeuten | significar | bedeuten
+das Geld, die Gelder | dinheiro | Geld
+lieber | de preferência, antes | lieber | Comparativo de gern.
+der Radweg, die Radwege | ciclovia | Radwege
+ausgeben | gastar | ausgeben | Separável: gibt ... aus
+die Seite, die Seiten | lado; página | Seiten
+die Erde | terra, chão | Erde
+zwar | é verdade que | zwar | Costuma vir com aber: zwar teuer, aber gut.
+teuer | caro | teurer
+hochladen | publicar, fazer upload | hochgeladen | Separável: lädt ... hoch
+überall | por toda parte | überall
+teilen | compartilhar, dividir | geteilt
+mal | uma vez, só (suaviza) | mal | Schau mal! é olha só!
+gerade | agora mesmo | gerade
+die Million, die Millionen | milhão | Million
+das-gibts-nicht > das gibt es doch nicht | não acredito! | #
+doch | reforço (sim!, mesmo) | doch
+der Kommentar, die Kommentare | comentário | Kommentaren
+die meisten | a maioria | meisten
+begeistert | empolgado | begeistert
+die Information, die Informationen | informação | Informationen
+verbreiten | espalhar | verbreitet
+zum-beispiel > zum Beispiel | por exemplo | # | Abreviação: z. B.
+behaupten | afirmar | behauptet
+der Roboter, die Roboter | robô | Roboter
+bezahlen | pagar | bezahlt
+die Frechheit, die Frechheiten | desaforo | Frechheit
+der Nachmittag, die Nachmittage | tarde | Nachmittag
+die Redaktion, die Redaktionen | redação (de jornal) | Redaktion
+das Interview, die Interviews | entrevista | Interview
+vorsichtig | cuidadoso | vorsichtig
+das Internet | internet | Internet
+der Zusammenhang, die Zusammenhänge | contexto, relação | Zusammenhang
+reißen | arrancar, rasgar | gerissen
+nennen | citar, chamar | nenne
+der Fakt, die Fakten | fato | Fakten
+hundert | cem | hundert
+aufnehmen | gravar | aufgenommen | Separável: nimmt ... auf
+senden | transmitir, enviar | gesendet
+zusehen | assistir, observar | # | Separável: sieht ... zu
+großartig | ótimo, magnífico | großartig
+schneiden | cortar | geschnitten | Perfekt: hat geschnitten
+das Glück | sorte, felicidade | Glück | Zum Glück é ainda bem, por sorte.
+der Journalist, die Journalisten | jornalista | Journalisten
+stehlen | roubar | gestohlen | Perfekt: hat gestohlen
+der Durchschnitt, die Durchschnitte | média | Durchschnitt
+das Mal, die Male | vez | Male
+der Grund, die Gründe | motivo | Grund
+die Schule, die Schulen | escola | Schule
+der Norden | norte | Norden
+der Versuch, die Versuche | tentativa, experimento | Versuch
+starten | começar, iniciar | gestartet
+während | durante | während | Pede genitivo.
+der Unterricht | aula | Unterrichts
+das Gerät, die Geräte | aparelho | Geräte
+der Schrank, die Schränke | armário | Schrank
+aufbewahren | guardar | aufbewahrt
+die Regel, die Regeln | regra | Regel
+der Schüler, die Schüler | aluno | Schülern
+kritisieren | criticar | kritisiert
+einige | alguns | einigen
+die Stimmung, die Stimmungen | clima, humor | Stimmung
+jedoch | porém | jedoch
+sich-aendern > sich ändern | mudar | geändert
+wieder | de novo | wieder
+reden | falar, conversar | geredet
+der Lehrer, die Lehrer | professor | Lehrer
+betonen | ressaltar | betonen
+die Technik, die Techniken | tecnologia, técnica | Technik
+verbieten | proibir | verboten | Perfekt: hat verboten
+bestimmt | certo, determinado | bestimmte
+die Aufgabe, die Aufgaben | tarefa | Aufgaben
+weiterhin | ainda, continuamente | weiterhin
+darum | sobre isso, em torno disso | darum | Es geht darum é a questão é.
+selbst | mesmo, por conta própria | selbst
+entscheiden | decidir | entscheiden | Perfekt: hat entschieden
+wann | quando (pergunta) | wann
+das Rathaus, die Rathäuser | prefeitura | Rathaus
+betreten | entrar em | betrat
+der Saal, die Säle | salão | Saal
+voll | cheio | voll
+obwohl | embora | obwohl | O verbo vai para o fim.
+stark | forte | stark
+regnen | chover | regnete,regnet
+vierhundert | quatrocentos | vierhundert
+entwickeln | desenvolver | entwickelt
+fünfzig | cinquenta | fünfzig
+der Schatten, die Schatten | sombra | Schatten
+der Pendler, die Pendler | quem mora longe e viaja para trabalhar | Pendler
+nervös | nervoso | nervös
+vorne | na frente | vorne
+verbinden | unir, conectar | verbindet
+schon-sim > schon | isso, sim | #
+elftausend | onze mil | elftausend
+der Moment, die Momente | momento | Moment
+vollkommen | completamente | vollkommen
+abstimmen | votar | abstimmen | Separável: stimmt ... ab
+stattdessen | em vez disso | stattdessen
+die Buslinie, die Buslinien | linha de ônibus | Buslinie
+jubeln | comemorar, vibrar | jubelten
+weinen | chorar | weinte
+später | mais tarde | später
+zugeben | admitir | zugab | Separável: gibt ... zu
+die Entscheidung, die Entscheidungen | decisão | Entscheidung
+eine-entscheidung > fallen | ser tomada (decisão); cair | gefallen
+die Diskussion, die Diskussionen | discussão | Diskussion
+weitergehen | continuar | weiter | Separável: geht ... weiter
+denen | aos que, às quais | denen
+solche | tais, assim | solche
+mitreden | participar da conversa, opinar | mitreden
+dauern | demorar, durar | dauert
+führen | levar, conduzir | führt
+meistens | na maioria das vezes | meistens
+die Lösung, die Lösungen | solução | Lösungen
+ausreichen | bastar | reicht | Separável: reicht ... aus
+das Land, die Länder | campo, interior; país | Land
+denken | pensar | denken
+diesmal | desta vez | diesmal
+wach | acordado | wach
+der Mund, die Münder | boca | Mund
+kaum | mal, quase não | kaum
+vorbereitet | preparado | vorbereitet
+die Tüte, die Tüten | saquinho, sacola | Tüte
+der Zimt | canela | Zimt
+nach-geruch > nach | a (cheiro, gosto) | # | nach Zimt riechen é cheirar a canela.
+hungrig | com fome | hungrig
+daumen > die Daumen drücken | torcer por alguém | # | Literalmente, apertar os polegares.
+das Prüfungszentrum, die Prüfungszentren | centro de provas | Prüfungszentrum
+einsammeln | recolher | eingesammelt | Separável: sammelt ... ein
+losgehen | começar | # | Separável: geht ... los
+beim | no, ao (bei + dem) | beim
+sogar | até, inclusive | sogar
+die Durchsage, die Durchsagen | anúncio (alto-falante) | Durchsage
+der Partner, die Partner | parceiro | Partner
+vorschlagen | sugerir | vorschlagen | Separável: schlägt ... vor
+halten-von > halten von | achar de | # | Was hältst du davon? é o que você acha?
+der Brief, die Briefe | carta | Brief
+der Briefkasten, die Briefkästen | caixa de correio | Briefkasten
+sich-trauen > sich trauen | ter coragem de | #
+bestehen | passar (em prova) | bestanden | Perfekt: hat bestanden
+euch | vocês (objeto) | euch
+beibringen | ensinar | beigebracht | Separável: bringt ... bei
+der August | agosto | August
+sechzehn | dezesseis | sechzehn
+das Getränk, die Getränke | bebida | Getränke
+sorgen | cuidar, providenciar | gesorgt | für + acusativo
+sich-kuemmern > sich kümmern | cuidar de | kümmert | um + acusativo
+Bescheid sagen | avisar | Bescheid
+ob | se (pergunta indireta) | ob
+extra | só para isso, especialmente | extra
+her | para cá | her
+kennenlernen | conhecer (pela primeira vez) | kennenzulernen | Separável: lernt ... kennen
+euer | vosso, de vocês | eure
+neben | ao lado de | neben
+um-zu > um ... zu | para (finalidade) | #
+ueber-mais > über | mais de | #
+ihr-voces > ihr | vocês | #

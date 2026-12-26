@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Kiez</title>
+<meta name="claude:search" content="Histórias em alemão do A1 ao B1, em pixel art, com explicações em português. Cada casa de uma rua de Berlim é um episódio com áudio, tradução escondida, palavras tocáveis, gramática e exercícios. Um livro de leitura graduada em forma de site.">
+<meta name="description" content="Histórias em alemão do A1 ao B1, em pixel art, com áudio e explicações em português.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="art/papagaio-sit.png">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#rua">Ir para a rua</a>
+<header>
+  <a class="logo" href="#rua"><img src="art/papagaio-sit.png" alt="" width="32" height="34"> Kiez</a>
+  <nav aria-label="Principal">
+    <a href="#rua">Rua</a>
+    <a href="#sons">Sons</a>
+    <a href="#palavras">Palavras <span id="count"></span></a>
+  </nav>
+</header>
+<main id="main" tabindex="-1"><p class="wrap loading">Abrindo a rua...</p></main>
+<aside id="word" aria-live="polite" hidden></aside>
+<div id="player" hidden>
+  <button id="play" class="big">Ouvir tudo</button>
+  <button id="slow" aria-pressed="false">Devagar</button>
+  <button id="echo" aria-pressed="false">Eco</button>
+  <button id="trans" aria-pressed="false">Tradução</button>
+</div>
+<footer>
+  <div class="wrap">
+    <p>As vozes são sintéticas e podem errar a entonação. Vozes Thorsten e Kerstin (CC0), pelo Piper.</p>
+    <p>Fontes Barlow e Pixelify Sans, com licença OFL. Seu progresso fica salvo só neste navegador.</p>
+  </div>
+</footer>
+<script src="js/app.js"></script>
+</body>
+</html>

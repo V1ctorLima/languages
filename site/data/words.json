@@ -1,0 +1,4830 @@
+{
+ "names": [
+  "Adeyemi",
+  "Aydin",
+  "Berlin",
+  "Bernd",
+  "Brasilien",
+  "Costa",
+  "Hamburg",
+  "Jule",
+  "Jules",
+  "Klein",
+  "Krümel",
+  "Miriam",
+  "Nara",
+  "Naras",
+  "Recife",
+  "Stein",
+  "Tomas",
+  "Vogt"
+ ],
+ "forms": {
+  "ist": "sein",
+  "sind": "sein",
+  "bin": "sein",
+  "bist": "sein",
+  "sei": "sein",
+  "sein": "sein",
+  "war": "sein",
+  "waren": "sein",
+  "wäre": "sein",
+  "wärt": "sein",
+  "seien": "sein",
+  "neu": "neu",
+  "neue": "neu",
+  "neuen": "neu",
+  "in": "in",
+  "sie": "sie",
+  "kommt": "kommen",
+  "kommen": "kommen",
+  "komme": "kommen",
+  "komm": "kommen",
+  "gekommen": "kommen",
+  "kam": "kommen",
+  "aus": "aus",
+  "heute": "heute",
+  "steht": "stehen",
+  "stehen": "stehen",
+  "vor": "vor",
+  "der": "der",
+  "die": "der",
+  "das": "der",
+  "den": "der",
+  "dem": "der",
+  "Haus": "das-haus",
+  "Nummer": "die-nummer",
+  "acht": "acht",
+  "ein": "ein",
+  "eine": "ein",
+  "einen": "ein",
+  "einem": "ein",
+  "einer": "ein",
+  "Mann": "der-mann",
+  "öffnet": "oeffnen",
+  "geöffnet": "oeffnen",
+  "öffnen": "oeffnen",
+  "Tür": "die-tuer",
+  "Türen": "die-tuer",
+  "Tag": "der-tag",
+  "Tagen": "der-tag",
+  "gut": "gut",
+  "guten": "gut",
+  "gute": "gut",
+  "gutes": "gut",
+  "wer": "wer",
+  "Sie": "u-sie",
+  "hallo": "hallo",
+  "ich": "ich",
+  "heiße": "heissen",
+  "wohne": "wohnen",
+  "wohnt": "wohnen",
+  "jetzt": "jetzt",
+  "hier": "hier",
+  "ach": "ach-so",
+  "so": "so",
+  "Herr": "der-herr",
+  "Herrn": "der-herr",
+  "woher": "woher",
+  "lerne": "lernen",
+  "lernen": "lernen",
+  "lernt": "lernen",
+  "gelernt": "lernen",
+  "Deutsch": "das-deutsch",
+  "und": "und",
+  "was": "was",
+  "machen": "machen",
+  "mache": "machen",
+  "gemacht": "machen",
+  "macht": "machen",
+  "arbeite": "arbeiten",
+  "arbeiten": "arbeiten",
+  "arbeitet": "arbeiten",
+  "Museum": "das-museum",
+  "sehr": "sehr",
+  "Wort": "das-wort",
+  "willkommen": "willkommen",
+  "danke": "danke",
+  "Wohnung": "die-wohnung",
+  "hat": "haben",
+  "habe": "haben",
+  "haben": "haben",
+  "hast": "haben",
+  "hatte": "haben",
+  "hätte": "haben",
+  "hätten": "haben",
+  "Zimmer": "das-zimmer",
+  "Küche": "die-kueche",
+  "Bad": "das-bad",
+  "schön": "schoen",
+  "aber": "aber",
+  "leer": "leer",
+  "leere": "leer",
+  "kein": "kein",
+  "keinen": "kein",
+  "keine": "kein",
+  "keinem": "kein",
+  "Tisch": "der-tisch",
+  "Stuhl": "der-stuhl",
+  "Bett": "das-bett",
+  "am": "am",
+  "Fenster": "das-fenster",
+  "nur": "nur",
+  "Karton": "der-karton",
+  "spricht": "sprechen",
+  "sprechen": "sprechen",
+  "Hilfe": "die-hilfe",
+  "da": "da",
+  "sieht": "sehen",
+  "gesehen": "sehen",
+  "sehen": "sehen",
+  "Papagei": "der-papagei",
+  "Zettel": "der-zettel",
+  "brauche": "brauchen",
+  "braucht": "brauchen",
+  "brauchen": "brauchen",
+  "es": "es",
+  "fünf": "fuenf",
+  "Uhr": "die-uhr",
+  "will": "wollen",
+  "wollte": "wollen",
+  "wollen": "wollen",
+  "schlafen": "schlafen",
+  "schläft": "schlafen",
+  "schlafe": "schlafen",
+  "Morgen": "der-morgen",
+  "nein": "nein",
+  "muss": "muessen",
+  "musst": "muessen",
+  "müssen": "muessen",
+  "musste": "muessen",
+  "müsste": "muessen",
+  "erst": "erst",
+  "um": "um",
+  "sieben": "sieben",
+  "aufstehen": "aufstehen",
+  "aufgestanden": "aufstehen",
+  "kann": "koennen",
+  "können": "koennen",
+  "konnte": "koennen",
+  "könnte": "koennen",
+  "könnten": "koennen",
+  "könntest": "koennen",
+  "nicht": "nicht",
+  "leise": "leise",
+  "sechs": "sechs",
+  "singt": "singen",
+  "singe": "singen",
+  "er": "er",
+  "halb": "halb",
+  "halben": "halb",
+  "spielt": "spielen",
+  "spiele": "spielen",
+  "spielen": "spielen",
+  "gespielt": "spielen",
+  "Telefon": "das-telefon",
+  "ring": "ring",
+  "mehr": "mehr",
+  "Kaffee": "der-kaffee",
+  "möchtest": "moechten",
+  "möchten": "moechten",
+  "möchte": "moechten",
+  "du": "du",
+  "darfst": "duerfen",
+  "darf": "duerfen",
+  "durften": "duerfen",
+  "dürfen": "duerfen",
+  "trinken": "trinken",
+  "Wasser": "das-wasser",
+  "neun": "neun",
+  "im": "im",
+  "müde": "muede",
+  "drei": "drei",
+  "Brötchen": "das-broetchen",
+  "bitte": "bitte",
+  "Samstag": "der-samstag",
+  "Bäckerei": "die-baeckerei",
+  "aufmacht": "aufmachen",
+  "nehme": "nehmen",
+  "nimm": "nehmen",
+  "genommen": "nehmen",
+  "zehn": "zehn",
+  "Hunger": "der-hunger",
+  "Kuchen": "der-kuchen",
+  "Frau": "die-frau",
+  "lacht": "lachen",
+  "gelacht": "lachen",
+  "lachen": "lachen",
+  "Stück": "das-stueck",
+  "zwei": "zwei",
+  "Euro": "der-euro",
+  "vierzig": "vierzig",
+  "Geschenk": "das-geschenk",
+  "vielen": "viel",
+  "viel": "viel",
+  "viele": "viel",
+  "vieles": "viel",
+  "Dank": "der-dank",
+  "bald": "bald",
+  "tschüs": "tschues",
+  "geht": "gehen",
+  "gehe": "gehen",
+  "gehen": "gehen",
+  "gegangen": "gehen",
+  "ging": "gehen",
+  "Kopf": "der-kopf",
+  "ihr": "ihr",
+  "ihrer": "ihr",
+  "ihre": "ihr",
+  "mein": "mein",
+  "meinen": "mein",
+  "meine": "mein",
+  "Hals": "der-hals",
+  "mir": "mir",
+  "auch": "auch",
+  "zur": "zur",
+  "Ärztin": "die-aerztin",
+  "fährt": "fahren",
+  "gefahren": "fahren",
+  "fahren": "fahren",
+  "mit": "mit",
+  "Bus": "der-bus",
+  "sitzt": "sitzen",
+  "sitzen": "sitzen",
+  "auf": "auf",
+  "Schulter": "die-schulter",
+  "fehlt": "fehlen",
+  "Ihnen": "u-ihnen",
+  "Husten": "der-husten",
+  "bisschen": "ein-bisschen",
+  "Fieber": "das-fieber",
+  "hust": "hust",
+  "oh": "oh",
+  "gesund": "gesund",
+  "alles": "alles",
+  "Tee": "der-tee",
+  "Honig": "der-honig",
+  "bleiben": "bleiben",
+  "bleibt": "bleiben",
+  "Abend": "der-abend",
+  "bringt": "bringen",
+  "bringen": "bringen",
+  "Nachbarin": "die-nachbarin",
+  "Suppe": "die-suppe",
+  "hilft": "helfen",
+  "helfen": "helfen",
+  "offen": "offen",
+  "weg": "weg",
+  "wo": "wo",
+  "läuft": "laufen",
+  "durch": "durch",
+  "Straße": "die-strasse",
+  "Park": "der-park",
+  "Entschuldigung": "die-entschuldigung",
+  "suche": "suchen",
+  "sucht": "suchen",
+  "geradeaus": "geradeaus",
+  "bis": "bis",
+  "Ampel": "die-ampel",
+  "dann": "dann",
+  "nach": "nach",
+  "links": "links",
+  "an": "an",
+  "trifft": "treffen",
+  "getroffen": "treffen",
+  "fliegt": "fliegen",
+  "immer": "immer",
+  "zum": "zum",
+  "Markt": "der-markt",
+  "gegenüber": "gegenueber",
+  "Kirche": "die-kirche",
+  "dort": "dort",
+  "hört": "hoeren",
+  "gehört": "hoeren",
+  "hören": "hoeren",
+  "Stimme": "die-stimme",
+  "Äpfel": "der-apfel",
+  "frische": "frisch",
+  "bei": "bei",
+  "Verkäufer": "der-verkaeufer",
+  "verkauft": "verkaufen",
+  "verkaufen": "verkaufen",
+  "ohne": "ohne",
+  "Montag": "der-montag",
+  "Wochenende": "das-wochenende",
+  "Freunde": "der-freund",
+  "wir": "wir",
+  "gegrillt": "grillen",
+  "Musik": "die-musik",
+  "Sonntag": "der-sonntag",
+  "Buch": "das-buch",
+  "gelesen": "lesen",
+  "Lesen": "lesen",
+  "falsch": "falsch",
+  "falsche": "falsch",
+  "sagt": "sagen",
+  "sagen": "sagen",
+  "ganzen": "ganz",
+  "ganz": "ganz",
+  "ganze": "ganz",
+  "Serien": "die-serie",
+  "Schokolade": "die-schokolade",
+  "gegessen": "essen",
+  "essen": "essen",
+  "alle": "alle",
+  "allen": "alle",
+  "früh": "frueh",
+  "frühen": "frueh",
+  "Bahnhof": "der-bahnhof",
+  "Zug": "der-zug",
+  "dreißig": "dreissig",
+  "Minuten": "die-minute",
+  "Verspätung": "die-verspaetung",
+  "Bank": "die-bank",
+  "eingeschlafen": "einschlafen",
+  "Stunde": "die-stunde",
+  "Stunden": "die-stunde",
+  "angekommen": "ankommen",
+  "aufgewacht": "aufwachen",
+  "schnell": "schnell",
+  "schnellsten": "schnell",
+  "schnelle": "schnell",
+  "eingestiegen": "einsteigen",
+  "Mittag": "der-mittag",
+  "Wecker": "der-wecker",
+  "bester": "best",
+  "beste": "best",
+  "endlich": "endlich",
+  "Möbel": "die-moebel",
+  "gekauft": "kaufen",
+  "Sofa": "das-sofa",
+  "zusammen": "zusammen",
+  "tragen": "tragen",
+  "trägt": "tragen",
+  "puh": "puh",
+  "schwer": "schwer",
+  "wohin": "wohin",
+  "stellen": "stellen",
+  "Wand": "die-wand",
+  "unter": "unter",
+  "Bild": "das-bild",
+  "Bilder": "das-bild",
+  "Lampe": "die-lampe",
+  "schaut": "schauen",
+  "schauen": "schauen",
+  "schau": "schauen",
+  "ans": "ans",
+  "legt": "legen",
+  "Kissen": "das-kissen",
+  "hängen": "haengen",
+  "über": "ueber",
+  "Teppich": "der-teppich",
+  "zwischen": "zwischen",
+  "fertig": "fertig",
+  "liegt": "liegen",
+  "liegen": "liegen",
+  "lag": "liegen",
+  "hinter": "hinter",
+  "verstehe": "verstehen",
+  "versteht": "verstehen",
+  "verstehen": "verstehen",
+  "verstanden": "verstehen",
+  "scheint": "scheinen",
+  "Sonne": "die-sonne",
+  "Platz": "der-platz",
+  "Plätzen": "der-platz",
+  "Plätze": "der-platz",
+  "weil": "weil",
+  "allein": "allein",
+  "wenn": "wenn",
+  "Büro": "das-buero",
+  "Chefin": "die-chefin",
+  "mag": "moegen",
+  "Tiere": "das-tier",
+  "glaubt": "glauben",
+  "glaube": "glauben",
+  "glauben": "glauben",
+  "deshalb": "deshalb",
+  "dass": "dass",
+  "jemand": "jemand",
+  "interessant": "interessant",
+  "warum": "warum",
+  "Nüsse": "die-nuss",
+  "laut": "laut",
+  "lauten": "laut",
+  "lautesten": "laut",
+  "finde": "finden",
+  "finden": "finden",
+  "gefunden": "finden",
+  "Kind": "das-kind",
+  "Kinder": "das-kind",
+  "sicher": "sicher",
+  "sichere": "sicher",
+  "gern": "gern",
+  "ja": "ja",
+  "pünktlich": "puenktlich",
+  "Jahr": "das-jahr",
+  "Jahren": "das-jahr",
+  "Angst": "die-angst",
+  "jedem": "jeder",
+  "jeden": "jeder",
+  "jedes": "jeder",
+  "jeder": "jeder",
+  "Gespräch": "das-gespraech",
+  "Gesprächs": "das-gespraech",
+  "Handy": "das-handy",
+  "Handys": "das-handy",
+  "benutzen": "benutzen",
+  "benutzt": "benutzen",
+  "besser": "besser",
+  "bessere": "besser",
+  "besseren": "besser",
+  "als": "als",
+  "früher": "frueher",
+  "zweimal": "zweimal",
+  "pro": "pro",
+  "Woche": "die-woche",
+  "Wochen": "die-woche",
+  "Kurs": "der-kurs",
+  "Kurse": "der-kurs",
+  "wie": "wie",
+  "anfangen": "anfangen",
+  "anstrengend": "anstrengend",
+  "Arbeit": "die-arbeit",
+  "Arbeiten": "die-arbeit",
+  "Pause": "die-pause",
+  "Pausen": "die-pause",
+  "fast": "fast",
+  "perfekt": "perfekt",
+  "diese": "dieser",
+  "diesem": "dieser",
+  "diesen": "dieser",
+  "Aussprache": "die-aussprache",
+  "deutlicher": "deutlich",
+  "weniger": "weniger",
+  "schreibt": "schreiben",
+  "schreiben": "schreiben",
+  "geschrieben": "schreiben",
+  "Sätze": "der-satz",
+  "Tafel": "die-tafel",
+  "Klügste": "klug",
+  "sondern": "sondern",
+  "übt": "ueben",
+  "geübt": "ueben",
+  "leider": "leider",
+  "fleißig": "fleissig",
+  "Maschine": "die-maschine",
+  "nachts": "nachts",
+  "Freitag": "der-freitag",
+  "großes": "gross",
+  "großer": "gross",
+  "größte": "gross",
+  "Paket": "das-paket",
+  "Haustür": "die-haustuer",
+  "Namen": "der-name",
+  "bestellt": "bestellen",
+  "nichts": "nichts",
+  "vielleicht": "vielleicht",
+  "gehören": "gehoeren",
+  "riecht": "riechen",
+  "danach": "danach",
+  "Post": "die-post",
+  "fragt": "fragen",
+  "gefragt": "fragen",
+  "wissen": "wissen",
+  "weiß": "wissen",
+  "zerbrechlich": "zerbrechlich",
+  "warten": "warten",
+  "wartet": "warten",
+  "sich": "sich",
+  "meldet": "sich-melden",
+  "Mutter": "die-mutter",
+  "angerufen": "anrufen",
+  "anzurufen": "anrufen",
+  "schon": "schon",
+  "dir": "dir",
+  "Tasse": "die-tasse",
+  "geschickt": "schicken",
+  "schicken": "schicken",
+  "Mama": "die-mama",
+  "vergessen": "vergessen",
+  "zu": "zu",
+  "kaputt": "kaputt",
+  "Frühling": "der-fruehling",
+  "feiert": "feiern",
+  "feiern": "feiern",
+  "Kiez": "der-kiez",
+  "Fest": "das-fest",
+  "freuen": "sich-freuen",
+  "freue": "sich-freuen",
+  "freut": "sich-freuen",
+  "darauf": "darauf",
+  "mich": "mich",
+  "soll": "sollen",
+  "sollte": "sollen",
+  "sollten": "sollen",
+  "anziehen": "anziehen",
+  "warm": "warm",
+  "warmen": "warm",
+  "abends": "abends",
+  "wird": "werden",
+  "werde": "werden",
+  "wirst": "werden",
+  "werden": "werden",
+  "wurde": "werden",
+  "wurden": "werden",
+  "geworden": "werden",
+  "kalt": "kalt",
+  "Leuten": "die-leute",
+  "Leute": "die-leute",
+  "interessieren": "sich-interessieren",
+  "für": "fuer",
+  "gleich": "gleich",
+  "Band": "die-band",
+  "Sängerin": "die-saengerin",
+  "krank": "krank",
+  "erkältet": "sich-erkaelten",
+  "ärgern": "sich-aergern",
+  "eigentlich": "eigentlich",
+  "Bühne": "die-buehne",
+  "direkt": "direkt",
+  "Mikrofon": "das-mikrofon",
+  "Lieder": "das-lied",
+  "Radio": "das-radio",
+  "kennt": "kennen",
+  "kennen": "kennen",
+  "kenne": "kennen",
+  "kannte": "kennen",
+  "tanzen": "tanzen",
+  "lange": "lange",
+  "lang": "lange",
+  "länger": "lange",
+  "unterhalten": "sich-unterhalten",
+  "erinnere": "sich-erinnern",
+  "erinnern": "sich-erinnern",
+  "ersten": "erste",
+  "erstes": "erste",
+  "damals": "damals",
+  "niemanden": "niemand",
+  "niemand": "niemand",
+  "Ihr": "u-ihr",
+  "Ihren": "u-ihr",
+  "Ihre": "u-ihr",
+  "feste": "fest",
+  "fest": "fest",
+  "Stelle": "die-stelle",
+  "frei": "frei",
+  "freie": "frei",
+  "unbedingt": "unbedingt",
+  "bewerben": "sich-bewerben",
+  "des": "des",
+  "blauen": "blau",
+  "blaues": "blau",
+  "Mantel": "der-mantel",
+  "Schuhe": "der-schuh",
+  "jungen": "jung",
+  "junge": "jung",
+  "jung": "jung",
+  "Besuchern": "der-besucher",
+  "Besucher": "der-besucher",
+  "Besucherinnen": "die-besucherin",
+  "außerdem": "ausserdem",
+  "Sammlung": "die-sammlung",
+  "bisher": "bisher",
+  "Herausforderung": "die-herausforderung",
+  "deutsche": "deutsch",
+  "Sprache": "die-sprache",
+  "Sprachen": "die-sprache",
+  "Anfang": "der-anfang",
+  "einfachsten": "einfach",
+  "Fragen": "die-frage",
+  "schwierige": "schwierig",
+  "schwierig": "schwierig",
+  "Problem": "das-problem",
+  "gelöst": "loesen",
+  "löst": "loesen",
+  "netten": "nett",
+  "Nachbarn": "der-nachbar",
+  "würden": "wuerde",
+  "würde": "wuerde",
+  "würdet": "wuerde",
+  "Position": "die-position",
+  "zuerst": "zuerst",
+  "ändern": "aendern",
+  "kurze": "kurz",
+  "kurzes": "kurz",
+  "Führungen": "die-fuehrung",
+  "leichten": "leicht",
+  "anbieten": "anbieten",
+  "angeboten": "anbieten",
+  "damit": "damit",
+  "alten": "alt",
+  "altes": "alt",
+  "etwas": "etwas",
+  "kleine": "klein",
+  "kleinen": "klein",
+  "Heft": "das-heft",
+  "klopft": "klopfen",
+  "grüne": "gruen",
+  "grün": "gruen",
+  "Bewerber": "der-bewerber",
+  "Zeugnis": "das-zeugnis",
+  "ab": "ab",
+  "sofort": "sofort",
+  "freundliche": "freundlich",
+  "freundlichen": "freundlich",
+  "Person": "die-person",
+  "umfasst": "umfassen",
+  "planen": "planen",
+  "plant": "planen",
+  "täglichen": "taeglich",
+  "beantworten": "beantworten",
+  "Deutschkenntnisse": "die-deutschkenntnisse",
+  "wichtig": "wichtig",
+  "weitere": "weitere",
+  "Vorteil": "der-vorteil",
+  "Erfahrung": "die-erfahrung",
+  "nötig": "noetig",
+  "nötigen": "noetig",
+  "denn": "denn",
+  "Kollegen": "der-kollege",
+  "gründlich": "gruendlich",
+  "Lebenslauf": "der-lebenslauf",
+  "zwanzigsten": "zwanzigste",
+  "April": "der-april",
+  "per": "per",
+  "E-Mail": "die-e-mail",
+  "Bewerbungen": "die-bewerbung",
+  "Papier": "das-papier",
+  "annehmen": "annehmen",
+  "Vertrag": "der-vertrag",
+  "aktuelle": "aktuell",
+  "Bescheinigung": "die-bescheinigung",
+  "vom": "vom",
+  "Bürgeramt": "das-buergeramt",
+  "Termin": "der-termin",
+  "bekommen": "bekommen",
+  "trotzdem": "trotzdem",
+  "siebenundvierzig": "siebenundvierzig",
+  "Arbeitgeber": "der-arbeitgeber",
+  "gültigen": "gueltig",
+  "Ausweis": "der-ausweis",
+  "ausgefülltes": "ausgefuellt",
+  "Formular": "das-formular",
+  "dabei": "dabei-haben",
+  "brasilianischer": "brasilianisch",
+  "Pass": "der-pass",
+  "nächste": "naechste",
+  "nächsten": "naechste",
+  "Quatsch": "der-quatsch",
+  "Wartezimmer": "das-wartezimmer",
+  "plötzlich": "ploetzlich",
+  "zwanzig": "zwanzig",
+  "Menschen": "der-mensch",
+  "zufällig": "zufaellig",
+  "noch": "noch",
+  "letztes": "letzte",
+  "letzten": "letzte",
+  "Schublade": "die-schublade",
+  "Herz": "das-herz",
+  "ehrlichen": "ehrlich",
+  "liebe": "lieb",
+  "dringenden": "dringend",
+  "dringende": "dringend",
+  "Fällen": "der-fall",
+  "bedienen": "bedienen",
+  "online": "online",
+  "oder": "oder",
+  "Automaten": "der-automat",
+  "Erdgeschoss": "das-erdgeschoss",
+  "mitbringen": "mitbringen",
+  "Unterlagen": "die-unterlagen",
+  "Original": "das-original",
+  "unvollständigen": "unvollstaendig",
+  "vereinbaren": "vereinbaren",
+  "Mittwoch": "der-mittwoch",
+  "Amt": "das-amt",
+  "schließen": "schliessen",
+  "geschlossen": "schliessen",
+  "geschlossenen": "schliessen",
+  "telefonisch": "telefonisch",
+  "von": "von",
+  "zwölf": "zwoelf",
+  "seit": "seit",
+  "Geräusche": "das-geraeusch",
+  "Fahrräder": "das-fahrrad",
+  "Hof": "der-hof",
+  "höflichen": "hoeflich",
+  "klebt": "kleben",
+  "klingelt": "klingeln",
+  "Trommel": "die-trommel",
+  "Arm": "der-arm",
+  "genau": "genau",
+  "entschuldige": "entschuldigen",
+  "Job": "der-job",
+  "Konzert": "das-konzert",
+  "gibt": "geben",
+  "gab": "geben",
+  "gäbe": "geben",
+  "morgens": "morgens",
+  "trommelt": "trommeln",
+  "beiden": "beide",
+  "beide": "beide",
+  "ruhig": "ruhig",
+  "bumm": "bumm",
+  "tschak": "tschak",
+  "Rhythmus": "der-rhythmus",
+  "ihn": "ihn",
+  "erfunden": "erfinden",
+  "geehrte": "geehrt",
+  "Mieterinnen": "die-mieterin",
+  "Mieter": "der-mieter",
+  "mehrere": "mehrere",
+  "Beschwerden": "die-beschwerde",
+  "Lärm": "der-laerm",
+  "Hausordnung": "die-hausordnung",
+  "zweiundzwanzig": "zweiundzwanzig",
+  "gilt": "gelten",
+  "Nachtruhe": "die-nachtruhe",
+  "Musikinstrumente": "das-musikinstrument",
+  "höchstens": "hoechstens",
+  "Hausflur": "der-hausflur",
+  "Keller": "der-keller",
+  "Mai": "der-mai",
+  "Heizung": "die-heizung",
+  "repariert": "reparieren",
+  "Winter": "der-winter",
+  "oft": "oft",
+  "Firma": "die-firma",
+  "beauftragt": "beauftragen",
+  "Grüßen": "der-gruss",
+  "Hausverwaltung": "die-hausverwaltung",
+  "Café": "das-caf",
+  "Zukunft": "die-zukunft",
+  "Pläne": "der-plan",
+  "Plan": "der-plan",
+  "Sommer": "der-sommer",
+  "Juni": "der-juni",
+  "Prüfung": "die-pruefung",
+  "einladen": "einladen",
+  "eingeladen": "einladen",
+  "Lust": "die-lust",
+  "schaffen": "schaffen",
+  "geschafft": "schaffen",
+  "man": "man",
+  "lebt": "leben",
+  "leben": "leben",
+  "herein": "hereinkommen",
+  "Zeitung": "die-zeitung",
+  "Hand": "die-hand",
+  "Stadt": "die-stadt",
+  "unseren": "unser",
+  "unser": "unser",
+  "unsere": "unser",
+  "wahr": "wahr",
+  "bauen": "bauen",
+  "Parkplatz": "der-parkplatz",
+  "Parkplätze": "der-parkplatz",
+  "dreihundert": "dreihundert",
+  "Autos": "das-auto",
+  "Auto": "das-auto",
+  "Herbst": "der-herbst",
+  "beginnen": "beginnen",
+  "Zeit": "die-zeit",
+  "tun": "tun",
+  "tut": "tun",
+  "kämpfen": "kaempfen",
+  "verspreche": "versprechen",
+  "morgen": "morgen",
+  "erlebt": "erleben",
+  "Süden": "der-sueden",
+  "Viertels": "das-viertel",
+  "Viertel": "das-viertel",
+  "entstehen": "entstehen",
+  "Sprecherin": "die-sprecherin",
+  "erklärte": "erklaeren",
+  "Gegend": "die-gegend",
+  "Anwohner": "der-anwohner",
+  "dagegen": "dagegen",
+  "befürchten": "befuerchten",
+  "Verkehr": "der-verkehr",
+  "zunehmen": "zunehmen",
+  "Ende": "das-ende",
+  "Bürger": "der-buerger",
+  "Möglichkeit": "die-moeglichkeit",
+  "Meinung": "die-meinung",
+  "Eiche": "die-eiche",
+  "Bürgermeister": "der-buergermeister",
+  "Bäume": "der-baum",
+  "Baum": "der-baum",
+  "pflanzen": "pflanzen",
+  "gepflanzt": "pflanzen",
+  "heißer": "heiss",
+  "Luft": "die-luft",
+  "Unterschriften": "die-unterschrift",
+  "sammeln": "sammeln",
+  "uns": "uns",
+  "zuhören": "zuhoeren",
+  "zeigen": "zeigen",
+  "Bienen": "die-biene",
+  "Vögel": "der-vogel",
+  "Igel": "der-igel",
+  "Biologin": "die-biologin",
+  "Nachbarschaft": "die-nachbarschaft",
+  "zweiundvierzig": "zweiundvierzig",
+  "dreiundvierzig": "dreiundvierzig",
+  "Vogelarten": "die-vogelart",
+  "gezählt": "zaehlen",
+  "stimmt": "stimmen",
+  "ihm": "ihm",
+  "Video": "das-video",
+  "drehen": "drehen",
+  "funktionieren": "funktionieren",
+  "deiner": "dein",
+  "erwarten": "erwarten",
+  "nie": "nie",
+  "hält": "halten",
+  "hoch": "hoch",
+  "still": "still",
+  "natürlich": "natuerlich",
+  "Verbindungen": "die-verbindung",
+  "bedeuten": "bedeuten",
+  "Geld": "das-geld",
+  "lieber": "lieber",
+  "Radwege": "der-radweg",
+  "ausgeben": "ausgeben",
+  "Seiten": "die-seite",
+  "Erde": "die-erde",
+  "zwar": "zwar",
+  "teurer": "teuer",
+  "hochgeladen": "hochladen",
+  "überall": "ueberall",
+  "geteilt": "teilen",
+  "mal": "mal",
+  "gerade": "gerade",
+  "Million": "die-million",
+  "doch": "doch",
+  "Kommentaren": "der-kommentar",
+  "meisten": "die-meisten",
+  "begeistert": "begeistert",
+  "Informationen": "die-information",
+  "verbreitet": "verbreiten",
+  "behauptet": "behaupten",
+  "Roboter": "der-roboter",
+  "bezahlt": "bezahlen",
+  "Frechheit": "die-frechheit",
+  "Nachmittag": "der-nachmittag",
+  "Redaktion": "die-redaktion",
+  "Interview": "das-interview",
+  "vorsichtig": "vorsichtig",
+  "Internet": "das-internet",
+  "Zusammenhang": "der-zusammenhang",
+  "gerissen": "reissen",
+  "nenne": "nennen",
+  "Fakten": "der-fakt",
+  "hundert": "hundert",
+  "aufgenommen": "aufnehmen",
+  "gesendet": "senden",
+  "großartig": "grossartig",
+  "geschnitten": "schneiden",
+  "Glück": "das-glueck",
+  "Journalisten": "der-journalist",
+  "gestohlen": "stehlen",
+  "Durchschnitt": "der-durchschnitt",
+  "Male": "das-mal",
+  "Grund": "der-grund",
+  "Schule": "die-schule",
+  "Norden": "der-norden",
+  "Versuch": "der-versuch",
+  "gestartet": "starten",
+  "während": "waehrend",
+  "Unterrichts": "der-unterricht",
+  "Geräte": "das-geraet",
+  "Schrank": "der-schrank",
+  "aufbewahrt": "aufbewahren",
+  "Regel": "die-regel",
+  "Schülern": "der-schueler",
+  "kritisiert": "kritisieren",
+  "einigen": "einige",
+  "Stimmung": "die-stimmung",
+  "jedoch": "jedoch",
+  "geändert": "sich-aendern",
+  "wieder": "wieder",
+  "geredet": "reden",
+  "Lehrer": "der-lehrer",
+  "betonen": "betonen",
+  "Technik": "die-technik",
+  "verboten": "verbieten",
+  "bestimmte": "bestimmt",
+  "Aufgaben": "die-aufgabe",
+  "weiterhin": "weiterhin",
+  "darum": "darum",
+  "selbst": "selbst",
+  "entscheiden": "entscheiden",
+  "wann": "wann",
+  "Rathaus": "das-rathaus",
+  "betrat": "betreten",
+  "Saal": "der-saal",
+  "voll": "voll",
+  "obwohl": "obwohl",
+  "stark": "stark",
+  "regnete": "regnen",
+  "regnet": "regnen",
+  "vierhundert": "vierhundert",
+  "entwickelt": "entwickeln",
+  "fünfzig": "fuenfzig",
+  "Schatten": "der-schatten",
+  "Pendler": "der-pendler",
+  "nervös": "nervoes",
+  "vorne": "vorne",
+  "verbindet": "verbinden",
+  "elftausend": "elftausend",
+  "Moment": "der-moment",
+  "vollkommen": "vollkommen",
+  "abstimmen": "abstimmen",
+  "stattdessen": "stattdessen",
+  "Buslinie": "die-buslinie",
+  "jubelten": "jubeln",
+  "weinte": "weinen",
+  "später": "spaeter",
+  "zugab": "zugeben",
+  "Entscheidung": "die-entscheidung",
+  "gefallen": "eine-entscheidung",
+  "Diskussion": "die-diskussion",
+  "weiter": "weitergehen",
+  "denen": "denen",
+  "solche": "solche",
+  "mitreden": "mitreden",
+  "dauert": "dauern",
+  "führt": "fuehren",
+  "meistens": "meistens",
+  "Lösungen": "die-loesung",
+  "reicht": "ausreichen",
+  "Land": "das-land",
+  "denken": "denken",
+  "diesmal": "diesmal",
+  "wach": "wach",
+  "Mund": "der-mund",
+  "kaum": "kaum",
+  "vorbereitet": "vorbereitet",
+  "Tüte": "die-tuete",
+  "Zimt": "der-zimt",
+  "hungrig": "hungrig",
+  "Prüfungszentrum": "das-pruefungszentrum",
+  "eingesammelt": "einsammeln",
+  "beim": "beim",
+  "sogar": "sogar",
+  "Durchsage": "die-durchsage",
+  "Partner": "der-partner",
+  "vorschlagen": "vorschlagen",
+  "Brief": "der-brief",
+  "Briefkasten": "der-briefkasten",
+  "bestanden": "bestehen",
+  "euch": "euch",
+  "beigebracht": "beibringen",
+  "August": "der-august",
+  "sechzehn": "sechzehn",
+  "Getränke": "das-getraenk",
+  "gesorgt": "sorgen",
+  "kümmert": "sich-kuemmern",
+  "Bescheid": "bescheid-sagen",
+  "ob": "ob",
+  "extra": "extra",
+  "her": "her",
+  "kennenzulernen": "kennenlernen",
+  "eure": "euer",
+  "neben": "neben"
+ },
+ "words": {
+  "sein": {
+   "de": "sein",
+   "pt": "ser, estar",
+   "note": "ich bin, du bist, er ist"
+  },
+  "neu": {
+   "de": "neu",
+   "pt": "novo"
+  },
+  "in": {
+   "de": "in",
+   "pt": "em"
+  },
+  "sie": {
+   "de": "sie",
+   "pt": "ela",
+   "note": "Com verbo no plural, sie também é eles ou elas."
+  },
+  "sie-pl": {
+   "de": "sie",
+   "pt": "eles, elas"
+  },
+  "kommen": {
+   "de": "kommen",
+   "pt": "vir",
+   "note": "Perfekt: ist gekommen"
+  },
+  "aus": {
+   "de": "aus",
+   "pt": "de (origem)",
+   "note": "Pede dativo."
+  },
+  "heute": {
+   "de": "heute",
+   "pt": "hoje"
+  },
+  "stehen": {
+   "de": "stehen",
+   "pt": "estar em pé, estar (num lugar)"
+  },
+  "vor": {
+   "de": "vor",
+   "pt": "em frente a"
+  },
+  "der": {
+   "de": "der",
+   "pt": "o, a (artigo)",
+   "note": "der masculino, die feminino, das neutro. Den é acusativo e dem é dativo. No meio da frase também é o relativo que."
+  },
+  "das-isso": {
+   "de": "das",
+   "pt": "isso, este"
+  },
+  "das-haus": {
+   "de": "das Haus",
+   "pt": "casa, prédio",
+   "art": "das",
+   "plural": "die Häuser"
+  },
+  "die-nummer": {
+   "de": "die Nummer",
+   "pt": "número",
+   "art": "die",
+   "plural": "die Nummern"
+  },
+  "acht": {
+   "de": "acht",
+   "pt": "oito"
+  },
+  "ein": {
+   "de": "ein",
+   "pt": "um, uma",
+   "note": "Einen é o acusativo masculino."
+  },
+  "der-mann": {
+   "de": "der Mann",
+   "pt": "homem",
+   "art": "der",
+   "plural": "die Männer"
+  },
+  "oeffnen": {
+   "de": "öffnen",
+   "pt": "abrir"
+  },
+  "die-tuer": {
+   "de": "die Tür",
+   "pt": "porta",
+   "art": "die",
+   "plural": "die Türen"
+  },
+  "der-tag": {
+   "de": "der Tag",
+   "pt": "dia",
+   "art": "der",
+   "plural": "die Tage",
+   "note": "Guten Tag é bom dia ou boa tarde."
+  },
+  "gut": {
+   "de": "gut",
+   "pt": "bom, bem"
+  },
+  "wer": {
+   "de": "wer",
+   "pt": "quem"
+  },
+  "u-sie": {
+   "de": "Sie",
+   "pt": "o senhor, a senhora",
+   "note": "Forma de respeito, sempre com maiúscula."
+  },
+  "hallo": {
+   "de": "hallo",
+   "pt": "oi, alô"
+  },
+  "ich": {
+   "de": "ich",
+   "pt": "eu"
+  },
+  "heissen": {
+   "de": "heißen",
+   "pt": "chamar-se"
+  },
+  "wohnen": {
+   "de": "wohnen",
+   "pt": "morar"
+  },
+  "jetzt": {
+   "de": "jetzt",
+   "pt": "agora"
+  },
+  "hier": {
+   "de": "hier",
+   "pt": "aqui"
+  },
+  "ach-so": {
+   "de": "ach so",
+   "pt": "ah, entendi"
+  },
+  "so": {
+   "de": "so",
+   "pt": "tão, assim"
+  },
+  "der-herr": {
+   "de": "der Herr",
+   "pt": "senhor",
+   "art": "der",
+   "plural": "die Herren",
+   "note": "Herrn no acusativo e no dativo."
+  },
+  "woher": {
+   "de": "woher",
+   "pt": "de onde"
+  },
+  "lernen": {
+   "de": "lernen",
+   "pt": "aprender, estudar"
+  },
+  "das-deutsch": {
+   "de": "das Deutsch",
+   "pt": "alemão (língua)",
+   "art": "das",
+   "note": "Usa-se quase sempre sem artigo."
+  },
+  "und": {
+   "de": "und",
+   "pt": "e"
+  },
+  "was": {
+   "de": "was",
+   "pt": "o que"
+  },
+  "machen": {
+   "de": "machen",
+   "pt": "fazer",
+   "note": "Perfekt: hat gemacht"
+  },
+  "arbeiten": {
+   "de": "arbeiten",
+   "pt": "trabalhar"
+  },
+  "das-museum": {
+   "de": "das Museum",
+   "pt": "museu",
+   "art": "das",
+   "plural": "die Museen"
+  },
+  "sehr": {
+   "de": "sehr",
+   "pt": "muito"
+  },
+  "das-wort": {
+   "de": "das Wort",
+   "pt": "palavra",
+   "art": "das",
+   "plural": "die Wörter"
+  },
+  "willkommen": {
+   "de": "willkommen",
+   "pt": "bem-vindo"
+  },
+  "danke": {
+   "de": "danke",
+   "pt": "obrigado"
+  },
+  "die-wohnung": {
+   "de": "die Wohnung",
+   "pt": "apartamento",
+   "art": "die",
+   "plural": "die Wohnungen"
+  },
+  "haben": {
+   "de": "haben",
+   "pt": "ter",
+   "note": "ich habe, du hast, er hat. Também forma o Perfekt."
+  },
+  "das-zimmer": {
+   "de": "das Zimmer",
+   "pt": "quarto, cômodo",
+   "art": "das",
+   "plural": "die Zimmer"
+  },
+  "die-kueche": {
+   "de": "die Küche",
+   "pt": "cozinha",
+   "art": "die",
+   "plural": "die Küchen"
+  },
+  "das-bad": {
+   "de": "das Bad",
+   "pt": "banheiro",
+   "art": "das",
+   "plural": "die Bäder"
+  },
+  "schoen": {
+   "de": "schön",
+   "pt": "bonito"
+  },
+  "aber": {
+   "de": "aber",
+   "pt": "mas"
+  },
+  "leer": {
+   "de": "leer",
+   "pt": "vazio"
+  },
+  "kein": {
+   "de": "kein",
+   "pt": "nenhum, não",
+   "note": "Nega substantivos: kein Bett, keinen Tisch."
+  },
+  "der-tisch": {
+   "de": "der Tisch",
+   "pt": "mesa",
+   "art": "der",
+   "plural": "die Tische"
+  },
+  "der-stuhl": {
+   "de": "der Stuhl",
+   "pt": "cadeira",
+   "art": "der",
+   "plural": "die Stühle"
+  },
+  "das-bett": {
+   "de": "das Bett",
+   "pt": "cama",
+   "art": "das",
+   "plural": "die Betten"
+  },
+  "am": {
+   "de": "am",
+   "pt": "no, na, perto de (an + dem)",
+   "note": "Com dias e partes do dia: am Montag, am Abend."
+  },
+  "das-fenster": {
+   "de": "das Fenster",
+   "pt": "janela",
+   "art": "das",
+   "plural": "die Fenster"
+  },
+  "nur": {
+   "de": "nur",
+   "pt": "só, apenas"
+  },
+  "der-karton": {
+   "de": "der Karton",
+   "pt": "caixa de papelão",
+   "art": "der",
+   "plural": "die Kartons"
+  },
+  "sprechen": {
+   "de": "sprechen",
+   "pt": "falar"
+  },
+  "die-hilfe": {
+   "de": "die Hilfe",
+   "pt": "ajuda, socorro",
+   "art": "die"
+  },
+  "da": {
+   "de": "da",
+   "pt": "aí, lá"
+  },
+  "da-dann": {
+   "de": "da",
+   "pt": "aí, então"
+  },
+  "sehen": {
+   "de": "sehen",
+   "pt": "ver",
+   "note": "Perfekt: hat gesehen"
+  },
+  "der-papagei": {
+   "de": "der Papagei",
+   "pt": "papagaio",
+   "art": "der",
+   "plural": "die Papageien"
+  },
+  "der-zettel": {
+   "de": "der Zettel",
+   "pt": "bilhete",
+   "art": "der",
+   "plural": "die Zettel"
+  },
+  "brauchen": {
+   "de": "brauchen",
+   "pt": "precisar de"
+  },
+  "es": {
+   "de": "es",
+   "pt": "isso, ele, ela (neutro)",
+   "note": "Em es ist fünf Uhr, não se traduz."
+  },
+  "fuenf": {
+   "de": "fünf",
+   "pt": "cinco"
+  },
+  "die-uhr": {
+   "de": "die Uhr",
+   "pt": "hora, relógio",
+   "art": "die",
+   "plural": "die Uhren"
+  },
+  "wollen": {
+   "de": "wollen",
+   "pt": "querer",
+   "note": "ich will, du willst, er will"
+  },
+  "schlafen": {
+   "de": "schlafen",
+   "pt": "dormir"
+  },
+  "der-morgen": {
+   "de": "der Morgen",
+   "pt": "manhã",
+   "art": "der",
+   "plural": "die Morgen",
+   "note": "Guten Morgen é bom dia, só de manhã."
+  },
+  "nein": {
+   "de": "nein",
+   "pt": "não"
+  },
+  "muessen": {
+   "de": "müssen",
+   "pt": "ter que, precisar"
+  },
+  "erst": {
+   "de": "erst",
+   "pt": "só, somente (ainda cedo)"
+  },
+  "um": {
+   "de": "um",
+   "pt": "às (hora)"
+  },
+  "um-ort": {
+   "de": "um",
+   "pt": "em volta de",
+   "note": "Pede acusativo."
+  },
+  "sieben": {
+   "de": "sieben",
+   "pt": "sete"
+  },
+  "aufstehen": {
+   "de": "aufstehen",
+   "pt": "levantar-se",
+   "note": "Perfekt: ist aufgestanden"
+  },
+  "koennen": {
+   "de": "können",
+   "pt": "poder, conseguir",
+   "note": "ich kann, du kannst, er kann"
+  },
+  "nicht": {
+   "de": "nicht",
+   "pt": "não",
+   "note": "Nega verbos e adjetivos."
+  },
+  "leise": {
+   "de": "leise",
+   "pt": "baixo, quieto"
+  },
+  "sechs": {
+   "de": "sechs",
+   "pt": "seis"
+  },
+  "singen": {
+   "de": "singen",
+   "pt": "cantar"
+  },
+  "er": {
+   "de": "er",
+   "pt": "ele"
+  },
+  "halb-uhr": {
+   "de": "halb",
+   "pt": "meia hora antes de",
+   "note": "Halb sieben é seis e meia."
+  },
+  "halb": {
+   "de": "halb",
+   "pt": "meio"
+  },
+  "spielen": {
+   "de": "spielen",
+   "pt": "brincar, jogar, tocar"
+  },
+  "das-telefon": {
+   "de": "das Telefon",
+   "pt": "telefone",
+   "art": "das",
+   "plural": "die Telefone"
+  },
+  "ring": {
+   "de": "ring",
+   "pt": "trim (som do telefone)"
+  },
+  "mehr": {
+   "de": "mehr",
+   "pt": "mais",
+   "note": "Nicht mehr é não mais."
+  },
+  "na-gut": {
+   "de": "na gut",
+   "pt": "tá bom"
+  },
+  "der-kaffee": {
+   "de": "der Kaffee",
+   "pt": "café",
+   "art": "der",
+   "plural": "die Kaffees"
+  },
+  "moechten": {
+   "de": "möchten",
+   "pt": "querer (com educação)"
+  },
+  "du": {
+   "de": "du",
+   "pt": "você"
+  },
+  "duerfen": {
+   "de": "dürfen",
+   "pt": "poder, ter permissão"
+  },
+  "trinken": {
+   "de": "trinken",
+   "pt": "beber"
+  },
+  "das-wasser": {
+   "de": "das Wasser",
+   "pt": "água",
+   "art": "das"
+  },
+  "neun": {
+   "de": "neun",
+   "pt": "nove"
+  },
+  "im": {
+   "de": "im",
+   "pt": "no, na (in + dem)"
+  },
+  "muede": {
+   "de": "müde",
+   "pt": "cansado, com sono"
+  },
+  "drei": {
+   "de": "drei",
+   "pt": "três"
+  },
+  "das-broetchen": {
+   "de": "das Brötchen",
+   "pt": "pãozinho",
+   "art": "das",
+   "plural": "die Brötchen"
+  },
+  "bitte": {
+   "de": "bitte",
+   "pt": "por favor"
+  },
+  "der-samstag": {
+   "de": "der Samstag",
+   "pt": "sábado",
+   "art": "der",
+   "plural": "die Samstage"
+  },
+  "einkaufen": {
+   "de": "einkaufen",
+   "pt": "fazer compras",
+   "note": "Separável: kauft ... ein"
+  },
+  "mitkommen": {
+   "de": "mitkommen",
+   "pt": "ir junto",
+   "note": "Separável: kommt ... mit"
+  },
+  "die-baeckerei": {
+   "de": "die Bäckerei",
+   "pt": "padaria",
+   "art": "die",
+   "plural": "die Bäckereien"
+  },
+  "aufmachen": {
+   "de": "aufmachen",
+   "pt": "abrir",
+   "note": "Separável: macht ... auf"
+  },
+  "nehmen": {
+   "de": "nehmen",
+   "pt": "pegar, levar"
+  },
+  "zehn": {
+   "de": "zehn",
+   "pt": "dez"
+  },
+  "der-hunger": {
+   "de": "der Hunger",
+   "pt": "fome",
+   "art": "der"
+  },
+  "der-kuchen": {
+   "de": "der Kuchen",
+   "pt": "bolo",
+   "art": "der",
+   "plural": "die Kuchen"
+  },
+  "die-frau": {
+   "de": "die Frau",
+   "pt": "senhora, mulher",
+   "art": "die",
+   "plural": "die Frauen"
+  },
+  "lachen": {
+   "de": "lachen",
+   "pt": "rir",
+   "note": "Perfekt: hat gelacht"
+  },
+  "einpacken": {
+   "de": "einpacken",
+   "pt": "embrulhar",
+   "note": "Separável: packt ... ein"
+  },
+  "das-stueck": {
+   "de": "das Stück",
+   "pt": "pedaço",
+   "art": "das",
+   "plural": "die Stücke"
+  },
+  "das-macht": {
+   "de": "das macht",
+   "pt": "dá, custa (total)",
+   "art": "das"
+  },
+  "zwei": {
+   "de": "zwei",
+   "pt": "dois"
+  },
+  "der-euro": {
+   "de": "der Euro",
+   "pt": "euro",
+   "art": "der",
+   "plural": "die Euros"
+  },
+  "vierzig": {
+   "de": "vierzig",
+   "pt": "quarenta"
+  },
+  "das-geschenk": {
+   "de": "das Geschenk",
+   "pt": "presente",
+   "art": "das",
+   "plural": "die Geschenke"
+  },
+  "viel": {
+   "de": "viel",
+   "pt": "muito"
+  },
+  "der-dank": {
+   "de": "der Dank",
+   "pt": "agradecimento",
+   "art": "der",
+   "note": "Vielen Dank é muito obrigado."
+  },
+  "wiederkommen": {
+   "de": "wiederkommen",
+   "pt": "voltar",
+   "note": "Separável: kommt ... wieder"
+  },
+  "bald": {
+   "de": "bald",
+   "pt": "logo, em breve"
+  },
+  "tschues": {
+   "de": "tschüs",
+   "pt": "tchau"
+  },
+  "gehen": {
+   "de": "gehen",
+   "pt": "ir, andar",
+   "note": "Es geht mir gut é estou bem."
+  },
+  "der-kopf": {
+   "de": "der Kopf",
+   "pt": "cabeça",
+   "art": "der",
+   "plural": "die Köpfe"
+  },
+  "wehtun": {
+   "de": "wehtun",
+   "pt": "doer",
+   "note": "Separável: tut ... weh"
+  },
+  "ihr": {
+   "de": "ihr",
+   "pt": "para ela; dela, deles"
+  },
+  "mein": {
+   "de": "mein",
+   "pt": "meu"
+  },
+  "der-hals": {
+   "de": "der Hals",
+   "pt": "pescoço, garganta",
+   "art": "der",
+   "plural": "die Hälse"
+  },
+  "mir": {
+   "de": "mir",
+   "pt": "me, para mim",
+   "note": "Dativo de ich."
+  },
+  "auch": {
+   "de": "auch",
+   "pt": "também"
+  },
+  "zur": {
+   "de": "zur",
+   "pt": "à, para a (zu + der)"
+  },
+  "die-aerztin": {
+   "de": "die Ärztin",
+   "pt": "médica",
+   "art": "die",
+   "plural": "die Ärztinnen",
+   "note": "Médico é der Arzt."
+  },
+  "fahren": {
+   "de": "fahren",
+   "pt": "ir (com veículo)",
+   "note": "Perfekt: ist gefahren"
+  },
+  "mit": {
+   "de": "mit",
+   "pt": "com, de (transporte)",
+   "note": "Pede dativo."
+  },
+  "der-bus": {
+   "de": "der Bus",
+   "pt": "ônibus",
+   "art": "der",
+   "plural": "die Busse"
+  },
+  "sitzen": {
+   "de": "sitzen",
+   "pt": "estar sentado"
+  },
+  "auf": {
+   "de": "auf",
+   "pt": "em cima de, em"
+  },
+  "die-schulter": {
+   "de": "die Schulter",
+   "pt": "ombro",
+   "art": "die",
+   "plural": "die Schultern"
+  },
+  "fehlen": {
+   "de": "fehlen",
+   "pt": "faltar",
+   "note": "Was fehlt Ihnen? é a pergunta do médico: o que você tem?"
+  },
+  "u-ihnen": {
+   "de": "Ihnen",
+   "pt": "ao senhor, à senhora",
+   "note": "Dativo de Sie."
+  },
+  "der-husten": {
+   "de": "der Husten",
+   "pt": "tosse",
+   "art": "der"
+  },
+  "ein-bisschen": {
+   "de": "ein bisschen",
+   "pt": "um pouco"
+  },
+  "das-fieber": {
+   "de": "das Fieber",
+   "pt": "febre",
+   "art": "das"
+  },
+  "hust": {
+   "de": "hust",
+   "pt": "cof (som da tosse)"
+  },
+  "oh": {
+   "de": "oh",
+   "pt": "ah, oh"
+  },
+  "gesund": {
+   "de": "gesund",
+   "pt": "saudável"
+  },
+  "nachmachen": {
+   "de": "nachmachen",
+   "pt": "imitar",
+   "note": "Separável: macht ... nach"
+  },
+  "alles": {
+   "de": "alles",
+   "pt": "tudo"
+  },
+  "der-tee": {
+   "de": "der Tee",
+   "pt": "chá",
+   "art": "der",
+   "plural": "die Tees"
+  },
+  "der-honig": {
+   "de": "der Honig",
+   "pt": "mel",
+   "art": "der"
+  },
+  "bleiben": {
+   "de": "bleiben",
+   "pt": "ficar"
+  },
+  "der-abend": {
+   "de": "der Abend",
+   "pt": "noite (até dormir)",
+   "art": "der",
+   "plural": "die Abende"
+  },
+  "bringen": {
+   "de": "bringen",
+   "pt": "trazer, levar"
+  },
+  "die-nachbarin": {
+   "de": "die Nachbarin",
+   "pt": "vizinha",
+   "art": "die",
+   "plural": "die Nachbarinnen"
+  },
+  "die-suppe": {
+   "de": "die Suppe",
+   "pt": "sopa",
+   "art": "die",
+   "plural": "die Suppen"
+  },
+  "helfen": {
+   "de": "helfen",
+   "pt": "ajudar",
+   "note": "Pede dativo: hilft mir."
+  },
+  "offen": {
+   "de": "offen",
+   "pt": "aberto"
+  },
+  "weg": {
+   "de": "weg",
+   "pt": "sumido, embora"
+  },
+  "wo": {
+   "de": "wo",
+   "pt": "onde"
+  },
+  "laufen": {
+   "de": "laufen",
+   "pt": "correr, andar"
+  },
+  "durch": {
+   "de": "durch",
+   "pt": "através de, por",
+   "note": "Pede acusativo."
+  },
+  "die-strasse": {
+   "de": "die Straße",
+   "pt": "rua",
+   "art": "die",
+   "plural": "die Straßen"
+  },
+  "der-park": {
+   "de": "der Park",
+   "pt": "parque",
+   "art": "der",
+   "plural": "die Parks"
+  },
+  "die-entschuldigung": {
+   "de": "die Entschuldigung",
+   "pt": "desculpa, com licença",
+   "art": "die",
+   "plural": "die Entschuldigungen"
+  },
+  "suchen": {
+   "de": "suchen",
+   "pt": "procurar"
+  },
+  "geradeaus": {
+   "de": "geradeaus",
+   "pt": "em frente, reto"
+  },
+  "bis": {
+   "de": "bis",
+   "pt": "até"
+  },
+  "die-ampel": {
+   "de": "die Ampel",
+   "pt": "semáforo",
+   "art": "die",
+   "plural": "die Ampeln"
+  },
+  "dann": {
+   "de": "dann",
+   "pt": "depois, então"
+  },
+  "nach": {
+   "de": "nach",
+   "pt": "para (cidade, direção)",
+   "note": "Pede dativo."
+  },
+  "nach-zeit": {
+   "de": "nach",
+   "pt": "depois de",
+   "note": "Pede dativo."
+  },
+  "links": {
+   "de": "links",
+   "pt": "à esquerda"
+  },
+  "an": {
+   "de": "an",
+   "pt": "em, junto a"
+  },
+  "treffen": {
+   "de": "treffen",
+   "pt": "encontrar",
+   "note": "Perfekt: hat getroffen"
+  },
+  "fliegen": {
+   "de": "fliegen",
+   "pt": "voar"
+  },
+  "immer": {
+   "de": "immer",
+   "pt": "sempre"
+  },
+  "zum": {
+   "de": "zum",
+   "pt": "ao, para o (zu + dem)"
+  },
+  "der-markt": {
+   "de": "der Markt",
+   "pt": "feira, mercado",
+   "art": "der",
+   "plural": "die Märkte"
+  },
+  "gegenueber": {
+   "de": "gegenüber",
+   "pt": "em frente a, do outro lado",
+   "note": "Pede dativo."
+  },
+  "die-kirche": {
+   "de": "die Kirche",
+   "pt": "igreja",
+   "art": "die",
+   "plural": "die Kirchen"
+  },
+  "dort": {
+   "de": "dort",
+   "pt": "lá"
+  },
+  "hoeren": {
+   "de": "hören",
+   "pt": "ouvir",
+   "note": "Perfekt: hat gehört"
+  },
+  "die-stimme": {
+   "de": "die Stimme",
+   "pt": "voz",
+   "art": "die",
+   "plural": "die Stimmen"
+  },
+  "der-apfel": {
+   "de": "der Apfel",
+   "pt": "maçã",
+   "art": "der",
+   "plural": "die Äpfel"
+  },
+  "frisch": {
+   "de": "frisch",
+   "pt": "fresco"
+  },
+  "bei": {
+   "de": "bei",
+   "pt": "com, junto a, na casa de",
+   "note": "Pede dativo."
+  },
+  "der-verkaeufer": {
+   "de": "der Verkäufer",
+   "pt": "vendedor",
+   "art": "der",
+   "plural": "die Verkäufer"
+  },
+  "verkaufen": {
+   "de": "verkaufen",
+   "pt": "vender"
+  },
+  "nach-hause": {
+   "de": "nach Hause",
+   "pt": "para casa",
+   "note": "Estar em casa é zu Hause."
+  },
+  "ohne": {
+   "de": "ohne",
+   "pt": "sem",
+   "note": "Pede acusativo."
+  },
+  "der-montag": {
+   "de": "der Montag",
+   "pt": "segunda-feira",
+   "art": "der",
+   "plural": "die Montage"
+  },
+  "das-wochenende": {
+   "de": "das Wochenende",
+   "pt": "fim de semana",
+   "art": "das",
+   "plural": "die Wochenenden"
+  },
+  "der-freund": {
+   "de": "der Freund",
+   "pt": "amigo",
+   "art": "der",
+   "plural": "die Freunde"
+  },
+  "wir": {
+   "de": "wir",
+   "pt": "nós"
+  },
+  "grillen": {
+   "de": "grillen",
+   "pt": "fazer churrasco",
+   "note": "Perfekt: hat gegrillt"
+  },
+  "die-musik": {
+   "de": "die Musik",
+   "pt": "música",
+   "art": "die"
+  },
+  "der-sonntag": {
+   "de": "der Sonntag",
+   "pt": "domingo",
+   "art": "der",
+   "plural": "die Sonntage"
+  },
+  "das-buch": {
+   "de": "das Buch",
+   "pt": "livro",
+   "art": "das",
+   "plural": "die Bücher"
+  },
+  "lesen": {
+   "de": "lesen",
+   "pt": "ler",
+   "note": "Perfekt: hat gelesen"
+  },
+  "falsch": {
+   "de": "falsch",
+   "pt": "errado"
+  },
+  "sagen": {
+   "de": "sagen",
+   "pt": "dizer"
+  },
+  "ganz": {
+   "de": "ganz",
+   "pt": "inteiro; bem (ganz ruhig)"
+  },
+  "die-serie": {
+   "de": "die Serie",
+   "pt": "série",
+   "art": "die",
+   "plural": "die Serien"
+  },
+  "die-schokolade": {
+   "de": "die Schokolade",
+   "pt": "chocolate",
+   "art": "die",
+   "plural": "die Schokoladen"
+  },
+  "essen": {
+   "de": "essen",
+   "pt": "comer",
+   "note": "Perfekt: hat gegessen"
+  },
+  "alle": {
+   "de": "alle",
+   "pt": "todos"
+  },
+  "frueh": {
+   "de": "früh",
+   "pt": "cedo"
+  },
+  "der-bahnhof": {
+   "de": "der Bahnhof",
+   "pt": "estação de trem",
+   "art": "der",
+   "plural": "die Bahnhöfe"
+  },
+  "der-zug": {
+   "de": "der Zug",
+   "pt": "trem",
+   "art": "der",
+   "plural": "die Züge"
+  },
+  "dreissig": {
+   "de": "dreißig",
+   "pt": "trinta"
+  },
+  "die-minute": {
+   "de": "die Minute",
+   "pt": "minuto",
+   "art": "die",
+   "plural": "die Minuten"
+  },
+  "die-verspaetung": {
+   "de": "die Verspätung",
+   "pt": "atraso",
+   "art": "die",
+   "plural": "die Verspätungen"
+  },
+  "die-bank": {
+   "de": "die Bank",
+   "pt": "banco (de sentar)",
+   "art": "die",
+   "plural": "die Bänke",
+   "note": "O banco de dinheiro também é die Bank, com plural die Banken."
+  },
+  "einschlafen": {
+   "de": "einschlafen",
+   "pt": "adormecer",
+   "note": "Perfekt: ist eingeschlafen"
+  },
+  "die-stunde": {
+   "de": "die Stunde",
+   "pt": "hora (duração)",
+   "art": "die",
+   "plural": "die Stunden"
+  },
+  "ankommen": {
+   "de": "ankommen",
+   "pt": "chegar",
+   "note": "Perfekt: ist angekommen"
+  },
+  "aufwachen": {
+   "de": "aufwachen",
+   "pt": "acordar",
+   "note": "Perfekt: ist aufgewacht"
+  },
+  "schnell": {
+   "de": "schnell",
+   "pt": "rápido"
+  },
+  "einsteigen": {
+   "de": "einsteigen",
+   "pt": "embarcar, entrar",
+   "note": "Perfekt: ist eingestiegen"
+  },
+  "der-mittag": {
+   "de": "der Mittag",
+   "pt": "meio-dia",
+   "art": "der",
+   "plural": "die Mittage"
+  },
+  "der-wecker": {
+   "de": "der Wecker",
+   "pt": "despertador",
+   "art": "der",
+   "plural": "die Wecker"
+  },
+  "best": {
+   "de": "best-",
+   "pt": "melhor"
+  },
+  "endlich": {
+   "de": "endlich",
+   "pt": "finalmente"
+  },
+  "die-moebel": {
+   "de": "die Möbel",
+   "pt": "móveis",
+   "art": "die",
+   "note": "Quase sempre no plural."
+  },
+  "kaufen": {
+   "de": "kaufen",
+   "pt": "comprar",
+   "note": "Perfekt: hat gekauft"
+  },
+  "das-sofa": {
+   "de": "das Sofa",
+   "pt": "sofá",
+   "art": "das",
+   "plural": "die Sofas"
+  },
+  "zusammen": {
+   "de": "zusammen",
+   "pt": "juntos"
+  },
+  "tragen": {
+   "de": "tragen",
+   "pt": "carregar, vestir",
+   "note": "Perfekt: hat getragen"
+  },
+  "puh": {
+   "de": "puh",
+   "pt": "ufa"
+  },
+  "schwer": {
+   "de": "schwer",
+   "pt": "pesado, difícil"
+  },
+  "wohin": {
+   "de": "wohin",
+   "pt": "para onde"
+  },
+  "stellen": {
+   "de": "stellen",
+   "pt": "pôr (em pé)",
+   "note": "Movimento: wohin? Já posto: stehen."
+  },
+  "die-wand": {
+   "de": "die Wand",
+   "pt": "parede",
+   "art": "die",
+   "plural": "die Wände"
+  },
+  "unter": {
+   "de": "unter",
+   "pt": "embaixo de"
+  },
+  "das-bild": {
+   "de": "das Bild",
+   "pt": "quadro, imagem",
+   "art": "das",
+   "plural": "die Bilder"
+  },
+  "die-lampe": {
+   "de": "die Lampe",
+   "pt": "abajur, luminária",
+   "art": "die",
+   "plural": "die Lampen"
+  },
+  "schauen": {
+   "de": "schauen",
+   "pt": "olhar"
+  },
+  "ans": {
+   "de": "ans",
+   "pt": "na, junto a (an + das)"
+  },
+  "legen": {
+   "de": "legen",
+   "pt": "pôr (deitado)",
+   "note": "Movimento: wohin? Já posto: liegen."
+  },
+  "das-kissen": {
+   "de": "das Kissen",
+   "pt": "almofada, travesseiro",
+   "art": "das",
+   "plural": "die Kissen"
+  },
+  "haengen": {
+   "de": "hängen",
+   "pt": "pendurar, estar pendurado"
+  },
+  "ueber": {
+   "de": "über",
+   "pt": "acima de, sobre"
+  },
+  "der-teppich": {
+   "de": "der Teppich",
+   "pt": "tapete",
+   "art": "der",
+   "plural": "die Teppiche"
+  },
+  "zwischen": {
+   "de": "zwischen",
+   "pt": "entre"
+  },
+  "fertig": {
+   "de": "fertig",
+   "pt": "pronto"
+  },
+  "liegen": {
+   "de": "liegen",
+   "pt": "estar deitado, estar (sobre algo)"
+  },
+  "hinter": {
+   "de": "hinter",
+   "pt": "atrás de"
+  },
+  "verstehen": {
+   "de": "verstehen",
+   "pt": "entender",
+   "note": "Perfekt: hat verstanden"
+  },
+  "scheinen": {
+   "de": "scheinen",
+   "pt": "brilhar"
+  },
+  "die-sonne": {
+   "de": "die Sonne",
+   "pt": "sol",
+   "art": "die",
+   "plural": "die Sonnen"
+  },
+  "sein-dele": {
+   "de": "sein",
+   "pt": "dele"
+  },
+  "der-platz": {
+   "de": "der Platz",
+   "pt": "lugar, vaga",
+   "art": "der",
+   "plural": "die Plätze"
+  },
+  "mitnehmen": {
+   "de": "mitnehmen",
+   "pt": "levar junto",
+   "note": "Separável: nimmt ... mit"
+  },
+  "weil": {
+   "de": "weil",
+   "pt": "porque",
+   "note": "O verbo vai para o fim."
+  },
+  "allein": {
+   "de": "allein",
+   "pt": "sozinho"
+  },
+  "wenn": {
+   "de": "wenn",
+   "pt": "se, quando",
+   "note": "O verbo vai para o fim."
+  },
+  "das-buero": {
+   "de": "das Büro",
+   "pt": "escritório",
+   "art": "das",
+   "plural": "die Büros"
+  },
+  "die-chefin": {
+   "de": "die Chefin",
+   "pt": "chefe (mulher)",
+   "art": "die",
+   "plural": "die Chefinnen"
+  },
+  "moegen": {
+   "de": "mögen",
+   "pt": "gostar de"
+  },
+  "das-tier": {
+   "de": "das Tier",
+   "pt": "animal",
+   "art": "das",
+   "plural": "die Tiere"
+  },
+  "glauben": {
+   "de": "glauben",
+   "pt": "acreditar, achar"
+  },
+  "deshalb": {
+   "de": "deshalb",
+   "pt": "por isso",
+   "note": "O verbo vem logo depois."
+  },
+  "dass": {
+   "de": "dass",
+   "pt": "que",
+   "note": "O verbo vai para o fim."
+  },
+  "jemand": {
+   "de": "jemand",
+   "pt": "alguém"
+  },
+  "interessant": {
+   "de": "interessant",
+   "pt": "interessante"
+  },
+  "warum": {
+   "de": "warum",
+   "pt": "por que"
+  },
+  "die-nuss": {
+   "de": "die Nuss",
+   "pt": "noz",
+   "art": "die",
+   "plural": "die Nüsse"
+  },
+  "laut": {
+   "de": "laut",
+   "pt": "alto (som), barulhento"
+  },
+  "finden": {
+   "de": "finden",
+   "pt": "achar, encontrar",
+   "note": "Perfekt: hat gefunden"
+  },
+  "das-kind": {
+   "de": "das Kind",
+   "pt": "criança, filho",
+   "art": "das",
+   "plural": "die Kinder"
+  },
+  "sicher": {
+   "de": "sicher",
+   "pt": "com certeza, seguro"
+  },
+  "gern": {
+   "de": "gern",
+   "pt": "com prazer, de bom grado",
+   "note": "Ich singe gern é gosto de cantar."
+  },
+  "das-heisst": {
+   "de": "das heißt",
+   "pt": "isso quer dizer",
+   "art": "das"
+  },
+  "ja": {
+   "de": "ja",
+   "pt": "sim"
+  },
+  "puenktlich": {
+   "de": "pünktlich",
+   "pt": "pontual"
+  },
+  "vor-zeit": {
+   "de": "vor",
+   "pt": "há (tempo atrás)",
+   "note": "Pede dativo: vor einem Jahr."
+  },
+  "das-jahr": {
+   "de": "das Jahr",
+   "pt": "ano",
+   "art": "das",
+   "plural": "die Jahre"
+  },
+  "die-angst": {
+   "de": "die Angst",
+   "pt": "medo",
+   "art": "die",
+   "plural": "die Ängste"
+  },
+  "angst-vor": {
+   "de": "Angst vor",
+   "pt": "medo de",
+   "note": "Pede dativo."
+  },
+  "jeder": {
+   "de": "jeder",
+   "pt": "cada, todo"
+  },
+  "das-gespraech": {
+   "de": "das Gespräch",
+   "pt": "conversa",
+   "art": "das",
+   "plural": "die Gespräche"
+  },
+  "das-handy": {
+   "de": "das Handy",
+   "pt": "celular",
+   "art": "das",
+   "plural": "die Handys"
+  },
+  "benutzen": {
+   "de": "benutzen",
+   "pt": "usar"
+  },
+  "besser": {
+   "de": "besser",
+   "pt": "melhor",
+   "note": "Comparativo de gut."
+  },
+  "als": {
+   "de": "als",
+   "pt": "do que; quando (no passado)",
+   "note": "Als Kind é quando criança."
+  },
+  "frueher": {
+   "de": "früher",
+   "pt": "antes, antigamente"
+  },
+  "zweimal": {
+   "de": "zweimal",
+   "pt": "duas vezes"
+  },
+  "pro": {
+   "de": "pro",
+   "pt": "por"
+  },
+  "die-woche": {
+   "de": "die Woche",
+   "pt": "semana",
+   "art": "die",
+   "plural": "die Wochen"
+  },
+  "der-kurs": {
+   "de": "der Kurs",
+   "pt": "curso",
+   "art": "der",
+   "plural": "die Kurse"
+  },
+  "wie": {
+   "de": "wie",
+   "pt": "como, quanto"
+  },
+  "anfangen": {
+   "de": "anfangen",
+   "pt": "começar",
+   "note": "Separável: fängt ... an"
+  },
+  "anstrengend": {
+   "de": "anstrengend",
+   "pt": "cansativo"
+  },
+  "die-arbeit": {
+   "de": "die Arbeit",
+   "pt": "trabalho, obra",
+   "art": "die",
+   "plural": "die Arbeiten"
+  },
+  "die-pause": {
+   "de": "die Pause",
+   "pt": "pausa, intervalo",
+   "art": "die",
+   "plural": "die Pausen"
+  },
+  "fast": {
+   "de": "fast",
+   "pt": "quase"
+  },
+  "perfekt": {
+   "de": "perfekt",
+   "pt": "perfeito"
+  },
+  "dieser": {
+   "de": "dieser",
+   "pt": "este, esse"
+  },
+  "die-aussprache": {
+   "de": "die Aussprache",
+   "pt": "pronúncia",
+   "art": "die",
+   "plural": "die Aussprachen"
+  },
+  "deutlich": {
+   "de": "deutlich",
+   "pt": "claro, nítido"
+  },
+  "weniger": {
+   "de": "weniger",
+   "pt": "menos"
+  },
+  "schreiben": {
+   "de": "schreiben",
+   "pt": "escrever",
+   "note": "Perfekt: hat geschrieben"
+  },
+  "der-satz": {
+   "de": "der Satz",
+   "pt": "frase",
+   "art": "der",
+   "plural": "die Sätze"
+  },
+  "die-tafel": {
+   "de": "die Tafel",
+   "pt": "quadro, lousa",
+   "art": "die",
+   "plural": "die Tafeln"
+  },
+  "klug": {
+   "de": "klug",
+   "pt": "inteligente"
+  },
+  "sondern": {
+   "de": "sondern",
+   "pt": "mas sim"
+  },
+  "ueben": {
+   "de": "üben",
+   "pt": "praticar"
+  },
+  "leider": {
+   "de": "leider",
+   "pt": "infelizmente"
+  },
+  "fleissig": {
+   "de": "fleißig",
+   "pt": "aplicado, esforçado"
+  },
+  "die-maschine": {
+   "de": "die Maschine",
+   "pt": "máquina",
+   "art": "die",
+   "plural": "die Maschinen"
+  },
+  "nachts": {
+   "de": "nachts",
+   "pt": "de noite, de madrugada"
+  },
+  "der-freitag": {
+   "de": "der Freitag",
+   "pt": "sexta-feira",
+   "art": "der",
+   "plural": "die Freitage"
+  },
+  "gross": {
+   "de": "groß",
+   "pt": "grande"
+  },
+  "das-paket": {
+   "de": "das Paket",
+   "pt": "pacote",
+   "art": "das",
+   "plural": "die Pakete"
+  },
+  "die-haustuer": {
+   "de": "die Haustür",
+   "pt": "porta do prédio",
+   "art": "die",
+   "plural": "die Haustüren"
+  },
+  "der-name": {
+   "de": "der Name",
+   "pt": "nome",
+   "art": "der",
+   "plural": "die Namen"
+  },
+  "bestellen": {
+   "de": "bestellen",
+   "pt": "encomendar, pedir"
+  },
+  "nichts": {
+   "de": "nichts",
+   "pt": "nada"
+  },
+  "vielleicht": {
+   "de": "vielleicht",
+   "pt": "talvez"
+  },
+  "gehoeren": {
+   "de": "gehören",
+   "pt": "pertencer, ser de",
+   "note": "Pede dativo: Das gehört mir."
+  },
+  "riechen": {
+   "de": "riechen",
+   "pt": "cheirar"
+  },
+  "danach": {
+   "de": "danach",
+   "pt": "depois disso"
+  },
+  "die-post": {
+   "de": "die Post",
+   "pt": "correio",
+   "art": "die"
+  },
+  "fragen": {
+   "de": "fragen",
+   "pt": "perguntar"
+  },
+  "wissen": {
+   "de": "wissen",
+   "pt": "saber"
+  },
+  "zerbrechlich": {
+   "de": "zerbrechlich",
+   "pt": "frágil"
+  },
+  "warten": {
+   "de": "warten",
+   "pt": "esperar"
+  },
+  "sich": {
+   "de": "sich",
+   "pt": "se",
+   "note": "Reflexivo de er, sie, es e Sie."
+  },
+  "sich-melden": {
+   "de": "sich melden",
+   "pt": "entrar em contato"
+  },
+  "die-mutter": {
+   "de": "die Mutter",
+   "pt": "mãe",
+   "art": "die",
+   "plural": "die Mütter"
+  },
+  "anrufen": {
+   "de": "anrufen",
+   "pt": "ligar (telefone)",
+   "note": "Separável: ruft ... an"
+  },
+  "schon": {
+   "de": "schon",
+   "pt": "já"
+  },
+  "dir": {
+   "de": "dir",
+   "pt": "te, para você",
+   "note": "Dativo de du."
+  },
+  "die-tasse": {
+   "de": "die Tasse",
+   "pt": "xícara",
+   "art": "die",
+   "plural": "die Tassen"
+  },
+  "schicken": {
+   "de": "schicken",
+   "pt": "enviar"
+  },
+  "die-mama": {
+   "de": "die Mama",
+   "pt": "mamãe, mãe",
+   "art": "die",
+   "plural": "die Mamas"
+  },
+  "vergessen": {
+   "de": "vergessen",
+   "pt": "esquecer",
+   "note": "Perfekt: hat vergessen"
+  },
+  "zu": {
+   "de": "zu",
+   "pt": "para, a; demais",
+   "note": "Com infinitivo, liga os verbos. Com adjetivo, é demais: zu viel."
+  },
+  "kaputt": {
+   "de": "kaputt",
+   "pt": "quebrado"
+  },
+  "der-fruehling": {
+   "de": "der Frühling",
+   "pt": "primavera",
+   "art": "der",
+   "plural": "die Frühlinge"
+  },
+  "feiern": {
+   "de": "feiern",
+   "pt": "comemorar, festejar"
+  },
+  "der-kiez": {
+   "de": "der Kiez",
+   "pt": "bairro, a vizinhança",
+   "art": "der",
+   "plural": "die Kieze",
+   "note": "Palavra de Berlim."
+  },
+  "das-fest": {
+   "de": "das Fest",
+   "pt": "festa",
+   "art": "das",
+   "plural": "die Feste"
+  },
+  "sich-freuen": {
+   "de": "sich freuen",
+   "pt": "alegrar-se, estar animado",
+   "note": "auf: algo que vem. über: algo que já é."
+  },
+  "darauf": {
+   "de": "darauf",
+   "pt": "nisso, por isso"
+  },
+  "mich": {
+   "de": "mich",
+   "pt": "me",
+   "note": "Acusativo de ich."
+  },
+  "sollen": {
+   "de": "sollen",
+   "pt": "dever (o que se espera)"
+  },
+  "anziehen": {
+   "de": "anziehen",
+   "pt": "vestir",
+   "note": "Separável: zieht ... an"
+  },
+  "sich-anziehen": {
+   "de": "sich anziehen",
+   "pt": "vestir-se"
+  },
+  "warm": {
+   "de": "warm",
+   "pt": "quente, morno"
+  },
+  "abends": {
+   "de": "abends",
+   "pt": "à noite"
+  },
+  "werden": {
+   "de": "werden",
+   "pt": "tornar-se, ficar",
+   "note": "Forma também o futuro e o Passiv."
+  },
+  "kalt": {
+   "de": "kalt",
+   "pt": "frio"
+  },
+  "sich-treffen": {
+   "de": "sich treffen",
+   "pt": "encontrar-se"
+  },
+  "die-leute": {
+   "de": "die Leute",
+   "pt": "pessoas, gente",
+   "art": "die",
+   "note": "Só no plural."
+  },
+  "sich-interessieren": {
+   "de": "sich interessieren",
+   "pt": "interessar-se",
+   "note": "für + acusativo"
+  },
+  "fuer": {
+   "de": "für",
+   "pt": "para, por",
+   "note": "Pede acusativo."
+  },
+  "gleich": {
+   "de": "gleich",
+   "pt": "já já; igual"
+  },
+  "die-band": {
+   "de": "die Band",
+   "pt": "banda",
+   "art": "die",
+   "plural": "die Bands"
+  },
+  "die-saengerin": {
+   "de": "die Sängerin",
+   "pt": "cantora",
+   "art": "die",
+   "plural": "die Sängerinnen"
+  },
+  "krank": {
+   "de": "krank",
+   "pt": "doente"
+  },
+  "sich-erkaelten": {
+   "de": "sich erkälten",
+   "pt": "resfriar-se"
+  },
+  "sich-aergern": {
+   "de": "sich ärgern",
+   "pt": "irritar-se"
+  },
+  "eigentlich": {
+   "de": "eigentlich",
+   "pt": "na verdade, aliás"
+  },
+  "die-buehne": {
+   "de": "die Bühne",
+   "pt": "palco",
+   "art": "die",
+   "plural": "die Bühnen"
+  },
+  "direkt": {
+   "de": "direkt",
+   "pt": "direto, bem"
+  },
+  "das-mikrofon": {
+   "de": "das Mikrofon",
+   "pt": "microfone",
+   "art": "das",
+   "plural": "die Mikrofone"
+  },
+  "das-lied": {
+   "de": "das Lied",
+   "pt": "canção",
+   "art": "das",
+   "plural": "die Lieder"
+  },
+  "das-radio": {
+   "de": "das Radio",
+   "pt": "rádio",
+   "art": "das",
+   "plural": "die Radios"
+  },
+  "kennen": {
+   "de": "kennen",
+   "pt": "conhecer"
+  },
+  "tanzen": {
+   "de": "tanzen",
+   "pt": "dançar"
+  },
+  "lange": {
+   "de": "lange",
+   "pt": "por muito tempo"
+  },
+  "sich-unterhalten": {
+   "de": "sich unterhalten",
+   "pt": "divertir-se; conversar"
+  },
+  "sich-erinnern": {
+   "de": "sich erinnern",
+   "pt": "lembrar-se",
+   "note": "an + acusativo. Sem sich, é lembrar alguém."
+  },
+  "erste": {
+   "de": "erste",
+   "pt": "primeiro"
+  },
+  "damals": {
+   "de": "damals",
+   "pt": "naquela época"
+  },
+  "niemand": {
+   "de": "niemand",
+   "pt": "ninguém"
+  },
+  "u-ihr": {
+   "de": "Ihr",
+   "pt": "seu, sua (formal)"
+  },
+  "fest": {
+   "de": "fest",
+   "pt": "fixo, firme"
+  },
+  "die-stelle": {
+   "de": "die Stelle",
+   "pt": "vaga, lugar",
+   "art": "die",
+   "plural": "die Stellen",
+   "note": "An deiner Stelle é no seu lugar."
+  },
+  "frei": {
+   "de": "frei",
+   "pt": "livre, disponível"
+  },
+  "unbedingt": {
+   "de": "unbedingt",
+   "pt": "de qualquer jeito, muito"
+  },
+  "sich-bewerben": {
+   "de": "sich bewerben",
+   "pt": "candidatar-se",
+   "note": "um + acusativo"
+  },
+  "des": {
+   "de": "des",
+   "pt": "do (genitivo)"
+  },
+  "blau": {
+   "de": "blau",
+   "pt": "azul"
+  },
+  "der-mantel": {
+   "de": "der Mantel",
+   "pt": "casaco",
+   "art": "der",
+   "plural": "die Mäntel"
+  },
+  "der-schuh": {
+   "de": "der Schuh",
+   "pt": "sapato",
+   "art": "der",
+   "plural": "die Schuhe"
+  },
+  "platz-nehmen": {
+   "de": "Platz nehmen",
+   "pt": "sentar-se"
+  },
+  "jung": {
+   "de": "jung",
+   "pt": "jovem"
+  },
+  "der-besucher": {
+   "de": "der Besucher",
+   "pt": "visitante",
+   "art": "der",
+   "plural": "die Besucher"
+  },
+  "die-besucherin": {
+   "de": "die Besucherin",
+   "pt": "visitante (mulher)",
+   "art": "die",
+   "plural": "die Besucherinnen"
+  },
+  "ausserdem": {
+   "de": "außerdem",
+   "pt": "além disso",
+   "note": "O verbo vem logo depois."
+  },
+  "die-sammlung": {
+   "de": "die Sammlung",
+   "pt": "coleção, acervo",
+   "art": "die",
+   "plural": "die Sammlungen"
+  },
+  "bisher": {
+   "de": "bisher",
+   "pt": "até agora"
+  },
+  "die-herausforderung": {
+   "de": "die Herausforderung",
+   "pt": "desafio",
+   "art": "die",
+   "plural": "die Herausforderungen"
+  },
+  "deutsch": {
+   "de": "deutsch",
+   "pt": "alemão (adjetivo)"
+  },
+  "die-sprache": {
+   "de": "die Sprache",
+   "pt": "língua",
+   "art": "die",
+   "plural": "die Sprachen"
+  },
+  "der-anfang": {
+   "de": "der Anfang",
+   "pt": "começo",
+   "art": "der",
+   "plural": "die Anfänge"
+  },
+  "einfach": {
+   "de": "einfach",
+   "pt": "simples, fácil"
+  },
+  "die-frage": {
+   "de": "die Frage",
+   "pt": "pergunta",
+   "art": "die",
+   "plural": "die Fragen"
+  },
+  "schwierig": {
+   "de": "schwierig",
+   "pt": "difícil"
+  },
+  "das-problem": {
+   "de": "das Problem",
+   "pt": "problema",
+   "art": "das",
+   "plural": "die Probleme"
+  },
+  "loesen": {
+   "de": "lösen",
+   "pt": "resolver"
+  },
+  "nett": {
+   "de": "nett",
+   "pt": "simpático"
+  },
+  "der-nachbar": {
+   "de": "der Nachbar",
+   "pt": "vizinho",
+   "art": "der",
+   "plural": "die Nachbarn"
+  },
+  "wuerde": {
+   "de": "würde",
+   "pt": "faria (forma o condicional)"
+  },
+  "die-position": {
+   "de": "die Position",
+   "pt": "cargo, posição",
+   "art": "die",
+   "plural": "die Positionen"
+  },
+  "zuerst": {
+   "de": "zuerst",
+   "pt": "primeiro"
+  },
+  "aendern": {
+   "de": "ändern",
+   "pt": "mudar"
+  },
+  "kurz": {
+   "de": "kurz",
+   "pt": "curto, breve"
+  },
+  "die-fuehrung": {
+   "de": "die Führung",
+   "pt": "visita guiada",
+   "art": "die",
+   "plural": "die Führungen"
+  },
+  "leicht": {
+   "de": "leicht",
+   "pt": "fácil, leve"
+  },
+  "anbieten": {
+   "de": "anbieten",
+   "pt": "oferecer",
+   "note": "Separável: bietet ... an"
+  },
+  "damit": {
+   "de": "damit",
+   "pt": "para que; com isso",
+   "note": "Para que: o verbo vai para o fim."
+  },
+  "alt": {
+   "de": "alt",
+   "pt": "velho, antigo"
+  },
+  "etwas": {
+   "de": "etwas",
+   "pt": "algo, alguma coisa"
+  },
+  "klein": {
+   "de": "klein",
+   "pt": "pequeno"
+  },
+  "das-heft": {
+   "de": "das Heft",
+   "pt": "caderno",
+   "art": "das",
+   "plural": "die Hefte"
+  },
+  "klopfen": {
+   "de": "klopfen",
+   "pt": "bater (à porta)"
+  },
+  "gruen": {
+   "de": "grün",
+   "pt": "verde"
+  },
+  "der-bewerber": {
+   "de": "der Bewerber",
+   "pt": "candidato",
+   "art": "der",
+   "plural": "die Bewerber"
+  },
+  "das-zeugnis": {
+   "de": "das Zeugnis",
+   "pt": "diploma, certificado",
+   "art": "das",
+   "plural": "die Zeugnisse"
+  },
+  "ab": {
+   "de": "ab",
+   "pt": "a partir de"
+  },
+  "sofort": {
+   "de": "sofort",
+   "pt": "imediatamente"
+  },
+  "freundlich": {
+   "de": "freundlich",
+   "pt": "gentil, simpático"
+  },
+  "die-person": {
+   "de": "die Person",
+   "pt": "pessoa",
+   "art": "die",
+   "plural": "die Personen"
+  },
+  "umfassen": {
+   "de": "umfassen",
+   "pt": "abranger"
+  },
+  "planen": {
+   "de": "planen",
+   "pt": "planejar"
+  },
+  "taeglich": {
+   "de": "täglich",
+   "pt": "diário"
+  },
+  "beantworten": {
+   "de": "beantworten",
+   "pt": "responder"
+  },
+  "die-deutschkenntnisse": {
+   "de": "die Deutschkenntnisse",
+   "pt": "conhecimentos de alemão",
+   "art": "die",
+   "note": "Só no plural."
+  },
+  "wichtig": {
+   "de": "wichtig",
+   "pt": "importante"
+  },
+  "weitere": {
+   "de": "weitere",
+   "pt": "outros, mais"
+  },
+  "der-vorteil": {
+   "de": "der Vorteil",
+   "pt": "vantagem",
+   "art": "der",
+   "plural": "die Vorteile"
+  },
+  "die-erfahrung": {
+   "de": "die Erfahrung",
+   "pt": "experiência",
+   "art": "die",
+   "plural": "die Erfahrungen"
+  },
+  "noetig": {
+   "de": "nötig",
+   "pt": "necessário"
+  },
+  "denn": {
+   "de": "denn",
+   "pt": "pois, porque",
+   "note": "Não muda a ordem da frase."
+  },
+  "einarbeiten": {
+   "de": "einarbeiten",
+   "pt": "treinar (colega novo)",
+   "note": "Separável: arbeitet ... ein"
+  },
+  "der-kollege": {
+   "de": "der Kollege",
+   "pt": "colega",
+   "art": "der",
+   "plural": "die Kollegen"
+  },
+  "gruendlich": {
+   "de": "gründlich",
+   "pt": "a fundo, bem"
+  },
+  "der-lebenslauf": {
+   "de": "der Lebenslauf",
+   "pt": "currículo",
+   "art": "der",
+   "plural": "die Lebensläufe"
+  },
+  "zwanzigste": {
+   "de": "zwanzigste",
+   "pt": "vigésimo, dia vinte"
+  },
+  "der-april": {
+   "de": "der April",
+   "pt": "abril",
+   "art": "der"
+  },
+  "per": {
+   "de": "per",
+   "pt": "por"
+  },
+  "die-e-mail": {
+   "de": "die E-Mail",
+   "pt": "e-mail",
+   "art": "die",
+   "plural": "die E-Mails"
+  },
+  "die-bewerbung": {
+   "de": "die Bewerbung",
+   "pt": "candidatura",
+   "art": "die",
+   "plural": "die Bewerbungen"
+  },
+  "das-papier": {
+   "de": "das Papier",
+   "pt": "papel",
+   "art": "das",
+   "plural": "die Papiere"
+  },
+  "annehmen": {
+   "de": "annehmen",
+   "pt": "aceitar",
+   "note": "Separável: nimmt ... an"
+  },
+  "der-vertrag": {
+   "de": "der Vertrag",
+   "pt": "contrato",
+   "art": "der",
+   "plural": "die Verträge"
+  },
+  "aktuell": {
+   "de": "aktuell",
+   "pt": "atual"
+  },
+  "die-bescheinigung": {
+   "de": "die Bescheinigung",
+   "pt": "declaração, comprovante",
+   "art": "die",
+   "plural": "die Bescheinigungen"
+  },
+  "vom": {
+   "de": "vom",
+   "pt": "do, da (von + dem)"
+  },
+  "das-buergeramt": {
+   "de": "das Bürgeramt",
+   "pt": "repartição de atendimento ao cidadão",
+   "art": "das",
+   "plural": "die Bürgerämter"
+  },
+  "der-termin": {
+   "de": "der Termin",
+   "pt": "horário marcado",
+   "art": "der",
+   "plural": "die Termine"
+  },
+  "bekommen": {
+   "de": "bekommen",
+   "pt": "receber, conseguir",
+   "note": "Falso amigo: não é become."
+  },
+  "trotzdem": {
+   "de": "trotzdem",
+   "pt": "mesmo assim",
+   "note": "O verbo vem logo depois."
+  },
+  "siebenundvierzig": {
+   "de": "siebenundvierzig",
+   "pt": "quarenta e sete"
+  },
+  "der-arbeitgeber": {
+   "de": "der Arbeitgeber",
+   "pt": "empregador",
+   "art": "der",
+   "plural": "die Arbeitgeber"
+  },
+  "gueltig": {
+   "de": "gültig",
+   "pt": "válido"
+  },
+  "der-ausweis": {
+   "de": "der Ausweis",
+   "pt": "documento de identidade",
+   "art": "der",
+   "plural": "die Ausweise"
+  },
+  "ausgefuellt": {
+   "de": "ausgefüllt",
+   "pt": "preenchido"
+  },
+  "das-formular": {
+   "de": "das Formular",
+   "pt": "formulário",
+   "art": "das",
+   "plural": "die Formulare"
+  },
+  "dabei-haben": {
+   "de": "dabeihaben",
+   "pt": "ter consigo"
+  },
+  "brasilianisch": {
+   "de": "brasilianisch",
+   "pt": "brasileiro"
+  },
+  "der-pass": {
+   "de": "der Pass",
+   "pt": "passaporte",
+   "art": "der",
+   "plural": "die Pässe"
+  },
+  "naechste": {
+   "de": "nächste",
+   "pt": "próximo"
+  },
+  "der-quatsch": {
+   "de": "der Quatsch",
+   "pt": "bobagem",
+   "art": "der"
+  },
+  "das-wartezimmer": {
+   "de": "das Wartezimmer",
+   "pt": "sala de espera",
+   "art": "das",
+   "plural": "die Wartezimmer"
+  },
+  "ploetzlich": {
+   "de": "plötzlich",
+   "pt": "de repente"
+  },
+  "zwanzig": {
+   "de": "zwanzig",
+   "pt": "vinte"
+  },
+  "der-mensch": {
+   "de": "der Mensch",
+   "pt": "pessoa, ser humano",
+   "art": "der",
+   "plural": "die Menschen"
+  },
+  "zufaellig": {
+   "de": "zufällig",
+   "pt": "por acaso"
+  },
+  "noch": {
+   "de": "noch",
+   "pt": "ainda"
+  },
+  "letzte": {
+   "de": "letzte",
+   "pt": "último"
+  },
+  "die-schublade": {
+   "de": "die Schublade",
+   "pt": "gaveta",
+   "art": "die",
+   "plural": "die Schubladen"
+  },
+  "das-herz": {
+   "de": "das Herz",
+   "pt": "coração",
+   "art": "das",
+   "plural": "die Herzen"
+  },
+  "ehrlich": {
+   "de": "ehrlich",
+   "pt": "sincero"
+  },
+  "lieb": {
+   "de": "lieb",
+   "pt": "querido, caro"
+  },
+  "dringend": {
+   "de": "dringend",
+   "pt": "urgente"
+  },
+  "der-fall": {
+   "de": "der Fall",
+   "pt": "caso",
+   "art": "der",
+   "plural": "die Fälle"
+  },
+  "bedienen": {
+   "de": "bedienen",
+   "pt": "atender"
+  },
+  "online": {
+   "de": "online",
+   "pt": "on-line"
+  },
+  "oder": {
+   "de": "oder",
+   "pt": "ou; né?"
+  },
+  "der-automat": {
+   "de": "der Automat",
+   "pt": "terminal, máquina",
+   "art": "der",
+   "plural": "die Automaten"
+  },
+  "das-erdgeschoss": {
+   "de": "das Erdgeschoss",
+   "pt": "térreo",
+   "art": "das",
+   "plural": "die Erdgeschosse"
+  },
+  "mitbringen": {
+   "de": "mitbringen",
+   "pt": "trazer junto",
+   "note": "Separável: bringt ... mit"
+  },
+  "die-unterlagen": {
+   "de": "die Unterlagen",
+   "pt": "documentos, papelada",
+   "art": "die",
+   "note": "Quase sempre no plural."
+  },
+  "das-original": {
+   "de": "das Original",
+   "pt": "original",
+   "art": "das",
+   "plural": "die Originale"
+  },
+  "unvollstaendig": {
+   "de": "unvollständig",
+   "pt": "incompleto"
+  },
+  "vereinbaren": {
+   "de": "vereinbaren",
+   "pt": "marcar, combinar"
+  },
+  "der-mittwoch": {
+   "de": "der Mittwoch",
+   "pt": "quarta-feira",
+   "art": "der",
+   "plural": "die Mittwoche"
+  },
+  "das-amt": {
+   "de": "das Amt",
+   "pt": "repartição pública",
+   "art": "das",
+   "plural": "die Ämter"
+  },
+  "schliessen": {
+   "de": "schließen",
+   "pt": "fechar",
+   "note": "Perfekt: hat geschlossen"
+  },
+  "telefonisch": {
+   "de": "telefonisch",
+   "pt": "por telefone"
+  },
+  "von": {
+   "de": "von",
+   "pt": "de, por",
+   "note": "Pede dativo."
+  },
+  "zwoelf": {
+   "de": "zwölf",
+   "pt": "doze"
+  },
+  "seit": {
+   "de": "seit",
+   "pt": "há, desde",
+   "note": "Pede dativo e o verbo no presente."
+  },
+  "das-geraeusch": {
+   "de": "das Geräusch",
+   "pt": "barulho, ruído",
+   "art": "das",
+   "plural": "die Geräusche"
+  },
+  "das-fahrrad": {
+   "de": "das Fahrrad",
+   "pt": "bicicleta",
+   "art": "das",
+   "plural": "die Fahrräder"
+  },
+  "der-hof": {
+   "de": "der Hof",
+   "pt": "pátio",
+   "art": "der",
+   "plural": "die Höfe"
+  },
+  "hoeflich": {
+   "de": "höflich",
+   "pt": "educado"
+  },
+  "kleben": {
+   "de": "kleben",
+   "pt": "colar"
+  },
+  "klingeln": {
+   "de": "klingeln",
+   "pt": "tocar a campainha"
+  },
+  "die-trommel": {
+   "de": "die Trommel",
+   "pt": "tambor",
+   "art": "die",
+   "plural": "die Trommeln"
+  },
+  "der-arm": {
+   "de": "der Arm",
+   "pt": "braço",
+   "art": "der",
+   "plural": "die Arme"
+  },
+  "genau": {
+   "de": "genau",
+   "pt": "exato, isso mesmo"
+  },
+  "entschuldigen": {
+   "de": "entschuldigen",
+   "pt": "desculpar"
+  },
+  "der-job": {
+   "de": "der Job",
+   "pt": "emprego",
+   "art": "der",
+   "plural": "die Jobs"
+  },
+  "leidtun": {
+   "de": "leidtun",
+   "pt": "lamentar",
+   "note": "Das tut mir leid é sinto muito."
+  },
+  "das-konzert": {
+   "de": "das Konzert",
+   "pt": "show, concerto",
+   "art": "das",
+   "plural": "die Konzerte"
+  },
+  "geben": {
+   "de": "geben",
+   "pt": "dar",
+   "note": "Es gibt é há, existe. Pede acusativo."
+  },
+  "morgens": {
+   "de": "morgens",
+   "pt": "de manhã"
+  },
+  "trommeln": {
+   "de": "trommeln",
+   "pt": "tocar tambor"
+  },
+  "beide": {
+   "de": "beide",
+   "pt": "ambos, os dois"
+  },
+  "ruhig": {
+   "de": "ruhig",
+   "pt": "calmo, silencioso"
+  },
+  "bumm": {
+   "de": "bumm",
+   "pt": "bum"
+  },
+  "tschak": {
+   "de": "tschak",
+   "pt": "tchá"
+  },
+  "der-rhythmus": {
+   "de": "der Rhythmus",
+   "pt": "ritmo",
+   "art": "der",
+   "plural": "die Rhythmen"
+  },
+  "ihn": {
+   "de": "ihn",
+   "pt": "o, ele (acusativo)"
+  },
+  "erfinden": {
+   "de": "erfinden",
+   "pt": "inventar",
+   "note": "Perfekt: hat erfunden"
+  },
+  "geehrt": {
+   "de": "geehrt",
+   "pt": "prezado",
+   "note": "Sehr geehrte abre cartas formais."
+  },
+  "die-mieterin": {
+   "de": "die Mieterin",
+   "pt": "inquilina",
+   "art": "die",
+   "plural": "die Mieterinnen"
+  },
+  "der-mieter": {
+   "de": "der Mieter",
+   "pt": "inquilino",
+   "art": "der",
+   "plural": "die Mieter"
+  },
+  "mehrere": {
+   "de": "mehrere",
+   "pt": "vários"
+  },
+  "die-beschwerde": {
+   "de": "die Beschwerde",
+   "pt": "reclamação",
+   "art": "die",
+   "plural": "die Beschwerden"
+  },
+  "der-laerm": {
+   "de": "der Lärm",
+   "pt": "barulho alto",
+   "art": "der"
+  },
+  "die-hausordnung": {
+   "de": "die Hausordnung",
+   "pt": "regras do prédio",
+   "art": "die",
+   "plural": "die Hausordnungen"
+  },
+  "zweiundzwanzig": {
+   "de": "zweiundzwanzig",
+   "pt": "vinte e dois"
+  },
+  "gelten": {
+   "de": "gelten",
+   "pt": "valer"
+  },
+  "die-nachtruhe": {
+   "de": "die Nachtruhe",
+   "pt": "silêncio noturno",
+   "art": "die"
+  },
+  "das-musikinstrument": {
+   "de": "das Musikinstrument",
+   "pt": "instrumento musical",
+   "art": "das",
+   "plural": "die Musikinstrumente"
+  },
+  "hoechstens": {
+   "de": "höchstens",
+   "pt": "no máximo"
+  },
+  "der-hausflur": {
+   "de": "der Hausflur",
+   "pt": "corredor do prédio",
+   "art": "der",
+   "plural": "die Hausflure"
+  },
+  "der-keller": {
+   "de": "der Keller",
+   "pt": "porão",
+   "art": "der",
+   "plural": "die Keller"
+  },
+  "der-mai": {
+   "de": "der Mai",
+   "pt": "maio",
+   "art": "der"
+  },
+  "die-heizung": {
+   "de": "die Heizung",
+   "pt": "aquecimento",
+   "art": "die",
+   "plural": "die Heizungen"
+  },
+  "reparieren": {
+   "de": "reparieren",
+   "pt": "consertar"
+  },
+  "der-winter": {
+   "de": "der Winter",
+   "pt": "inverno",
+   "art": "der",
+   "plural": "die Winter"
+  },
+  "oft": {
+   "de": "oft",
+   "pt": "frequentemente"
+  },
+  "die-firma": {
+   "de": "die Firma",
+   "pt": "empresa",
+   "art": "die",
+   "plural": "die Firmen"
+  },
+  "beauftragen": {
+   "de": "beauftragen",
+   "pt": "contratar, encarregar"
+  },
+  "der-gruss": {
+   "de": "der Gruß",
+   "pt": "saudação",
+   "art": "der",
+   "plural": "die Grüße"
+  },
+  "die-hausverwaltung": {
+   "de": "die Hausverwaltung",
+   "pt": "administração do prédio",
+   "art": "die",
+   "plural": "die Hausverwaltungen"
+  },
+  "das-caf": {
+   "de": "das Café",
+   "pt": "café (lugar)",
+   "art": "das",
+   "plural": "die Cafés"
+  },
+  "die-zukunft": {
+   "de": "die Zukunft",
+   "pt": "futuro",
+   "art": "die"
+  },
+  "der-plan": {
+   "de": "der Plan",
+   "pt": "plano",
+   "art": "der",
+   "plural": "die Pläne"
+  },
+  "der-sommer": {
+   "de": "der Sommer",
+   "pt": "verão",
+   "art": "der",
+   "plural": "die Sommer"
+  },
+  "vorhaben": {
+   "de": "vorhaben",
+   "pt": "pretender",
+   "note": "Separável: hat ... vor"
+  },
+  "der-juni": {
+   "de": "der Juni",
+   "pt": "junho",
+   "art": "der"
+  },
+  "die-pruefung": {
+   "de": "die Prüfung",
+   "pt": "prova",
+   "art": "die",
+   "plural": "die Prüfungen"
+  },
+  "einladen": {
+   "de": "einladen",
+   "pt": "convidar",
+   "note": "Separável: lädt ... ein"
+  },
+  "die-lust": {
+   "de": "die Lust",
+   "pt": "vontade",
+   "art": "die",
+   "note": "Lust haben, com zu e infinitivo."
+  },
+  "schaffen": {
+   "de": "schaffen",
+   "pt": "conseguir, dar conta"
+  },
+  "man": {
+   "de": "man",
+   "pt": "a gente, se (sujeito geral)",
+   "note": "Verbo no singular: man sagt."
+  },
+  "leben": {
+   "de": "leben",
+   "pt": "viver"
+  },
+  "hereinkommen": {
+   "de": "hereinkommen",
+   "pt": "entrar",
+   "note": "Separável: kommt ... herein"
+  },
+  "die-zeitung": {
+   "de": "die Zeitung",
+   "pt": "jornal",
+   "art": "die",
+   "plural": "die Zeitungen"
+  },
+  "die-hand": {
+   "de": "die Hand",
+   "pt": "mão",
+   "art": "die",
+   "plural": "die Hände"
+  },
+  "die-stadt": {
+   "de": "die Stadt",
+   "pt": "cidade",
+   "art": "die",
+   "plural": "die Städte"
+  },
+  "unser": {
+   "de": "unser",
+   "pt": "nosso"
+  },
+  "wahr": {
+   "de": "wahr",
+   "pt": "verdadeiro"
+  },
+  "bauen": {
+   "de": "bauen",
+   "pt": "construir"
+  },
+  "der-parkplatz": {
+   "de": "der Parkplatz",
+   "pt": "estacionamento, vaga",
+   "art": "der",
+   "plural": "die Parkplätze"
+  },
+  "dreihundert": {
+   "de": "dreihundert",
+   "pt": "trezentos"
+  },
+  "das-auto": {
+   "de": "das Auto",
+   "pt": "carro",
+   "art": "das",
+   "plural": "die Autos"
+  },
+  "der-herbst": {
+   "de": "der Herbst",
+   "pt": "outono",
+   "art": "der",
+   "plural": "die Herbste"
+  },
+  "beginnen": {
+   "de": "beginnen",
+   "pt": "começar"
+  },
+  "die-zeit": {
+   "de": "die Zeit",
+   "pt": "tempo",
+   "art": "die",
+   "plural": "die Zeiten"
+  },
+  "tun": {
+   "de": "tun",
+   "pt": "fazer",
+   "note": "Das tut mir leid é sinto muito."
+  },
+  "kaempfen": {
+   "de": "kämpfen",
+   "pt": "lutar"
+  },
+  "versprechen": {
+   "de": "versprechen",
+   "pt": "prometer",
+   "note": "Perfekt: hat versprochen"
+  },
+  "morgen": {
+   "de": "morgen",
+   "pt": "amanhã"
+  },
+  "aufhoeren": {
+   "de": "aufhören",
+   "pt": "parar de",
+   "note": "Separável: hört ... auf"
+  },
+  "erleben": {
+   "de": "erleben",
+   "pt": "vivenciar"
+  },
+  "der-sueden": {
+   "de": "der Süden",
+   "pt": "sul",
+   "art": "der"
+  },
+  "das-viertel": {
+   "de": "das Viertel",
+   "pt": "bairro",
+   "art": "das",
+   "plural": "die Viertel"
+  },
+  "entstehen": {
+   "de": "entstehen",
+   "pt": "surgir"
+  },
+  "die-sprecherin": {
+   "de": "die Sprecherin",
+   "pt": "porta-voz",
+   "art": "die",
+   "plural": "die Sprecherinnen"
+  },
+  "erklaeren": {
+   "de": "erklären",
+   "pt": "explicar, declarar"
+  },
+  "sei": {
+   "de": "sei",
+   "pt": "seja (relato de outro)"
+  },
+  "die-gegend": {
+   "de": "die Gegend",
+   "pt": "região",
+   "art": "die",
+   "plural": "die Gegenden"
+  },
+  "der-anwohner": {
+   "de": "der Anwohner",
+   "pt": "morador",
+   "art": "der",
+   "plural": "die Anwohner"
+  },
+  "dagegen": {
+   "de": "dagegen",
+   "pt": "contra (isso)"
+  },
+  "befuerchten": {
+   "de": "befürchten",
+   "pt": "temer, recear"
+  },
+  "der-verkehr": {
+   "de": "der Verkehr",
+   "pt": "trânsito",
+   "art": "der"
+  },
+  "zunehmen": {
+   "de": "zunehmen",
+   "pt": "aumentar",
+   "note": "Separável: nimmt ... zu"
+  },
+  "das-ende": {
+   "de": "das Ende",
+   "pt": "fim",
+   "art": "das",
+   "plural": "die Enden"
+  },
+  "der-buerger": {
+   "de": "der Bürger",
+   "pt": "cidadão",
+   "art": "der",
+   "plural": "die Bürger"
+  },
+  "die-moeglichkeit": {
+   "de": "die Möglichkeit",
+   "pt": "possibilidade",
+   "art": "die",
+   "plural": "die Möglichkeiten"
+  },
+  "die-meinung": {
+   "de": "die Meinung",
+   "pt": "opinião",
+   "art": "die",
+   "plural": "die Meinungen"
+  },
+  "die-eiche": {
+   "de": "die Eiche",
+   "pt": "carvalho",
+   "art": "die",
+   "plural": "die Eichen"
+  },
+  "der-buergermeister": {
+   "de": "der Bürgermeister",
+   "pt": "prefeito",
+   "art": "der",
+   "plural": "die Bürgermeister"
+  },
+  "der-baum": {
+   "de": "der Baum",
+   "pt": "árvore",
+   "art": "der",
+   "plural": "die Bäume"
+  },
+  "pflanzen": {
+   "de": "pflanzen",
+   "pt": "plantar"
+  },
+  "heiss": {
+   "de": "heiß",
+   "pt": "muito quente"
+  },
+  "die-luft": {
+   "de": "die Luft",
+   "pt": "ar",
+   "art": "die",
+   "plural": "die Lüfte"
+  },
+  "die-unterschrift": {
+   "de": "die Unterschrift",
+   "pt": "assinatura",
+   "art": "die",
+   "plural": "die Unterschriften"
+  },
+  "sammeln": {
+   "de": "sammeln",
+   "pt": "coletar, juntar"
+  },
+  "uns": {
+   "de": "uns",
+   "pt": "nos, para nós"
+  },
+  "zuhoeren": {
+   "de": "zuhören",
+   "pt": "ouvir com atenção",
+   "note": "Separável: hört ... zu. Pede dativo."
+  },
+  "zeigen": {
+   "de": "zeigen",
+   "pt": "mostrar"
+  },
+  "die-biene": {
+   "de": "die Biene",
+   "pt": "abelha",
+   "art": "die",
+   "plural": "die Bienen"
+  },
+  "der-vogel": {
+   "de": "der Vogel",
+   "pt": "pássaro",
+   "art": "der",
+   "plural": "die Vögel"
+  },
+  "der-igel": {
+   "de": "der Igel",
+   "pt": "ouriço",
+   "art": "der",
+   "plural": "die Igel"
+  },
+  "die-biologin": {
+   "de": "die Biologin",
+   "pt": "bióloga",
+   "art": "die",
+   "plural": "die Biologinnen"
+  },
+  "die-nachbarschaft": {
+   "de": "die Nachbarschaft",
+   "pt": "vizinhança",
+   "art": "die",
+   "plural": "die Nachbarschaften"
+  },
+  "zweiundvierzig": {
+   "de": "zweiundvierzig",
+   "pt": "quarenta e dois"
+  },
+  "dreiundvierzig": {
+   "de": "dreiundvierzig",
+   "pt": "quarenta e três"
+  },
+  "die-vogelart": {
+   "de": "die Vogelart",
+   "pt": "espécie de pássaro",
+   "art": "die",
+   "plural": "die Vogelarten"
+  },
+  "zaehlen": {
+   "de": "zählen",
+   "pt": "contar (números)"
+  },
+  "stimmen": {
+   "de": "stimmen",
+   "pt": "estar certo",
+   "note": "Stimmt! sozinho é verdade!"
+  },
+  "ihm": {
+   "de": "ihm",
+   "pt": "a ele, com ele",
+   "note": "Dativo de er."
+  },
+  "das-video": {
+   "de": "das Video",
+   "pt": "vídeo",
+   "art": "das",
+   "plural": "die Videos"
+  },
+  "drehen": {
+   "de": "drehen",
+   "pt": "gravar, girar"
+  },
+  "funktionieren": {
+   "de": "funktionieren",
+   "pt": "funcionar"
+  },
+  "dein": {
+   "de": "dein",
+   "pt": "teu, seu"
+  },
+  "erwarten": {
+   "de": "erwarten",
+   "pt": "esperar (expectativa)"
+  },
+  "nie": {
+   "de": "nie",
+   "pt": "nunca"
+  },
+  "halten": {
+   "de": "halten",
+   "pt": "segurar",
+   "note": "hochhalten é erguer."
+  },
+  "hoch": {
+   "de": "hoch",
+   "pt": "alto, para cima"
+  },
+  "still": {
+   "de": "still",
+   "pt": "quieto, em silêncio"
+  },
+  "natuerlich": {
+   "de": "natürlich",
+   "pt": "claro, naturalmente"
+  },
+  "die-verbindung": {
+   "de": "die Verbindung",
+   "pt": "conexão",
+   "art": "die",
+   "plural": "die Verbindungen"
+  },
+  "bedeuten": {
+   "de": "bedeuten",
+   "pt": "significar"
+  },
+  "das-geld": {
+   "de": "das Geld",
+   "pt": "dinheiro",
+   "art": "das",
+   "plural": "die Gelder"
+  },
+  "lieber": {
+   "de": "lieber",
+   "pt": "de preferência, antes",
+   "note": "Comparativo de gern."
+  },
+  "der-radweg": {
+   "de": "der Radweg",
+   "pt": "ciclovia",
+   "art": "der",
+   "plural": "die Radwege"
+  },
+  "ausgeben": {
+   "de": "ausgeben",
+   "pt": "gastar",
+   "note": "Separável: gibt ... aus"
+  },
+  "die-seite": {
+   "de": "die Seite",
+   "pt": "lado; página",
+   "art": "die",
+   "plural": "die Seiten"
+  },
+  "die-erde": {
+   "de": "die Erde",
+   "pt": "terra, chão",
+   "art": "die"
+  },
+  "zwar": {
+   "de": "zwar",
+   "pt": "é verdade que",
+   "note": "Costuma vir com aber: zwar teuer, aber gut."
+  },
+  "teuer": {
+   "de": "teuer",
+   "pt": "caro"
+  },
+  "hochladen": {
+   "de": "hochladen",
+   "pt": "publicar, fazer upload",
+   "note": "Separável: lädt ... hoch"
+  },
+  "ueberall": {
+   "de": "überall",
+   "pt": "por toda parte"
+  },
+  "teilen": {
+   "de": "teilen",
+   "pt": "compartilhar, dividir"
+  },
+  "mal": {
+   "de": "mal",
+   "pt": "uma vez, só (suaviza)",
+   "note": "Schau mal! é olha só!"
+  },
+  "gerade": {
+   "de": "gerade",
+   "pt": "agora mesmo"
+  },
+  "die-million": {
+   "de": "die Million",
+   "pt": "milhão",
+   "art": "die",
+   "plural": "die Millionen"
+  },
+  "das-gibts-nicht": {
+   "de": "das gibt es doch nicht",
+   "pt": "não acredito!",
+   "art": "das"
+  },
+  "doch": {
+   "de": "doch",
+   "pt": "reforço (sim!, mesmo)"
+  },
+  "der-kommentar": {
+   "de": "der Kommentar",
+   "pt": "comentário",
+   "art": "der",
+   "plural": "die Kommentare"
+  },
+  "die-meisten": {
+   "de": "die meisten",
+   "pt": "a maioria",
+   "art": "die"
+  },
+  "begeistert": {
+   "de": "begeistert",
+   "pt": "empolgado"
+  },
+  "die-information": {
+   "de": "die Information",
+   "pt": "informação",
+   "art": "die",
+   "plural": "die Informationen"
+  },
+  "verbreiten": {
+   "de": "verbreiten",
+   "pt": "espalhar"
+  },
+  "zum-beispiel": {
+   "de": "zum Beispiel",
+   "pt": "por exemplo",
+   "note": "Abreviação: z. B."
+  },
+  "behaupten": {
+   "de": "behaupten",
+   "pt": "afirmar"
+  },
+  "der-roboter": {
+   "de": "der Roboter",
+   "pt": "robô",
+   "art": "der",
+   "plural": "die Roboter"
+  },
+  "bezahlen": {
+   "de": "bezahlen",
+   "pt": "pagar"
+  },
+  "die-frechheit": {
+   "de": "die Frechheit",
+   "pt": "desaforo",
+   "art": "die",
+   "plural": "die Frechheiten"
+  },
+  "der-nachmittag": {
+   "de": "der Nachmittag",
+   "pt": "tarde",
+   "art": "der",
+   "plural": "die Nachmittage"
+  },
+  "die-redaktion": {
+   "de": "die Redaktion",
+   "pt": "redação (de jornal)",
+   "art": "die",
+   "plural": "die Redaktionen"
+  },
+  "das-interview": {
+   "de": "das Interview",
+   "pt": "entrevista",
+   "art": "das",
+   "plural": "die Interviews"
+  },
+  "vorsichtig": {
+   "de": "vorsichtig",
+   "pt": "cuidadoso"
+  },
+  "das-internet": {
+   "de": "das Internet",
+   "pt": "internet",
+   "art": "das"
+  },
+  "der-zusammenhang": {
+   "de": "der Zusammenhang",
+   "pt": "contexto, relação",
+   "art": "der",
+   "plural": "die Zusammenhänge"
+  },
+  "reissen": {
+   "de": "reißen",
+   "pt": "arrancar, rasgar"
+  },
+  "nennen": {
+   "de": "nennen",
+   "pt": "citar, chamar"
+  },
+  "der-fakt": {
+   "de": "der Fakt",
+   "pt": "fato",
+   "art": "der",
+   "plural": "die Fakten"
+  },
+  "hundert": {
+   "de": "hundert",
+   "pt": "cem"
+  },
+  "aufnehmen": {
+   "de": "aufnehmen",
+   "pt": "gravar",
+   "note": "Separável: nimmt ... auf"
+  },
+  "senden": {
+   "de": "senden",
+   "pt": "transmitir, enviar"
+  },
+  "zusehen": {
+   "de": "zusehen",
+   "pt": "assistir, observar",
+   "note": "Separável: sieht ... zu"
+  },
+  "grossartig": {
+   "de": "großartig",
+   "pt": "ótimo, magnífico"
+  },
+  "schneiden": {
+   "de": "schneiden",
+   "pt": "cortar",
+   "note": "Perfekt: hat geschnitten"
+  },
+  "das-glueck": {
+   "de": "das Glück",
+   "pt": "sorte, felicidade",
+   "art": "das",
+   "note": "Zum Glück é ainda bem, por sorte."
+  },
+  "der-journalist": {
+   "de": "der Journalist",
+   "pt": "jornalista",
+   "art": "der",
+   "plural": "die Journalisten"
+  },
+  "stehlen": {
+   "de": "stehlen",
+   "pt": "roubar",
+   "note": "Perfekt: hat gestohlen"
+  },
+  "der-durchschnitt": {
+   "de": "der Durchschnitt",
+   "pt": "média",
+   "art": "der",
+   "plural": "die Durchschnitte"
+  },
+  "das-mal": {
+   "de": "das Mal",
+   "pt": "vez",
+   "art": "das",
+   "plural": "die Male"
+  },
+  "der-grund": {
+   "de": "der Grund",
+   "pt": "motivo",
+   "art": "der",
+   "plural": "die Gründe"
+  },
+  "die-schule": {
+   "de": "die Schule",
+   "pt": "escola",
+   "art": "die",
+   "plural": "die Schulen"
+  },
+  "der-norden": {
+   "de": "der Norden",
+   "pt": "norte",
+   "art": "der"
+  },
+  "der-versuch": {
+   "de": "der Versuch",
+   "pt": "tentativa, experimento",
+   "art": "der",
+   "plural": "die Versuche"
+  },
+  "starten": {
+   "de": "starten",
+   "pt": "começar, iniciar"
+  },
+  "waehrend": {
+   "de": "während",
+   "pt": "durante",
+   "note": "Pede genitivo."
+  },
+  "der-unterricht": {
+   "de": "der Unterricht",
+   "pt": "aula",
+   "art": "der"
+  },
+  "das-geraet": {
+   "de": "das Gerät",
+   "pt": "aparelho",
+   "art": "das",
+   "plural": "die Geräte"
+  },
+  "der-schrank": {
+   "de": "der Schrank",
+   "pt": "armário",
+   "art": "der",
+   "plural": "die Schränke"
+  },
+  "aufbewahren": {
+   "de": "aufbewahren",
+   "pt": "guardar"
+  },
+  "die-regel": {
+   "de": "die Regel",
+   "pt": "regra",
+   "art": "die",
+   "plural": "die Regeln"
+  },
+  "der-schueler": {
+   "de": "der Schüler",
+   "pt": "aluno",
+   "art": "der",
+   "plural": "die Schüler"
+  },
+  "kritisieren": {
+   "de": "kritisieren",
+   "pt": "criticar"
+  },
+  "einige": {
+   "de": "einige",
+   "pt": "alguns"
+  },
+  "die-stimmung": {
+   "de": "die Stimmung",
+   "pt": "clima, humor",
+   "art": "die",
+   "plural": "die Stimmungen"
+  },
+  "jedoch": {
+   "de": "jedoch",
+   "pt": "porém"
+  },
+  "sich-aendern": {
+   "de": "sich ändern",
+   "pt": "mudar"
+  },
+  "wieder": {
+   "de": "wieder",
+   "pt": "de novo"
+  },
+  "reden": {
+   "de": "reden",
+   "pt": "falar, conversar"
+  },
+  "der-lehrer": {
+   "de": "der Lehrer",
+   "pt": "professor",
+   "art": "der",
+   "plural": "die Lehrer"
+  },
+  "betonen": {
+   "de": "betonen",
+   "pt": "ressaltar"
+  },
+  "die-technik": {
+   "de": "die Technik",
+   "pt": "tecnologia, técnica",
+   "art": "die",
+   "plural": "die Techniken"
+  },
+  "verbieten": {
+   "de": "verbieten",
+   "pt": "proibir",
+   "note": "Perfekt: hat verboten"
+  },
+  "bestimmt": {
+   "de": "bestimmt",
+   "pt": "certo, determinado"
+  },
+  "die-aufgabe": {
+   "de": "die Aufgabe",
+   "pt": "tarefa",
+   "art": "die",
+   "plural": "die Aufgaben"
+  },
+  "weiterhin": {
+   "de": "weiterhin",
+   "pt": "ainda, continuamente"
+  },
+  "darum": {
+   "de": "darum",
+   "pt": "sobre isso, em torno disso",
+   "note": "Es geht darum é a questão é."
+  },
+  "selbst": {
+   "de": "selbst",
+   "pt": "mesmo, por conta própria"
+  },
+  "entscheiden": {
+   "de": "entscheiden",
+   "pt": "decidir",
+   "note": "Perfekt: hat entschieden"
+  },
+  "wann": {
+   "de": "wann",
+   "pt": "quando (pergunta)"
+  },
+  "das-rathaus": {
+   "de": "das Rathaus",
+   "pt": "prefeitura",
+   "art": "das",
+   "plural": "die Rathäuser"
+  },
+  "betreten": {
+   "de": "betreten",
+   "pt": "entrar em"
+  },
+  "der-saal": {
+   "de": "der Saal",
+   "pt": "salão",
+   "art": "der",
+   "plural": "die Säle"
+  },
+  "voll": {
+   "de": "voll",
+   "pt": "cheio"
+  },
+  "obwohl": {
+   "de": "obwohl",
+   "pt": "embora",
+   "note": "O verbo vai para o fim."
+  },
+  "stark": {
+   "de": "stark",
+   "pt": "forte"
+  },
+  "regnen": {
+   "de": "regnen",
+   "pt": "chover"
+  },
+  "vierhundert": {
+   "de": "vierhundert",
+   "pt": "quatrocentos"
+  },
+  "entwickeln": {
+   "de": "entwickeln",
+   "pt": "desenvolver"
+  },
+  "fuenfzig": {
+   "de": "fünfzig",
+   "pt": "cinquenta"
+  },
+  "der-schatten": {
+   "de": "der Schatten",
+   "pt": "sombra",
+   "art": "der",
+   "plural": "die Schatten"
+  },
+  "der-pendler": {
+   "de": "der Pendler",
+   "pt": "quem mora longe e viaja para trabalhar",
+   "art": "der",
+   "plural": "die Pendler"
+  },
+  "nervoes": {
+   "de": "nervös",
+   "pt": "nervoso"
+  },
+  "vorne": {
+   "de": "vorne",
+   "pt": "na frente"
+  },
+  "verbinden": {
+   "de": "verbinden",
+   "pt": "unir, conectar"
+  },
+  "schon-sim": {
+   "de": "schon",
+   "pt": "isso, sim"
+  },
+  "elftausend": {
+   "de": "elftausend",
+   "pt": "onze mil"
+  },
+  "der-moment": {
+   "de": "der Moment",
+   "pt": "momento",
+   "art": "der",
+   "plural": "die Momente"
+  },
+  "vollkommen": {
+   "de": "vollkommen",
+   "pt": "completamente"
+  },
+  "abstimmen": {
+   "de": "abstimmen",
+   "pt": "votar",
+   "note": "Separável: stimmt ... ab"
+  },
+  "stattdessen": {
+   "de": "stattdessen",
+   "pt": "em vez disso"
+  },
+  "die-buslinie": {
+   "de": "die Buslinie",
+   "pt": "linha de ônibus",
+   "art": "die",
+   "plural": "die Buslinien"
+  },
+  "jubeln": {
+   "de": "jubeln",
+   "pt": "comemorar, vibrar"
+  },
+  "weinen": {
+   "de": "weinen",
+   "pt": "chorar"
+  },
+  "spaeter": {
+   "de": "später",
+   "pt": "mais tarde"
+  },
+  "zugeben": {
+   "de": "zugeben",
+   "pt": "admitir",
+   "note": "Separável: gibt ... zu"
+  },
+  "die-entscheidung": {
+   "de": "die Entscheidung",
+   "pt": "decisão",
+   "art": "die",
+   "plural": "die Entscheidungen"
+  },
+  "eine-entscheidung": {
+   "de": "fallen",
+   "pt": "ser tomada (decisão); cair"
+  },
+  "die-diskussion": {
+   "de": "die Diskussion",
+   "pt": "discussão",
+   "art": "die",
+   "plural": "die Diskussionen"
+  },
+  "weitergehen": {
+   "de": "weitergehen",
+   "pt": "continuar",
+   "note": "Separável: geht ... weiter"
+  },
+  "denen": {
+   "de": "denen",
+   "pt": "aos que, às quais"
+  },
+  "solche": {
+   "de": "solche",
+   "pt": "tais, assim"
+  },
+  "mitreden": {
+   "de": "mitreden",
+   "pt": "participar da conversa, opinar"
+  },
+  "dauern": {
+   "de": "dauern",
+   "pt": "demorar, durar"
+  },
+  "fuehren": {
+   "de": "führen",
+   "pt": "levar, conduzir"
+  },
+  "meistens": {
+   "de": "meistens",
+   "pt": "na maioria das vezes"
+  },
+  "die-loesung": {
+   "de": "die Lösung",
+   "pt": "solução",
+   "art": "die",
+   "plural": "die Lösungen"
+  },
+  "ausreichen": {
+   "de": "ausreichen",
+   "pt": "bastar",
+   "note": "Separável: reicht ... aus"
+  },
+  "das-land": {
+   "de": "das Land",
+   "pt": "campo, interior; país",
+   "art": "das",
+   "plural": "die Länder"
+  },
+  "denken": {
+   "de": "denken",
+   "pt": "pensar"
+  },
+  "diesmal": {
+   "de": "diesmal",
+   "pt": "desta vez"
+  },
+  "wach": {
+   "de": "wach",
+   "pt": "acordado"
+  },
+  "der-mund": {
+   "de": "der Mund",
+   "pt": "boca",
+   "art": "der",
+   "plural": "die Münder"
+  },
+  "kaum": {
+   "de": "kaum",
+   "pt": "mal, quase não"
+  },
+  "vorbereitet": {
+   "de": "vorbereitet",
+   "pt": "preparado"
+  },
+  "die-tuete": {
+   "de": "die Tüte",
+   "pt": "saquinho, sacola",
+   "art": "die",
+   "plural": "die Tüten"
+  },
+  "der-zimt": {
+   "de": "der Zimt",
+   "pt": "canela",
+   "art": "der"
+  },
+  "nach-geruch": {
+   "de": "nach",
+   "pt": "a (cheiro, gosto)",
+   "note": "nach Zimt riechen é cheirar a canela."
+  },
+  "hungrig": {
+   "de": "hungrig",
+   "pt": "com fome"
+  },
+  "daumen": {
+   "de": "die Daumen drücken",
+   "pt": "torcer por alguém",
+   "art": "die",
+   "note": "Literalmente, apertar os polegares."
+  },
+  "das-pruefungszentrum": {
+   "de": "das Prüfungszentrum",
+   "pt": "centro de provas",
+   "art": "das",
+   "plural": "die Prüfungszentren"
+  },
+  "einsammeln": {
+   "de": "einsammeln",
+   "pt": "recolher",
+   "note": "Separável: sammelt ... ein"
+  },
+  "losgehen": {
+   "de": "losgehen",
+   "pt": "começar",
+   "note": "Separável: geht ... los"
+  },
+  "beim": {
+   "de": "beim",
+   "pt": "no, ao (bei + dem)"
+  },
+  "sogar": {
+   "de": "sogar",
+   "pt": "até, inclusive"
+  },
+  "die-durchsage": {
+   "de": "die Durchsage",
+   "pt": "anúncio (alto-falante)",
+   "art": "die",
+   "plural": "die Durchsagen"
+  },
+  "der-partner": {
+   "de": "der Partner",
+   "pt": "parceiro",
+   "art": "der",
+   "plural": "die Partner"
+  },
+  "vorschlagen": {
+   "de": "vorschlagen",
+   "pt": "sugerir",
+   "note": "Separável: schlägt ... vor"
+  },
+  "halten-von": {
+   "de": "halten von",
+   "pt": "achar de",
+   "note": "Was hältst du davon? é o que você acha?"
+  },
+  "der-brief": {
+   "de": "der Brief",
+   "pt": "carta",
+   "art": "der",
+   "plural": "die Briefe"
+  },
+  "der-briefkasten": {
+   "de": "der Briefkasten",
+   "pt": "caixa de correio",
+   "art": "der",
+   "plural": "die Briefkästen"
+  },
+  "sich-trauen": {
+   "de": "sich trauen",
+   "pt": "ter coragem de"
+  },
+  "bestehen": {
+   "de": "bestehen",
+   "pt": "passar (em prova)",
+   "note": "Perfekt: hat bestanden"
+  },
+  "euch": {
+   "de": "euch",
+   "pt": "vocês (objeto)"
+  },
+  "beibringen": {
+   "de": "beibringen",
+   "pt": "ensinar",
+   "note": "Separável: bringt ... bei"
+  },
+  "der-august": {
+   "de": "der August",
+   "pt": "agosto",
+   "art": "der"
+  },
+  "sechzehn": {
+   "de": "sechzehn",
+   "pt": "dezesseis"
+  },
+  "das-getraenk": {
+   "de": "das Getränk",
+   "pt": "bebida",
+   "art": "das",
+   "plural": "die Getränke"
+  },
+  "sorgen": {
+   "de": "sorgen",
+   "pt": "cuidar, providenciar",
+   "note": "für + acusativo"
+  },
+  "sich-kuemmern": {
+   "de": "sich kümmern",
+   "pt": "cuidar de",
+   "note": "um + acusativo"
+  },
+  "bescheid-sagen": {
+   "de": "Bescheid sagen",
+   "pt": "avisar"
+  },
+  "ob": {
+   "de": "ob",
+   "pt": "se (pergunta indireta)"
+  },
+  "extra": {
+   "de": "extra",
+   "pt": "só para isso, especialmente"
+  },
+  "her": {
+   "de": "her",
+   "pt": "para cá"
+  },
+  "kennenlernen": {
+   "de": "kennenlernen",
+   "pt": "conhecer (pela primeira vez)",
+   "note": "Separável: lernt ... kennen"
+  },
+  "euer": {
+   "de": "euer",
+   "pt": "vosso, de vocês"
+  },
+  "neben": {
+   "de": "neben",
+   "pt": "ao lado de"
+  },
+  "um-zu": {
+   "de": "um ... zu",
+   "pt": "para (finalidade)"
+  },
+  "ueber-mais": {
+   "de": "über",
+   "pt": "mais de"
+  },
+  "ihr-voces": {
+   "de": "ihr",
+   "pt": "vocês"
+  }
+ }
+}

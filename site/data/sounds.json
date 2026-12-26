@@ -1,0 +1,16 @@
+[
+{"id": "ae", "sign": "ä", "tip": "Como o é de café.", "words": [["der Käse", "queijo", "der-kaese"], ["die Ärztin", "médica", "die-aerztin"]]},
+{"id": "oe", "sign": "ö", "tip": "Diga ê com os lábios arredondados, como se fosse dizer ô.", "words": [["schön", "bonito", "schoen"], ["zwölf", "doze", "zwoelf"]]},
+{"id": "ue", "sign": "ü", "tip": "Diga i com os lábios arredondados, como se fosse dizer u.", "words": [["fünf", "cinco", "fuenf"], ["die Tür", "porta", "die-tuer"]]},
+{"id": "ei", "sign": "ei", "tip": "Soa como ai. O nome das letras engana.", "words": [["drei", "três", "drei"], ["heißen", "chamar-se", "heissen"]]},
+{"id": "ie", "sign": "ie", "tip": "Um i longo. Compare com ei.", "words": [["sieben", "sete", "sieben"], ["spielen", "brincar, jogar", "spielen"]]},
+{"id": "eu", "sign": "eu, äu", "tip": "Os dois soam como ói.", "words": [["neun", "nove", "neun"], ["die Häuser", "casas", "die-haeuser"]]},
+{"id": "ich", "sign": "ch leve", "tip": "Depois de e, i, ä, ö, ü: sopre ar entre a língua e o céu da boca, sem vibrar a garganta.", "words": [["ich", "eu", "ich"], ["leicht", "fácil, leve", "leicht"]]},
+{"id": "ach", "sign": "ch forte", "tip": "Depois de a, o, u: raspa no fundo da boca, como o rr de carro em boa parte do Brasil.", "words": [["acht", "oito", "acht"], ["das Buch", "livro", "das-buch"]]},
+{"id": "sch", "sign": "sch, sp, st", "tip": "Sch é o nosso x de xícara. No começo da palavra, sp e st também soam assim: xp, xt.", "words": [["schlafen", "dormir", "schlafen"], ["der Stuhl", "cadeira", "der-stuhl"], ["sprechen", "falar", "sprechen"]]},
+{"id": "z", "sign": "z", "tip": "Soa como ts, sempre com o t.", "words": [["zehn", "dez", "zehn"], ["der Zug", "trem", "der-zug"]]},
+{"id": "wv", "sign": "w, v", "tip": "W é o nosso v. V costuma ser o nosso f.", "words": [["das Wasser", "água", "das-wasser"], ["vier", "quatro", "vier"]]},
+{"id": "s", "sign": "s, ß", "tip": "S antes de vogal soa como z. O ß é sempre ss.", "words": [["sechs", "seis", "sechs"], ["die Straße", "rua", "die-strasse"]]},
+{"id": "h", "sign": "h", "tip": "No começo da palavra é soprado, como o r de rato. Depois de vogal, some e deixa a vogal longa.", "words": [["das Haus", "casa", "das-haus"], ["zehn", "dez", "zehn"]]},
+{"id": "end", "sign": "-b, -d, -g", "tip": "No fim da palavra ficam duros: p, t, k.", "words": [["der Abend", "noite", "der-abend"], ["der Tag", "dia", "der-tag"]]}
+]
