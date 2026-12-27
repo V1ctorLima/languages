@@ -49,8 +49,8 @@ O app não passa pela tela de login. Ele manda o usuário e uma **senha de app**
 de pareamento em `X-Idiomas-Code`. Do lado do Authentik:
 
 1. No provedor de proxy, "Intercept header authentication" fica ligado (é o padrão).
-2. Crie a senha de app nas configurações do seu usuário, em Tokens e senhas de aplicativo. A senha normal não serve.
-   Veja a validade: quando ela vence, o app volta a pedir uma nova.
+2. Crie a senha de app nas configurações do seu usuário, em Credentials › Tokens and App passwords › New App Password.
+   A senha normal não serve. Escolha a validade em "Expires on": quando ela vence, o app volta a pedir uma nova.
 
 Para conferir: `curl -u usuario:senha-de-app https://…/estudar/app/state` responde 401 com `{"erro": …}`, que é o site
 pedindo o código. Se desviar ou responder 401 sem esse texto, quem barrou foi o Authentik.
