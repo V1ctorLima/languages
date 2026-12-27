@@ -1,0 +1,159 @@
+{
+ "id": "en-c1-semana09-pessoas",
+ "language": "en",
+ "title": "Semana 9: pessoas e situações",
+ "description": "Adjetivos precisos para descrever gente e climas. Você vê o sentido e fala em inglês.",
+ "direction": "produce",
+ "cards": [
+  {
+   "front": "extrovertido",
+   "back": "outgoing",
+   "example": "She's outgoing and makes friends easily.",
+   "exampleTranslation": "Ela é extrovertida e faz amigos com facilidade."
+  },
+  {
+   "front": "reservado",
+   "back": "reserved",
+   "example": "He seems reserved until you get to know him.",
+   "exampleTranslation": "Ele parece reservado até você conhecê-lo melhor."
+  },
+  {
+   "front": "realista, pé no chão",
+   "back": "down-to-earth",
+   "example": "For a celebrity, she's very down-to-earth.",
+   "exampleTranslation": "Para uma celebridade, ela é bem pé no chão."
+  },
+  {
+   "front": "fácil de lidar, tranquilo",
+   "back": "easygoing",
+   "example": "My boss is easygoing about working hours.",
+   "exampleTranslation": "Meu chefe é tranquilo com os horários."
+  },
+  {
+   "front": "teimoso",
+   "back": "stubborn",
+   "example": "He's too stubborn to admit he was wrong.",
+   "exampleTranslation": "Ele é teimoso demais para admitir que errou."
+  },
+  {
+   "front": "de mente aberta",
+   "back": "open-minded",
+   "example": "We need someone open-minded about new methods.",
+   "exampleTranslation": "Precisamos de alguém de mente aberta para novos métodos."
+  },
+  {
+   "front": "confiável",
+   "back": "reliable",
+   "example": "She's the most reliable person on the team.",
+   "exampleTranslation": "Ela é a pessoa mais confiável da equipe."
+  },
+  {
+   "front": "consciencioso, dedicado",
+   "back": "conscientious",
+   "example": "He's a conscientious student who never cuts corners.",
+   "exampleTranslation": "Ele é um aluno dedicado que nunca faz nada de qualquer jeito."
+  },
+  {
+   "front": "determinado, obstinado",
+   "back": "driven",
+   "example": "She's incredibly driven and always wants more.",
+   "exampleTranslation": "Ela é muito determinada e sempre quer mais."
+  },
+  {
+   "front": "direto, franco",
+   "back": "blunt",
+   "example": "He can be blunt, but he means well.",
+   "exampleTranslation": "Ele pode ser direto demais, mas tem boa intenção."
+  },
+  {
+   "front": "diplomático, com tato",
+   "back": "tactful",
+   "example": "That wasn't a very tactful question.",
+   "exampleTranslation": "Essa não foi uma pergunta de muito tato."
+  },
+  {
+   "front": "arrogante, convencido",
+   "back": "full of oneself",
+   "example": "He's talented but a bit full of himself.",
+   "exampleTranslation": "Ele é talentoso, mas meio convencido."
+  },
+  {
+   "front": "humilde, modesto",
+   "back": "humble",
+   "example": "Despite the awards, he has stayed humble.",
+   "exampleTranslation": "Apesar dos prêmios, ele continuou humilde."
+  },
+  {
+   "front": "resiliente",
+   "back": "resilient",
+   "example": "Children are often more resilient than we think.",
+   "exampleTranslation": "As crianças costumam ser mais resilientes do que pensamos."
+  },
+  {
+   "front": "engenhoso, que se vira",
+   "back": "resourceful",
+   "example": "You have to be resourceful to run a small theater.",
+   "exampleTranslation": "É preciso saber se virar para tocar um teatro pequeno."
+  },
+  {
+   "front": "perspicaz, que observa bem",
+   "back": "perceptive",
+   "example": "That's a perceptive comment.",
+   "exampleTranslation": "É um comentário perspicaz."
+  },
+  {
+   "front": "mal-humorado, instável",
+   "back": "moody",
+   "example": "He gets moody when he hasn't slept.",
+   "exampleTranslation": "Ele fica mal-humorado quando não dorme."
+  },
+  {
+   "front": "nervoso, no limite",
+   "back": "on edge",
+   "example": "Everyone was on edge before the announcement.",
+   "exampleTranslation": "Todos estavam nervosos antes do anúncio."
+  },
+  {
+   "front": "sobrecarregado, sem dar conta",
+   "back": "overwhelmed",
+   "example": "I felt overwhelmed in my first week.",
+   "exampleTranslation": "Eu me senti sobrecarregado na primeira semana."
+  },
+  {
+   "front": "constrangedor, desconfortável",
+   "back": "awkward",
+   "example": "There was an awkward silence after his joke.",
+   "exampleTranslation": "Houve um silêncio constrangedor depois da piada dele."
+  },
+  {
+   "front": "tenso, carregado (de emoção)",
+   "back": "tense",
+   "example": "The atmosphere at dinner was tense.",
+   "exampleTranslation": "O clima no jantar estava tenso."
+  },
+  {
+   "front": "delicado, complicado (assunto)",
+   "back": "tricky",
+   "example": "It's a tricky situation for both families.",
+   "exampleTranslation": "É uma situação delicada para as duas famílias."
+  },
+  {
+   "front": "parecer (ser), passar a impressão de",
+   "back": "come across as",
+   "example": "She comes across as cold, but she's just shy.",
+   "exampleTranslation": "Ela passa a impressão de ser fria, mas é só tímida."
+  },
+  {
+   "front": "admirar, ter como exemplo",
+   "back": "look up to",
+   "example": "I've always looked up to my older sister.",
+   "exampleTranslation": "Sempre admirei minha irmã mais velha."
+  },
+  {
+   "front": "dar-se bem logo de cara",
+   "back": "hit it off",
+   "example": "We hit it off the moment we met.",
+   "exampleTranslation": "Nós nos demos bem logo de cara."
+  }
+ ]
+}

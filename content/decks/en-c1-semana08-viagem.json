@@ -1,0 +1,159 @@
+{
+ "id": "en-c1-semana08-viagem",
+ "language": "en",
+ "title": "Semana 8: relatos de viagem",
+ "description": "Contar uma viagem com verbos e adjetivos precisos. Você vê o sentido e fala em inglês.",
+ "direction": "produce",
+ "cards": [
+  {
+   "front": "partir, pôr-se a caminho",
+   "back": "set off",
+   "example": "We set off before sunrise to avoid the heat.",
+   "exampleTranslation": "Partimos antes do amanhecer para evitar o calor."
+  },
+  {
+   "front": "fazer uma parada (no caminho)",
+   "back": "stop off",
+   "example": "We stopped off in Lyon for lunch.",
+   "exampleTranslation": "Paramos em Lyon para almoçar."
+  },
+  {
+   "front": "escala, conexão longa",
+   "back": "a layover",
+   "example": "I had a six-hour layover in Lisbon.",
+   "exampleTranslation": "Tive uma escala de seis horas em Lisboa."
+  },
+  {
+   "front": "ficar preso, sem ter como sair",
+   "back": "be stranded",
+   "example": "Hundreds of passengers were stranded overnight.",
+   "exampleTranslation": "Centenas de passageiros ficaram presos durante a noite."
+  },
+  {
+   "front": "contratempo, pequeno problema",
+   "back": "a hiccup",
+   "example": "Apart from one small hiccup, the trip went smoothly.",
+   "exampleTranslation": "Fora um pequeno contratempo, a viagem correu bem."
+  },
+  {
+   "front": "correr bem, sem problemas",
+   "back": "go smoothly",
+   "example": "Check-in went surprisingly smoothly.",
+   "exampleTranslation": "O check-in correu surpreendentemente bem."
+  },
+  {
+   "front": "roteiro",
+   "back": "an itinerary",
+   "example": "Our itinerary was far too ambitious.",
+   "exampleTranslation": "Nosso roteiro era ambicioso demais."
+  },
+  {
+   "front": "fora do circuito turístico",
+   "back": "off the beaten path",
+   "example": "We stayed in a village off the beaten path.",
+   "exampleTranslation": "Ficamos num vilarejo fora do circuito turístico."
+  },
+  {
+   "front": "armadilha para turista",
+   "back": "a tourist trap",
+   "example": "The harbor restaurants are a tourist trap.",
+   "exampleTranslation": "Os restaurantes do porto são uma armadilha para turista."
+  },
+  {
+   "front": "lotado, abarrotado",
+   "back": "packed",
+   "example": "The old town was packed with day trippers.",
+   "exampleTranslation": "O centro histórico estava lotado de turistas de um dia."
+  },
+  {
+   "front": "animado, movimentado",
+   "back": "bustling",
+   "example": "We wandered through a bustling night market.",
+   "exampleTranslation": "Passeamos por um mercado noturno movimentado."
+  },
+  {
+   "front": "isolado, tranquilo e escondido",
+   "back": "secluded",
+   "example": "The path leads to a secluded beach.",
+   "exampleTranslation": "A trilha leva a uma praia isolada."
+  },
+  {
+   "front": "de tirar o fôlego",
+   "back": "breathtaking",
+   "example": "The view from the ridge is breathtaking.",
+   "exampleTranslation": "A vista do alto da serra é de tirar o fôlego."
+  },
+  {
+   "front": "pitoresco",
+   "back": "picturesque",
+   "example": "It's a picturesque town on the river.",
+   "exampleTranslation": "É uma cidadezinha pitoresca à beira do rio."
+  },
+  {
+   "front": "mergulhar em (uma cultura)",
+   "back": "immerse yourself in",
+   "example": "I wanted to immerse myself in the local culture.",
+   "exampleTranslation": "Eu queria mergulhar na cultura local."
+  },
+  {
+   "front": "adaptar-se a, acostumar-se com",
+   "back": "adjust to",
+   "example": "It took me days to adjust to the altitude.",
+   "exampleTranslation": "Levei dias para me adaptar à altitude."
+  },
+  {
+   "front": "vagar, passear sem rumo",
+   "back": "wander around",
+   "example": "We spent the morning wandering around the port.",
+   "exampleTranslation": "Passamos a manhã passeando sem rumo pelo porto."
+  },
+  {
+   "front": "topar com, achar por acaso",
+   "back": "stumble upon",
+   "example": "We stumbled upon a tiny jazz bar.",
+   "exampleTranslation": "Topamos com um barzinho de jazz."
+  },
+  {
+   "front": "absorver, curtir (o clima do lugar)",
+   "back": "soak up",
+   "example": "We sat in the square, soaking up the atmosphere.",
+   "exampleTranslation": "Ficamos na praça curtindo o clima do lugar."
+  },
+  {
+   "front": "sair caro demais, cobrar um absurdo",
+   "back": "a rip-off",
+   "example": "The airport taxi was a complete rip-off.",
+   "exampleTranslation": "O táxi do aeroporto foi um roubo."
+  },
+  {
+   "front": "dar-se ao luxo de, gastar mais com",
+   "back": "splurge on",
+   "example": "We splurged on a hotel for the last night.",
+   "exampleTranslation": "Nós nos demos ao luxo de um hotel na última noite."
+  },
+  {
+   "front": "valer o desvio",
+   "back": "be worth the detour",
+   "example": "The monastery is well worth the detour.",
+   "exampleTranslation": "O mosteiro vale muito o desvio."
+  },
+  {
+   "front": "vontade de viajar",
+   "back": "wanderlust",
+   "example": "Her photos gave me serious wanderlust.",
+   "exampleTranslation": "As fotos dela me deram muita vontade de viajar."
+  },
+  {
+   "front": "em cima da hora",
+   "back": "on short notice",
+   "example": "We had to change our plans on short notice.",
+   "exampleTranslation": "Tivemos que mudar os planos em cima da hora."
+  },
+  {
+   "front": "superar o fuso horário",
+   "back": "get over jet lag",
+   "example": "It took me three days to get over my jet lag.",
+   "exampleTranslation": "Levei três dias para superar o fuso horário."
+  }
+ ]
+}
