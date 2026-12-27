@@ -29,7 +29,8 @@ A pasta [`web/`](web) tem o site com as mesmas lições e cartões, para rodar n
 ## Lições
 
 As lições ficam em [`content/`](content), um arquivo por idioma e semana (`de-week01.json`, `en-week01.json`).
-Para adicionar uma semana, crie `de-week02.json` no mesmo formato: o app lê todos os arquivos da pasta.
+Para adicionar uma semana, crie `de-week03.json` no mesmo formato: o app lê todos os arquivos da pasta. Os ids dos
+exercícios não podem repetir os de outra semana, porque são eles que guardam as notas e as respostas.
 
 Tipos de parte aceitos (campo `type`):
 

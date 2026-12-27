@@ -1,11 +1,13 @@
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import test from "node:test";
 import * as core from "../site/js/core.js";
 import { merge, same } from "../site/js/merge.js";
 import { Store } from "../site/js/store.js";
 
 const read = (p) => JSON.parse(readFileSync(new URL(p, import.meta.url)));
+const weeks = readdirSync(new URL("../../content/", import.meta.url))
+  .filter((f) => /week\d+\.json$/.test(f)).map((f) => read(`../../content/${f}`));
 
 test("casos de junção (os mesmos do app)", () => {
   for (const c of read("merge-cases.json")) {
@@ -101,9 +103,16 @@ test("correção e tarefa", () => {
 
 test("todas as partes das lições têm tela", () => {
   const ui = readFileSync(new URL("../site/js/lesson.js", import.meta.url), "utf8");
-  for (const f of ["de-week01", "en-week01"]) {
-    for (const d of read(`../../content/${f}.json`).days) for (const b of d.blocks) for (const p of b.parts) {
-      assert.match(ui, new RegExp(`^  ${p.type}[(:]`, "m"), p.type);
-    }
+  for (const w of weeks) for (const d of w.days) for (const b of d.blocks) for (const p of b.parts) {
+    assert.match(ui, new RegExp(`^  ${p.type}[(:]`, "m"), p.type);
+  }
+});
+
+test("nenhuma semana repete id de exercício nem palavra de outra", () => {
+  const ids = new Set(), words = new Set();
+  const once = (seen, key) => { assert.ok(!seen.has(key), `repetido: ${key}`); seen.add(key); };
+  for (const w of weeks) for (const d of w.days) for (const b of d.blocks) for (const p of b.parts) {
+    if (p.id) once(ids, p.id);
+    if (p.type === "vocab") for (const v of p.items) once(words, `${w.language}|${v.term}`);
   }
 });
