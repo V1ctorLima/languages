@@ -129,5 +129,12 @@ tap_text "Praticar" && sleep 2 && tap_text "Cartões" && sleep 1 && shot 37-prat
 adb shell input swipe 540 1900 540 900 400; tap_text "Da leitura" && shot 38-leitura-frente 3
 tap_text "Mostrar resposta" && shot 39-leitura-verso 2
 crashed && exit 1
+# Ligar ao site: o link mostra o endereço e pede confirmação; sem servidor, o app avisa e segue
+adb shell "am start -a android.intent.action.VIEW -d 'idiomas://parear?url=https%3A%2F%2Fexemplo.invalid%2Festudar&codigo=abc'"
+sleep 2; tap_text "Ligar o app a" ; shot 40-site-confirmar 2
+adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1
+b=$(adb shell cat /sdcard/ui.xml | python3 -c "import re,sys;m=re.search(r'text=\"Ligar\"[^>]*bounds=\"\[(\d+),(\d+)\]\[(\d+),(\d+)\]',sys.stdin.read());print((int(m[1])+int(m[3]))//2,(int(m[2])+int(m[4]))//2) if m else None")
+[ -n "$b" ] && adb shell input tap $b && shot 41-site-sem-contato 4
+crashed && exit 1
 echo "fail=$fail"
 exit 0

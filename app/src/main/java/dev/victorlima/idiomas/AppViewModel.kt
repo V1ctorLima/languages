@@ -24,6 +24,7 @@ import dev.victorlima.idiomas.data.Habit
 import dev.victorlima.idiomas.data.SecretStore
 import dev.victorlima.idiomas.data.addLang
 import dev.victorlima.idiomas.sync.DriveSync
+import dev.victorlima.idiomas.sync.SiteSync
 import dev.victorlima.idiomas.reminders.Reminders
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.distinctUntilChanged
@@ -77,6 +78,8 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
                 .distinctUntilChanged().collect { DriveSync.scheduleSoon(app) }
         }
         if (DriveSync.isEnabled(app)) DriveSync.scheduleDaily(app)
+        // Site: cada mudança no progresso vai para o servidor de casa pouco depois.
+        viewModelScope.launch { progress.drop(1).collect { SiteSync.scheduleSoon(app) } }
         // Migra a chave antiga (que ficava no progresso) para o cofre.
         viewModelScope.launch {
             val old = store.snapshot().settings.apiKey

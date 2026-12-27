@@ -1,0 +1,28 @@
+# Porta, versão e cabeçalho de login podem ser trocados num .env ao lado deste arquivo.
+services:
+  idiomas:
+    image: ghcr.io/v1ctorlima/idiomas-web:${IDIOMAS_VERSION:-latest}
+    build:
+      context: ..
+      dockerfile: web/Dockerfile
+    container_name: idiomas
+    restart: always
+    environment:
+      # Caminho em que o site aparece no endereço público.
+      BASE_PATH: ${IDIOMAS_BASE_PATH:-/estudar}
+      # Ex.: X-Authentik-Username. Com ele, o site recusa pedidos que não passaram pelo login.
+      AUTH_HEADER: ${IDIOMAS_AUTH_HEADER:-}
+    ports:
+      # Só neste computador: quem abre o site para a rede é o Caddy, com login do Authentik.
+      - "127.0.0.1:${IDIOMAS_PORT:-8095}:8080"
+    volumes:
+      - dados:/data
+    healthcheck:
+      test: ["CMD", "wget", "-qO", "/dev/null", "http://127.0.0.1:8080/health"]
+      interval: 60s
+      timeout: 5s
+      retries: 3
+      start_period: 5s
+volumes:
+  dados:
+    name: idiomas-dados

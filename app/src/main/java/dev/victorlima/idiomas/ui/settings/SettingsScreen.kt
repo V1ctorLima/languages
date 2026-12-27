@@ -301,6 +301,9 @@ fun SettingsScreen(vm: AppViewModel, onClose: () -> Unit) {
                 }
             }
 
+            item { SectionTitle("Site") }
+            item { SiteSection() }
+
             item { SectionTitle("Google Drive") }
             item { DriveSection() }
 
@@ -311,7 +314,7 @@ fun SettingsScreen(vm: AppViewModel, onClose: () -> Unit) {
                 }
             }
             item {
-                LinkRow("Restaurar backup", "Substitui o progresso atual pelo do arquivo") {
+                LinkRow("Restaurar backup", "Substitui o progresso atual pelo do arquivo, também no site") {
                     openBackup.launch(arrayOf("application/json", "text/plain", "application/octet-stream"))
                 }
             }
@@ -328,7 +331,7 @@ fun SettingsScreen(vm: AppViewModel, onClose: () -> Unit) {
         AlertDialog(
             onDismissRequest = { confirmReset = false },
             title = { Text("Zerar todo o progresso?") },
-            text = { Text("Tarefas feitas, notas, minutos e o histórico dos cartões serão apagados. Se quiser guardar, salve um backup antes.") },
+            text = { Text("Tarefas feitas, notas, minutos e o histórico dos cartões serão apagados, aqui e no site. Se quiser guardar, salve um backup antes.") },
             confirmButton = {
                 TextButton(onClick = { confirmReset = false; vm.resetProgress() }) { Text("Zerar", color = Palette.Bad) }
             },
@@ -347,7 +350,7 @@ private fun SectionTitle(text: String) {
 }
 
 @Composable
-private fun Group(content: @Composable () -> Unit) {
+internal fun Group(content: @Composable () -> Unit) {
     Column(
         Modifier
             .fillMaxWidth()
@@ -360,7 +363,7 @@ private fun Group(content: @Composable () -> Unit) {
 }
 
 @Composable
-private fun fieldColors() = OutlinedTextFieldDefaults.colors(
+internal fun fieldColors() = OutlinedTextFieldDefaults.colors(
     focusedBorderColor = Palette.Ink, unfocusedBorderColor = Palette.Line, focusedLabelColor = Palette.Ink, cursorColor = Palette.Ink,
 )
 

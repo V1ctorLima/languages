@@ -11,6 +11,7 @@ import kotlinx.serialization.Serializable
 
 private val Context.dataStore by preferencesDataStore(name = "progress")
 private val KEY = stringPreferencesKey("state")
+private val SYNC_KEY = stringPreferencesKey("sync")
 
 /** Resultado de um conjunto de exercícios. */
 @Serializable
@@ -138,5 +139,21 @@ class ProgressStore(private val context: Context) {
             val current = prefs[KEY]?.let { runCatching { AppJson.decodeFromString(Progress.serializer(), it) }.getOrNull() } ?: Progress()
             prefs[KEY] = AppJson.encodeToString(Progress.serializer(), transform(current))
         }
+    }
+
+    /** Muda o progresso e o estado da sincronização juntos, para nunca contar a mesma troca duas vezes. */
+    suspend fun sync(transform: (SyncState) -> SyncState): SyncState {
+        lateinit var result: SyncState
+        context.dataStore.edit { prefs ->
+            val before = SyncState(
+                // Aqui um progresso ilegível é erro: seguir com um vazio apagaria o do servidor.
+                prefs[KEY]?.let { AppJson.decodeFromString(Progress.serializer(), it) } ?: Progress(),
+                prefs[SYNC_KEY]?.let { runCatching { AppJson.decodeFromString(SyncMeta.serializer(), it) }.getOrNull() } ?: SyncMeta(),
+            )
+            result = transform(before)
+            if (result.progress != before.progress) prefs[KEY] = AppJson.encodeToString(Progress.serializer(), result.progress)
+            if (result.meta != before.meta) prefs[SYNC_KEY] = AppJson.encodeToString(SyncMeta.serializer(), result.meta)
+        }
+        return result
     }
 }
