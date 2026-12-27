@@ -1,0 +1,159 @@
+{
+ "id": "en-c1-semana05-trabalho",
+ "language": "en",
+ "title": "Semana 5: phrasal verbs de trabalho",
+ "description": "Para dar status de projeto sem depender de do, get e make. Você vê o sentido e fala em inglês.",
+ "direction": "produce",
+ "cards": [
+  {
+   "front": "adiar (reunião, prazo), empurrar para depois",
+   "back": "push back",
+   "example": "We had to push back the launch by two weeks.",
+   "exampleTranslation": "Tivemos que adiar o lançamento em duas semanas."
+  },
+  {
+   "front": "antecipar (reunião, data)",
+   "back": "bring forward",
+   "example": "Can we bring the review forward to Tuesday?",
+   "exampleTranslation": "Podemos antecipar a revisão para terça?"
+  },
+  {
+   "front": "cancelar (algo já marcado)",
+   "back": "call off",
+   "example": "They called off the meeting at the last minute.",
+   "exampleTranslation": "Cancelaram a reunião na última hora."
+  },
+  {
+   "front": "implantar aos poucos, lançar",
+   "back": "roll out",
+   "example": "We're rolling out the new system region by region.",
+   "exampleTranslation": "Estamos implantando o sistema novo região por região."
+  },
+  {
+   "front": "eliminar gradualmente",
+   "back": "phase out",
+   "example": "The old tool will be phased out by June.",
+   "exampleTranslation": "A ferramenta antiga será desativada aos poucos até junho."
+  },
+  {
+   "front": "aumentar o ritmo, a escala",
+   "back": "ramp up",
+   "example": "We need to ramp up testing before the release.",
+   "exampleTranslation": "Precisamos intensificar os testes antes da entrega."
+  },
+  {
+   "front": "resolver, acertar (os detalhes finais)",
+   "back": "iron out",
+   "example": "There are still a few issues to iron out.",
+   "exampleTranslation": "Ainda há alguns problemas para acertar."
+  },
+  {
+   "front": "descobrir, entender (a solução)",
+   "back": "figure out",
+   "example": "We haven't figured out what caused the outage.",
+   "exampleTranslation": "Ainda não descobrimos o que causou a queda."
+  },
+  {
+   "front": "aprofundar-se, examinar a fundo",
+   "back": "drill down into",
+   "example": "Let's drill down into the regional numbers.",
+   "exampleTranslation": "Vamos examinar a fundo os números por região."
+  },
+  {
+   "front": "atrasar-se (em relação ao plano)",
+   "back": "fall behind",
+   "example": "We fell behind schedule in March.",
+   "exampleTranslation": "Ficamos atrasados em relação ao cronograma em março."
+  },
+  {
+   "front": "pôr em dia, recuperar o atraso",
+   "back": "catch up on",
+   "example": "I need a day to catch up on email.",
+   "exampleTranslation": "Preciso de um dia para pôr os e-mails em dia."
+  },
+  {
+   "front": "assumir (trabalho, responsabilidade)",
+   "back": "take on",
+   "example": "I can't take on another project right now.",
+   "exampleTranslation": "Não posso assumir outro projeto agora."
+  },
+  {
+   "front": "passar adiante, transferir (o trabalho)",
+   "back": "hand over",
+   "example": "I'll hand the account over to Priya on Friday.",
+   "exampleTranslation": "Vou passar a conta para a Priya na sexta."
+  },
+  {
+   "front": "montar, criar (equipe, processo)",
+   "back": "set up",
+   "example": "They set up a small team to handle complaints.",
+   "exampleTranslation": "Montaram uma equipe pequena para tratar das reclamações."
+  },
+  {
+   "front": "elaborar, redigir (um rascunho)",
+   "back": "draw up",
+   "example": "Legal is drawing up the contract.",
+   "exampleTranslation": "O jurídico está redigindo o contrato."
+  },
+  {
+   "front": "dar uma aprovação formal",
+   "back": "sign off on",
+   "example": "Has finance signed off on the budget?",
+   "exampleTranslation": "O financeiro já aprovou o orçamento?"
+  },
+  {
+   "front": "concluir, encerrar",
+   "back": "wrap up",
+   "example": "Let's wrap up by going over the next steps.",
+   "exampleTranslation": "Vamos encerrar repassando os próximos passos."
+  },
+  {
+   "front": "dar retorno a alguém",
+   "back": "get back to someone",
+   "example": "I'll get back to you by the end of the day.",
+   "exampleTranslation": "Dou um retorno até o fim do dia."
+  },
+  {
+   "front": "surgir (de imprevisto)",
+   "back": "come up",
+   "example": "Something came up, so I'll be ten minutes late.",
+   "exampleTranslation": "Surgiu um imprevisto, então vou atrasar dez minutos."
+  },
+  {
+   "front": "apontar, chamar a atenção para",
+   "back": "point out",
+   "example": "She pointed out a gap in our plan.",
+   "exampleTranslation": "Ela apontou uma lacuna no nosso plano."
+  },
+  {
+   "front": "descartar (uma hipótese)",
+   "back": "rule out",
+   "example": "We can't rule out another delay.",
+   "exampleTranslation": "Não podemos descartar outro atraso."
+  },
+  {
+   "front": "recuar, desistir de um acordo",
+   "back": "back out of",
+   "example": "The supplier backed out of the deal.",
+   "exampleTranslation": "O fornecedor desistiu do acordo."
+  },
+  {
+   "front": "resumir-se a",
+   "back": "come down to",
+   "example": "It all comes down to cost.",
+   "exampleTranslation": "No fim, tudo se resume ao custo."
+  },
+  {
+   "front": "dar certo, render resultado",
+   "back": "pay off",
+   "example": "All that preparation paid off.",
+   "exampleTranslation": "Toda aquela preparação valeu a pena."
+  },
+  {
+   "front": "faltar, estar acabando (tempo, dinheiro)",
+   "back": "run out of",
+   "example": "We're running out of time to fix this.",
+   "exampleTranslation": "Nosso tempo para corrigir isso está acabando."
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "id": "en-c1-semana07-critica",
+ "language": "en",
+ "title": "Semana 7: opinião sobre filmes e livros",
+ "description": "Intensificadores no lugar de very e palavras para criticar uma obra. Você vê o sentido e fala em inglês.",
+ "direction": "produce",
+ "cards": [
+  {
+   "front": "totalmente (+ adjetivo extremo) — em vez de \"very\"",
+   "back": "utterly",
+   "example": "The ending was utterly ridiculous.",
+   "exampleTranslation": "O final foi totalmente ridículo."
+  },
+  {
+   "front": "profundamente (comovente, perturbador) — em vez de \"very\"",
+   "back": "deeply",
+   "example": "It's a deeply moving story about grief.",
+   "exampleTranslation": "É uma história profundamente comovente sobre o luto."
+  },
+  {
+   "front": "absolutamente (fantástico, lindo) — em vez de \"very\"",
+   "back": "absolutely",
+   "example": "The photography is absolutely stunning.",
+   "exampleTranslation": "A fotografia é absolutamente deslumbrante."
+  },
+  {
+   "front": "imensamente (popular, influente) — em vez de \"very\"",
+   "back": "hugely",
+   "example": "The series was hugely popular in Brazil.",
+   "exampleTranslation": "A série foi imensamente popular no Brasil."
+  },
+  {
+   "front": "incrivelmente, de forma impressionante — em vez de \"very\"",
+   "back": "strikingly",
+   "example": "The two films are strikingly similar.",
+   "exampleTranslation": "Os dois filmes são impressionantemente parecidos."
+  },
+  {
+   "front": "dolorosamente (lento, óbvio) — em vez de \"very\"",
+   "back": "painfully",
+   "example": "The first hour is painfully slow.",
+   "exampleTranslation": "A primeira hora é dolorosamente lenta."
+  },
+  {
+   "front": "um tanto (com tom negativo) — em vez de \"very\"",
+   "back": "rather",
+   "example": "I found the plot rather confusing.",
+   "exampleTranslation": "Achei a trama um tanto confusa."
+  },
+  {
+   "front": "nem de longe tão … quanto",
+   "back": "nowhere near as … as",
+   "example": "The sequel is nowhere near as good as the original.",
+   "exampleTranslation": "A continuação não é nem de longe tão boa quanto o original."
+  },
+  {
+   "front": "envolvente, que prende",
+   "back": "gripping",
+   "example": "It's a gripping thriller from start to finish.",
+   "exampleTranslation": "É um suspense envolvente do começo ao fim."
+  },
+  {
+   "front": "que faz pensar",
+   "back": "thought-provoking",
+   "example": "The book raises some thought-provoking questions.",
+   "exampleTranslation": "O livro levanta algumas questões que fazem pensar."
+  },
+  {
+   "front": "convincente, que cativa",
+   "back": "compelling",
+   "example": "She gives a compelling performance.",
+   "exampleTranslation": "Ela tem uma atuação cativante."
+  },
+  {
+   "front": "previsível",
+   "back": "predictable",
+   "example": "The twist was completely predictable.",
+   "exampleTranslation": "A reviravolta foi completamente previsível."
+  },
+  {
+   "front": "forçado, pouco plausível",
+   "back": "far-fetched",
+   "example": "The premise is far-fetched, but it works.",
+   "exampleTranslation": "A premissa é forçada, mas funciona."
+  },
+  {
+   "front": "sem graça, insosso",
+   "back": "bland",
+   "example": "The dialogue is bland and lifeless.",
+   "exampleTranslation": "O diálogo é insosso e sem vida."
+  },
+  {
+   "front": "clichê, batido",
+   "back": "clichéd",
+   "example": "The love story feels clichéd.",
+   "exampleTranslation": "A história de amor parece clichê."
+  },
+  {
+   "front": "superestimado",
+   "back": "overrated",
+   "example": "I think the film is seriously overrated.",
+   "exampleTranslation": "Acho o filme muito superestimado."
+  },
+  {
+   "front": "subestimado, pouco valorizado",
+   "back": "underrated",
+   "example": "It's one of the most underrated novels of the decade.",
+   "exampleTranslation": "É um dos romances mais subestimados da década."
+  },
+  {
+   "front": "o enredo, a trama",
+   "back": "the plot",
+   "example": "The plot falls apart in the second half.",
+   "exampleTranslation": "A trama desmorona na segunda metade."
+  },
+  {
+   "front": "a reviravolta",
+   "back": "a twist",
+   "example": "There's a clever twist halfway through.",
+   "exampleTranslation": "Há uma reviravolta inteligente no meio."
+  },
+  {
+   "front": "o ritmo (da narrativa)",
+   "back": "the pacing",
+   "example": "The pacing is uneven, especially in the middle.",
+   "exampleTranslation": "O ritmo é irregular, principalmente no meio."
+  },
+  {
+   "front": "passar-se em (lugar, época)",
+   "back": "be set in",
+   "example": "The novel is set in post-war Berlin.",
+   "exampleTranslation": "O romance se passa na Berlim do pós-guerra."
+  },
+  {
+   "front": "retratar",
+   "back": "portray",
+   "example": "The film portrays the family with real warmth.",
+   "exampleTranslation": "O filme retrata a família com muito carinho."
+  },
+  {
+   "front": "arrastar-se",
+   "back": "drag on",
+   "example": "The trial scene drags on for twenty minutes.",
+   "exampleTranslation": "A cena do julgamento se arrasta por vinte minutos."
+  },
+  {
+   "front": "ficar na cabeça (de alguém)",
+   "back": "stay with someone",
+   "example": "The final scene stayed with me for days.",
+   "exampleTranslation": "A cena final ficou na minha cabeça por dias."
+  },
+  {
+   "front": "não me conquistou",
+   "back": "it didn't do much for me",
+   "example": "Everyone loved it, but it didn't do much for me.",
+   "exampleTranslation": "Todo mundo adorou, mas não me conquistou."
+  }
+ ]
+}
