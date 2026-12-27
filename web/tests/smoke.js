@@ -5,7 +5,7 @@ import { createRequire } from "node:module";
 
 const { chromium } = createRequire(import.meta.url)("playwright");
 const [url, shots] = process.argv.slice(2);
-const browser = await chromium.launch();
+const browser = await chromium.launch({ channel: process.env.BROWSER_CHANNEL });
 const errors = [];
 
 async function device(options) {
