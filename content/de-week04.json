@@ -1,0 +1,2448 @@
+{
+  "language": "de",
+  "week": 4,
+  "title": "Separáveis, imperativo e mini-teste de janeiro",
+  "theme": "Tema: Compras e comida. Prova da semana: Mini-teste de janeiro.",
+  "hours": "cerca de 9h",
+  "tts": "de-DE",
+  "start": "2027-01-25",
+  "materials": [
+    {
+      "title": "Nicos Weg A1, episódios 58 a 76, e o teste final do curso como treino extra",
+      "url": "https://learngerman.dw.com/en/nicos-weg/c-36519789"
+    },
+    {
+      "title": "Fit fürs Goethe-Zertifikat A1, no seu STUDYDRIVE (páginas impressas; a partir da p. 28, a página do PDF é uma a menos)",
+      "url": null
+    },
+    {
+      "title": "Pimsleur German I, Lesson 03, no seu STUDYDRIVE (opcional)",
+      "url": null
+    },
+    {
+      "title": "Baralho do tema: Compras e comida",
+      "url": null
+    }
+  ],
+  "genericWords": [],
+  "targetWords": [],
+  "days": [
+    {
+      "date": "2027-01-25",
+      "label": "Seg",
+      "title": "Segunda, 25 de janeiro",
+      "focus": "Verbos separáveis: einkaufen, anrufen, aufstehen",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "cafe",
+          "when": "Café",
+          "minutes": 5,
+          "title": "Revisão: cartões do dia",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Só as revisões de hoje. As palavras novas ficam para o intervalo entre séries."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        },
+        {
+          "id": "manha",
+          "when": "Bloco focado 1, manhã",
+          "minutes": 25,
+          "title": "Aquecimento: 5 itens da semana 3 e 5 da semana 1. Verbos separáveis: einkaufen, anrufen, aufstehen",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> os seis modais no <i>ich</i> e no <i>du</i>, e a ordem da frase com modal."
+            },
+            {
+              "type": "text",
+              "html": "Alguns verbos têm um prefixo que <b>se separa</b>: ein|kaufen, an|rufen, auf|stehen. Na frase simples, o verbo fica na posição 2 e o prefixo vai para o <b>fim</b>."
+            },
+            {
+              "type": "text",
+              "html": "<i>Ich <b>kaufe</b> am Samstag <b>ein</b>. · Er <b>ruft</b> seine Mutter <b>an</b>. · Wann <b>stehst</b> du <b>auf</b>?</i>"
+            },
+            {
+              "type": "text",
+              "html": "<b>Separam:</b> ab-, an-, auf-, aus-, ein-, los-, mit-, vor-, zu-, zurück-. A sílaba forte é o prefixo: <b>EIN</b>kaufen."
+            },
+            {
+              "type": "text",
+              "html": "<b>Nunca separam:</b> be-, ge-, er-, ver-, zer-, ent-. A força fica no verbo: be<b>ZAH</b>len, ver<b>STE</b>hen."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "<b>infinitivo</b>",
+                  "<b>frase</b>"
+                ],
+                [
+                  "aufstehen",
+                  "Ich stehe um sieben auf."
+                ],
+                [
+                  "anfangen (ä)",
+                  "Der Kurs fängt um neun an."
+                ],
+                [
+                  "mitnehmen (i)",
+                  "Er nimmt die Tasche mit."
+                ],
+                [
+                  "fernsehen (ie)",
+                  "Sie sieht am Abend fern."
+                ]
+              ]
+            },
+            {
+              "type": "fill",
+              "id": "de04-1w",
+              "items": [
+                {
+                  "prompt": "Ich ___ heute nicht kommen. (können)",
+                  "answers": [
+                    "kann"
+                  ]
+                },
+                {
+                  "prompt": "Hier ___ man nicht rauchen. (dürfen)",
+                  "answers": [
+                    "darf"
+                  ]
+                },
+                {
+                  "prompt": "Monte: wir / Deutsch / lernen / wollen",
+                  "answers": [
+                    "Wir wollen Deutsch lernen"
+                  ]
+                },
+                {
+                  "prompt": "___ du einen Tee? (möchten)",
+                  "answers": [
+                    "möchtest"
+                  ]
+                },
+                {
+                  "prompt": "Du ___ jetzt gehen. (müssen)",
+                  "answers": [
+                    "musst"
+                  ]
+                },
+                {
+                  "prompt": "Er ___ gut Deutsch. (sprechen)",
+                  "answers": [
+                    "spricht"
+                  ]
+                },
+                {
+                  "prompt": "___ ihr müde? (sein)",
+                  "answers": [
+                    "seid"
+                  ]
+                },
+                {
+                  "prompt": "___ kommst du? — Aus Rio.",
+                  "answers": [
+                    "woher"
+                  ]
+                },
+                {
+                  "prompt": "Sie (ela) ___ mit dem Bus. (fahren)",
+                  "answers": [
+                    "fährt"
+                  ]
+                },
+                {
+                  "prompt": "Comece com \"Heute\": wir / kochen",
+                  "answers": [
+                    "Heute kochen wir"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "20 exercícios, sem consulta"
+            },
+            {
+              "type": "fill",
+              "id": "de04-1a",
+              "items": [
+                {
+                  "prompt": "Ich stehe um sieben Uhr ___. (aufstehen)",
+                  "answers": [
+                    "auf"
+                  ]
+                },
+                {
+                  "prompt": "Er ruft seine Schwester ___. (anrufen)",
+                  "answers": [
+                    "an"
+                  ]
+                },
+                {
+                  "prompt": "Wir kaufen im Supermarkt ___. (einkaufen)",
+                  "answers": [
+                    "ein"
+                  ]
+                },
+                {
+                  "prompt": "Der Film ___ um acht Uhr an. (anfangen)",
+                  "answers": [
+                    "fängt"
+                  ]
+                },
+                {
+                  "prompt": "Ich ___ am Abend fern. (fernsehen)",
+                  "answers": [
+                    "sehe"
+                  ]
+                },
+                {
+                  "prompt": "___ du mich morgen an? (anrufen)",
+                  "answers": [
+                    "rufst"
+                  ]
+                },
+                {
+                  "prompt": "Nimmst du den Regenschirm ___? (mitnehmen)",
+                  "answers": [
+                    "mit"
+                  ]
+                },
+                {
+                  "prompt": "Sie (ela) ___ das Fenster zu. (zumachen)",
+                  "answers": [
+                    "macht"
+                  ]
+                },
+                {
+                  "prompt": "Wann ___ ihr auf? (aufstehen)",
+                  "answers": [
+                    "steht"
+                  ]
+                },
+                {
+                  "prompt": "Kommst du heute ___? (mitkommen)",
+                  "answers": [
+                    "mit"
+                  ]
+                },
+                {
+                  "prompt": "Monte: ich / um acht / aufstehen",
+                  "answers": [
+                    "Ich stehe um acht auf",
+                    "um acht stehe ich auf"
+                  ]
+                },
+                {
+                  "prompt": "Monte: er / den Chef / anrufen",
+                  "answers": [
+                    "Er ruft den Chef an"
+                  ]
+                },
+                {
+                  "prompt": "Monte: wir / am Samstag / einkaufen",
+                  "answers": [
+                    "Wir kaufen am Samstag ein",
+                    "am Samstag kaufen wir ein"
+                  ]
+                },
+                {
+                  "prompt": "Comece com \"Heute Abend\": ich / fernsehen",
+                  "answers": [
+                    "Heute Abend sehe ich fern"
+                  ]
+                },
+                {
+                  "prompt": "Pergunta com \"Wann\": der Kurs / anfangen",
+                  "answers": [
+                    "Wann fängt der Kurs an"
+                  ]
+                },
+                {
+                  "prompt": "Pergunta: du / mitkommen",
+                  "answers": [
+                    "Kommst du mit"
+                  ]
+                },
+                {
+                  "prompt": "Separa ou não? Ich ___ die Rechnung. (bezahlen)",
+                  "answers": [
+                    "bezahle"
+                  ]
+                },
+                {
+                  "prompt": "Separa ou não? Ich ___ dich nicht. (verstehen)",
+                  "answers": [
+                    "verstehe"
+                  ]
+                },
+                {
+                  "prompt": "Corrija: Ich einkaufe heute.",
+                  "answers": [
+                    "Ich kaufe heute ein"
+                  ]
+                },
+                {
+                  "prompt": "Corrija: Er aufsteht um sechs.",
+                  "answers": [
+                    "Er steht um sechs auf"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Feche o ciclo:</b> toque em Refazer e acerte os que errou. Depois crie um cartão para cada erro que se repetiu."
+            },
+            {
+              "type": "addcards",
+              "hint": "Frente: a frase com lacuna. Verso: a resposta e a regra em 3 palavras."
+            }
+          ]
+        },
+        {
+          "id": "desloc",
+          "when": "Deslocamento e cardio",
+          "minutes": 30,
+          "title": "Áudio do dia: Einkaufen",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Escuta leve. Na última vez, levante a mão a cada prefixo que aparecer no fim da frase."
+            },
+            {
+              "type": "audio",
+              "text": "Am Samstag kaufe ich für die ganze Woche ein. Ich stehe um neun Uhr auf und schreibe zuerst einen Einkaufszettel. Dann rufe ich meine Freundin Pia an. Sie kommt oft mit. Wir nehmen zwei Taschen mit und gehen los. Der Supermarkt macht um zehn Uhr auf. Ich brauche Brot, Milch, Käse, Kartoffeln und sechs Eier. Pia kauft immer zu viel ein! An der Kasse gebe ich die leeren Flaschen ab und bekomme das Pfand zurück. Um zwölf Uhr kommen wir nach Hause zurück und kochen zusammen.",
+              "translation": "No sábado faço compras para a semana toda. Levanto às nove e primeiro escrevo uma lista de compras. Depois ligo para a minha amiga Pia. Ela costuma ir junto. Levamos duas bolsas e saímos. O supermercado abre às dez. Preciso de pão, leite, queijo, batatas e seis ovos. A Pia sempre compra demais! No caixa devolvo as garrafas vazias e recebo o depósito de volta. Ao meio-dia voltamos para casa e cozinhamos juntas."
+            }
+          ]
+        },
+        {
+          "id": "series",
+          "when": "Entre séries",
+          "minutes": 10,
+          "title": "Palavras novas",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Passe pelos cartões uma vez, ouvindo cada palavra. Depois comece a revisão: as 20 entram no seu baralho e voltam nos dias certos."
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "aufmachen (macht auf)",
+                  "meaning": "abrir"
+                },
+                {
+                  "term": "zumachen (macht zu)",
+                  "meaning": "fechar"
+                },
+                {
+                  "term": "anmachen (macht an)",
+                  "meaning": "ligar (luz, aparelho)"
+                },
+                {
+                  "term": "ausmachen (macht aus)",
+                  "meaning": "desligar"
+                },
+                {
+                  "term": "mitkommen (kommt mit)",
+                  "meaning": "ir ou vir junto"
+                },
+                {
+                  "term": "zurückkommen (kommt zurück)",
+                  "meaning": "voltar"
+                },
+                {
+                  "term": "abholen (holt ab)",
+                  "meaning": "buscar"
+                },
+                {
+                  "term": "abgeben (gibt ab)",
+                  "meaning": "entregar, devolver"
+                },
+                {
+                  "term": "losgehen (geht los)",
+                  "meaning": "sair, começar"
+                },
+                {
+                  "term": "vorhaben (hat vor)",
+                  "meaning": "ter planos"
+                },
+                {
+                  "term": "vorbereiten (bereitet vor)",
+                  "meaning": "preparar"
+                },
+                {
+                  "term": "bekommen",
+                  "meaning": "receber"
+                },
+                {
+                  "term": "der Einkaufszettel, -",
+                  "meaning": "lista de compras"
+                },
+                {
+                  "term": "die Tasche, -n",
+                  "meaning": "bolsa, sacola"
+                },
+                {
+                  "term": "der Korb, Körbe",
+                  "meaning": "cesta"
+                },
+                {
+                  "term": "die Lebensmittel (Pl.)",
+                  "meaning": "alimentos"
+                },
+                {
+                  "term": "das Pfand",
+                  "meaning": "depósito (da garrafa)"
+                },
+                {
+                  "term": "leer",
+                  "meaning": "vazio"
+                },
+                {
+                  "term": "voll",
+                  "meaning": "cheio"
+                },
+                {
+                  "term": "genug",
+                  "meaning": "suficiente"
+                }
+              ]
+            },
+            {
+              "type": "review",
+              "newCards": true
+            }
+          ]
+        },
+        {
+          "id": "noite",
+          "when": "Bloco focado 2, noite",
+          "minutes": 20,
+          "title": "Nicos Weg A1, episódios 58 a 61 + fala de 5 min",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> o que você aprendeu de manhã: escreva a regra e 3 frases."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Nicos Weg A1: episódios 58 a 61, com os exercícios (12 min)",
+                  "url": "https://learngerman.dw.com/en/nicos-weg/c-36519789"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>5 min falando sozinho:</b> as suas compras: quando, onde, o que você leva junto e o que compra. Use pelo menos 5 verbos separáveis."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-26",
+      "label": "Ter",
+      "title": "Terça, 26 de janeiro",
+      "focus": "Separáveis com modal e na pergunta",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "cafe",
+          "when": "Café",
+          "minutes": 5,
+          "title": "Revisão: cartões do dia",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Só as revisões de hoje. As palavras novas ficam para o intervalo entre séries."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        },
+        {
+          "id": "manha",
+          "when": "Bloco focado 1, manhã",
+          "minutes": 25,
+          "title": "Separáveis com modal e na pergunta",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> 8 verbos separáveis e 3 que nunca separam, com uma frase cada."
+            },
+            {
+              "type": "text",
+              "html": "Com <b>modal</b>, o verbo separável volta a ser <b>uma palavra só</b>, no fim: <i>Ich <b>muss</b> heute <b>einkaufen</b>.</i>"
+            },
+            {
+              "type": "text",
+              "html": "Na <b>pergunta de sim ou não</b>, o verbo vem primeiro e o prefixo continua no fim: <i><b>Rufst</b> du mich <b>an</b>?</i>"
+            },
+            {
+              "type": "text",
+              "html": "Com <b>palavra W</b>: <i>Wann <b>holst</b> du mich <b>ab</b>?</i> · Com modal: <i>Kannst du mich <b>abholen</b>?</i>"
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "<b>sem modal</b>",
+                  "<b>com modal</b>"
+                ],
+                [
+                  "Ich kaufe morgen ein.",
+                  "Ich will morgen einkaufen."
+                ],
+                [
+                  "Machst du das Licht aus?",
+                  "Kannst du das Licht ausmachen?"
+                ],
+                [
+                  "Er ruft nicht an.",
+                  "Er kann nicht anrufen."
+                ]
+              ]
+            },
+            {
+              "type": "fill",
+              "id": "de04-2a",
+              "items": [
+                {
+                  "prompt": "Ponha \"müssen\": Ich stehe früh auf.",
+                  "answers": [
+                    "Ich muss früh aufstehen"
+                  ]
+                },
+                {
+                  "prompt": "Ponha \"wollen\": Wir kaufen heute ein.",
+                  "answers": [
+                    "Wir wollen heute einkaufen"
+                  ]
+                },
+                {
+                  "prompt": "Ponha \"können\": Er ruft dich an.",
+                  "answers": [
+                    "Er kann dich anrufen"
+                  ]
+                },
+                {
+                  "prompt": "Ponha \"möchten\": Ich komme mit.",
+                  "answers": [
+                    "Ich möchte mitkommen"
+                  ]
+                },
+                {
+                  "prompt": "Ponha \"sollen\": Du machst das Fenster zu.",
+                  "answers": [
+                    "Du sollst das Fenster zumachen"
+                  ]
+                },
+                {
+                  "prompt": "Tire o modal: Ich will dich anrufen.",
+                  "answers": [
+                    "Ich rufe dich an"
+                  ]
+                },
+                {
+                  "prompt": "Tire o modal: Wir müssen die Flaschen abgeben.",
+                  "answers": [
+                    "Wir geben die Flaschen ab"
+                  ]
+                },
+                {
+                  "prompt": "Tire o modal: Sie (ela) kann das Brot mitbringen.",
+                  "answers": [
+                    "Sie bringt das Brot mit"
+                  ]
+                },
+                {
+                  "prompt": "Pergunta: du / mich / abholen (sem modal)",
+                  "answers": [
+                    "Holst du mich ab"
+                  ]
+                },
+                {
+                  "prompt": "Pergunta: Sie / das Licht / ausmachen / können",
+                  "answers": [
+                    "Können Sie das Licht ausmachen"
+                  ]
+                },
+                {
+                  "prompt": "Pergunta com \"Wann\": wir / losgehen (sem modal)",
+                  "answers": [
+                    "Wann gehen wir los"
+                  ]
+                },
+                {
+                  "prompt": "Pergunta com \"Was\": du / mitbringen / sollen",
+                  "answers": [
+                    "Was sollst du mitbringen"
+                  ]
+                },
+                {
+                  "prompt": "Pergunta: ihr / heute / fernsehen (sem modal)",
+                  "answers": [
+                    "Seht ihr heute fern"
+                  ]
+                },
+                {
+                  "prompt": "Negue: Ich komme mit.",
+                  "answers": [
+                    "Ich komme nicht mit"
+                  ]
+                },
+                {
+                  "prompt": "Negue: Ich kann morgen einkaufen.",
+                  "answers": [
+                    "Ich kann morgen nicht einkaufen"
+                  ]
+                },
+                {
+                  "prompt": "Ich möchte die Tür ___. (abrir)",
+                  "answers": [
+                    "aufmachen"
+                  ]
+                },
+                {
+                  "prompt": "Machst du bitte die Tür ___? (abrir)",
+                  "answers": [
+                    "auf"
+                  ]
+                },
+                {
+                  "prompt": "Wir wollen am Sonntag früh ___. (levantar)",
+                  "answers": [
+                    "aufstehen"
+                  ]
+                },
+                {
+                  "prompt": "Corrija: Ich muss kaufe ein.",
+                  "answers": [
+                    "Ich muss einkaufen"
+                  ]
+                },
+                {
+                  "prompt": "Corrija: Kannst du mich rufst an?",
+                  "answers": [
+                    "Kannst du mich anrufen"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Feche o ciclo:</b> toque em Refazer e acerte os que errou. Depois crie um cartão para cada erro que se repetiu."
+            },
+            {
+              "type": "addcards",
+              "hint": "Frente: a frase com lacuna. Verso: a resposta e a regra em 3 palavras."
+            }
+          ]
+        },
+        {
+          "id": "desloc",
+          "when": "Deslocamento e cardio",
+          "minutes": 30,
+          "title": "Áudio do dia: Auf dem Markt",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Dia ativo:</b> você é o cliente. Na segunda vez, pause depois de cada fala do vendedor e responda com a sua compra."
+            },
+            {
+              "type": "audio",
+              "text": "Guten Morgen! Was möchten Sie? — Ich hätte gern ein Kilo Tomaten und eine Gurke. — Gern. Sonst noch etwas? — Ja, haben Sie auch Erdbeeren? — Im Januar? Nein, leider nicht. Aber die Birnen sind sehr süß. Möchten Sie eine probieren? — Oh ja, danke. Mmh, lecker! Dann nehme ich ein Pfund. Wie viel kosten die Pilze? — Hundert Gramm kosten einen Euro zwanzig. — Gut, zweihundert Gramm, bitte. Das ist alles. — Das macht zusammen neun Euro sechzig. Brauchen Sie eine Tüte? — Nein danke, ich habe eine Tasche dabei.",
+              "translation": "Bom dia! O que deseja? — Queria um quilo de tomates e um pepino. — Pois não. Mais alguma coisa? — Sim, vocês têm morangos também? — Em janeiro? Não, infelizmente não. Mas as peras estão muito doces. Quer provar uma? — Ah, sim, obrigada. Hum, que delícia! Então levo meio quilo. Quanto custam os cogumelos? — Cem gramas custam 1,20. — Bom, duzentos gramas, por favor. É só isso. — Dá 9,60 no total. Precisa de uma sacola? — Não, obrigada, tenho uma bolsa comigo."
+            }
+          ]
+        },
+        {
+          "id": "series",
+          "when": "Entre séries",
+          "minutes": 10,
+          "title": "Palavras novas",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Passe pelos cartões uma vez, ouvindo cada palavra. Depois comece a revisão: as 20 entram no seu baralho e voltam nos dias certos."
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "die Banane, -n",
+                  "meaning": "banana"
+                },
+                {
+                  "term": "die Orange, -n",
+                  "meaning": "laranja"
+                },
+                {
+                  "term": "die Birne, -n",
+                  "meaning": "pera"
+                },
+                {
+                  "term": "die Traube, -n",
+                  "meaning": "uva"
+                },
+                {
+                  "term": "die Erdbeere, -n",
+                  "meaning": "morango"
+                },
+                {
+                  "term": "die Zitrone, -n",
+                  "meaning": "limão"
+                },
+                {
+                  "term": "die Gurke, -n",
+                  "meaning": "pepino"
+                },
+                {
+                  "term": "die Paprika, -s",
+                  "meaning": "pimentão"
+                },
+                {
+                  "term": "der Salat, -e",
+                  "meaning": "salada, alface"
+                },
+                {
+                  "term": "die Karotte, -n",
+                  "meaning": "cenoura"
+                },
+                {
+                  "term": "der Pilz, -e",
+                  "meaning": "cogumelo"
+                },
+                {
+                  "term": "die Bohne, -n",
+                  "meaning": "feijão, vagem"
+                },
+                {
+                  "term": "der Knoblauch",
+                  "meaning": "alho"
+                },
+                {
+                  "term": "das Gramm, -",
+                  "meaning": "grama"
+                },
+                {
+                  "term": "der Liter, -",
+                  "meaning": "litro"
+                },
+                {
+                  "term": "reif",
+                  "meaning": "maduro"
+                },
+                {
+                  "term": "süß",
+                  "meaning": "doce"
+                },
+                {
+                  "term": "sauer",
+                  "meaning": "azedo"
+                },
+                {
+                  "term": "Sonst noch etwas?",
+                  "meaning": "Mais alguma coisa?"
+                },
+                {
+                  "term": "Ich hätte gern …",
+                  "meaning": "Eu queria … (pedido educado)"
+                }
+              ]
+            },
+            {
+              "type": "review",
+              "newCards": true
+            }
+          ]
+        },
+        {
+          "id": "noite",
+          "when": "Bloco focado 2, noite",
+          "minutes": 20,
+          "title": "Nicos Weg A1, episódios 62 a 65 + fala de 5 min",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> o que você aprendeu de manhã: escreva a regra e 3 frases."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Nicos Weg A1: episódios 62 a 65, com os exercícios (12 min)",
+                  "url": "https://learngerman.dw.com/en/nicos-weg/c-36519789"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>5 min falando sozinho:</b> uma ida à feira: peça 5 coisas com quantidade (<i>ein Kilo, zweihundert Gramm…</i>), pergunte 2 preços e pague."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-27",
+      "label": "Qua",
+      "title": "Quarta, 27 de janeiro",
+      "focus": "Imperativo: du, ihr, Sie",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "cafe",
+          "when": "Café",
+          "minutes": 5,
+          "title": "Revisão: cartões do dia",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Só as revisões de hoje. As palavras novas ficam para o intervalo entre séries."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        },
+        {
+          "id": "manha",
+          "when": "Bloco focado 1, manhã",
+          "minutes": 25,
+          "title": "Imperativo: du, ihr, Sie",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> 3 frases com separável sem modal e as mesmas 3 com modal."
+            },
+            {
+              "type": "text",
+              "html": "O <b>imperativo</b> serve para pedir, dar instruções e convidar. Há uma forma para cada tratamento:"
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "",
+                  "<b>du</b>",
+                  "<b>ihr</b>",
+                  "<b>Sie</b>"
+                ],
+                [
+                  "kommen",
+                  "Komm!",
+                  "Kommt!",
+                  "Kommen Sie!"
+                ],
+                [
+                  "nehmen (i)",
+                  "Nimm!",
+                  "Nehmt!",
+                  "Nehmen Sie!"
+                ],
+                [
+                  "schlafen (ä)",
+                  "Schlaf!",
+                  "Schlaft!",
+                  "Schlafen Sie!"
+                ],
+                [
+                  "aufmachen",
+                  "Mach auf!",
+                  "Macht auf!",
+                  "Machen Sie auf!"
+                ],
+                [
+                  "sein",
+                  "Sei!",
+                  "Seid!",
+                  "Seien Sie!"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>du:</b> tire o -st do presente e o pronome. A troca e → i/ie <b>fica</b> (nimm, lies, iss). A troca a → ä <b>cai</b> (fahr, schlaf)."
+            },
+            {
+              "type": "text",
+              "html": "Radical em -t ou -d ganha <b>-e</b>: <i>Warte! Arbeite!</i>"
+            },
+            {
+              "type": "text",
+              "html": "<b>ihr:</b> igual ao presente, sem o pronome. <b>Sie:</b> verbo + Sie."
+            },
+            {
+              "type": "text",
+              "html": "<b>bitte</b>, <b>mal</b> e <b>doch</b> suavizam: <i>Komm <b>doch mal</b> her! · Machen Sie <b>bitte</b> die Tür zu.</i>"
+            },
+            {
+              "type": "fill",
+              "id": "de04-3a",
+              "items": [
+                {
+                  "prompt": "du: ___ bitte langsam! (sprechen)",
+                  "answers": [
+                    "sprich"
+                  ]
+                },
+                {
+                  "prompt": "du: ___ hier! (warten)",
+                  "answers": [
+                    "warte"
+                  ]
+                },
+                {
+                  "prompt": "du: ___ den Bus! (nehmen)",
+                  "answers": [
+                    "nimm"
+                  ]
+                },
+                {
+                  "prompt": "du: ___ nicht so schnell! (fahren)",
+                  "answers": [
+                    "fahr",
+                    "fahre"
+                  ]
+                },
+                {
+                  "prompt": "du: ___ das Gemüse! (essen)",
+                  "answers": [
+                    "iss"
+                  ]
+                },
+                {
+                  "prompt": "du: ___ leise! (sein)",
+                  "answers": [
+                    "sei"
+                  ]
+                },
+                {
+                  "prompt": "du: ___ das Rezept! (lesen)",
+                  "answers": [
+                    "lies"
+                  ]
+                },
+                {
+                  "prompt": "du: Mach bitte das Licht ___! (desligar)",
+                  "answers": [
+                    "aus"
+                  ]
+                },
+                {
+                  "prompt": "ihr: ___ bitte herein! (kommen)",
+                  "answers": [
+                    "kommt"
+                  ]
+                },
+                {
+                  "prompt": "ihr: ___ die Tomaten! (waschen)",
+                  "answers": [
+                    "wascht"
+                  ]
+                },
+                {
+                  "prompt": "ihr: ___ pünktlich! (sein)",
+                  "answers": [
+                    "seid"
+                  ]
+                },
+                {
+                  "prompt": "ihr: ___ das Brot mit! (nehmen)",
+                  "answers": [
+                    "nehmt"
+                  ]
+                },
+                {
+                  "prompt": "Sie: ___ Sie bitte hier! (warten)",
+                  "answers": [
+                    "warten"
+                  ]
+                },
+                {
+                  "prompt": "Sie: ___ Sie bitte die Tür zu! (machen)",
+                  "answers": [
+                    "machen"
+                  ]
+                },
+                {
+                  "prompt": "Sie: ___ Sie so nett! (sein)",
+                  "answers": [
+                    "seien"
+                  ]
+                },
+                {
+                  "prompt": "Vire pedido (du): Du kaufst Milch.",
+                  "answers": [
+                    "Kauf Milch",
+                    "kaufe Milch"
+                  ]
+                },
+                {
+                  "prompt": "Vire pedido (du): Du rufst mich an.",
+                  "answers": [
+                    "Ruf mich an",
+                    "rufe mich an"
+                  ]
+                },
+                {
+                  "prompt": "Vire pedido (Sie): Sie geben mir die Karte.",
+                  "answers": [
+                    "Geben Sie mir die Karte"
+                  ]
+                },
+                {
+                  "prompt": "Vire pedido (ihr): Ihr steht auf.",
+                  "answers": [
+                    "Steht auf"
+                  ]
+                },
+                {
+                  "prompt": "Corrija (du): Nehme den Apfel!",
+                  "answers": [
+                    "Nimm den Apfel"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Feche o ciclo:</b> toque em Refazer e acerte os que errou. Depois crie um cartão para cada erro que se repetiu."
+            },
+            {
+              "type": "addcards",
+              "hint": "Frente: a frase com lacuna. Verso: a resposta e a regra em 3 palavras."
+            }
+          ]
+        },
+        {
+          "id": "desloc",
+          "when": "Deslocamento e cardio",
+          "minutes": 30,
+          "title": "Áudio do dia: Reouvir segunda e terça",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Reouça os áudios de segunda (Einkaufen) e terça (Auf dem Markt). Eles estão nas páginas desses dias."
+            },
+            {
+              "type": "text",
+              "html": "Hoje, depois de cada frase da Pia e da amiga, transforme em pedido: <i>Kauf Brot! Nimm eine Tasche mit!</i>"
+            },
+            {
+              "type": "text",
+              "html": "Opção para variar: <i>Pimsleur German I</i>, Lesson 03 (cerca de 30 min), no lugar de reouvir."
+            }
+          ]
+        },
+        {
+          "id": "series",
+          "when": "Entre séries",
+          "minutes": 10,
+          "title": "Palavras novas",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Passe pelos cartões uma vez, ouvindo cada palavra. Depois comece a revisão: as 20 entram no seu baralho e voltam nos dias certos."
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "der Topf, Töpfe",
+                  "meaning": "panela"
+                },
+                {
+                  "term": "die Pfanne, -n",
+                  "meaning": "frigideira"
+                },
+                {
+                  "term": "der Ofen, Öfen",
+                  "meaning": "forno"
+                },
+                {
+                  "term": "die Schüssel, -n",
+                  "meaning": "tigela"
+                },
+                {
+                  "term": "die Zutat, -en",
+                  "meaning": "ingrediente"
+                },
+                {
+                  "term": "das Mehl",
+                  "meaning": "farinha"
+                },
+                {
+                  "term": "das Öl, -e",
+                  "meaning": "óleo"
+                },
+                {
+                  "term": "der Pfeffer",
+                  "meaning": "pimenta-do-reino"
+                },
+                {
+                  "term": "der Teig, -e",
+                  "meaning": "massa"
+                },
+                {
+                  "term": "mischen",
+                  "meaning": "misturar"
+                },
+                {
+                  "term": "rühren",
+                  "meaning": "mexer"
+                },
+                {
+                  "term": "braten (brät)",
+                  "meaning": "fritar"
+                },
+                {
+                  "term": "schälen",
+                  "meaning": "descascar"
+                },
+                {
+                  "term": "gießen",
+                  "meaning": "despejar, regar"
+                },
+                {
+                  "term": "dazugeben (gibt dazu)",
+                  "meaning": "acrescentar"
+                },
+                {
+                  "term": "heiß",
+                  "meaning": "quente"
+                },
+                {
+                  "term": "roh",
+                  "meaning": "cru"
+                },
+                {
+                  "term": "vorsichtig",
+                  "meaning": "cuidadoso; com cuidado"
+                },
+                {
+                  "term": "her",
+                  "meaning": "para cá"
+                },
+                {
+                  "term": "nett",
+                  "meaning": "simpático, gentil"
+                }
+              ]
+            },
+            {
+              "type": "review",
+              "newCards": true
+            }
+          ]
+        },
+        {
+          "id": "noite",
+          "when": "Bloco focado 2, noite",
+          "minutes": 20,
+          "title": "Nicos Weg A1, episódios 66 a 69 + fala de 5 min",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> o que você aprendeu de manhã: escreva a regra e 3 frases."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Nicos Weg A1: episódios 66 a 69, com os exercícios (12 min)",
+                  "url": "https://learngerman.dw.com/en/nicos-weg/c-36519789"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>5 min falando sozinho:</b> explique uma receita simples a um amigo, no <i>du</i>: pelo menos 6 pedidos (<i>Nimm… Schneide… Gib… dazu…</i>)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-28",
+      "label": "Qui",
+      "title": "Quinta, 28 de janeiro",
+      "focus": "Leitura: receitas e folheto de supermercado",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "cafe",
+          "when": "Café",
+          "minutes": 5,
+          "title": "Revisão: cartões do dia",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Só as revisões de hoje. As palavras novas ficam para o intervalo entre séries."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        },
+        {
+          "id": "manha",
+          "when": "Bloco focado 1, manhã",
+          "minutes": 25,
+          "title": "Leitura: receitas e folheto de supermercado",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> o imperativo de <i>nehmen, lesen, warten</i> e <i>sein</i> nas três formas."
+            },
+            {
+              "type": "text",
+              "html": "Folheto e receita são textos de <b>procurar</b>, não de ler inteiro. Primeiro a pergunta, depois o número ou a palavra."
+            },
+            {
+              "type": "text",
+              "html": "<b>Vocabulário de folheto:</b> <i>statt</i> = em vez de · <i>nur</i> = só · <i>je</i> = cada · <i>gültig bis</i> = válido até · <i>solange der Vorrat reicht</i> = enquanto durar o estoque"
+            },
+            {
+              "type": "text",
+              "html": "Quer mais treino? <i>Fit fürs Goethe-Zertifikat A1</i>, p. 6 a 8 (comer e beber) e p. 75 a 78 (compras)."
+            },
+            {
+              "type": "choice",
+              "id": "de04-4v",
+              "items": [
+                {
+                  "prompt": "Butter, 250 g, nur 1,79 € statt 2,49 €",
+                  "options": [
+                    "Agora custa 1,79 €.",
+                    "Agora custa 2,49 €."
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "gültig bis Samstag",
+                  "options": [
+                    "começa no sábado",
+                    "acaba no sábado"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Folheto: Frischmarkt Lindner"
+            },
+            {
+              "type": "text",
+              "html": "<b>Angebote von Donnerstag bis Samstag</b><br>Kartoffeln, 2 kg: 1,99 € statt 2,99 €<br>Hähnchen, frisch, 1 kg: 6,49 €<br>Käse aus Holland, 100 g: 1,19 €<br>Mineralwasser, 6 Flaschen: 2,40 € + Pfand<br>Erdbeeren aus Spanien, 500 g: 3,29 € (nur am Samstag)<br><b>Neu:</b> Brot und Brötchen jeden Tag ab 7 Uhr. Am Sonntag geschlossen."
+            },
+            {
+              "type": "choice",
+              "id": "de04-4a",
+              "items": [
+                {
+                  "prompt": "Am Mittwoch kosten zwei Kilo Kartoffeln 1,99 €.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Zweihundert Gramm Käse kosten 2,38 €.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Die sechs Flaschen Wasser kosten mit Pfand 2,40 €.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Am Freitag gibt es Erdbeeren im Angebot.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Brötchen kann man um halb acht kaufen.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Am Sonntag kann man dort einkaufen.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Receita: Kartoffelsuppe für vier Personen"
+            },
+            {
+              "type": "text",
+              "html": "<b>Zutaten:</b> 800 g Kartoffeln, 2 Karotten, 1 Zwiebel, 1 Liter Wasser, 100 ml Sahne, Salz, Pfeffer, etwas Öl<br>1. Schälen Sie die Kartoffeln und die Karotten. Schneiden Sie alles klein.<br>2. Braten Sie die Zwiebel zwei Minuten in Öl.<br>3. Geben Sie das Gemüse und das Wasser dazu. Kochen Sie die Suppe 25 Minuten.<br>4. Geben Sie am Ende die Sahne, Salz und Pfeffer dazu.<br><b>Tipp:</b> Für Veganer: Nehmen Sie keine Sahne, sondern Hafermilch."
+            },
+            {
+              "type": "choice",
+              "id": "de04-4b",
+              "items": [
+                {
+                  "prompt": "Die Suppe ist für zwei Personen.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Man muss die Kartoffeln schälen.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Man brät zuerst die Kartoffeln.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Die Suppe kocht eine halbe Stunde.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Die Sahne kommt am Ende dazu.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Mit Hafermilch ist die Suppe vegan.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                }
+              ]
+            },
+            {
+              "type": "fill",
+              "id": "de04-4c",
+              "items": [
+                {
+                  "prompt": "___ Sie die Kartoffeln! (descascar)",
+                  "answers": [
+                    "schälen"
+                  ]
+                },
+                {
+                  "prompt": "du: ___ die Zwiebel klein! (cortar)",
+                  "answers": [
+                    "schneide",
+                    "schneid"
+                  ]
+                },
+                {
+                  "prompt": "du: ___ das Salz dazu! (acrescentar)",
+                  "answers": [
+                    "gib"
+                  ]
+                },
+                {
+                  "prompt": "Ich ___ zwei Liter Wasser. (precisar)",
+                  "answers": [
+                    "brauche"
+                  ]
+                },
+                {
+                  "prompt": "Die Butter kostet heute ___ 1,79 €. (só)",
+                  "answers": [
+                    "nur"
+                  ]
+                },
+                {
+                  "prompt": "Wir haben ___ Sahne. (nenhuma)",
+                  "answers": [
+                    "keine"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Feche o ciclo:</b> toque em Refazer e acerte os que errou. Depois crie um cartão para cada erro que se repetiu."
+            },
+            {
+              "type": "addcards",
+              "hint": "Frente: a frase com lacuna. Verso: a resposta e a regra em 3 palavras."
+            }
+          ]
+        },
+        {
+          "id": "desloc",
+          "when": "Deslocamento e cardio",
+          "minutes": 30,
+          "title": "Áudio do dia: Im Restaurant",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Dia ativo:</b> você está à mesa. Pause depois de cada pergunta do garçom e peça a sua própria comida."
+            },
+            {
+              "type": "audio",
+              "text": "Guten Abend, haben Sie reserviert? — Ja, auf den Namen Berger, ein Tisch für zwei Personen. — Bitte kommen Sie mit. Hier ist die Speisekarte. Möchten Sie schon etwas trinken? — Ja, bringen Sie uns bitte ein Mineralwasser und ein Glas Rotwein. — Und was möchten Sie essen? — Ich nehme die Tomatensuppe und danach das Schnitzel mit Pommes. — Und Sie? — Ich esse kein Fleisch. Haben Sie etwas Vegetarisches? — Ja, nehmen Sie doch die Nudeln mit Pilzen, die sind sehr gut. — Gern. Und eine Nachspeise? Ach, bringen Sie uns später bitte zwei Eis! — Sehr gern.",
+              "translation": "Boa noite, vocês reservaram? — Sim, em nome de Berger, uma mesa para duas pessoas. — Venham comigo, por favor. Aqui está o cardápio. Já querem beber algo? — Sim, traga para nós uma água mineral e uma taça de vinho tinto, por favor. — E o que desejam comer? — Vou querer a sopa de tomate e depois o schnitzel com batata frita. — E a senhora? — Eu não como carne. Vocês têm algo vegetariano? — Sim, peça o macarrão com cogumelos, é muito bom. — Ótimo. E uma sobremesa? Ah, depois traga dois sorvetes para nós, por favor! — Com prazer."
+            }
+          ]
+        },
+        {
+          "id": "series",
+          "when": "Entre séries",
+          "minutes": 10,
+          "title": "Palavras novas",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Passe pelos cartões uma vez, ouvindo cada palavra. Depois comece a revisão: as 20 entram no seu baralho e voltam nos dias certos."
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "der Kellner, - / die Kellnerin, -nen",
+                  "meaning": "garçom, garçonete"
+                },
+                {
+                  "term": "die Vorspeise, -n",
+                  "meaning": "entrada (comida)"
+                },
+                {
+                  "term": "das Hauptgericht, -e",
+                  "meaning": "prato principal"
+                },
+                {
+                  "term": "die Nachspeise, -n",
+                  "meaning": "sobremesa"
+                },
+                {
+                  "term": "die Suppe, -n",
+                  "meaning": "sopa"
+                },
+                {
+                  "term": "das Schnitzel, -",
+                  "meaning": "bife empanado"
+                },
+                {
+                  "term": "die Pommes (Pl.)",
+                  "meaning": "batata frita"
+                },
+                {
+                  "term": "die Soße, -n",
+                  "meaning": "molho"
+                },
+                {
+                  "term": "die Sahne",
+                  "meaning": "creme de leite"
+                },
+                {
+                  "term": "das Eis",
+                  "meaning": "sorvete; gelo"
+                },
+                {
+                  "term": "das Bier, -e",
+                  "meaning": "cerveja"
+                },
+                {
+                  "term": "der Wein, -e",
+                  "meaning": "vinho"
+                },
+                {
+                  "term": "das Mineralwasser",
+                  "meaning": "água mineral"
+                },
+                {
+                  "term": "das Glas, Gläser",
+                  "meaning": "copo, taça"
+                },
+                {
+                  "term": "die Tasse, -n",
+                  "meaning": "xícara"
+                },
+                {
+                  "term": "vegetarisch",
+                  "meaning": "vegetariano"
+                },
+                {
+                  "term": "scharf",
+                  "meaning": "picante; afiado"
+                },
+                {
+                  "term": "bringen",
+                  "meaning": "trazer, levar"
+                },
+                {
+                  "term": "reservieren",
+                  "meaning": "reservar"
+                },
+                {
+                  "term": "Guten Appetit!",
+                  "meaning": "Bom apetite!"
+                }
+              ]
+            },
+            {
+              "type": "review",
+              "newCards": true
+            }
+          ]
+        },
+        {
+          "id": "noite",
+          "when": "Bloco focado 2, noite",
+          "minutes": 20,
+          "title": "Nicos Weg A1, episódios 70 a 73 + fala de 5 min",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> o que você aprendeu de manhã: escreva a regra e 3 frases."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Nicos Weg A1: episódios 70 a 73, com os exercícios (12 min)",
+                  "url": "https://learngerman.dw.com/en/nicos-weg/c-36519789"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>5 min de fala, gravada (gravação da semana):</b> faça os dois papéis num restaurante: reserve, peça bebida, entrada, prato e sobremesa, recuse uma coisa e peça a conta."
+            },
+            {
+              "type": "text",
+              "html": "Transcreva sem corrigir nada e guarde: a correção é no fim de semana."
+            },
+            {
+              "type": "write",
+              "id": "de04-4w",
+              "minWords": 40,
+              "placeholder": "",
+              "detect": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-29",
+      "label": "Sex",
+      "title": "Sexta, 29 de janeiro",
+      "focus": "Revisão leve das estruturas do mês",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "cafe",
+          "when": "Café",
+          "minutes": 5,
+          "title": "Revisão: cartões do dia",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Só as revisões de hoje. As palavras novas ficam para o intervalo entre séries."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        },
+        {
+          "id": "manha",
+          "when": "Bloco focado 1, manhã",
+          "minutes": 25,
+          "title": "Revisão leve das estruturas do mês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Hoje é leve, porque amanhã é dia de mini-teste. <b>3 min sem olhar:</b> uma frase com cada estrutura do mês: presente, acusativo, kein, modal, separável e imperativo."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "<b>estrutura</b>",
+                  "<b>lembrete</b>"
+                ],
+                [
+                  "posição 2",
+                  "Heute <b>lerne</b> ich Deutsch."
+                ],
+                [
+                  "acusativo",
+                  "Ich habe <b>einen</b> Hund. Ich sehe <b>ihn</b>."
+                ],
+                [
+                  "kein, nicht",
+                  "Ich habe <b>keine</b> Zeit. Ich komme <b>nicht</b>."
+                ],
+                [
+                  "modal",
+                  "Ich <b>muss</b> heute <b>arbeiten</b>."
+                ],
+                [
+                  "separável",
+                  "Ich <b>rufe</b> dich <b>an</b>."
+                ],
+                [
+                  "imperativo",
+                  "<b>Komm</b> mit! <b>Kommen Sie</b> mit!"
+                ]
+              ]
+            },
+            {
+              "type": "fill",
+              "id": "de04-5a",
+              "items": [
+                {
+                  "prompt": "Du ___ sehr gut Portugiesisch. (sprechen)",
+                  "answers": [
+                    "sprichst"
+                  ]
+                },
+                {
+                  "prompt": "Am Montag ___ wir nicht. (arbeiten)",
+                  "answers": [
+                    "arbeiten"
+                  ]
+                },
+                {
+                  "prompt": "Ich nehme ___ Salat. (o)",
+                  "answers": [
+                    "den"
+                  ]
+                },
+                {
+                  "prompt": "Haben Sie ___ Apfel? (um)",
+                  "answers": [
+                    "einen"
+                  ]
+                },
+                {
+                  "prompt": "Wir haben ___ Brot mehr. (nenhum)",
+                  "answers": [
+                    "kein"
+                  ]
+                },
+                {
+                  "prompt": "Der Kaffee ist ___ heiß. (negação)",
+                  "answers": [
+                    "nicht"
+                  ]
+                },
+                {
+                  "prompt": "Sie (ela) ___ gut kochen. (können)",
+                  "answers": [
+                    "kann"
+                  ]
+                },
+                {
+                  "prompt": "___ ich hier bezahlen? (dürfen)",
+                  "answers": [
+                    "darf"
+                  ]
+                },
+                {
+                  "prompt": "Ich stehe am Sonntag spät ___.",
+                  "answers": [
+                    "auf"
+                  ]
+                },
+                {
+                  "prompt": "Wann ___ das Geschäft zu? (zumachen)",
+                  "answers": [
+                    "macht"
+                  ]
+                },
+                {
+                  "prompt": "du: ___ mir bitte das Salz! (geben)",
+                  "answers": [
+                    "gib"
+                  ]
+                },
+                {
+                  "prompt": "Sie: ___ Sie bitte Platz! (nehmen)",
+                  "answers": [
+                    "nehmen"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Mais uma coisa: 5 min só com os cartões que você errou nesta semana."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        },
+        {
+          "id": "desloc",
+          "when": "Deslocamento e cardio",
+          "minutes": 30,
+          "title": "Áudio do dia: Reouvir episódios do mês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Sem texto novo hoje. Reouça os três áudios do mês de que você menos gostou: costumam ser os mais difíceis."
+            },
+            {
+              "type": "text",
+              "html": "Em cada um, pare no meio e continue a história em voz alta, com as suas palavras."
+            }
+          ]
+        },
+        {
+          "id": "series",
+          "when": "Entre séries",
+          "minutes": 10,
+          "title": "Palavras novas",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Passe pelos cartões uma vez, ouvindo cada palavra. Depois comece a revisão: as 20 entram no seu baralho e voltam nos dias certos."
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "die Wurst, Würste",
+                  "meaning": "linguiça, salsicha, frio"
+                },
+                {
+                  "term": "der Schinken, -",
+                  "meaning": "presunto"
+                },
+                {
+                  "term": "der Quark",
+                  "meaning": "queijo cremoso (tipo quark)"
+                },
+                {
+                  "term": "die Schokolade, -n",
+                  "meaning": "chocolate"
+                },
+                {
+                  "term": "der Keks, -e",
+                  "meaning": "biscoito"
+                },
+                {
+                  "term": "das Getränk, -e",
+                  "meaning": "bebida"
+                },
+                {
+                  "term": "die Mahlzeit, -en",
+                  "meaning": "refeição"
+                },
+                {
+                  "term": "der Rabatt, -e",
+                  "meaning": "desconto"
+                },
+                {
+                  "term": "kostenlos",
+                  "meaning": "grátis"
+                },
+                {
+                  "term": "bar",
+                  "meaning": "em dinheiro (pagar)"
+                },
+                {
+                  "term": "die Quittung, -en",
+                  "meaning": "recibo"
+                },
+                {
+                  "term": "umtauschen (tauscht um)",
+                  "meaning": "trocar (na loja)"
+                },
+                {
+                  "term": "die Größe, -n",
+                  "meaning": "tamanho"
+                },
+                {
+                  "term": "die Qualität, -en",
+                  "meaning": "qualidade"
+                },
+                {
+                  "term": "das Produkt, -e",
+                  "meaning": "produto"
+                },
+                {
+                  "term": "der Stand, Stände",
+                  "meaning": "barraca (de feira)"
+                },
+                {
+                  "term": "die Öffnungszeit, -en",
+                  "meaning": "horário de funcionamento"
+                },
+                {
+                  "term": "geöffnet",
+                  "meaning": "aberto"
+                },
+                {
+                  "term": "der Verkäufer, - / die Verkäuferin, -nen",
+                  "meaning": "vendedor(a)"
+                },
+                {
+                  "term": "je",
+                  "meaning": "cada (preço por unidade)"
+                }
+              ]
+            },
+            {
+              "type": "review",
+              "newCards": true
+            }
+          ]
+        },
+        {
+          "id": "noite",
+          "when": "Bloco focado 2, noite",
+          "minutes": 20,
+          "title": "Nicos Weg A1, episódios 74 a 76 + fala de 5 min",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> o que você aprendeu de manhã: escreva a regra e 3 frases."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Nicos Weg A1: episódios 74 a 76, com os exercícios (12 min)",
+                  "url": "https://learngerman.dw.com/en/nicos-weg/c-36519789"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>5 min falando sozinho:</b> o que você aprendeu em janeiro: 5 coisas que já sabe dizer (<i>Ich kann…</i>) e 3 que ainda precisa treinar (<i>Ich muss…</i>). O curso A1 do Nicos Weg termina hoje e tem um teste final, bom como treino extra."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-30",
+      "label": "Sáb",
+      "title": "Sábado, 30 de janeiro",
+      "focus": "Mini-teste de janeiro, nível A1",
+      "evaluation": true,
+      "blocks": [
+        {
+          "id": "mini",
+          "when": "Manhã",
+          "minutes": 90,
+          "title": "Mini-teste de janeiro (4 habilidades, cronometrado)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Condições de prova: de manhã, sem dicionário e sem consulta. Nível A1. Só corrija a escrita e a fala depois de terminar tudo. O simulado do <i>Fit fürs Goethe-Zertifikat A1</i> (p. 96 a 111, respostas a partir da p. 118) fica como treino extra, para outro dia."
+            },
+            {
+              "type": "timer",
+              "id": "de04-8t",
+              "seconds": [
+                1200,
+                900,
+                1500,
+                600,
+                900
+              ]
+            },
+            {
+              "type": "text",
+              "html": "O cronômetro tem 5 rodadas: leitura 20 min, escuta 15, escrita 25, fala 10 e base 15."
+            },
+            {
+              "type": "heading",
+              "text": "1. Leitura (20 min)"
+            },
+            {
+              "type": "text",
+              "html": "<b>Texto 1: um e-mail</b><br>Liebe Tante Rosa,<br>vielen Dank für deine Einladung! Wir kommen gern am Samstag. Max muss aber bis ein Uhr arbeiten, also können wir erst um halb drei losfahren. Wir sind dann um vier Uhr bei dir. Soll ich einen Kuchen mitbringen? Ich backe gern einen Apfelkuchen. Die Kinder wollen auch den Hund mitnehmen. Darf er in den Garten? Ruf mich bitte am Donnerstagabend an, am Freitag bin ich nicht zu Hause.<br>Liebe Grüße<br>Vera"
+            },
+            {
+              "type": "choice",
+              "id": "de04-8l1",
+              "items": [
+                {
+                  "prompt": "Vera und Max kommen am Samstag.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Sie fahren um ein Uhr los.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Vera möchte einen Kuchen backen.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Die Kinder bleiben zu Hause.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Tante Rosa soll am Freitag anrufen.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Texto 2: avisos e anúncios</b><br><b>A</b> Bäckerei Holm: Wir suchen eine Verkäuferin für Samstag und Sonntag, 6 bis 12 Uhr. Rufen Sie uns an!<br><b>B</b> Café Mitte: Frühstück bis 14 Uhr, am Wochenende bis 16 Uhr. Montags geschlossen.<br><b>C</b> Möbel-Markt: Alle Stühle nur 25 Euro! Nur bis Freitag.<br><b>D</b> Wohnung, 2 Zimmer, 60 m², Balkon, 750 € warm. Keine Haustiere."
+            },
+            {
+              "type": "choice",
+              "id": "de04-8l2",
+              "items": [
+                {
+                  "prompt": "Sie möchten am Sonntag um 15 Uhr frühstücken.",
+                  "options": [
+                    "Das geht im Café Mitte.",
+                    "Das geht nicht."
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Sie suchen Arbeit am Wochenende.",
+                  "options": [
+                    "Anzeige A",
+                    "Anzeige C"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Sie wollen am Montag im Café Mitte essen.",
+                  "options": [
+                    "Das geht.",
+                    "Das geht nicht."
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Am Samstag kosten die Stühle 25 Euro.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Sie haben eine Katze und möchten Wohnung D mieten.",
+                  "options": [
+                    "Das geht.",
+                    "Das geht nicht."
+                  ],
+                  "answer": 1,
+                  "audio": null
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "2. Escuta (15 min): cada áudio no máximo duas vezes"
+            },
+            {
+              "type": "choice",
+              "id": "de04-8h",
+              "items": [
+                {
+                  "prompt": "Wann soll Herr Meier kommen?",
+                  "options": [
+                    "Dienstag, 9:00",
+                    "Mittwoch, 10:30",
+                    "Mittwoch, 11:30"
+                  ],
+                  "answer": 1,
+                  "audio": "Guten Tag, hier ist die Praxis Doktor Lang. Herr Meier, Ihr Termin am Dienstag um neun Uhr geht leider nicht. Können Sie am Mittwoch um halb elf kommen? Bitte rufen Sie uns zurück."
+                },
+                {
+                  "prompt": "Quanto custa o quilo de maçãs?",
+                  "options": [
+                    "1,50 €",
+                    "1,95 €",
+                    "1,99 €"
+                  ],
+                  "answer": 2,
+                  "audio": "Liebe Kunden, heute im Angebot: ein Kilo Äpfel für nur einen Euro neunundneunzig, und fünf Brötchen für einen Euro fünfzig."
+                },
+                {
+                  "prompt": "Wo ist die Post?",
+                  "options": [
+                    "Neben der Apotheke.",
+                    "Neben dem Supermarkt.",
+                    "Rechts."
+                  ],
+                  "answer": 0,
+                  "audio": "Entschuldigung, wo ist hier die Post? — Gehen Sie geradeaus und dann links. Die Post ist neben der Apotheke."
+                },
+                {
+                  "prompt": "Warum kommt Jana nicht mit?",
+                  "options": [
+                    "Sie ist krank.",
+                    "Sie muss lernen.",
+                    "Sie muss arbeiten."
+                  ],
+                  "answer": 1,
+                  "audio": "Hallo Tim, hier ist Jana. Ich kann heute nicht ins Kino mitkommen, ich muss lernen. Aber am Wochenende habe ich Zeit. Ruf mich an!"
+                },
+                {
+                  "prompt": "Was trinkt die Person?",
+                  "options": [
+                    "Tee",
+                    "Kaffee mit Milch",
+                    "Kaffee ohne Milch"
+                  ],
+                  "answer": 2,
+                  "audio": "Was möchten Sie trinken? — Einen Tee, bitte. Nein, warten Sie, ich nehme doch einen Kaffee, aber ohne Milch."
+                },
+                {
+                  "prompt": "Wann fährt der Zug?",
+                  "options": [
+                    "14:10",
+                    "14:20",
+                    "14:30"
+                  ],
+                  "answer": 2,
+                  "audio": "Achtung am Gleis drei: Der Zug nach Bremen, Abfahrt vierzehn Uhr zwanzig, fährt heute zehn Minuten später."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "3. Escrita (25 min)"
+            },
+            {
+              "type": "text",
+              "html": "<b>Aufgabe:</b> Sie machen am Samstag eine Party. Schreiben Sie eine Einladung an einen Freund oder eine Freundin (ca. 40 Wörter):<br>– Wann und wo ist die Party?<br>– Was gibt es zu essen und zu trinken?<br>– Was soll Ihr Freund oder Ihre Freundin mitbringen?"
+            },
+            {
+              "type": "write",
+              "id": "de04-8w",
+              "minWords": 40,
+              "placeholder": "",
+              "detect": false
+            },
+            {
+              "type": "prompt",
+              "title": "Nota da escrita",
+              "text": "Você é avaliador do Goethe-Zertifikat A1, Schreiben Teil 2. A tarefa era um convite para uma festa com três pontos: quando e onde, o que há para comer e beber, o que o amigo deve trazer. Dê 3, 1,5 ou 0 em cada ponto e 1, 0,5 ou 0 na forma do texto. Total de 10. Depois liste os erros de gramática, um por linha, com a regra em português.\n\n[cole o texto aqui]"
+            },
+            {
+              "type": "heading",
+              "text": "4. Fala (10 min, gravada)"
+            },
+            {
+              "type": "text",
+              "html": "Grave no celular enquanto conversa com a IA."
+            },
+            {
+              "type": "prompt",
+              "title": "Prompt da fala",
+              "text": "Você é examinador do Goethe-Zertifikat A1 (Start Deutsch 1), Sprechen Teil 2: Um Informationen bitten und Informationen geben. Fale só alemão, devagar. Tema 1: Essen und Trinken. Diga uma palavra-chave (Frühstück, Lieblingsessen, Supermarkt, Restaurant, Kaffee, kochen); eu faço uma pergunta com ela e você responde. Depois inverta: você pergunta e eu respondo. Repita com o Tema 2: Tagesablauf (aufstehen, Arbeit, Mittagspause, Abend, Wochenende, fernsehen). No fim, em português, dê uma nota de 0 a 100 com a justificativa em três partes: conteúdo, gramática e pronúncia, e liste os 3 erros que mais atrapalham."
+            },
+            {
+              "type": "heading",
+              "text": "5. Base (15 min): 5 itens por estrutura"
+            },
+            {
+              "type": "text",
+              "html": "<b>Presente e posição 2</b>"
+            },
+            {
+              "type": "fill",
+              "id": "de04-8b1",
+              "items": [
+                {
+                  "prompt": "Mein Bruder ___ in Lissabon. (wohnen)",
+                  "answers": [
+                    "wohnt"
+                  ]
+                },
+                {
+                  "prompt": "Du ___ nicht viel. (schlafen)",
+                  "answers": [
+                    "schläfst"
+                  ]
+                },
+                {
+                  "prompt": "Wir ___ aus Brasilien. (sein)",
+                  "answers": [
+                    "sind"
+                  ]
+                },
+                {
+                  "prompt": "Comece com \"Morgen\": ich / nach Berlin / fahre",
+                  "answers": [
+                    "Morgen fahre ich nach Berlin"
+                  ]
+                },
+                {
+                  "prompt": "___ heißen Sie?",
+                  "answers": [
+                    "wie"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Artigos e acusativo</b>"
+            },
+            {
+              "type": "fill",
+              "id": "de04-8b2",
+              "items": [
+                {
+                  "prompt": "Ich brauche ___ Topf. (um)",
+                  "answers": [
+                    "einen"
+                  ]
+                },
+                {
+                  "prompt": "___ Suppe ist heiß. (a)",
+                  "answers": [
+                    "die"
+                  ]
+                },
+                {
+                  "prompt": "Siehst du ___ Kellner? (o)",
+                  "answers": [
+                    "den"
+                  ]
+                },
+                {
+                  "prompt": "Der Kuchen ist lecker. Ich nehme ___.",
+                  "answers": [
+                    "ihn"
+                  ]
+                },
+                {
+                  "prompt": "Hier gibt es ___ Markt. (um)",
+                  "answers": [
+                    "einen"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Kein e nicht</b>"
+            },
+            {
+              "type": "fill",
+              "id": "de04-8b3",
+              "items": [
+                {
+                  "prompt": "Ich trinke ___ Bier. (negação)",
+                  "answers": [
+                    "kein"
+                  ]
+                },
+                {
+                  "prompt": "Das Brot ist ___ frisch. (negação)",
+                  "answers": [
+                    "nicht"
+                  ]
+                },
+                {
+                  "prompt": "Wir haben ___ Eier mehr. (negação)",
+                  "answers": [
+                    "keine"
+                  ]
+                },
+                {
+                  "prompt": "Negue: Ich kaufe den Käse.",
+                  "answers": [
+                    "Ich kaufe den Käse nicht"
+                  ]
+                },
+                {
+                  "prompt": "Negue: Er hat einen Termin.",
+                  "answers": [
+                    "Er hat keinen Termin"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Modais</b>"
+            },
+            {
+              "type": "fill",
+              "id": "de04-8b4",
+              "items": [
+                {
+                  "prompt": "___ ihr mitkommen? (wollen)",
+                  "answers": [
+                    "wollt"
+                  ]
+                },
+                {
+                  "prompt": "Man ___ hier nicht parken. (dürfen)",
+                  "answers": [
+                    "darf"
+                  ]
+                },
+                {
+                  "prompt": "Ich ___ einen Tisch reservieren. (möchten)",
+                  "answers": [
+                    "möchte"
+                  ]
+                },
+                {
+                  "prompt": "Monte: wir / heute / müssen / kochen",
+                  "answers": [
+                    "Wir müssen heute kochen",
+                    "heute müssen wir kochen"
+                  ]
+                },
+                {
+                  "prompt": "Ponha \"können\": Er kommt nicht.",
+                  "answers": [
+                    "Er kann nicht kommen"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Separáveis e imperativo</b>"
+            },
+            {
+              "type": "fill",
+              "id": "de04-8b5",
+              "items": [
+                {
+                  "prompt": "Der Supermarkt macht um acht Uhr ___. (abre)",
+                  "answers": [
+                    "auf"
+                  ]
+                },
+                {
+                  "prompt": "Ich ___ dich um sechs Uhr ab. (abholen)",
+                  "answers": [
+                    "hole"
+                  ]
+                },
+                {
+                  "prompt": "Monte: ich / müssen / einkaufen",
+                  "answers": [
+                    "Ich muss einkaufen"
+                  ]
+                },
+                {
+                  "prompt": "du: ___ mehr Obst! (essen)",
+                  "answers": [
+                    "iss"
+                  ]
+                },
+                {
+                  "prompt": "Vire pedido (Sie): Sie kommen mit.",
+                  "answers": [
+                    "Kommen Sie mit"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-31",
+      "label": "Dom",
+      "title": "Domingo, 31 de janeiro",
+      "focus": "Notas e retro do mês",
+      "evaluation": true,
+      "blocks": [
+        {
+          "id": "notas",
+          "when": "Manhã",
+          "minutes": 15,
+          "title": "Gravar as notas do mini-teste",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Transforme cada parte em nota de 0 a 100 e anote:"
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "<b>parte</b>",
+                  "<b>conta</b>"
+                ],
+                [
+                  "Leitura",
+                  "acertos ÷ 10 × 100"
+                ],
+                [
+                  "Escuta",
+                  "acertos ÷ 6 × 100"
+                ],
+                [
+                  "Escrita",
+                  "nota de 0 a 10 × 10"
+                ],
+                [
+                  "Fala",
+                  "a nota de 0 a 100 da IA"
+                ],
+                [
+                  "Base",
+                  "acertos ÷ 25 × 100"
+                ]
+              ]
+            },
+            {
+              "type": "numbers",
+              "id": "de04-8n",
+              "fields": [
+                "Leitura (0 a 100)",
+                "Escuta (0 a 100)",
+                "Escrita (0 a 100)",
+                "Fala (0 a 100)",
+                "Base (0 a 100)"
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Mande as cinco notas aqui no projeto.</b> Elas entram no <b>notas.json</b>, que o Goals for Life lê: leitura, escuta, escrita e fala viram linhas do mini-teste de janeiro, e a base vai na observação."
+            }
+          ]
+        },
+        {
+          "id": "retro",
+          "when": "Retro",
+          "minutes": 10,
+          "title": "Retro do mês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Abaixo de 60%</b> numa parte: ela vira o reforço das sextas das 2 semanas seguintes. <b>80% ou mais</b>: suba o nível do material dessa habilidade. <b>Entre 60% e 80%</b>: mantenha."
+            },
+            {
+              "type": "form",
+              "id": "de04-8r",
+              "fields": [
+                "A parte mais fraca",
+                "A segunda mais fraca",
+                "3 erros que se repetem",
+                "O que funcionou no mês",
+                "Uma coisa que muda no mês que vem"
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Mande também estas respostas, se quiser que eu ajuste as lições seguintes, que já estão prontas."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

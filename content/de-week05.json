@@ -1,0 +1,2444 @@
+{
+  "language": "de",
+  "week": 5,
+  "title": "Dativo: artigos e pronomes",
+  "theme": "Tema: Corpo e saúde. Prova da semana: Lesen A2.",
+  "hours": "cerca de 9h",
+  "tts": "de-DE",
+  "start": "2027-02-01",
+  "materials": [
+    {
+      "title": "Nicos Weg A2, episódios 1 a 19",
+      "url": "https://learngerman.dw.com/en/nicos-weg/c-36519797"
+    },
+    {
+      "title": "Goethe-Zertifikat A2, Prüfungstraining 2: Lesen no domingo",
+      "url": "https://www.goethe.de/pro/relaunch/prf/materialien/A2/A2_Uebungssatz_Erwachsene.pdf"
+    },
+    {
+      "title": "Leitura graduada A2",
+      "url": null
+    },
+    {
+      "title": "Fit fürs Goethe-Zertifikat A1, no seu STUDYDRIVE (páginas impressas; a partir da p. 28, a página do PDF é uma a menos)",
+      "url": null
+    },
+    {
+      "title": "Pimsleur German I, Lesson 04, no seu STUDYDRIVE (opcional)",
+      "url": null
+    },
+    {
+      "title": "Baralho do tema: Corpo e saúde",
+      "url": null
+    }
+  ],
+  "genericWords": [],
+  "targetWords": [],
+  "days": [
+    {
+      "date": "2027-02-01",
+      "label": "Seg",
+      "title": "Segunda, 1 de fevereiro",
+      "focus": "Dativo: dem, der, einem, einer",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "cafe",
+          "when": "Café",
+          "minutes": 5,
+          "title": "Revisão: cartões do dia",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Só as revisões de hoje. As palavras novas ficam para o intervalo entre séries."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        },
+        {
+          "id": "manha",
+          "when": "Bloco focado 1, manhã",
+          "minutes": 25,
+          "title": "Aquecimento: 5 itens da semana 4 e 5 da semana 2. Dativo: dem, der, einem, einer",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> as três formas do imperativo de <i>kommen</i> e <i>nehmen</i>, e 3 frases com verbo separável."
+            },
+            {
+              "type": "text",
+              "html": "O <b>dativo</b> é o caso de quem <b>recebe</b> ou é afetado: \"para quem?\", \"a quem?\". Também aparece sempre depois de <b>mit, bei, von, zu, aus, nach, seit</b> (na próxima semana)."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "",
+                  "<b>nominativo</b>",
+                  "<b>acusativo</b>",
+                  "<b>dativo</b>"
+                ],
+                [
+                  "masculino",
+                  "der / ein Arzt",
+                  "den / einen Arzt",
+                  "<b>dem / einem</b> Arzt"
+                ],
+                [
+                  "feminino",
+                  "die / eine Frau",
+                  "die / eine Frau",
+                  "<b>der / einer</b> Frau"
+                ],
+                [
+                  "neutro",
+                  "das / ein Kind",
+                  "das / ein Kind",
+                  "<b>dem / einem</b> Kind"
+                ],
+                [
+                  "plural",
+                  "die Kinder",
+                  "die Kinder",
+                  "<b>den</b> Kinder<b>n</b>"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Para lembrar:</b> de<b>m</b>, de<b>r</b>, de<b>m</b>, de<b>n</b> + n. O feminino <b>der</b> engana: <i>Ich helfe <b>der</b> Frau.</i>"
+            },
+            {
+              "type": "text",
+              "html": "No plural, o substantivo também ganha <b>-n</b>: <i>mit den Kinder<b>n</b></i>. Exceção: plurais em -s ou que já terminam em -n."
+            },
+            {
+              "type": "text",
+              "html": "<b>mein, dein, sein, ihr, kein</b> seguem ein: <i>mein<b>em</b> Vater, mein<b>er</b> Mutter, mein<b>en</b> Eltern</i>."
+            },
+            {
+              "type": "text",
+              "html": "Expressões prontas: <i>beim Arzt</i> = no médico · <i>zum Arzt</i> = ao médico · <i>zur Apotheke</i> = à farmácia."
+            },
+            {
+              "type": "fill",
+              "id": "de05-1w",
+              "items": [
+                {
+                  "prompt": "Ich ___ um sechs Uhr auf. (aufstehen)",
+                  "answers": [
+                    "stehe"
+                  ]
+                },
+                {
+                  "prompt": "du: ___ den Bus! (nehmen)",
+                  "answers": [
+                    "nimm"
+                  ]
+                },
+                {
+                  "prompt": "Ponha \"müssen\": Ich rufe ihn an.",
+                  "answers": [
+                    "Ich muss ihn anrufen"
+                  ]
+                },
+                {
+                  "prompt": "Sie: ___ Sie bitte leise! (sein)",
+                  "answers": [
+                    "seien"
+                  ]
+                },
+                {
+                  "prompt": "Wann fängt der Film ___?",
+                  "answers": [
+                    "an"
+                  ]
+                },
+                {
+                  "prompt": "Ich habe ___ Bruder. (um)",
+                  "answers": [
+                    "einen"
+                  ]
+                },
+                {
+                  "prompt": "Wir haben ___ Balkon. (nenhum)",
+                  "answers": [
+                    "keinen"
+                  ]
+                },
+                {
+                  "prompt": "___ Lampe ist neu. (a)",
+                  "answers": [
+                    "die"
+                  ]
+                },
+                {
+                  "prompt": "Der Stuhl ist bequem. Ich kaufe ___.",
+                  "answers": [
+                    "ihn"
+                  ]
+                },
+                {
+                  "prompt": "Das Bad ist ___ groß. (negação)",
+                  "answers": [
+                    "nicht"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "20 exercícios, sem consulta"
+            },
+            {
+              "type": "fill",
+              "id": "de05-1a",
+              "items": [
+                {
+                  "prompt": "Ich helfe ___ Mann. (o)",
+                  "answers": [
+                    "dem"
+                  ]
+                },
+                {
+                  "prompt": "Ich helfe ___ Frau. (a)",
+                  "answers": [
+                    "der"
+                  ]
+                },
+                {
+                  "prompt": "Ich helfe ___ Kind. (a criança)",
+                  "answers": [
+                    "dem"
+                  ]
+                },
+                {
+                  "prompt": "Ich helfe ___ Kindern. (as)",
+                  "answers": [
+                    "den"
+                  ]
+                },
+                {
+                  "prompt": "Er dankt ___ Ärztin. (uma)",
+                  "answers": [
+                    "einer"
+                  ]
+                },
+                {
+                  "prompt": "Er dankt ___ Arzt. (um)",
+                  "answers": [
+                    "einem"
+                  ]
+                },
+                {
+                  "prompt": "Wir sprechen mit ___ Lehrer. (o)",
+                  "answers": [
+                    "dem"
+                  ]
+                },
+                {
+                  "prompt": "Sie kommt mit ___ Tochter. (a)",
+                  "answers": [
+                    "der"
+                  ]
+                },
+                {
+                  "prompt": "Ich gehe mit ___ Hund spazieren. (meu)",
+                  "answers": [
+                    "meinem"
+                  ]
+                },
+                {
+                  "prompt": "Er wohnt bei ___ Mutter. (sua, dele)",
+                  "answers": [
+                    "seiner"
+                  ]
+                },
+                {
+                  "prompt": "Wir fahren mit ___ Auto. (o carro)",
+                  "answers": [
+                    "dem"
+                  ]
+                },
+                {
+                  "prompt": "Sie spricht mit ___ Eltern. (os)",
+                  "answers": [
+                    "den"
+                  ]
+                },
+                {
+                  "prompt": "Das ist ___ Arzt. (o: nominativo)",
+                  "answers": [
+                    "der"
+                  ]
+                },
+                {
+                  "prompt": "Ich sehe ___ Arzt. (o: acusativo)",
+                  "answers": [
+                    "den"
+                  ]
+                },
+                {
+                  "prompt": "Ich danke ___ Arzt. (o: dativo)",
+                  "answers": [
+                    "dem"
+                  ]
+                },
+                {
+                  "prompt": "Plural no dativo: die Freunde → mit den ___",
+                  "answers": [
+                    "Freunden"
+                  ]
+                },
+                {
+                  "prompt": "Plural no dativo: die Bilder → mit den ___",
+                  "answers": [
+                    "Bildern"
+                  ]
+                },
+                {
+                  "prompt": "Plural no dativo: die Autos → mit den ___",
+                  "answers": [
+                    "Autos"
+                  ]
+                },
+                {
+                  "prompt": "Corrija: Ich helfe die Frau.",
+                  "answers": [
+                    "Ich helfe der Frau"
+                  ]
+                },
+                {
+                  "prompt": "Corrija: Er spricht mit den Chef.",
+                  "answers": [
+                    "Er spricht mit dem Chef"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Feche o ciclo:</b> toque em Refazer e acerte os que errou. Depois crie um cartão para cada erro que se repetiu."
+            },
+            {
+              "type": "addcards",
+              "hint": "Frente: a frase com lacuna. Verso: a resposta e a regra em 3 palavras."
+            }
+          ]
+        },
+        {
+          "id": "desloc",
+          "when": "Deslocamento e cardio",
+          "minutes": 30,
+          "title": "Áudio do dia: Beim Arzt",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Escuta leve. Na última vez, anote o que dói, desde quando e o que o médico manda fazer."
+            },
+            {
+              "type": "audio",
+              "text": "Guten Morgen, Frau Peters. Was fehlt Ihnen? — Guten Morgen, Herr Doktor. Mein Rücken tut weh, und ich habe starke Kopfschmerzen. — Seit wann haben Sie die Schmerzen? — Seit drei Tagen. — Haben Sie auch Fieber? — Nein, Fieber habe ich nicht. — Arbeiten Sie viel am Computer? — Ja, acht Stunden am Tag. — Gut, ich untersuche Sie jetzt. Atmen Sie bitte tief ein! Hm, die Schulter ist sehr hart. Ich gebe Ihnen eine Salbe und ein Rezept. Bleiben Sie zwei Tage zu Hause und gehen Sie viel spazieren. — Vielen Dank! — Gute Besserung!",
+              "translation": "Bom dia, senhora Peters. O que a senhora tem? — Bom dia, doutor. Minhas costas doem e estou com uma dor de cabeça forte. — Há quanto tempo está com as dores? — Há três dias. — Tem febre também? — Não, febre não tenho. — A senhora trabalha muito no computador? — Sim, oito horas por dia. — Bom, vou examiná-la agora. Inspire fundo, por favor! Hum, o ombro está muito duro. Vou lhe dar uma pomada e uma receita. Fique dois dias em casa e caminhe bastante. — Muito obrigada! — Melhoras!"
+            }
+          ]
+        },
+        {
+          "id": "series",
+          "when": "Entre séries",
+          "minutes": 10,
+          "title": "Palavras novas",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Passe pelos cartões uma vez, ouvindo cada palavra. Depois comece a revisão: as 15 entram no seu baralho e voltam nos dias certos."
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "der Körper, -",
+                  "meaning": "corpo"
+                },
+                {
+                  "term": "das Gesicht, -er",
+                  "meaning": "rosto"
+                },
+                {
+                  "term": "das Haar, -e",
+                  "meaning": "cabelo"
+                },
+                {
+                  "term": "die Schulter, -n",
+                  "meaning": "ombro"
+                },
+                {
+                  "term": "die Brust, Brüste",
+                  "meaning": "peito"
+                },
+                {
+                  "term": "der Magen, Mägen",
+                  "meaning": "estômago"
+                },
+                {
+                  "term": "die Haut",
+                  "meaning": "pele"
+                },
+                {
+                  "term": "das Blut",
+                  "meaning": "sangue"
+                },
+                {
+                  "term": "der Patient, -en / die Patientin, -nen",
+                  "meaning": "paciente"
+                },
+                {
+                  "term": "das Wartezimmer, -",
+                  "meaning": "sala de espera"
+                },
+                {
+                  "term": "untersuchen",
+                  "meaning": "examinar"
+                },
+                {
+                  "term": "die Untersuchung, -en",
+                  "meaning": "exame"
+                },
+                {
+                  "term": "der Hausarzt, Hausärzte",
+                  "meaning": "clínico geral, médico de família"
+                },
+                {
+                  "term": "atmen",
+                  "meaning": "respirar"
+                },
+                {
+                  "term": "stark",
+                  "meaning": "forte"
+                }
+              ]
+            },
+            {
+              "type": "review",
+              "newCards": true
+            }
+          ]
+        },
+        {
+          "id": "noite",
+          "when": "Bloco focado 2, noite",
+          "minutes": 20,
+          "title": "Nicos Weg A2, episódios 1 a 4 + fala de 5 min",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> o que você aprendeu de manhã: escreva a regra e 3 frases."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Nicos Weg A2: episódios 1 a 4, com os exercícios (12 min)",
+                  "url": "https://learngerman.dw.com/en/nicos-weg/c-36519797"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>5 min falando sozinho:</b> conte uma ida ao médico: com quem você fala, o que dói, o que o médico diz. Use <i>mit dem…, mit der…, beim Arzt</i>."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-02",
+      "label": "Ter",
+      "title": "Terça, 2 de fevereiro",
+      "focus": "Pronomes no dativo (mir, dir, ihm) e verbos com dativo (helfen, gefallen, gehören, schmecken)",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "cafe",
+          "when": "Café",
+          "minutes": 5,
+          "title": "Revisão: cartões do dia",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Só as revisões de hoje. As palavras novas ficam para o intervalo entre séries."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        },
+        {
+          "id": "manha",
+          "when": "Bloco focado 1, manhã",
+          "minutes": 25,
+          "title": "Pronomes no dativo (mir, dir, ihm) e verbos com dativo (helfen, gefallen, gehören, schmecken)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> a tabela do dativo e uma frase com <i>helfen</i> para cada gênero."
+            },
+            {
+              "type": "text",
+              "html": "<b>Pronomes nos três casos:</b>"
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "<b>nominativo</b>",
+                  "<b>acusativo</b>",
+                  "<b>dativo</b>"
+                ],
+                [
+                  "ich",
+                  "mich",
+                  "<b>mir</b>"
+                ],
+                [
+                  "du",
+                  "dich",
+                  "<b>dir</b>"
+                ],
+                [
+                  "er",
+                  "ihn",
+                  "<b>ihm</b>"
+                ],
+                [
+                  "sie",
+                  "sie",
+                  "<b>ihr</b>"
+                ],
+                [
+                  "es",
+                  "es",
+                  "<b>ihm</b>"
+                ],
+                [
+                  "wir",
+                  "uns",
+                  "<b>uns</b>"
+                ],
+                [
+                  "ihr",
+                  "euch",
+                  "<b>euch</b>"
+                ],
+                [
+                  "sie, Sie",
+                  "sie, Sie",
+                  "<b>ihnen, Ihnen</b>"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Verbos que pedem dativo</b>, mesmo sem \"para\": helfen, danken, gefallen, gehören, schmecken, passen, antworten, gratulieren, wehtun, fehlen."
+            },
+            {
+              "type": "text",
+              "html": "Em <b>gefallen</b>, <b>schmecken</b> e <b>gehören</b>, a coisa é o sujeito: <i>Die Stadt gefällt <b>mir</b>.</i> = A cidade me agrada. <i>Die Schuhe gefallen mir</i> (plural!)."
+            },
+            {
+              "type": "text",
+              "html": "<b>Como vai?</b> <i>Wie geht es <b>dir</b>? — <b>Mir</b> geht es gut.</i> Nunca <i>Ich bin gut</i>."
+            },
+            {
+              "type": "fill",
+              "id": "de05-2a",
+              "items": [
+                {
+                  "prompt": "Wie geht es ___? (du)",
+                  "answers": [
+                    "dir"
+                  ]
+                },
+                {
+                  "prompt": "___ geht es gut. (ich)",
+                  "answers": [
+                    "mir"
+                  ]
+                },
+                {
+                  "prompt": "Kannst du ___ helfen? (ich)",
+                  "answers": [
+                    "mir"
+                  ]
+                },
+                {
+                  "prompt": "Ich helfe ___. (er)",
+                  "answers": [
+                    "ihm"
+                  ]
+                },
+                {
+                  "prompt": "Ich danke ___, Frau Vogel. (Sie)",
+                  "answers": [
+                    "Ihnen"
+                  ]
+                },
+                {
+                  "prompt": "Das Auto gehört ___. (ela)",
+                  "answers": [
+                    "ihr"
+                  ]
+                },
+                {
+                  "prompt": "Gefällt ___ die Wohnung? (ihr)",
+                  "answers": [
+                    "euch"
+                  ]
+                },
+                {
+                  "prompt": "Die Suppe schmeckt ___ nicht. (wir)",
+                  "answers": [
+                    "uns"
+                  ]
+                },
+                {
+                  "prompt": "Der Kopf tut ___ weh. (ich)",
+                  "answers": [
+                    "mir"
+                  ]
+                },
+                {
+                  "prompt": "Wir gratulieren ___ zum Geburtstag. (eles)",
+                  "answers": [
+                    "ihnen"
+                  ]
+                },
+                {
+                  "prompt": "Das Bild ___ mir. (gefallen)",
+                  "answers": [
+                    "gefällt"
+                  ]
+                },
+                {
+                  "prompt": "Die Schuhe ___ mir nicht. (gefallen)",
+                  "answers": [
+                    "gefallen"
+                  ]
+                },
+                {
+                  "prompt": "___ das Buch dir? (gehören)",
+                  "answers": [
+                    "gehört"
+                  ]
+                },
+                {
+                  "prompt": "Der Kuchen ___ meinem Vater. (schmecken)",
+                  "answers": [
+                    "schmeckt"
+                  ]
+                },
+                {
+                  "prompt": "Ich rufe ___ an. (du)",
+                  "answers": [
+                    "dich"
+                  ]
+                },
+                {
+                  "prompt": "Ich antworte ___ morgen. (du)",
+                  "answers": [
+                    "dir"
+                  ]
+                },
+                {
+                  "prompt": "Ich sehe ___, aber ich helfe ihm nicht. (er)",
+                  "answers": [
+                    "ihn"
+                  ]
+                },
+                {
+                  "prompt": "Corrija: Ich helfe dich.",
+                  "answers": [
+                    "Ich helfe dir"
+                  ]
+                },
+                {
+                  "prompt": "Corrija: Ich bin gut, danke. (Como vai?)",
+                  "answers": [
+                    "Mir geht es gut, danke",
+                    "es geht mir gut, danke"
+                  ]
+                },
+                {
+                  "prompt": "Traduza: Eu gosto da cidade. (gefallen)",
+                  "answers": [
+                    "Die Stadt gefällt mir"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Feche o ciclo:</b> toque em Refazer e acerte os que errou. Depois crie um cartão para cada erro que se repetiu."
+            },
+            {
+              "type": "addcards",
+              "hint": "Frente: a frase com lacuna. Verso: a resposta e a regra em 3 palavras."
+            }
+          ]
+        },
+        {
+          "id": "desloc",
+          "when": "Deslocamento e cardio",
+          "minutes": 30,
+          "title": "Áudio do dia: Mir geht es nicht gut",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Dia ativo:</b> faça shadowing. Depois refaça o telefonema com os seus próprios sintomas."
+            },
+            {
+              "type": "audio",
+              "text": "Hallo Ben, hier ist Nora. Wie geht es dir? — Ach, mir geht es nicht gut. Ich bin erkältet. — Oh nein! Was tut dir weh? — Der Hals tut mir weh, und ich habe Schnupfen. — Hast du auch Fieber? — Ja, achtunddreißig fünf. — Du Armer! Kann ich dir helfen? — Ja, vielleicht. Kannst du mir Tee und Obst mitbringen? — Klar. Ich komme um sechs. Und Suppe? Meine Suppe schmeckt dir immer. — Oh ja, bitte! Ich danke dir. — Bleib im Bett und trink viel. Und schreib deinem Chef eine Nachricht! — Mache ich. Bis später!",
+              "translation": "Oi, Ben, aqui é a Nora. Como você está? — Ah, não estou bem. Estou resfriado. — Ah, não! O que dói? — A garganta dói e estou com o nariz escorrendo. — Está com febre também? — Sim, trinta e oito e meio. — Coitado! Posso ajudar? — Sim, talvez. Você pode me trazer chá e fruta? — Claro. Chego às seis. E sopa? Você sempre gosta da minha sopa. — Ah, sim, por favor! Obrigado. — Fique na cama e beba bastante líquido. E escreva uma mensagem ao seu chefe! — Pode deixar. Até mais tarde!"
+            }
+          ]
+        },
+        {
+          "id": "series",
+          "when": "Entre séries",
+          "minutes": 10,
+          "title": "Palavras novas",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Passe pelos cartões uma vez, ouvindo cada palavra. Depois comece a revisão: as 15 entram no seu baralho e voltam nos dias certos."
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "gefallen (gefällt) + Dativ",
+                  "meaning": "agradar (Das gefällt mir. = Gosto disso.)"
+                },
+                {
+                  "term": "gehören + Dativ",
+                  "meaning": "pertencer a"
+                },
+                {
+                  "term": "danken + Dativ",
+                  "meaning": "agradecer a"
+                },
+                {
+                  "term": "gratulieren + Dativ",
+                  "meaning": "dar os parabéns a"
+                },
+                {
+                  "term": "sich fühlen",
+                  "meaning": "sentir-se"
+                },
+                {
+                  "term": "die Erkältung, -en",
+                  "meaning": "resfriado"
+                },
+                {
+                  "term": "die Temperatur, -en",
+                  "meaning": "temperatura"
+                },
+                {
+                  "term": "die Allergie, -n",
+                  "meaning": "alergia"
+                },
+                {
+                  "term": "allergisch gegen",
+                  "meaning": "alérgico a"
+                },
+                {
+                  "term": "schwach",
+                  "meaning": "fraco"
+                },
+                {
+                  "term": "schlimm",
+                  "meaning": "grave, ruim"
+                },
+                {
+                  "term": "besser",
+                  "meaning": "melhor"
+                },
+                {
+                  "term": "bluten",
+                  "meaning": "sangrar"
+                },
+                {
+                  "term": "hinfallen (fällt hin)",
+                  "meaning": "cair (no chão)"
+                },
+                {
+                  "term": "die Nachricht, -en",
+                  "meaning": "mensagem, notícia"
+                }
+              ]
+            },
+            {
+              "type": "review",
+              "newCards": true
+            }
+          ]
+        },
+        {
+          "id": "noite",
+          "when": "Bloco focado 2, noite",
+          "minutes": 20,
+          "title": "Nicos Weg A2, episódios 5 a 8 + fala de 5 min",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> o que você aprendeu de manhã: escreva a regra e 3 frases."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Nicos Weg A2: episódios 5 a 8, com os exercícios (12 min)",
+                  "url": "https://learngerman.dw.com/en/nicos-weg/c-36519797"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>5 min falando sozinho:</b> cinco coisas de que você gosta e três de que não gosta, com <i>gefallen</i> e <i>schmecken</i> (<i>Mir gefällt… / Mir schmeckt… nicht</i>)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-03",
+      "label": "Qua",
+      "title": "Quarta, 3 de fevereiro",
+      "focus": "Leitura: consulta médica e avisos (formato Lesen A2); no fim, 1 post real do Reddit em alemão sobre o tema (até 8 palavras novas por post)",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "cafe",
+          "when": "Café",
+          "minutes": 5,
+          "title": "Revisão: cartões do dia",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Só as revisões de hoje. As palavras novas ficam para o intervalo entre séries."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        },
+        {
+          "id": "manha",
+          "when": "Bloco focado 1, manhã",
+          "minutes": 25,
+          "title": "Leitura: consulta médica e avisos (formato Lesen A2); no fim, 1 post real do Reddit em alemão sobre o tema (até 8 palavras novas por post)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> os pronomes no dativo e 5 verbos que pedem dativo."
+            },
+            {
+              "type": "text",
+              "html": "No <b>Lesen A2</b> as perguntas têm três opções. Duas usam palavras do texto, mas mudam um detalhe. Procure o detalhe: <b>quando, quem, quanto</b>."
+            },
+            {
+              "type": "text",
+              "html": "Quer mais vocabulário? <i>Fit fürs Goethe-Zertifikat A1</i>, p. 58 e 59 (corpo e saúde)."
+            },
+            {
+              "type": "fill",
+              "id": "de05-3w",
+              "items": [
+                {
+                  "prompt": "Der Arzt hilft ___ Patientin. (a)",
+                  "answers": [
+                    "der"
+                  ]
+                },
+                {
+                  "prompt": "Die Tabletten gehören ___. (ich)",
+                  "answers": [
+                    "mir"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Avisos do consultório"
+            },
+            {
+              "type": "text",
+              "html": "<b>Hausarztpraxis Dr. Yildiz und Dr. Brandt</b><br><b>Sprechzeiten:</b> Montag, Dienstag und Donnerstag 8 bis 12 und 15 bis 18 Uhr, Mittwoch und Freitag nur 8 bis 12 Uhr.<br><b>Termine:</b> online oder am Telefon. Ohne Termin müssen Sie lange warten.<br><b>Rezepte:</b> Rufen Sie bis 11 Uhr an. Dann können Sie das Rezept am nächsten Tag abholen.<br><b>Urlaub:</b> Vom 15. bis 26. Februar ist die Praxis geschlossen. Bitte gehen Sie in dieser Zeit zu Frau Dr. Sauer, Lindenstraße 8.<br><b>Notfall</b> am Abend oder am Wochenende: Rufen Sie die 116 117 an."
+            },
+            {
+              "type": "choice",
+              "id": "de05-3a",
+              "items": [
+                {
+                  "prompt": "Sie möchten am Mittwoch um 16 Uhr in die Praxis gehen.",
+                  "options": [
+                    "Das geht nur mit Termin.",
+                    "Die Praxis ist geschlossen.",
+                    "Dr. Brandt hat Zeit."
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Sie rufen am Montag um 10 Uhr an und brauchen ein Rezept. Wann ist es fertig?",
+                  "options": [
+                    "Am Montag um 11 Uhr.",
+                    "Am Dienstag.",
+                    "Am Donnerstag."
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Was macht man am 20. Februar?",
+                  "options": [
+                    "Man geht zu Frau Dr. Sauer.",
+                    "Man ruft Dr. Yildiz an.",
+                    "Man wartet bis Montag."
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Kann man ohne Termin kommen?",
+                  "options": [
+                    "Nein, nie.",
+                    "Ja, aber nur am Freitag.",
+                    "Ja, aber man muss warten."
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "Es ist Samstagabend, und Sie haben starke Schmerzen.",
+                  "options": [
+                    "Sie gehen in die Lindenstraße.",
+                    "Sie rufen 116 117 an.",
+                    "Sie schreiben eine E-Mail."
+                  ],
+                  "answer": 1,
+                  "audio": null
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Um e-mail"
+            },
+            {
+              "type": "text",
+              "html": "Liebe Frau Aydin,<br>leider kann ich morgen nicht zum Deutschkurs kommen. Mir geht es seit gestern nicht gut: Ich habe Fieber und Husten. Der Arzt sagt, ich soll bis Freitag im Bett bleiben. Können Sie mir bitte die Hausaufgaben schicken? Mein Kollege Samir hat mein Buch. Er kann es mir am Abend bringen. Den Test am Montag möchte ich gern mitschreiben. Ist das möglich?<br>Vielen Dank und viele Grüße<br>Olga Petrenko"
+            },
+            {
+              "type": "choice",
+              "id": "de05-3b",
+              "items": [
+                {
+                  "prompt": "Warum schreibt Olga?",
+                  "options": [
+                    "Sie möchte einen neuen Kurs.",
+                    "Sie kann nicht zum Kurs kommen.",
+                    "Sie sucht einen Arzt."
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Wie lange soll sie zu Hause bleiben?",
+                  "options": [
+                    "Bis morgen.",
+                    "Bis Freitag.",
+                    "Bis Montag."
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Was soll Frau Aydin machen?",
+                  "options": [
+                    "Hausaufgaben schicken.",
+                    "Den Arzt anrufen.",
+                    "Das Buch bringen."
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Wer hat Olgas Buch?",
+                  "options": [
+                    "Frau Aydin",
+                    "Der Arzt",
+                    "Samir"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "Was möchte Olga am Montag machen?",
+                  "options": [
+                    "Zum Arzt gehen.",
+                    "Den Test schreiben.",
+                    "Samir besuchen."
+                  ],
+                  "answer": 1,
+                  "audio": null
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Feche o ciclo:</b> toque em Refazer e acerte os que errou. Depois crie um cartão para cada erro que se repetiu."
+            },
+            {
+              "type": "addcards",
+              "hint": "Frente: a frase com lacuna. Verso: a resposta e a regra em 3 palavras."
+            },
+            {
+              "type": "heading",
+              "text": "Leitura real: 1 post do tema"
+            },
+            {
+              "type": "reading",
+              "hint": "Post curto sobre saúde: r/de ou r/fragreddit. Ler sem tradutor → escrever o palpite em português → só então traduzir e dar nota (0 a 3). No máximo <b>8 palavras</b> por post."
+            }
+          ]
+        },
+        {
+          "id": "desloc",
+          "when": "Deslocamento e cardio",
+          "minutes": 30,
+          "title": "Áudio do dia: Reouvir segunda e terça",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Reouça os áudios de segunda (Beim Arzt) e terça (Mir geht es nicht gut). Eles estão nas páginas desses dias."
+            },
+            {
+              "type": "text",
+              "html": "Hoje, conte cada <b>mir</b>, <b>dir</b> e <b>Ihnen</b> que ouvir."
+            },
+            {
+              "type": "text",
+              "html": "Opção para variar: <i>Pimsleur German I</i>, Lesson 04 (cerca de 30 min), no lugar de reouvir."
+            }
+          ]
+        },
+        {
+          "id": "series",
+          "when": "Entre séries",
+          "minutes": 10,
+          "title": "Palavras novas",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Passe pelos cartões uma vez, ouvindo cada palavra. Depois comece a revisão: as 15 entram no seu baralho e voltam nos dias certos."
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "der Notfall, Notfälle",
+                  "meaning": "emergência"
+                },
+                {
+                  "term": "der Krankenwagen, -",
+                  "meaning": "ambulância"
+                },
+                {
+                  "term": "die Notaufnahme, -n",
+                  "meaning": "pronto-socorro"
+                },
+                {
+                  "term": "dringend",
+                  "meaning": "urgente"
+                },
+                {
+                  "term": "die Überweisung, -en",
+                  "meaning": "encaminhamento; transferência bancária"
+                },
+                {
+                  "term": "das Formular, -e",
+                  "meaning": "formulário"
+                },
+                {
+                  "term": "ausfüllen (füllt aus)",
+                  "meaning": "preencher"
+                },
+                {
+                  "term": "die Unterschrift, -en",
+                  "meaning": "assinatura"
+                },
+                {
+                  "term": "unterschreiben",
+                  "meaning": "assinar"
+                },
+                {
+                  "term": "der Hinweis, -e",
+                  "meaning": "aviso, dica"
+                },
+                {
+                  "term": "möglich",
+                  "meaning": "possível"
+                },
+                {
+                  "term": "unmöglich",
+                  "meaning": "impossível"
+                },
+                {
+                  "term": "online",
+                  "meaning": "on-line"
+                },
+                {
+                  "term": "die Hausaufgabe, -n",
+                  "meaning": "lição de casa"
+                },
+                {
+                  "term": "schicken",
+                  "meaning": "enviar"
+                }
+              ]
+            },
+            {
+              "type": "review",
+              "newCards": true
+            }
+          ]
+        },
+        {
+          "id": "noite",
+          "when": "Bloco focado 2, noite",
+          "minutes": 30,
+          "title": "Nicos Weg A2, episódios 9 a 12 + fala de 5 min + conversa de 10 min com a AI",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> o que você aprendeu de manhã: escreva a regra e 3 frases."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Nicos Weg A2: episódios 9 a 12, com os exercícios (12 min)",
+                  "url": "https://learngerman.dw.com/en/nicos-weg/c-36519797"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>5 min falando sozinho:</b> os avisos de um consultório inventado por você: horários, telefone, o que trazer e o que não é permitido."
+            },
+            {
+              "type": "prompt",
+              "title": "Conversa de 10 min por voz",
+              "text": "Converse comigo por voz em alemão, nível A2, por 10 minutos, devagar. Tema: corpo e saúde (como estou hoje, o que faço quando fico doente, médico no Brasil e na Alemanha, sono, esporte e comida). Faça uma pergunta de cada vez e espere a minha resposta. Se eu travar, dê a palavra em alemão e continue. No fim, em português, diga 3 coisas que eu acertei e 3 correções com a regra em uma linha."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-04",
+      "label": "Qui",
+      "title": "Quinta, 4 de fevereiro",
+      "focus": "Verbos com dois objetos: geben, schenken, zeigen",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "cafe",
+          "when": "Café",
+          "minutes": 5,
+          "title": "Revisão: cartões do dia",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Só as revisões de hoje. As palavras novas ficam para o intervalo entre séries."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        },
+        {
+          "id": "manha",
+          "when": "Bloco focado 1, manhã",
+          "minutes": 25,
+          "title": "Verbos com dois objetos: geben, schenken, zeigen",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> 3 frases com <i>mir</i>, 2 com <i>dir</i> e a diferença entre <i>ihn</i> e <i>ihm</i>."
+            },
+            {
+              "type": "text",
+              "html": "Alguns verbos têm <b>dois objetos</b>: a <b>pessoa</b> que recebe, no <b>dativo</b>, e a <b>coisa</b>, no <b>acusativo</b>."
+            },
+            {
+              "type": "text",
+              "html": "<i>Ich gebe <b>dem Arzt</b> <b>die Karte</b>.</i> · <i>Er schenkt <b>seiner Frau</b> <b>einen Ring</b>.</i>"
+            },
+            {
+              "type": "text",
+              "html": "<b>Verbos assim:</b> geben, schenken, zeigen, bringen, schicken, kaufen, erklären, empfehlen, leihen."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "<b>os objetos são</b>",
+                  "<b>ordem</b>",
+                  "<b>exemplo</b>"
+                ],
+                [
+                  "dois substantivos",
+                  "dativo, acusativo",
+                  "Ich gebe dem Kind den Ball."
+                ],
+                [
+                  "um pronome",
+                  "o pronome vem antes",
+                  "Ich gebe ihm den Ball. / Ich gebe ihn dem Kind."
+                ],
+                [
+                  "dois pronomes",
+                  "acusativo, dativo",
+                  "Ich gebe ihn ihm."
+                ]
+              ]
+            },
+            {
+              "type": "fill",
+              "id": "de05-4a",
+              "items": [
+                {
+                  "prompt": "Ich gebe ___ Patienten die Tablette. (o paciente)",
+                  "answers": [
+                    "dem"
+                  ]
+                },
+                {
+                  "prompt": "Sie schenkt ___ Mutter Blumen. (sua, dela)",
+                  "answers": [
+                    "ihrer"
+                  ]
+                },
+                {
+                  "prompt": "Er zeigt ___ Ärztin den Fuß. (a)",
+                  "answers": [
+                    "der"
+                  ]
+                },
+                {
+                  "prompt": "Kannst du ___ das Salz geben? (ich)",
+                  "answers": [
+                    "mir"
+                  ]
+                },
+                {
+                  "prompt": "Ich kaufe ___ Kindern ein Eis. (as)",
+                  "answers": [
+                    "den"
+                  ]
+                },
+                {
+                  "prompt": "Der Kellner bringt ___ die Karte. (wir)",
+                  "answers": [
+                    "uns"
+                  ]
+                },
+                {
+                  "prompt": "Ich schicke dir ___ Brief. (um)",
+                  "answers": [
+                    "einen"
+                  ]
+                },
+                {
+                  "prompt": "Zeigst du mir ___ Bild? (o quadro)",
+                  "answers": [
+                    "das"
+                  ]
+                },
+                {
+                  "prompt": "Er erklärt uns ___ Weg. (o)",
+                  "answers": [
+                    "den"
+                  ]
+                },
+                {
+                  "prompt": "Ich empfehle Ihnen ___ Suppe. (a)",
+                  "answers": [
+                    "die"
+                  ]
+                },
+                {
+                  "prompt": "Troque a coisa por pronome: Ich gebe dem Kind den Ball.",
+                  "answers": [
+                    "Ich gebe ihn dem Kind"
+                  ]
+                },
+                {
+                  "prompt": "Troque a pessoa por pronome: Ich zeige der Frau das Haus.",
+                  "answers": [
+                    "Ich zeige ihr das Haus"
+                  ]
+                },
+                {
+                  "prompt": "Troque a pessoa por pronome: Wir schenken Paul ein Buch.",
+                  "answers": [
+                    "Wir schenken ihm ein Buch"
+                  ]
+                },
+                {
+                  "prompt": "Monte: ich / meine Schwester / ein Buch / schenken",
+                  "answers": [
+                    "Ich schenke meiner Schwester ein Buch"
+                  ]
+                },
+                {
+                  "prompt": "Monte: er / der Chef / eine E-Mail / schicken",
+                  "answers": [
+                    "Er schickt dem Chef eine E-Mail"
+                  ]
+                },
+                {
+                  "prompt": "Monte (du-pedido): mir / die Salbe / geben",
+                  "answers": [
+                    "Gib mir die Salbe"
+                  ]
+                },
+                {
+                  "prompt": "Monte a pergunta: du / mir / das Rezept / zeigen / können",
+                  "answers": [
+                    "Kannst du mir das Rezept zeigen"
+                  ]
+                },
+                {
+                  "prompt": "Corrija: Ich gebe den Mann das Buch.",
+                  "answers": [
+                    "Ich gebe dem Mann das Buch"
+                  ]
+                },
+                {
+                  "prompt": "Corrija: Sie bringt mich einen Tee.",
+                  "answers": [
+                    "Sie bringt mir einen Tee"
+                  ]
+                },
+                {
+                  "prompt": "Traduza: Eu te dou a chave.",
+                  "answers": [
+                    "Ich gebe dir den Schlüssel"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Feche o ciclo:</b> toque em Refazer e acerte os que errou. Depois crie um cartão para cada erro que se repetiu."
+            },
+            {
+              "type": "addcards",
+              "hint": "Frente: a frase com lacuna. Verso: a resposta e a regra em 3 palavras."
+            }
+          ]
+        },
+        {
+          "id": "desloc",
+          "when": "Deslocamento e cardio",
+          "minutes": 30,
+          "title": "Áudio do dia: In der Apotheke",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Dia ativo:</b> você é o cliente da farmácia. Pause depois de cada pergunta e responda antes dele."
+            },
+            {
+              "type": "audio",
+              "text": "Guten Tag, kann ich Ihnen helfen? — Ja, können Sie mir etwas gegen Husten geben? — Natürlich. Ist der Husten für Sie oder für ein Kind? — Für meinen Sohn. Er ist sechs Jahre alt. — Dann empfehle ich Ihnen einen Hustensaft. Geben Sie ihm dreimal am Tag einen Löffel, immer nach dem Essen. — Brauche ich ein Rezept? — Nein, der Saft ist rezeptfrei. — Gut. Und haben Sie auch Pflaster? — Ja, ich zeige Ihnen zwei Packungen. Die hier gefällt Kindern sehr, mit Tieren. — Sehr schön, die nehme ich. — Das macht elf Euro vierzig.",
+              "translation": "Boa tarde, posso ajudar? — Sim, a senhora pode me dar alguma coisa para tosse? — Claro. A tosse é do senhor ou de uma criança? — É do meu filho. Ele tem seis anos. — Então recomendo um xarope. Dê a ele uma colher três vezes ao dia, sempre depois de comer. — Preciso de receita? — Não, o xarope é vendido sem receita. — Bom. E vocês têm curativos também? — Sim, vou lhe mostrar duas embalagens. As crianças gostam muito desta, com bichos. — Que bonito, vou levar. — São 11,40."
+            }
+          ]
+        },
+        {
+          "id": "series",
+          "when": "Entre séries",
+          "minutes": 10,
+          "title": "Palavras novas",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Passe pelos cartões uma vez, ouvindo cada palavra. Depois comece a revisão: as 15 entram no seu baralho e voltam nos dias certos."
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "schenken",
+                  "meaning": "dar de presente"
+                },
+                {
+                  "term": "zeigen",
+                  "meaning": "mostrar"
+                },
+                {
+                  "term": "empfehlen (empfiehlt)",
+                  "meaning": "recomendar"
+                },
+                {
+                  "term": "erklären",
+                  "meaning": "explicar"
+                },
+                {
+                  "term": "leihen",
+                  "meaning": "emprestar"
+                },
+                {
+                  "term": "das Geschenk, -e",
+                  "meaning": "presente"
+                },
+                {
+                  "term": "der Brief, -e",
+                  "meaning": "carta"
+                },
+                {
+                  "term": "die Blume, -n",
+                  "meaning": "flor"
+                },
+                {
+                  "term": "das Pflaster, -",
+                  "meaning": "curativo adesivo"
+                },
+                {
+                  "term": "der Hustensaft, Hustensäfte",
+                  "meaning": "xarope para tosse"
+                },
+                {
+                  "term": "der Tropfen, -",
+                  "meaning": "gota"
+                },
+                {
+                  "term": "rezeptfrei",
+                  "meaning": "sem receita"
+                },
+                {
+                  "term": "einnehmen (nimmt ein)",
+                  "meaning": "tomar (remédio)"
+                },
+                {
+                  "term": "dreimal am Tag",
+                  "meaning": "três vezes ao dia"
+                },
+                {
+                  "term": "das Tier, -e",
+                  "meaning": "animal"
+                }
+              ]
+            },
+            {
+              "type": "review",
+              "newCards": true
+            }
+          ]
+        },
+        {
+          "id": "noite",
+          "when": "Bloco focado 2, noite",
+          "minutes": 20,
+          "title": "Nicos Weg A2, episódios 13 a 16 + fala de 5 min",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> o que você aprendeu de manhã: escreva a regra e 3 frases."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Nicos Weg A2: episódios 13 a 16, com os exercícios (12 min)",
+                  "url": "https://learngerman.dw.com/en/nicos-weg/c-36519797"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>5 min de fala, gravada (gravação da semana):</b> presentes: o que você dá a quem no aniversário e no Natal, e por quê. Pelo menos 5 frases com dois objetos."
+            },
+            {
+              "type": "text",
+              "html": "Transcreva sem corrigir nada e guarde: a correção é no fim de semana."
+            },
+            {
+              "type": "write",
+              "id": "de05-4w",
+              "minWords": 40,
+              "placeholder": "",
+              "detect": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-05",
+      "label": "Sex",
+      "title": "Sexta, 5 de fevereiro",
+      "focus": "Reforço: a parte mais fraca do mini-teste de janeiro",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "cafe",
+          "when": "Café",
+          "minutes": 5,
+          "title": "Revisão: cartões do dia",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Só as revisões de hoje. As palavras novas ficam para o intervalo entre séries."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        },
+        {
+          "id": "manha",
+          "when": "Bloco focado 1, manhã",
+          "minutes": 25,
+          "title": "Reforço: a parte mais fraca do mini-teste de janeiro",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Olhe as notas do mini-teste de janeiro. Hoje você faz <b>só uma parte</b>: a mais fraca. Se empatar, comece pela gramática. As outras ficam como treino extra."
+            },
+            {
+              "type": "text",
+              "html": "<b>Mais fraca na base (gramática)?</b> Faça o exercício A, o primeiro da prática. <b>Leitura?</b> Exercício B. <b>Escuta?</b> Exercício C. <b>Escrita?</b> Tarefa D. <b>Fala?</b> Tarefa E."
+            },
+            {
+              "type": "fill",
+              "id": "de05-5a",
+              "items": [
+                {
+                  "prompt": "Ich stehe jeden Tag um sechs ___.",
+                  "answers": [
+                    "auf"
+                  ]
+                },
+                {
+                  "prompt": "Er ___ heute Abend fern. (fernsehen)",
+                  "answers": [
+                    "sieht"
+                  ]
+                },
+                {
+                  "prompt": "Ponha \"müssen\": Du rufst den Arzt an.",
+                  "answers": [
+                    "Du musst den Arzt anrufen"
+                  ]
+                },
+                {
+                  "prompt": "___ ihr morgen kommen? (können)",
+                  "answers": [
+                    "könnt"
+                  ]
+                },
+                {
+                  "prompt": "Ich habe ___ Termin. (nenhum)",
+                  "answers": [
+                    "keinen"
+                  ]
+                },
+                {
+                  "prompt": "Sie: ___ Sie Platz! (nehmen)",
+                  "answers": [
+                    "nehmen"
+                  ]
+                },
+                {
+                  "prompt": "Comece com \"Am Freitag\": wir / einkaufen (sem modal)",
+                  "answers": [
+                    "Am Freitag kaufen wir ein"
+                  ]
+                },
+                {
+                  "prompt": "Kennst du ___ Arzt? (o)",
+                  "answers": [
+                    "den"
+                  ]
+                },
+                {
+                  "prompt": "Mir ___ die Suppe nicht. (schmecken)",
+                  "answers": [
+                    "schmeckt"
+                  ]
+                },
+                {
+                  "prompt": "Hilfst du ___ Oma? (a)",
+                  "answers": [
+                    "der"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "B. Leitura"
+            },
+            {
+              "type": "text",
+              "html": "<b>Aushang im Fitnessstudio</b><br>Liebe Mitglieder! Am Montag, 8. Februar, beginnt unser Rückenkurs. Er findet immer montags um 18:30 Uhr statt und dauert 45 Minuten. Der Kurs ist für Mitglieder kostenlos, Gäste zahlen 9 Euro. Bitte bringen Sie ein Handtuch mit. Sie haben starke Schmerzen? Dann fragen Sie zuerst Ihren Arzt."
+            },
+            {
+              "type": "choice",
+              "id": "de05-5b",
+              "items": [
+                {
+                  "prompt": "Der Kurs ist einmal pro Woche.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Er dauert eine Stunde.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Gäste dürfen nicht kommen.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Man soll ein Handtuch mitbringen.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Mit starken Schmerzen soll man zuerst den Arzt fragen.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "C. Escuta: cada áudio no máximo duas vezes"
+            },
+            {
+              "type": "choice",
+              "id": "de05-5c",
+              "items": [
+                {
+                  "prompt": "Bis wann ist die Praxis am Freitag offen?",
+                  "options": [
+                    "8 Uhr",
+                    "12 Uhr",
+                    "16 Uhr"
+                  ],
+                  "answer": 1,
+                  "audio": "Praxis Doktor Klee, guten Tag. Wir haben von Montag bis Donnerstag von acht bis sechzehn Uhr geöffnet, am Freitag nur bis zwölf Uhr."
+                },
+                {
+                  "prompt": "Wann nimmt man die Tabletten?",
+                  "options": [
+                    "Nach dem Essen.",
+                    "Vor dem Essen.",
+                    "Mittags."
+                  ],
+                  "answer": 0,
+                  "audio": "Nehmen Sie die Tabletten zweimal am Tag, morgens und abends, aber nicht vor dem Essen."
+                },
+                {
+                  "prompt": "Was tut dem Kind weh?",
+                  "options": [
+                    "Der Kopf.",
+                    "Der Bauch.",
+                    "Der Hals."
+                  ],
+                  "answer": 1,
+                  "audio": "Mama, mein Bauch tut weh! — Isst du zu viel Schokolade? — Nein, nur ein bisschen. Aber ich will heute nicht in die Schule."
+                },
+                {
+                  "prompt": "Was soll Uli machen?",
+                  "options": [
+                    "Kochen.",
+                    "Zum Arzt gehen.",
+                    "Pizza mitbringen."
+                  ],
+                  "answer": 2,
+                  "audio": "Hallo Uli, ich bin krank und kann heute Abend nicht kochen. Kannst du bitte eine Pizza mitbringen?"
+                },
+                {
+                  "prompt": "Quando é a consulta?",
+                  "options": [
+                    "11/2 às 9:15",
+                    "11/2 às 8:45",
+                    "12/2 às 8:45"
+                  ],
+                  "answer": 1,
+                  "audio": "Der nächste Termin ist am elften Februar um Viertel vor neun."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "D. Escrita"
+            },
+            {
+              "type": "text",
+              "html": "<b>Aufgabe:</b> Ihre Nachbarin ist krank. Schreiben Sie ihr eine kurze Nachricht (30 Wörter): Fragen Sie, wie es ihr geht. Bieten Sie Hilfe an. Sagen Sie, wann Sie zu Hause sind."
+            },
+            {
+              "type": "write",
+              "id": "de05-5d",
+              "minWords": 30,
+              "placeholder": "",
+              "detect": false
+            },
+            {
+              "type": "prompt",
+              "title": "Correção com a rubrica",
+              "text": "Corrija este texto em alemão (mensagem A2, cerca de 30 palavras). Rubrica: (1) gramática da semana, (2) vocabulário, (3) ordem da frase, (4) se dá para entender. Nota de 0 a 3 em cada. Liste os erros, explique em português em uma linha cada e NÃO me dê a versão corrigida inteira: eu vou reescrever as frases erradas sozinho.\n\n[cole o texto aqui]"
+            },
+            {
+              "type": "heading",
+              "text": "E. Fala"
+            },
+            {
+              "type": "prompt",
+              "title": "Prompt da fala",
+              "text": "Converse comigo em alemão, nível A1/A2, por 5 minutos, por voz. Pergunte como estou, o que faço para ficar saudável, o que como e quanto durmo. Uma pergunta de cada vez. No fim, em português, diga os 3 erros que mais atrapalham e dê nota de 0 a 3 para gramática, vocabulário e pronúncia."
+            }
+          ]
+        },
+        {
+          "id": "desloc",
+          "when": "Deslocamento e cardio",
+          "minutes": 30,
+          "title": "Áudio do dia: Reforço",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Áudio de reforço: ouça duas vezes sem ler, conte o que entendeu e só então ouça lendo. Depois faça shadowing das três primeiras frases."
+            },
+            {
+              "type": "audio",
+              "text": "Viele Menschen haben heute zu viel Stress. Sie arbeiten lange, schlafen wenig und essen zu schnell. Das ist nicht gut für den Körper. Was kann man machen? Gehen Sie jeden Tag dreißig Minuten spazieren. Bewegung hilft dem Herzen und dem Kopf. Trinken Sie genug Wasser und essen Sie viel Obst und Gemüse. Machen Sie am Abend das Handy aus, denn das Licht ist schlecht für den Schlaf. Und sagen Sie auch mal Nein! Man muss nicht immer allen Menschen helfen. Ihrem Körper gefällt das bestimmt.",
+              "translation": "Hoje muitas pessoas têm estresse demais. Trabalham muito tempo, dormem pouco e comem rápido demais. Isso não é bom para o corpo. O que se pode fazer? Caminhe trinta minutos todos os dias. O movimento ajuda o coração e a cabeça. Beba água suficiente e coma muita fruta e verdura. À noite, desligue o celular, porque a luz é ruim para o sono. E diga não de vez em quando! Não é preciso ajudar todo mundo sempre. O seu corpo com certeza vai gostar."
+            }
+          ]
+        },
+        {
+          "id": "series",
+          "when": "Entre séries",
+          "minutes": 10,
+          "title": "Palavras novas",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Passe pelos cartões uma vez, ouvindo cada palavra. Depois comece a revisão: as 15 entram no seu baralho e voltam nos dias certos."
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "der Stress",
+                  "meaning": "estresse"
+                },
+                {
+                  "term": "die Bewegung, -en",
+                  "meaning": "movimento, atividade física"
+                },
+                {
+                  "term": "die Ernährung",
+                  "meaning": "alimentação"
+                },
+                {
+                  "term": "der Schlaf",
+                  "meaning": "sono"
+                },
+                {
+                  "term": "der Mensch, -en",
+                  "meaning": "pessoa, ser humano"
+                },
+                {
+                  "term": "abnehmen (nimmt ab)",
+                  "meaning": "emagrecer"
+                },
+                {
+                  "term": "zunehmen (nimmt zu)",
+                  "meaning": "engordar"
+                },
+                {
+                  "term": "das Gewicht, -e",
+                  "meaning": "peso"
+                },
+                {
+                  "term": "ungesund",
+                  "meaning": "que faz mal à saúde"
+                },
+                {
+                  "term": "die Angst, Ängste",
+                  "meaning": "medo"
+                },
+                {
+                  "term": "bestimmt",
+                  "meaning": "com certeza"
+                },
+                {
+                  "term": "wenig",
+                  "meaning": "pouco"
+                },
+                {
+                  "term": "dick",
+                  "meaning": "gordo; grosso"
+                },
+                {
+                  "term": "schlank",
+                  "meaning": "magro, esbelto"
+                },
+                {
+                  "term": "stattfinden (findet statt)",
+                  "meaning": "acontecer (evento)"
+                }
+              ]
+            },
+            {
+              "type": "review",
+              "newCards": true
+            }
+          ]
+        },
+        {
+          "id": "noite",
+          "when": "Bloco focado 2, noite",
+          "minutes": 20,
+          "title": "Nicos Weg A2, episódios 17 a 19 + fala de 5 min",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> o que você aprendeu de manhã: escreva a regra e 3 frases."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Nicos Weg A2: episódios 17 a 19, com os exercícios (12 min)",
+                  "url": "https://learngerman.dw.com/en/nicos-weg/c-36519797"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>5 min falando sozinho:</b> três conselhos de saúde para um amigo, no <i>du</i>, e o que <b>você</b> faz e não faz."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-06",
+      "label": "Sáb",
+      "title": "Sábado, 6 de fevereiro",
+      "focus": "Escrita, fala 4/3/2, leitura graduada e Sprechen",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "anki",
+          "when": "Café",
+          "minutes": 10,
+          "title": "Revisão: só os cartões do dia",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Hoje não entram palavras novas: só as revisões."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        },
+        {
+          "id": "esc",
+          "when": "Manhã, bloco 1",
+          "minutes": 25,
+          "title": "Escrita: e-mail avisando que está doente (40 palavras)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Sem tradutor e sem IA até terminar."
+            },
+            {
+              "type": "text",
+              "html": "<b>Aufgabe:</b> Sie sind krank und können heute nicht arbeiten. Schreiben Sie Ihrer Chefin, Frau Winter, eine E-Mail (ca. 40 Wörter):<br>– Warum schreiben Sie? Was fehlt Ihnen?<br>– Wie lange bleiben Sie zu Hause?<br>– Wer kann Ihre Arbeit machen?"
+            },
+            {
+              "type": "text",
+              "html": "<b>Antes de entregar, confira:</b> <i>Sehr geehrte Frau…</i> no começo e <i>Mit freundlichen Grüßen</i> no fim, <b>Ihnen/Sie</b> com maiúscula, <b>mir</b> geht es nicht gut."
+            },
+            {
+              "type": "write",
+              "id": "de05-6w",
+              "minWords": 40,
+              "placeholder": "Sehr geehrte Frau Winter, …",
+              "detect": false
+            },
+            {
+              "type": "prompt",
+              "title": "Correção com a rubrica",
+              "text": "Corrija este texto em alemão (e-mail semiformal A2, Schreiben parte 2, 30 a 40 palavras; semana 5: dativo). Rubrica: (1) gramática da semana, (2) vocabulário, (3) ordem da frase, (4) se dá para entender. Nota de 0 a 3 em cada. Liste os erros, explique em português em uma linha cada e NÃO me dê a versão corrigida inteira: eu vou reescrever as frases erradas sozinho.\n\n[cole o texto aqui]"
+            },
+            {
+              "type": "text",
+              "html": "Depois da correção, reescreva as frases erradas <b>sem olhar</b> a explicação:"
+            },
+            {
+              "type": "write",
+              "id": "de05-6r",
+              "minWords": 5,
+              "placeholder": "As frases corrigidas",
+              "detect": false
+            }
+          ]
+        },
+        {
+          "id": "fala",
+          "when": "Manhã, bloco 1",
+          "minutes": 20,
+          "title": "Fala 4/3/2: a última vez que fiquei doente",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Conte a mesma história três vezes, cada vez mais rápido: 2 min, depois 1:30, depois 1 min."
+            },
+            {
+              "type": "text",
+              "html": "<b>Roteiro:</b> quando foi · o que doía (<i>Mein Kopf tut weh, ich habe Fieber</i>) · quem ajudou (<i>Meine Mutter hilft mir</i>) · o que o médico disse · quando melhorou. Conte no presente, como num filme: o passado começa na semana 7."
+            },
+            {
+              "type": "timer",
+              "id": "de05-6t",
+              "seconds": [
+                120,
+                90,
+                60
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Travou numa palavra? Anote em português e siga em frente. Procure só no fim."
+            }
+          ]
+        },
+        {
+          "id": "lei",
+          "when": "Tarde, bloco 2",
+          "minutes": 20,
+          "title": "Leitura: 8 min de leitura graduada + 1 post do Reddit em alemão do tema da semana",
+          "parts": [
+            {
+              "type": "heading",
+              "text": "1. Leitura graduada"
+            },
+            {
+              "type": "text",
+              "html": "8 min do seu livro A2. Sem dicionário e sem extrair palavras: é leitura por prazer. Com <b>3 ou mais</b> desconhecidas nas primeiras 100, troque por um mais fácil."
+            },
+            {
+              "type": "numbers",
+              "id": "de05-6n",
+              "fields": [
+                "Desconhecidas nas primeiras 100",
+                "Minutos lidos"
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "2. Leitura real: 1 post do Reddit"
+            },
+            {
+              "type": "text",
+              "html": "Escolha um post curto em <b>r/de</b>, <b>r/fragreddit</b> ou um sub de saúde ou esporte em alemão. No app do Reddit, toque em Compartilhar e escolha <b>Guardar no Idiomas</b>, ou copie o texto e cole abaixo."
+            },
+            {
+              "type": "reading",
+              "hint": "Ler sem tradutor → escrever em 1 ou 2 frases em português o que acha que o post diz → só então traduzir e dar nota ao palpite (0 a 3). No máximo <b>8 palavras</b> por post; elas vão para o baralho com a frase."
+            }
+          ]
+        },
+        {
+          "id": "spr",
+          "when": "Tarde, bloco 2",
+          "minutes": 25,
+          "title": "Sprechen: marcar uma consulta, com a AI",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Blocos prontos:"
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "Ich möchte einen Termin machen.",
+                  "Quero marcar uma consulta."
+                ],
+                [
+                  "Haben Sie am Dienstag etwas frei?",
+                  "Há horário na terça?"
+                ],
+                [
+                  "Es ist dringend.",
+                  "É urgente."
+                ],
+                [
+                  "Das passt mir leider nicht.",
+                  "Infelizmente não dá para mim."
+                ],
+                [
+                  "Was soll ich mitbringen?",
+                  "O que devo levar?"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Converse por voz com a IA. Faça o role-play 2 ou 3 vezes seguidas."
+            },
+            {
+              "type": "prompt",
+              "title": "Prompt do role-play",
+              "text": "Você é a recepcionista de um consultório na Alemanha e fala só alemão, nível A2. Eu ligo para marcar uma consulta. Pergunte o meu nome (peça para soletrar), o que eu tenho, desde quando e qual é o meu seguro. O primeiro horário que você oferece não serve para mim: eu recuso e proponho outro. Na segunda rodada, invente um problema (médico de férias, só há vaga em duas semanas). No fim, em português, me dê 3 correções e uma nota de 0 a 3 para conteúdo, gramática (dativo) e pronúncia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-07",
+      "label": "Dom",
+      "title": "Domingo, 7 de fevereiro",
+      "focus": "Avaliação: Lesen A2 e check semanal",
+      "evaluation": true,
+      "blocks": [
+        {
+          "id": "prova",
+          "when": "Prova",
+          "minutes": 35,
+          "title": "Lesen A2 cronometrado (30 min, Übungssatz)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Prova oficial de treino, nas condições da prova: 30 min, 20 itens, sem dicionário. O Lesen está nas páginas 6 a 14: artigo de jornal, guia de uma feira, e-mail e anúncios."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Goethe-Zertifikat A2, Prüfungstraining 2 (PDF)",
+                  "url": "https://www.goethe.de/pro/relaunch/prf/materialien/A2/A2_Uebungssatz_Erwachsene.pdf"
+                },
+                {
+                  "title": "Goethe-Institut: todos os materiais do A2",
+                  "url": "https://www.goethe.de/de/spr/prf/ueb/pa2.html"
+                }
+              ]
+            },
+            {
+              "type": "timer",
+              "id": "de05-7p",
+              "seconds": [
+                1800
+              ]
+            },
+            {
+              "type": "numbers",
+              "id": "de05-7l",
+              "fields": [
+                "Lesen: acertos (de 20)"
+              ]
+            },
+            {
+              "type": "text",
+              "html": "As respostas estão na página 32. Cada acerto vale 1,25 ponto; 12 acertos são 60%. É a sua primeira prova A2: abaixo disso é normal nesta altura."
+            }
+          ]
+        },
+        {
+          "id": "check",
+          "when": "Check semanal",
+          "minutes": 20,
+          "title": "Check da semana 5 (20 min, sem consulta)",
+          "parts": [
+            {
+              "type": "timer",
+              "id": "de05-7t",
+              "seconds": [
+                1200
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Gramática: 10 itens (4 min)"
+            },
+            {
+              "type": "fill",
+              "id": "de05-7g",
+              "items": [
+                {
+                  "prompt": "Ich helfe ___ Frau. (a)",
+                  "answers": [
+                    "der"
+                  ]
+                },
+                {
+                  "prompt": "Er spricht mit ___ Arzt. (o)",
+                  "answers": [
+                    "dem"
+                  ]
+                },
+                {
+                  "prompt": "Wie geht es ___, Herr Wolf?",
+                  "answers": [
+                    "Ihnen"
+                  ]
+                },
+                {
+                  "prompt": "Der Hals tut ___ weh. (er)",
+                  "answers": [
+                    "ihm"
+                  ]
+                },
+                {
+                  "prompt": "Die Blumen ___ mir. (gefallen)",
+                  "answers": [
+                    "gefallen"
+                  ]
+                },
+                {
+                  "prompt": "Ich danke ___ Eltern. (meus)",
+                  "answers": [
+                    "meinen"
+                  ]
+                },
+                {
+                  "prompt": "Sie gibt ___ Kind einen Apfel. (a criança)",
+                  "answers": [
+                    "dem"
+                  ]
+                },
+                {
+                  "prompt": "Ich kaufe meinem Bruder ___ Hund. (um)",
+                  "answers": [
+                    "einen"
+                  ]
+                },
+                {
+                  "prompt": "Troque a pessoa por pronome: Ich schreibe der Lehrerin eine E-Mail.",
+                  "answers": [
+                    "Ich schreibe ihr eine E-Mail"
+                  ]
+                },
+                {
+                  "prompt": "Plural no dativo: die Kinder → mit den ___",
+                  "answers": [
+                    "Kindern"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Revisão espaçada: 3 itens de semanas antigas (1 min)"
+            },
+            {
+              "type": "fill",
+              "id": "de05-7s",
+              "items": [
+                {
+                  "prompt": "Wir ___ um acht Uhr los. (losgehen)",
+                  "answers": [
+                    "gehen"
+                  ]
+                },
+                {
+                  "prompt": "du: ___ das Buch! (lesen)",
+                  "answers": [
+                    "lies"
+                  ]
+                },
+                {
+                  "prompt": "Ich muss jetzt ___. (einkaufen)",
+                  "answers": [
+                    "einkaufen"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Vocabulário: português → alemão, com artigo (4 min)"
+            },
+            {
+              "type": "fill",
+              "id": "de05-7v",
+              "items": [
+                {
+                  "prompt": "corpo",
+                  "answers": [
+                    "der Körper"
+                  ]
+                },
+                {
+                  "prompt": "rosto",
+                  "answers": [
+                    "das Gesicht"
+                  ]
+                },
+                {
+                  "prompt": "ombro",
+                  "answers": [
+                    "die Schulter"
+                  ]
+                },
+                {
+                  "prompt": "estômago",
+                  "answers": [
+                    "der Magen"
+                  ]
+                },
+                {
+                  "prompt": "pele",
+                  "answers": [
+                    "die Haut"
+                  ]
+                },
+                {
+                  "prompt": "sala de espera",
+                  "answers": [
+                    "das Wartezimmer"
+                  ]
+                },
+                {
+                  "prompt": "resfriado",
+                  "answers": [
+                    "die Erkältung"
+                  ]
+                },
+                {
+                  "prompt": "mensagem, notícia",
+                  "answers": [
+                    "die Nachricht"
+                  ]
+                },
+                {
+                  "prompt": "emergência",
+                  "answers": [
+                    "der Notfall"
+                  ]
+                },
+                {
+                  "prompt": "ambulância",
+                  "answers": [
+                    "der Krankenwagen"
+                  ]
+                },
+                {
+                  "prompt": "assinatura",
+                  "answers": [
+                    "die Unterschrift"
+                  ]
+                },
+                {
+                  "prompt": "presente",
+                  "answers": [
+                    "das Geschenk"
+                  ]
+                },
+                {
+                  "prompt": "carta",
+                  "answers": [
+                    "der Brief"
+                  ]
+                },
+                {
+                  "prompt": "curativo adesivo",
+                  "answers": [
+                    "das Pflaster"
+                  ]
+                },
+                {
+                  "prompt": "alimentação",
+                  "answers": [
+                    "die Ernährung"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Habilidade da semana, Lesen (4 min)"
+            },
+            {
+              "type": "text",
+              "html": "<b>Zahnarztpraxis Dr. Reiter: Ihr Termin</b><br>Lieber Herr Costa, wir erinnern Sie an Ihren Termin am Donnerstag, 11. Februar, um 16:15 Uhr. Bitte kommen Sie zehn Minuten früher und bringen Sie Ihre Versicherungskarte mit. Sie können nicht kommen? Dann rufen Sie uns bitte bis Mittwoch um 12 Uhr an. Nach diesem Zeitpunkt kostet ein leerer Termin 30 Euro. Achtung: Wir sind jetzt in der Bergstraße 4, nicht mehr am Marktplatz."
+            },
+            {
+              "type": "choice",
+              "id": "de05-7c",
+              "items": [
+                {
+                  "prompt": "Wann soll Herr Costa in der Praxis sein?",
+                  "options": [
+                    "Um 16:15 Uhr.",
+                    "Um 16:05 Uhr.",
+                    "Um 16:25 Uhr."
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Was soll er mitbringen?",
+                  "options": [
+                    "Ein Rezept.",
+                    "30 Euro.",
+                    "Die Versicherungskarte."
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "Er ruft am Donnerstag an und sagt den Termin ab.",
+                  "options": [
+                    "Er muss 30 Euro bezahlen.",
+                    "Er bekommt einen neuen Termin.",
+                    "Das ist kein Problem."
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Wo ist die Praxis jetzt?",
+                  "options": [
+                    "Am Marktplatz.",
+                    "In der Bergstraße.",
+                    "Im Krankenhaus."
+                  ],
+                  "answer": 1,
+                  "audio": null
+                }
+              ]
+            },
+            {
+              "type": "summary",
+              "groups": [
+                {
+                  "label": "Gramática",
+                  "ids": [
+                    "de05-7g",
+                    "de05-7s"
+                  ]
+                },
+                {
+                  "label": "Vocabulário",
+                  "ids": [
+                    "de05-7v"
+                  ]
+                },
+                {
+                  "label": "Leitura",
+                  "ids": [
+                    "de05-7c"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Correção da fala de quinta (7 min)"
+            },
+            {
+              "type": "text",
+              "html": "Copie a transcrição que você guardou na lição de quinta à noite e peça a correção. Reescreva só as frases erradas."
+            },
+            {
+              "type": "prompt",
+              "title": "Correção da gravação",
+              "text": "Esta é a transcrição da minha fala em alemão (nível A2, semana 5: dativo, pronomes mir, dir, ihm e verbos com dois objetos). Rubrica: (1) gramática da semana, (2) vocabulário, (3) ordem da frase, (4) se dá para entender. Nota de 0 a 3 em cada. Liste os erros, explique em português em uma linha cada e NÃO me dê a versão corrigida inteira: eu vou reescrever as frases erradas sozinho.\n\n[cole a transcrição aqui]"
+            },
+            {
+              "type": "numbers",
+              "id": "de05-7f",
+              "fields": [
+                "Nota da fala (de 12)"
+              ]
+            },
+            {
+              "type": "readingstats",
+              "days": 7
+            }
+          ]
+        },
+        {
+          "id": "retro",
+          "when": "Retro",
+          "minutes": 5,
+          "title": "Retro da semana",
+          "parts": [
+            {
+              "type": "form",
+              "id": "de05-7r",
+              "fields": [
+                "O que falhou",
+                "O que funcionou",
+                "Uma coisa que muda na semana 6"
+              ]
+            },
+            {
+              "type": "text",
+              "html": "As próximas lições já estão prontas. Se algo precisa mudar nelas, mande estas respostas aqui no projeto."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

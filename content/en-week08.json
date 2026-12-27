@@ -1,0 +1,1812 @@
+{
+  "language": "en",
+  "week": 8,
+  "title": "Revisão ativa de fevereiro e mini-teste",
+  "theme": "Tema: Viagem.",
+  "hours": "cerca de 5h",
+  "tts": "en-US",
+  "start": "2027-02-22",
+  "materials": [
+    {
+      "title": "1 relato de viagem longo, em duas partes: segunda e quarta",
+      "url": "https://www.theguardian.com/travel"
+    },
+    {
+      "title": "2 episódios de podcast: The Intelligence ou Hidden Brain",
+      "url": "https://www.economist.com/podcasts"
+    },
+    {
+      "title": "Banco de palavras: 10 itens novos, por causa do mini-teste",
+      "url": null
+    }
+  ],
+  "genericWords": [
+    "good",
+    "bad",
+    "big",
+    "nice",
+    "very",
+    "really",
+    "thing",
+    "things",
+    "stuff",
+    "get",
+    "got",
+    "a lot of",
+    "important",
+    "problem"
+  ],
+  "targetWords": [
+    "getaway",
+    "off-season",
+    "off season",
+    "hassle",
+    "hassling",
+    "unspoiled",
+    "sprawling",
+    "a stone's throw from",
+    "vibrant",
+    "leisurely",
+    "rugged",
+    "make the most of",
+    "made the most of",
+    "making the most of",
+    "makeed the most of",
+    "makes the most of",
+    "makeing the most of",
+    "kick off",
+    "kicked off",
+    "kicks off",
+    "kicking off",
+    "look into",
+    "looked into",
+    "looks into",
+    "looking into",
+    "sort out",
+    "sorted out",
+    "sorts out",
+    "sorting out",
+    "run into",
+    "ran into",
+    "runed into",
+    "runs into",
+    "runing into",
+    "take over",
+    "took over",
+    "taking over",
+    "takeed over",
+    "takes over",
+    "takeing over",
+    "step in",
+    "stepped in",
+    "steped in",
+    "steps in",
+    "steping in",
+    "narrow down",
+    "narrowed down",
+    "narrows down",
+    "narrowing down",
+    "set aside",
+    "setting aside",
+    "seted aside",
+    "sets aside",
+    "seting aside",
+    "stay on top of",
+    "stayed on top of",
+    "stays on top of",
+    "staying on top of",
+    "weigh in",
+    "weighed in",
+    "weighs in",
+    "weighing in",
+    "lay out",
+    "laid out",
+    "layed out",
+    "lays out",
+    "laying out",
+    "follow through on",
+    "followed through on",
+    "follows through on",
+    "following through on",
+    "pull off",
+    "pulled off",
+    "pulls off",
+    "pulling off",
+    "cut back on",
+    "cutting back on",
+    "cuted back on",
+    "cuts back on",
+    "cuting back on",
+    "hold up",
+    "held up",
+    "holded up",
+    "holds up",
+    "holding up",
+    "fill in for",
+    "filled in for",
+    "fills in for",
+    "filling in for",
+    "run it by",
+    "run this by",
+    "ran it by",
+    "run an idea by",
+    "run that by",
+    "glitch",
+    "flaw",
+    "root cause",
+    "bottleneck",
+    "workaround",
+    "remedy",
+    "drawback",
+    "shortcoming",
+    "loophole",
+    "loopholing",
+    "trade-off",
+    "trade off",
+    "breakthrough",
+    "device",
+    "devicing",
+    "feature",
+    "featuring",
+    "component",
+    "outage",
+    "outaging",
+    "safeguard",
+    "constraint",
+    "contingency plan",
+    "profoundly",
+    "bitterly",
+    "wildly",
+    "fiercely",
+    "exceptionally",
+    "immensely",
+    "wholly",
+    "downright",
+    "blatantly",
+    "genuinely",
+    "distinctly",
+    "vaguely",
+    "oddly",
+    "vividly",
+    "widely",
+    "barely",
+    "heavily",
+    "by far"
+  ],
+  "days": [
+    {
+      "date": "2027-02-22",
+      "label": "Seg",
+      "title": "Segunda, 22 de fevereiro",
+      "focus": "Revisão ativa: itens da 1ª semana do mês",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Revisão ativa: itens da 1ª semana do mês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Revisão ativa da semana 5.</b> Cubra a coluna da direita e tente dizer cada item a partir do português. Depois complete as 10 frases sem olhar."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "<b>Português</b>",
+                  "<b>Inglês</b>"
+                ],
+                [
+                  "dar início a",
+                  "kick off"
+                ],
+                [
+                  "investigar, averiguar",
+                  "look into"
+                ],
+                [
+                  "resolver, organizar",
+                  "sort out"
+                ],
+                [
+                  "esbarrar em (problema, pessoa)",
+                  "run into"
+                ],
+                [
+                  "assumir (cargo, controle)",
+                  "take over"
+                ],
+                [
+                  "intervir, entrar para ajudar",
+                  "step in"
+                ],
+                [
+                  "restringir, afunilar",
+                  "narrow down"
+                ],
+                [
+                  "reservar (tempo, dinheiro)",
+                  "set aside"
+                ],
+                [
+                  "manter sob controle",
+                  "stay on top of"
+                ],
+                [
+                  "dar a sua opinião",
+                  "weigh in"
+                ],
+                [
+                  "expor, detalhar",
+                  "lay out"
+                ],
+                [
+                  "cumprir (promessa, plano)",
+                  "follow through on"
+                ],
+                [
+                  "conseguir fazer (algo difícil)",
+                  "pull off"
+                ],
+                [
+                  "reduzir (gastos, atividade)",
+                  "cut back on"
+                ],
+                [
+                  "atrasar, segurar",
+                  "hold up"
+                ],
+                [
+                  "substituir (alguém)",
+                  "fill in for"
+                ],
+                [
+                  "submeter à opinião de",
+                  "run something by someone"
+                ]
+              ]
+            },
+            {
+              "type": "fill",
+              "id": "en08-1m",
+              "items": [
+                {
+                  "prompt": "We s___ aside a tenth of the budget for emergencies every year.",
+                  "answers": [
+                    "set"
+                  ]
+                },
+                {
+                  "prompt": "They promised a refund but never f___ through on it.",
+                  "answers": [
+                    "followed"
+                  ]
+                },
+                {
+                  "prompt": "We've n___ the list down to three candidates.",
+                  "answers": [
+                    "narrowed"
+                  ]
+                },
+                {
+                  "prompt": "It took a week to s___ out the payment problem.",
+                  "answers": [
+                    "sort"
+                  ]
+                },
+                {
+                  "prompt": "We r___ into a few problems during testing last week.",
+                  "answers": [
+                    "ran"
+                  ]
+                },
+                {
+                  "prompt": "Could you f___ in for me while I'm on holiday?",
+                  "answers": [
+                    "fill"
+                  ]
+                },
+                {
+                  "prompt": "We k___ off the project with a workshop last Monday.",
+                  "answers": [
+                    "kicked"
+                  ]
+                },
+                {
+                  "prompt": "The bank promised to l___ into the error.",
+                  "answers": [
+                    "look"
+                  ]
+                },
+                {
+                  "prompt": "The firm had to c___ back on travel this year.",
+                  "answers": [
+                    "cut"
+                  ]
+                },
+                {
+                  "prompt": "Nobody thought we could p___ it off in two weeks.",
+                  "answers": [
+                    "pull"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Diga em voz alta uma frase sua com cada item que você errou."
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "when": "Fim do dia",
+          "minutes": 20,
+          "title": "Artigo 1: Viagem",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Artigo 1 de 3: relato de viagem, primeira parte.</b> Leia inteiro sem parar. Só depois marque o que você entende mas não diria, e mande tudo num lote só para a IA. Responda de memória: aonde o autor foi, por que foi e qual foi a primeira surpresa."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Guardian: Travel",
+                  "url": "https://www.theguardian.com/travel"
+                },
+                {
+                  "title": "BBC Travel",
+                  "url": "https://www.bbc.com/travel"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Extraia até 5 itens com o filtro “eu usaria isso para contar uma viagem?”"
+            },
+            {
+              "type": "form",
+              "id": "en08-1x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-23",
+      "label": "Ter",
+      "title": "Terça, 23 de fevereiro",
+      "focus": "Revisão ativa: itens da 2ª semana",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Revisão ativa: itens da 2ª semana",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Revisão ativa da semana 6.</b> Cubra a coluna da direita e tente dizer cada item a partir do português. Depois complete as 10 frases sem olhar."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "<b>Português</b>",
+                  "<b>Inglês</b>"
+                ],
+                [
+                  "falha pequena e passageira",
+                  "glitch"
+                ],
+                [
+                  "falha, defeito de origem",
+                  "flaw"
+                ],
+                [
+                  "causa raiz",
+                  "root cause"
+                ],
+                [
+                  "gargalo",
+                  "bottleneck"
+                ],
+                [
+                  "solução provisória, contorno",
+                  "workaround"
+                ],
+                [
+                  "remédio, solução",
+                  "remedy"
+                ],
+                [
+                  "desvantagem",
+                  "drawback"
+                ],
+                [
+                  "limitação, ponto fraco",
+                  "shortcoming"
+                ],
+                [
+                  "brecha (na lei, na regra)",
+                  "loophole"
+                ],
+                [
+                  "troca, o que se perde para ganhar",
+                  "trade-off"
+                ],
+                [
+                  "avanço decisivo",
+                  "breakthrough"
+                ],
+                [
+                  "aparelho, dispositivo",
+                  "device"
+                ],
+                [
+                  "recurso, característica",
+                  "feature"
+                ],
+                [
+                  "componente",
+                  "component"
+                ],
+                [
+                  "queda (de energia, de serviço)",
+                  "outage"
+                ],
+                [
+                  "salvaguarda, proteção",
+                  "safeguard"
+                ],
+                [
+                  "restrição, limitação",
+                  "constraint"
+                ],
+                [
+                  "plano de contingência",
+                  "contingency plan"
+                ]
+              ]
+            },
+            {
+              "type": "fill",
+              "id": "en08-2m",
+              "items": [
+                {
+                  "prompt": "Because of budget c___, we cut two features.",
+                  "answers": [
+                    "constraints"
+                  ]
+                },
+                {
+                  "prompt": "The main d___ of the flat is the noise.",
+                  "answers": [
+                    "drawback"
+                  ]
+                },
+                {
+                  "prompt": "The phone's best f___ is its camera.",
+                  "answers": [
+                    "feature"
+                  ]
+                },
+                {
+                  "prompt": "The vaccine was a major b___ in medicine.",
+                  "answers": [
+                    "breakthrough"
+                  ]
+                },
+                {
+                  "prompt": "A g___ in the app charged some users twice.",
+                  "answers": [
+                    "glitch"
+                  ]
+                },
+                {
+                  "prompt": "The book has one s___: it ignores Africa entirely.",
+                  "answers": [
+                    "shortcoming"
+                  ]
+                },
+                {
+                  "prompt": "The law includes s___ against abuse.",
+                  "answers": [
+                    "safeguards"
+                  ]
+                },
+                {
+                  "prompt": "Please switch off all electronic d___ during take-off.",
+                  "answers": [
+                    "devices"
+                  ]
+                },
+                {
+                  "prompt": "What is our c___ plan if the supplier fails?",
+                  "answers": [
+                    "contingency"
+                  ]
+                },
+                {
+                  "prompt": "The storm caused a power o___ in three districts.",
+                  "answers": [
+                    "outage"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Diga em voz alta uma frase sua com cada item que você errou."
+            }
+          ]
+        },
+        {
+          "id": "pod",
+          "when": "Deslocamento",
+          "minutes": 20,
+          "title": "Podcast sem legenda (The Intelligence ou Hidden Brain)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Sem legenda e sem pausar. Anote 2 expressões que descrevem um lugar ou uma mudança de lugar."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Intelligence (The Economist: podcasts)",
+                  "url": "https://www.economist.com/podcasts"
+                },
+                {
+                  "title": "Hidden Brain",
+                  "url": "https://hiddenbrain.org/"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en08-2p",
+              "fields": [
+                "Expressão 1",
+                "Expressão 2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sha",
+          "when": "Quando sobrar",
+          "minutes": 10,
+          "title": "Shadowing",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Ouça uma vez. Depois fale junto com o áudio, imitando ritmo e entonação, 3 vezes."
+            },
+            {
+              "type": "audio",
+              "text": "We’d planned a quiet weekend getaway: one cabin, two books, no phones. What we got was a flat tyre, a wrong turn, and a farmer named Stan who spoke for an hour about sheep. The cabin, when we finally found it, was a stone’s throw from his barn. Did we read? Not a page. But we ate his bread, we met his dogs, and we’ve been back every year since.",
+              "translation": null
+            },
+            {
+              "type": "text",
+              "html": "Prefere áudio nativo? Use 1 min do podcast ou do vídeo da semana."
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-24",
+      "label": "Qua",
+      "title": "Quarta, 24 de fevereiro",
+      "focus": "Revisão ativa: itens da 3ª semana",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Revisão ativa: itens da 3ª semana",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Revisão ativa da semana 7.</b> Cubra a coluna da direita e tente dizer cada item a partir do português. Depois complete as 10 frases sem olhar."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "<b>Português</b>",
+                  "<b>Inglês</b>"
+                ],
+                [
+                  "profundamente",
+                  "profoundly"
+                ],
+                [
+                  "amargamente",
+                  "bitterly"
+                ],
+                [
+                  "extremamente, loucamente",
+                  "wildly"
+                ],
+                [
+                  "ferozmente",
+                  "fiercely"
+                ],
+                [
+                  "excepcionalmente",
+                  "exceptionally"
+                ],
+                [
+                  "imensamente",
+                  "immensely"
+                ],
+                [
+                  "totalmente",
+                  "wholly"
+                ],
+                [
+                  "simplesmente, francamente (ênfase em algo ruim)",
+                  "downright"
+                ],
+                [
+                  "descaradamente",
+                  "blatantly"
+                ],
+                [
+                  "sinceramente, de verdade",
+                  "genuinely"
+                ],
+                [
+                  "nitidamente",
+                  "distinctly"
+                ],
+                [
+                  "vagamente",
+                  "vaguely"
+                ],
+                [
+                  "estranhamente",
+                  "oddly"
+                ],
+                [
+                  "vividamente",
+                  "vividly"
+                ],
+                [
+                  "amplamente",
+                  "widely"
+                ],
+                [
+                  "mal, quase não",
+                  "barely"
+                ],
+                [
+                  "fortemente (com verbos)",
+                  "heavily"
+                ],
+                [
+                  "de longe",
+                  "by far"
+                ]
+              ]
+            },
+            {
+              "type": "fill",
+              "id": "en08-3m",
+              "items": [
+                {
+                  "prompt": "The plot is w___ original: I've never seen anything like it.",
+                  "answers": [
+                    "wholly"
+                  ]
+                },
+                {
+                  "prompt": "The house was o___ quiet when I came in.",
+                  "answers": [
+                    "oddly"
+                  ]
+                },
+                {
+                  "prompt": "The series was w___ popular in Korea.",
+                  "answers": [
+                    "wildly"
+                  ]
+                },
+                {
+                  "prompt": "The waiter was d___ rude.",
+                  "answers": [
+                    "downright"
+                  ]
+                },
+                {
+                  "prompt": "She is f___ independent and hates asking for help.",
+                  "answers": [
+                    "fiercely"
+                  ]
+                },
+                {
+                  "prompt": "The story draws h___ on her own childhood.",
+                  "answers": [
+                    "heavily"
+                  ]
+                },
+                {
+                  "prompt": "It is a p___ moving film about grief.",
+                  "answers": [
+                    "profoundly"
+                  ]
+                },
+                {
+                  "prompt": "The lead actor is e___ talented.",
+                  "answers": [
+                    "exceptionally"
+                  ]
+                },
+                {
+                  "prompt": "The scene was b___ copied from an older film.",
+                  "answers": [
+                    "blatantly"
+                  ]
+                },
+                {
+                  "prompt": "It is ___ the best book she has written. (2 palavras)",
+                  "answers": [
+                    "by far"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Diga em voz alta uma frase sua com cada item que você errou."
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "when": "Fim do dia",
+          "minutes": 20,
+          "title": "Artigo 2: Viagem",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Artigo 2 de 3: relato de viagem, segunda parte.</b> Leia inteiro sem parar. Só depois marque o que você entende mas não diria, e mande tudo num lote só para a IA. Responda de memória: o que deu errado, quem ajudou e o que o autor aprendeu."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Guardian: Travel",
+                  "url": "https://www.theguardian.com/travel"
+                },
+                {
+                  "title": "BBC Travel",
+                  "url": "https://www.bbc.com/travel"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Extraia até 5 itens com o filtro “eu usaria isso para contar uma viagem?”"
+            },
+            {
+              "type": "form",
+              "id": "en08-3x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-25",
+      "label": "Qui",
+      "title": "Quinta, 25 de fevereiro",
+      "focus": "Coletar 10 itens do tema",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Coletar 10 itens do tema",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Semana de mini-teste: só <b>10 itens novos</b>, sobre viagem. Vire os cartões e complete as frases."
+            },
+            {
+              "type": "text",
+              "html": "<b>Cuidado:</b> <i>travel</i> é quase sempre verbo ou assunto geral. Para \"uma viagem\", diga <b>a trip</b>: <i>We went on a trip to Chile</i>, nunca ✗ <i>a travel</i>."
+            },
+            {
+              "type": "heading",
+              "text": "Planejar"
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "getaway",
+                  "meaning": "escapada, viagem curta"
+                },
+                {
+                  "term": "off-season",
+                  "meaning": "baixa temporada"
+                },
+                {
+                  "term": "hassle",
+                  "meaning": "aborrecimento, trabalheira"
+                },
+                {
+                  "term": "make the most of",
+                  "meaning": "aproveitar ao máximo"
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Descrever o lugar"
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "unspoiled",
+                  "meaning": "intocado, preservado"
+                },
+                {
+                  "term": "sprawling",
+                  "meaning": "que se espalha, imenso e sem ordem"
+                },
+                {
+                  "term": "vibrant",
+                  "meaning": "vibrante, cheio de vida"
+                },
+                {
+                  "term": "rugged",
+                  "meaning": "acidentado (terreno), rústico"
+                },
+                {
+                  "term": "a stone's throw from",
+                  "meaning": "a dois passos de"
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "O ritmo"
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "leisurely",
+                  "meaning": "sem pressa"
+                }
+              ]
+            },
+            {
+              "type": "fill",
+              "id": "en08-4m",
+              "items": [
+                {
+                  "prompt": "We're planning a weekend g___ in the mountains.",
+                  "answers": [
+                    "getaway"
+                  ]
+                },
+                {
+                  "prompt": "Hotels are half the price in the o___.",
+                  "answers": [
+                    "off-season",
+                    "off season"
+                  ]
+                },
+                {
+                  "prompt": "Changing trains with three suitcases is such a h___.",
+                  "answers": [
+                    "hassle"
+                  ]
+                },
+                {
+                  "prompt": "The north coast is still wild and u___.",
+                  "answers": [
+                    "unspoiled",
+                    "unspoilt"
+                  ]
+                },
+                {
+                  "prompt": "Mexico City is a s___ capital of over 20 million people.",
+                  "answers": [
+                    "sprawling"
+                  ]
+                },
+                {
+                  "prompt": "Our hostel was a stone's t___ from the station.",
+                  "answers": [
+                    "throw"
+                  ]
+                },
+                {
+                  "prompt": "The district has a v___ nightlife.",
+                  "answers": [
+                    "vibrant"
+                  ]
+                },
+                {
+                  "prompt": "We had a l___ breakfast on the terrace.",
+                  "answers": [
+                    "leisurely"
+                  ]
+                },
+                {
+                  "prompt": "The path follows the r___ coastline for 20 km.",
+                  "answers": [
+                    "rugged"
+                  ]
+                },
+                {
+                  "prompt": "We only had one day, so we tried to m___ the most of it.",
+                  "answers": [
+                    "make"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "addcards",
+              "hint": "Frente: sentido em português. Verso: uma frase sua com lacuna."
+            }
+          ]
+        },
+        {
+          "id": "pod",
+          "when": "Deslocamento",
+          "minutes": 20,
+          "title": "Podcast sem legenda (The Intelligence ou Hidden Brain)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Mesmo protocolo de terça, já no ritmo da prova: ouça 5 minutos uma única vez e resuma em voz alta em 30 segundos."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Intelligence (The Economist: podcasts)",
+                  "url": "https://www.economist.com/podcasts"
+                },
+                {
+                  "title": "Hidden Brain",
+                  "url": "https://hiddenbrain.org/"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en08-4p",
+              "fields": [
+                "Expressão 1",
+                "Expressão 2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sha",
+          "when": "Quando sobrar",
+          "minutes": 10,
+          "title": "Shadowing",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Ouça uma vez. Depois fale junto com o áudio, imitando ritmo e entonação, 3 vezes."
+            },
+            {
+              "type": "audio",
+              "text": "Here’s my unpopular opinion: go in November. Off-season, the famous square is empty, the waiter has time to talk, and the light is beautiful. Yes, it rains. Yes, half the museums close at four. But you can take a leisurely walk through streets that, in July, you couldn’t even cross. Bring a good coat and make the most of it.",
+              "translation": null
+            },
+            {
+              "type": "text",
+              "html": "Prefere áudio nativo? Use 1 min do podcast ou do vídeo da semana."
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-26",
+      "label": "Sex",
+      "title": "Sexta, 26 de fevereiro",
+      "focus": "Leve: só revisão",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Leve: só revisão",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Dia leve: só as revisões. Se zerar antes dos 10 minutos, pare."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            },
+            {
+              "type": "fill",
+              "id": "en08-5a",
+              "items": [
+                {
+                  "prompt": "Take a l___ stroll along the river at sunset.",
+                  "answers": [
+                    "leisurely"
+                  ]
+                },
+                {
+                  "prompt": "Lagos is noisy, crowded and wonderfully v___.",
+                  "answers": [
+                    "vibrant"
+                  ]
+                },
+                {
+                  "prompt": "Travelling o___ means shorter queues.",
+                  "answers": [
+                    "off-season",
+                    "off season"
+                  ]
+                },
+                {
+                  "prompt": "The café is just a ___ throw from the beach.",
+                  "answers": [
+                    "stone's"
+                  ]
+                },
+                {
+                  "prompt": "Book online and save yourself the h___.",
+                  "answers": [
+                    "hassle"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "when": "Fim do dia",
+          "minutes": 20,
+          "title": "Artigo 3: Viagem",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Artigo 3 de 3: um texto curto e leve, à sua escolha.</b> Leia inteiro sem parar. Só depois marque o que você entende mas não diria, e mande tudo num lote só para a IA. Responda de memória: qual é a ideia central em uma frase. Hoje é dia leve: se cansar, pare na metade."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "BBC Travel",
+                  "url": "https://www.bbc.com/travel"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Extraia até 5 itens com o filtro “eu usaria isso numa conversa?”"
+            },
+            {
+              "type": "form",
+              "id": "en08-5x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sha",
+          "when": "Quando sobrar",
+          "minutes": 10,
+          "title": "Shadowing",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Ouça uma vez. Depois fale junto com o áudio, imitando ritmo e entonação, 3 vezes."
+            },
+            {
+              "type": "audio",
+              "text": "People warned me about the capital. Too sprawling, they said, too loud, too much hassle. For two days I agreed with them. On the third evening I followed some music down a side street and found a whole neighbourhood dancing. Nobody was selling anything. It was vibrant, chaotic and completely free. I missed my bus. I’d miss it again.",
+              "translation": null
+            },
+            {
+              "type": "text",
+              "html": "Prefere áudio nativo? Use 1 min do podcast ou do vídeo da semana."
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-27",
+      "label": "Sáb",
+      "title": "Sábado, 27 de fevereiro",
+      "focus": "Leve",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "leve",
+          "when": "Livre",
+          "minutes": 0,
+          "title": "Sem inglês: dia do mini-teste de alemão",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Hoje não tem inglês: é o dia do mini-teste de alemão."
+            },
+            {
+              "type": "text",
+              "html": "Amanhã de manhã é o de inglês: 85 minutos seguidos. Releia só os seus cartões mais errados e vá dormir cedo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-28",
+      "label": "Dom",
+      "title": "Domingo, 28 de fevereiro",
+      "focus": "Mini-teste mensal de inglês",
+      "evaluation": true,
+      "blocks": [
+        {
+          "id": "mini",
+          "when": "Manhã",
+          "minutes": 85,
+          "title": "Mini-teste mensal (4 habilidades + conversa, cronometrado)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Mini-teste mensal: as 4 habilidades, cronometradas, sem dicionário e sem pausa. O cronômetro tem 5 rodadas: leitura 15 min, escuta 10, escrita 30, fala 10 e base 15."
+            },
+            {
+              "type": "timer",
+              "id": "en08-8t",
+              "seconds": [
+                900,
+                600,
+                1800,
+                600,
+                900
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "1. Leitura (15 min)"
+            },
+            {
+              "type": "text",
+              "html": "<b>The Slow Train</b>"
+            },
+            {
+              "type": "text",
+              "html": "There is a flight from the capital to the coast that takes fifty minutes. There is also a train, which takes eleven hours, and it was the train that I booked, to the bafflement of the woman at the ticket office. She turned her screen towards me, in case I had misread it. When I assured her that I had not, she printed the ticket with the expression of someone humouring a child."
+            },
+            {
+              "type": "text",
+              "html": "I should confess that I am no romantic about railways. I do not collect timetables, and I have spent enough nights on platforms to know that delay is not an adventure. My motive was simpler. Over the previous year I had visited nine cities for work, and when a friend asked me what lay between any two of them, I realised that I had no idea. I had been moving, but I had not been anywhere."
+            },
+            {
+              "type": "text",
+              "html": "For the first two hours I regretted my decision. The suburbs refused to end. My phone, deprived of a signal, became a small black mirror, and I discovered how often I reached for it: eleven times before the first stop. The man opposite, who was peeling an orange with great concentration, watched me do it. “It gets better,” he said, and I was not sure whether he meant the view or me."
+            },
+            {
+              "type": "text",
+              "html": "It did get better. Somewhere past the third hour the land began to fold into hills, and with it something in the carriage loosened. Food appeared, and was offered around. A student explained to a retired couple what she was studying, then explained it again, more honestly. The orange man turned out to be a judge on his way to see a brother with whom he had not spoken for six years. He told us this quite easily, as people do when they are certain that they will never meet their listeners again."
+            },
+            {
+              "type": "text",
+              "html": "That, I think, is what a plane cannot offer. Its passengers face the same way, like an audience, and the journey is something to be endured in silence until it is over. A long train ride has the shape of an evening with strangers. It has dull stretches, and one or two people whom you would gladly throw out of the window, but it has time, and time is what conversation is made of."
+            },
+            {
+              "type": "text",
+              "html": "By the seventh hour we had divided the labour of being together. The student watched the bags whenever anyone went in search of coffee. The retired couple, who had made the trip every spring since their wedding, announced each river before it appeared, and were wrong only once. I was put in charge of the window, which stuck. I cannot remember when I last felt so useful, and I had done nothing but push a piece of glass up and down."
+            },
+            {
+              "type": "text",
+              "html": "Travel writers are fond of claiming that the journey matters more than the destination. I have always distrusted the phrase, not least because it is usually written by people whose journeys are paid for. Most travellers have a wedding to attend, or a child to collect, or four days of holiday a year. For them, fifty minutes is not a failure of imagination. It is a gift, and only a snob would suggest otherwise."
+            },
+            {
+              "type": "text",
+              "html": "So I will claim something more modest. The slow train did not make me wiser, and I arrived with a stiff neck and a stain on my shirt. But when my friend repeated her question, I could answer it. Between the capital and the coast, I told her, there are salt lakes that are pink in the evening. There is a station where a woman sells hot corn through the windows, and she runs, laughing, alongside the train if you do not have the right change. There is a judge who was, when I last saw him, standing on a platform, not yet walking."
+            },
+            {
+              "type": "text",
+              "html": "I flew home, naturally. It took fifty minutes, and I had the window seat. Somewhere beneath the clouds, I suppose, was the woman with the corn. I looked down for quite some time, trying to work out where."
+            },
+            {
+              "type": "choice",
+              "id": "en08-8l",
+              "items": [
+                {
+                  "prompt": "How did the woman at the ticket office react?",
+                  "options": [
+                    "She tried to sell the writer a flight.",
+                    "She could not understand the writer's choice.",
+                    "She was impressed by the writer's patience."
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Why did the writer choose the train?",
+                  "options": [
+                    "Out of love for old railways.",
+                    "To save money.",
+                    "To see what lies between the places usually visited."
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "What do we learn from the detail about the phone?",
+                  "options": [
+                    "The writer was more dependent on it than expected.",
+                    "The writer needed it for work.",
+                    "The other passengers were annoyed by it."
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Why did the judge talk so openly?",
+                  "options": [
+                    "He was used to speaking in public.",
+                    "He wanted advice about his brother.",
+                    "He did not expect to see the others again."
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "What contrast does the writer draw between planes and trains?",
+                  "options": [
+                    "Trains give strangers time to talk.",
+                    "Planes are more comfortable.",
+                    "Trains attract more interesting people."
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "What is the writer's view of the saying about journeys and destinations?",
+                  "options": [
+                    "It is the best summary of the trip.",
+                    "It ignores the reality of most travellers.",
+                    "It is true only of air travel."
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "What does \"not yet walking\" suggest about the judge?",
+                  "options": [
+                    "He was injured.",
+                    "He had missed his connection.",
+                    "He was hesitating before meeting his brother."
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "What is the tone of the final paragraph?",
+                  "options": [
+                    "Angry.",
+                    "Slightly wistful.",
+                    "Triumphant."
+                  ],
+                  "answer": 1,
+                  "audio": null
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "2. Escuta (10 min): cada áudio no máximo duas vezes"
+            },
+            {
+              "type": "text",
+              "html": "Seis trechos escritos para esta prova. A leitura é da voz do seu navegador ou celular, mais clara do que a de um podcast: se quiser um retrato mais duro, faça também 5 minutos de Hidden Brain."
+            },
+            {
+              "type": "choice",
+              "id": "en08-8h",
+              "items": [
+                {
+                  "prompt": "What was the problem with the hotel?",
+                  "options": [
+                    "It was too far from the beach.",
+                    "It was too expensive.",
+                    "It was hard to get from it to the beach."
+                  ],
+                  "answer": 2,
+                  "audio": "Technically the hotel was a stone's throw from the beach. What the website forgot to mention was the motorway in between."
+                },
+                {
+                  "prompt": "What does the man keep doing?",
+                  "options": [
+                    "Losing his phone.",
+                    "Buying new chargers.",
+                    "Missing his flights."
+                  ],
+                  "answer": 1,
+                  "audio": "I always pack the night before, and I always forget the same thing. You'd think that after the third phone charger I'd have learned. My drawer at home looks like a shop."
+                },
+                {
+                  "prompt": "How does the woman feel about the tour?",
+                  "options": [
+                    "She enjoyed it in spite of its faults.",
+                    "She regrets not complaining.",
+                    "She learned a lot of history."
+                  ],
+                  "answer": 0,
+                  "audio": "We could have complained, I suppose. The guide was forty minutes late and got two of the dates wrong. But then he sang, and honestly, nobody remembers the dates."
+                },
+                {
+                  "prompt": "What does the speaker imply?",
+                  "options": [
+                    "Tourists behave badly.",
+                    "The council does not want to lose the income.",
+                    "The signs are effective."
+                  ],
+                  "answer": 1,
+                  "audio": "If the council really wanted fewer tourists, it could limit the number of cruise ships tomorrow. Instead, it puts up signs asking people to behave. That tells you who's paying."
+                },
+                {
+                  "prompt": "What frightened the traveller most?",
+                  "options": [
+                    "The loneliness.",
+                    "The heat.",
+                    "The traffic."
+                  ],
+                  "answer": 2,
+                  "audio": "People ask if I was scared, crossing the desert alone. Not of the desert. Sand is quite predictable. It was the last ten kilometres, back in traffic, that nearly killed me."
+                },
+                {
+                  "prompt": "Who would enjoy the place?",
+                  "options": [
+                    "People who love organised tours.",
+                    "People who are happy to do little.",
+                    "People who want nightlife."
+                  ],
+                  "answer": 1,
+                  "audio": "I'd recommend it, but not to everyone. If you need a plan for every hour, you'll hate it. If you can sit in a café and call that an afternoon, book now."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "3. Escrita (30 min)"
+            },
+            {
+              "type": "text",
+              "html": "<b>Task:</b> A travel website is asking readers for reviews of <i>a journey that did not go as planned</i>. Write about 250 words. Say where you were going, what went wrong, how you reacted, and whether you would recommend the trip to others."
+            },
+            {
+              "type": "text",
+              "html": "Use <b>pelo menos 10 itens do banco</b>. A página conta para você."
+            },
+            {
+              "type": "write",
+              "id": "en08-8w",
+              "minWords": 250,
+              "placeholder": "We were supposed to arrive by noon…",
+              "detect": true
+            },
+            {
+              "type": "wordstats",
+              "source": "en08-8w"
+            },
+            {
+              "type": "prompt",
+              "title": "Nota da escrita",
+              "text": "Corrija este texto em inglês: relato de viagem para um site, cerca de 250 palavras (meu nível: B2, meta C1). Dê nota de 0 a 5 em conteúdo, adequação ao gênero, organização e língua. Depois liste: erros de gramática, colocações pouco naturais e cada palavra genérica que poderia ser mais precisa. Marque também os itens de vocabulário usados de forma pouco natural. Converta a média para 0 a 100. Uma linha por item; não reescreva o texto inteiro.\n\n[cole o texto aqui]"
+            },
+            {
+              "type": "heading",
+              "text": "4. Fala (10 min, gravada)"
+            },
+            {
+              "type": "text",
+              "html": "Formato do Speaking do C1 Advanced. Grave no celular enquanto conversa com a IA."
+            },
+            {
+              "type": "prompt",
+              "title": "Prompt da entrevista",
+              "text": "Você é examinador do Cambridge C1 Advanced, parte Speaking. Faça comigo uma entrevista em inglês de 10 minutos, por voz, no formato da prova. Parte 1 (2 min): perguntas pessoais. Parte 2 (2 min): descreva em palavras duas fotos sobre pessoas viajando de maneiras muito diferentes, peça que eu as compare e especule, e me deixe falar 1 minuto sem interromper. Parte 3 (3 min): dê cinco opções para a pergunta 'Which of these makes a trip truly memorable?', discuta comigo como outro candidato e cheguem a uma decisão. Parte 4 (3 min): perguntas abstratas ligadas à parte 3. Não me corrija durante a prova. No fim, dê nota de 0 a 5 em gramática, vocabulário, discurso, pronúncia e interação, com um exemplo meu para cada, e a lista dos meus erros de colocação. Se não conseguir avaliar a pronúncia pelo áudio, diga."
+            },
+            {
+              "type": "numbers",
+              "id": "en08-8f",
+              "fields": [
+                "Gramática (0 a 5)",
+                "Vocabulário (0 a 5)",
+                "Discurso (0 a 5)",
+                "Pronúncia (0 a 5)",
+                "Interação (0 a 5)"
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "5. Base (15 min): 30 itens do banco"
+            },
+            {
+              "type": "fill",
+              "id": "en08-8b",
+              "items": [
+                {
+                  "prompt": "If you run ___ any difficulties, call me.",
+                  "answers": [
+                    "into"
+                  ]
+                },
+                {
+                  "prompt": "Can you sort ___ the access rights before Monday?",
+                  "answers": [
+                    "out"
+                  ]
+                },
+                {
+                  "prompt": "Let's narrow ___ the options before we vote.",
+                  "answers": [
+                    "down"
+                  ]
+                },
+                {
+                  "prompt": "Everyone was invited to weigh ___ on the new logo.",
+                  "answers": [
+                    "in"
+                  ]
+                },
+                {
+                  "prompt": "Sorry I'm late: I was held ___ in traffic.",
+                  "answers": [
+                    "up"
+                  ]
+                },
+                {
+                  "prompt": "I'll look ___ it and let you know by Friday.",
+                  "answers": [
+                    "into"
+                  ]
+                },
+                {
+                  "prompt": "The document lays ___ who does what, and when.",
+                  "answers": [
+                    "out"
+                  ]
+                },
+                {
+                  "prompt": "Let's kick ___ the meeting with a quick update.",
+                  "answers": [
+                    "off"
+                  ]
+                },
+                {
+                  "prompt": "If the two teams can't agree, a manager will have to step ___.",
+                  "answers": [
+                    "in"
+                  ]
+                },
+                {
+                  "prompt": "Can I run an idea ___ you?",
+                  "answers": [
+                    "by"
+                  ]
+                },
+                {
+                  "prompt": "We still don't know the root c___ of the failure.",
+                  "answers": [
+                    "cause"
+                  ]
+                },
+                {
+                  "prompt": "A second signature is a simple s___ against fraud.",
+                  "answers": [
+                    "safeguard"
+                  ]
+                },
+                {
+                  "prompt": "Electric vans are cheap to run; the d___ is the short range.",
+                  "answers": [
+                    "drawback"
+                  ]
+                },
+                {
+                  "prompt": "Less privacy in return for convenience: is it a fair t___?",
+                  "answers": [
+                    "trade-off",
+                    "tradeoff",
+                    "trade off"
+                  ]
+                },
+                {
+                  "prompt": "The update adds a new f___: automatic translation.",
+                  "answers": [
+                    "feature"
+                  ]
+                },
+                {
+                  "prompt": "Every event needs a contingency p___ in case of rain.",
+                  "answers": [
+                    "plan"
+                  ]
+                },
+                {
+                  "prompt": "Our website was down for an hour because of an o___.",
+                  "answers": [
+                    "outage"
+                  ]
+                },
+                {
+                  "prompt": "His plan has one obvious f___: there is no budget.",
+                  "answers": [
+                    "flaw"
+                  ]
+                },
+                {
+                  "prompt": "Lawmakers have finally closed the l___.",
+                  "answers": [
+                    "loophole"
+                  ]
+                },
+                {
+                  "prompt": "It was just a technical g___, fixed within minutes.",
+                  "answers": [
+                    "glitch"
+                  ]
+                },
+                {
+                  "prompt": "We had b___ sat down when the lights went out.",
+                  "answers": [
+                    "barely"
+                  ]
+                },
+                {
+                  "prompt": "I'm not w___ convinced by the second half.",
+                  "answers": [
+                    "wholly"
+                  ]
+                },
+                {
+                  "prompt": "It was an e___ cold winter, even for Norway.",
+                  "answers": [
+                    "exceptionally"
+                  ]
+                },
+                {
+                  "prompt": "I still remember that day v___.",
+                  "answers": [
+                    "vividly"
+                  ]
+                },
+                {
+                  "prompt": "She seems g___ interested in her readers.",
+                  "answers": [
+                    "genuinely"
+                  ]
+                },
+                {
+                  "prompt": "Some of the dialogue is d___ embarrassing.",
+                  "answers": [
+                    "downright"
+                  ]
+                },
+                {
+                  "prompt": "I v___ remember reading it at school.",
+                  "answers": [
+                    "vaguely"
+                  ]
+                },
+                {
+                  "prompt": "The book has been w___ translated.",
+                  "answers": [
+                    "widely"
+                  ]
+                },
+                {
+                  "prompt": "O___ enough, the worst scene is the most famous one.",
+                  "answers": [
+                    "oddly"
+                  ]
+                },
+                {
+                  "prompt": "Of the three endings, the last is by f___ the weakest.",
+                  "answers": [
+                    "far"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "notas",
+          "when": "Depois",
+          "minutes": 10,
+          "title": "Gravar as notas",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Transforme cada parte em nota de 0 a 100 e anote:"
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "<b>Parte</b>",
+                  "<b>Como calcular</b>"
+                ],
+                [
+                  "Leitura",
+                  "acertos ÷ 8 × 100"
+                ],
+                [
+                  "Escuta",
+                  "acertos ÷ 6 × 100"
+                ],
+                [
+                  "Escrita",
+                  "a nota de 0 a 100 da IA"
+                ],
+                [
+                  "Fala",
+                  "soma dos 5 critérios (0 a 25) × 4"
+                ],
+                [
+                  "Base",
+                  "acertos ÷ 30 × 100"
+                ]
+              ]
+            },
+            {
+              "type": "numbers",
+              "id": "en08-8n",
+              "fields": [
+                "Leitura (0 a 100)",
+                "Escuta (0 a 100)",
+                "Escrita (0 a 100)",
+                "Fala (0 a 100)",
+                "Base (0 a 100)"
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Mande as cinco notas aqui no projeto</b>, com as 5 notas de fala e os erros de colocação que a IA apontou. Leitura, escuta, escrita e fala viram linhas no <b>notas.json</b>, que o Goals for Life lê; o resto vai na observação."
+            },
+            {
+              "type": "form",
+              "id": "en08-8r",
+              "fields": [
+                "A habilidade mais fraca",
+                "3 erros que se repetem",
+                "Itens que você sabe, mas não usou",
+                "Uma coisa que muda no mês que vem"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

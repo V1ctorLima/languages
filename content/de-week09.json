@@ -1,0 +1,2396 @@
+{
+  "language": "de",
+  "week": 9,
+  "title": "Preposições de dois casos (Wechselpräpositionen)",
+  "theme": "Tema: Moradia e mudança. Prova da semana: Sprechen A2.",
+  "hours": "cerca de 9h",
+  "tts": "de-DE",
+  "start": "2027-03-01",
+  "materials": [
+    {
+      "title": "Nicos Weg B1, episódios 1 a 15, se a escuta de fevereiro deu 80% ou mais",
+      "url": "https://learngerman.dw.com/de/nicos-weg/c-36519718"
+    },
+    {
+      "title": "Se não deu: reouvir o Nicos Weg A2",
+      "url": "https://learngerman.dw.com/en/nicos-weg/c-36519797"
+    },
+    {
+      "title": "Goethe-Zertifikat A2, Prüfungstraining 2: Sprechen no domingo",
+      "url": "https://www.goethe.de/pro/relaunch/prf/materialien/A2/A2_Uebungssatz_Erwachsene.pdf"
+    },
+    {
+      "title": "Leitura graduada A2, agora no domingo à noite",
+      "url": null
+    },
+    {
+      "title": "Pimsleur German I, Lesson 08, no seu STUDYDRIVE (opcional)",
+      "url": null
+    }
+  ],
+  "genericWords": [],
+  "targetWords": [],
+  "days": [
+    {
+      "date": "2027-03-01",
+      "label": "Seg",
+      "title": "Segunda, 1 de março",
+      "focus": "Onde? (dativo) ou para onde? (acusativo) com in, auf, an, über, unter, vor, hinter, neben, zwischen",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "cafe",
+          "when": "Café",
+          "minutes": 5,
+          "title": "Revisão: cartões do dia",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Só as revisões de hoje. As palavras novas ficam para o intervalo entre séries."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        },
+        {
+          "id": "manha",
+          "when": "Bloco focado 1, manhã",
+          "minutes": 25,
+          "title": "Aquecimento: 5 itens da semana 8 e 5 da semana 6. Onde? (dativo) ou para onde? (acusativo) com in, auf, an, über, unter, vor, hinter, neben, zwischen",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> 5 frases no Perfekt, 3 com haben e 2 com sein."
+            },
+            {
+              "type": "text",
+              "html": "Nove preposições aceitam <b>dois casos</b>: <b>in, auf, an, über, unter, vor, hinter, neben, zwischen</b>."
+            },
+            {
+              "type": "text",
+              "html": "<b>Wo?</b> (onde, parado) → <b>dativo</b>. <b>Wohin?</b> (para onde, mudança de lugar) → <b>acusativo</b>."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "",
+                  "<b>Wohin?</b> acusativo",
+                  "<b>Wo?</b> dativo"
+                ],
+                [
+                  "in",
+                  "Ich gehe in <b>den</b> Park.",
+                  "Ich bin in <b>dem</b> (im) Park."
+                ],
+                [
+                  "auf (em cima, encostado)",
+                  "Ich lege es auf <b>den</b> Tisch.",
+                  "Es liegt auf <b>dem</b> Tisch."
+                ],
+                [
+                  "an (junto a, na parede)",
+                  "Ich hänge es an <b>die</b> Wand.",
+                  "Es hängt an <b>der</b> Wand."
+                ],
+                [
+                  "unter",
+                  "Er kriecht unter <b>das</b> Bett.",
+                  "Er liegt unter <b>dem</b> Bett."
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "html": "über = acima de · unter = embaixo de · vor = na frente de · hinter = atrás de · neben = ao lado de · zwischen = entre"
+            },
+            {
+              "type": "text",
+              "html": "<b>Contrações:</b> in das = <b>ins</b>, in dem = <b>im</b>, an das = <b>ans</b>, an dem = <b>am</b>."
+            },
+            {
+              "type": "text",
+              "html": "<b>Não é \"movimento\", é \"mudança de lugar\":</b> <i>Ich jogge <b>im</b> Park.</i> Você se mexe, mas continua dentro do parque: dativo."
+            },
+            {
+              "type": "fill",
+              "id": "de09-1w",
+              "items": [
+                {
+                  "prompt": "Ich ___ nach Köln gefahren.",
+                  "answers": [
+                    "bin"
+                  ]
+                },
+                {
+                  "prompt": "Wir ___ im Hotel gefrühstückt.",
+                  "answers": [
+                    "haben"
+                  ]
+                },
+                {
+                  "prompt": "Particípio: bleiben",
+                  "answers": [
+                    "geblieben"
+                  ]
+                },
+                {
+                  "prompt": "Particípio: denken",
+                  "answers": [
+                    "gedacht"
+                  ]
+                },
+                {
+                  "prompt": "Was ist ___? (passieren)",
+                  "answers": [
+                    "passiert"
+                  ]
+                },
+                {
+                  "prompt": "Ich gehe ___ Post. (zu + der)",
+                  "answers": [
+                    "zur"
+                  ]
+                },
+                {
+                  "prompt": "Er kommt mit ___ Hund. (seu, dele)",
+                  "answers": [
+                    "seinem"
+                  ]
+                },
+                {
+                  "prompt": "Das ist für ___ Kinder. (as)",
+                  "answers": [
+                    "die"
+                  ]
+                },
+                {
+                  "prompt": "Wir fahren ___ Österreich.",
+                  "answers": [
+                    "nach"
+                  ]
+                },
+                {
+                  "prompt": "Sie wohnt ___ einem Jahr hier.",
+                  "answers": [
+                    "seit"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "20 exercícios, sem consulta"
+            },
+            {
+              "type": "fill",
+              "id": "de09-1a",
+              "items": [
+                {
+                  "prompt": "Das Buch liegt auf ___ Tisch. (o: a mesa)",
+                  "answers": [
+                    "dem"
+                  ]
+                },
+                {
+                  "prompt": "Ich lege das Buch auf ___ Tisch.",
+                  "answers": [
+                    "den"
+                  ]
+                },
+                {
+                  "prompt": "Das Bild hängt an ___ Wand.",
+                  "answers": [
+                    "der"
+                  ]
+                },
+                {
+                  "prompt": "Ich hänge das Bild an ___ Wand.",
+                  "answers": [
+                    "die"
+                  ]
+                },
+                {
+                  "prompt": "Die Katze schläft unter ___ Bett.",
+                  "answers": [
+                    "dem"
+                  ]
+                },
+                {
+                  "prompt": "Die Katze läuft unter ___ Bett.",
+                  "answers": [
+                    "das"
+                  ]
+                },
+                {
+                  "prompt": "Wir gehen in ___ Küche.",
+                  "answers": [
+                    "die"
+                  ]
+                },
+                {
+                  "prompt": "Wir sitzen in ___ Küche.",
+                  "answers": [
+                    "der"
+                  ]
+                },
+                {
+                  "prompt": "Er steht vor ___ Tür.",
+                  "answers": [
+                    "der"
+                  ]
+                },
+                {
+                  "prompt": "Er stellt die Schuhe vor ___ Tür.",
+                  "answers": [
+                    "die"
+                  ]
+                },
+                {
+                  "prompt": "Der Stuhl steht neben ___ Schrank.",
+                  "answers": [
+                    "dem"
+                  ]
+                },
+                {
+                  "prompt": "Stell den Stuhl neben ___ Schrank!",
+                  "answers": [
+                    "den"
+                  ]
+                },
+                {
+                  "prompt": "Die Lampe hängt über ___ Sofa.",
+                  "answers": [
+                    "dem"
+                  ]
+                },
+                {
+                  "prompt": "Der Garten ist hinter ___ Haus.",
+                  "answers": [
+                    "dem"
+                  ]
+                },
+                {
+                  "prompt": "Ich gehe heute ___ Kino. (in + das)",
+                  "answers": [
+                    "ins"
+                  ]
+                },
+                {
+                  "prompt": "Ich war gestern ___ Kino. (in + dem)",
+                  "answers": [
+                    "im"
+                  ]
+                },
+                {
+                  "prompt": "Wo ou wohin? Ich fahre in die Stadt.",
+                  "answers": [
+                    "wohin"
+                  ]
+                },
+                {
+                  "prompt": "Wo ou wohin? Wir wohnen in der Stadt.",
+                  "answers": [
+                    "wo"
+                  ]
+                },
+                {
+                  "prompt": "Corrija: Ich bin in die Schule. (estou)",
+                  "answers": [
+                    "Ich bin in der Schule"
+                  ]
+                },
+                {
+                  "prompt": "Corrija: Ich gehe in dem Supermarkt. (vou)",
+                  "answers": [
+                    "Ich gehe in den Supermarkt"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Feche o ciclo:</b> toque em Refazer e acerte os que errou. Depois crie um cartão para cada erro que se repetiu."
+            },
+            {
+              "type": "addcards",
+              "hint": "Frente: a frase com lacuna. Verso: a resposta e a regra em 3 palavras."
+            }
+          ]
+        },
+        {
+          "id": "desloc",
+          "when": "Deslocamento e cardio",
+          "minutes": 30,
+          "title": "Áudio do dia: Der Umzug",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Escuta leve. Na última vez, anote onde cada móvel foi parar."
+            },
+            {
+              "type": "audio",
+              "text": "Am Samstag sind wir umgezogen. Um acht Uhr sind unsere Freunde gekommen, und wir haben die Kartons in den Umzugswagen getragen. Die neue Wohnung liegt im vierten Stock, und der Aufzug war kaputt! Wir haben den Schrank ins Schlafzimmer gebracht und das Sofa ins Wohnzimmer. Mein Vater hat die Lampen an die Decke gehängt. Am Nachmittag haben wir auf dem Boden gesessen und Pizza gegessen, denn die Stühle waren noch im Wagen. Jetzt stehen überall Kartons: im Flur, in der Küche und sogar im Bad. Aber wir sind glücklich.",
+              "translation": "No sábado nos mudamos. Às oito nossos amigos chegaram e levamos as caixas para o caminhão de mudança. O apartamento novo fica no quarto andar, e o elevador estava quebrado! Levamos o armário para o quarto e o sofá para a sala. Meu pai pendurou as lâmpadas no teto. À tarde sentamos no chão e comemos pizza, porque as cadeiras ainda estavam no caminhão. Agora há caixas por toda parte: no corredor, na cozinha e até no banheiro. Mas estamos felizes."
+            }
+          ]
+        },
+        {
+          "id": "series",
+          "when": "Entre séries",
+          "minutes": 10,
+          "title": "Palavras novas",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Passe pelos cartões uma vez, ouvindo cada palavra. Depois comece a revisão: as 13 entram no seu baralho e voltam nos dias certos."
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "der Karton, -s",
+                  "meaning": "caixa de papelão"
+                },
+                {
+                  "term": "der Umzugswagen, -",
+                  "meaning": "caminhão de mudança"
+                },
+                {
+                  "term": "einziehen, ist eingezogen",
+                  "meaning": "mudar-se para dentro"
+                },
+                {
+                  "term": "das Werkzeug, -e",
+                  "meaning": "ferramenta"
+                },
+                {
+                  "term": "der Hammer, Hämmer",
+                  "meaning": "martelo"
+                },
+                {
+                  "term": "der Nagel, Nägel",
+                  "meaning": "prego; unha"
+                },
+                {
+                  "term": "die Schraube, -n",
+                  "meaning": "parafuso"
+                },
+                {
+                  "term": "die Leiter, -n",
+                  "meaning": "escada portátil"
+                },
+                {
+                  "term": "renovieren, hat renoviert",
+                  "meaning": "reformar"
+                },
+                {
+                  "term": "streichen, hat gestrichen",
+                  "meaning": "pintar (parede)"
+                },
+                {
+                  "term": "die Farbe, -n",
+                  "meaning": "cor; tinta"
+                },
+                {
+                  "term": "das Klebeband, Klebebänder",
+                  "meaning": "fita adesiva"
+                },
+                {
+                  "term": "kaputt",
+                  "meaning": "quebrado"
+                }
+              ]
+            },
+            {
+              "type": "review",
+              "newCards": true
+            }
+          ]
+        },
+        {
+          "id": "noite",
+          "when": "Bloco focado 2, noite",
+          "minutes": 20,
+          "title": "Nicos Weg B1 (ou reouvir o A2), episódios 1 a 3 + fala de 5 min",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> o que você aprendeu de manhã: escreva a regra e 3 frases."
+            },
+            {
+              "type": "text",
+              "html": "Siga o B1 se a escuta do mini-teste de fevereiro deu 80% ou mais. Se não deu, reouça os mesmos números do A2."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Nicos Weg B1: episódios 1 a 3, com os exercícios (12 min)",
+                  "url": "https://learngerman.dw.com/de/nicos-weg/c-36519718"
+                },
+                {
+                  "title": "Nicos Weg A2: episódios 1 a 3, para reouvir",
+                  "url": "https://learngerman.dw.com/en/nicos-weg/c-36519797"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>5 min falando sozinho:</b> uma mudança que você fez ou imagina: o que levou para onde (<i>Wir haben das Sofa ins… gebracht</i>) e onde está agora (<i>Es steht im…</i>)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-02",
+      "label": "Ter",
+      "title": "Terça, 2 de março",
+      "focus": "Pares de verbos: stellen/stehen, legen/liegen, hängen, setzen/sitzen",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "cafe",
+          "when": "Café",
+          "minutes": 5,
+          "title": "Revisão: cartões do dia",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Só as revisões de hoje. As palavras novas ficam para o intervalo entre séries."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        },
+        {
+          "id": "manha",
+          "when": "Bloco focado 1, manhã",
+          "minutes": 25,
+          "title": "Pares de verbos: stellen/stehen, legen/liegen, hängen, setzen/sitzen",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> as 9 preposições de dois casos e um par de frases <i>wo / wohin</i>."
+            },
+            {
+              "type": "text",
+              "html": "Para cada posição, um par: um verbo de <b>colocar</b> (acusativo, regular) e um de <b>estar</b> (dativo, irregular)."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "<b>colocar: wohin?</b>",
+                  "<b>estar: wo?</b>",
+                  "<b>posição</b>"
+                ],
+                [
+                  "stellen, hat gestellt",
+                  "stehen, hat gestanden",
+                  "em pé"
+                ],
+                [
+                  "legen, hat gelegt",
+                  "liegen, hat gelegen",
+                  "deitado"
+                ],
+                [
+                  "setzen, hat gesetzt",
+                  "sitzen, hat gesessen",
+                  "sentado"
+                ],
+                [
+                  "hängen, hat gehängt",
+                  "hängen, hat gehangen",
+                  "pendurado"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<i>Ich <b>stelle</b> die Flasche <b>auf den</b> Tisch. → Die Flasche <b>steht</b> <b>auf dem</b> Tisch.</i>"
+            },
+            {
+              "type": "text",
+              "html": "Prato, carro e móvel <b>stehen</b>. Papel, roupa, tapete e pessoa na cama <b>liegen</b>. Cidade também: <i>Köln <b>liegt</b> am Rhein.</i>"
+            },
+            {
+              "type": "text",
+              "html": "<b>Dentro de algo apertado</b> (bolso, tomada): stecken, nos dois casos."
+            },
+            {
+              "type": "fill",
+              "id": "de09-2a",
+              "items": [
+                {
+                  "prompt": "Ich ___ die Vase auf den Tisch. (stellen)",
+                  "answers": [
+                    "stelle"
+                  ]
+                },
+                {
+                  "prompt": "Die Vase ___ auf dem Tisch. (stehen)",
+                  "answers": [
+                    "steht"
+                  ]
+                },
+                {
+                  "prompt": "Er ___ den Teppich ins Wohnzimmer. (legen)",
+                  "answers": [
+                    "legt"
+                  ]
+                },
+                {
+                  "prompt": "Der Teppich ___ im Wohnzimmer. (liegen)",
+                  "answers": [
+                    "liegt"
+                  ]
+                },
+                {
+                  "prompt": "Wir ___ das Bild an die Wand. (hängen)",
+                  "answers": [
+                    "hängen"
+                  ]
+                },
+                {
+                  "prompt": "Das Baby ___ auf dem Stuhl. (sitzen)",
+                  "answers": [
+                    "sitzt"
+                  ]
+                },
+                {
+                  "prompt": "Ich ___ das Baby auf den Stuhl. (setzen)",
+                  "answers": [
+                    "setze"
+                  ]
+                },
+                {
+                  "prompt": "Stellen ou stehen? Wo ___ dein Auto?",
+                  "answers": [
+                    "steht"
+                  ]
+                },
+                {
+                  "prompt": "Legen ou liegen? Die Zeitung ___ auf dem Sofa.",
+                  "answers": [
+                    "liegt"
+                  ]
+                },
+                {
+                  "prompt": "Stellen ou stehen? ___ du bitte die Milch in den Kühlschrank?",
+                  "answers": [
+                    "stellst"
+                  ]
+                },
+                {
+                  "prompt": "Ich stelle die Gläser in ___ Schrank.",
+                  "answers": [
+                    "den"
+                  ]
+                },
+                {
+                  "prompt": "Die Gläser stehen in ___ Schrank.",
+                  "answers": [
+                    "dem"
+                  ]
+                },
+                {
+                  "prompt": "Er legt die Schlüssel auf ___ Kommode. (die)",
+                  "answers": [
+                    "die"
+                  ]
+                },
+                {
+                  "prompt": "Die Schlüssel liegen auf ___ Kommode.",
+                  "answers": [
+                    "der"
+                  ]
+                },
+                {
+                  "prompt": "Der Mantel hängt hinter ___ Tür.",
+                  "answers": [
+                    "der"
+                  ]
+                },
+                {
+                  "prompt": "Perfekt: Ich habe das Regal an die Wand ___. (stellen)",
+                  "answers": [
+                    "gestellt"
+                  ]
+                },
+                {
+                  "prompt": "Perfekt: Er hat die Bücher auf den Boden ___. (legen)",
+                  "answers": [
+                    "gelegt"
+                  ]
+                },
+                {
+                  "prompt": "Perfekt: Wir haben lange im Garten ___. (sitzen)",
+                  "answers": [
+                    "gesessen"
+                  ]
+                },
+                {
+                  "prompt": "Corrija: Ich stehe die Lampe auf den Tisch.",
+                  "answers": [
+                    "Ich stelle die Lampe auf den Tisch"
+                  ]
+                },
+                {
+                  "prompt": "Corrija: Das Buch legt auf dem Tisch.",
+                  "answers": [
+                    "Das Buch liegt auf dem Tisch"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Feche o ciclo:</b> toque em Refazer e acerte os que errou. Depois crie um cartão para cada erro que se repetiu."
+            },
+            {
+              "type": "addcards",
+              "hint": "Frente: a frase com lacuna. Verso: a resposta e a regra em 3 palavras."
+            }
+          ]
+        },
+        {
+          "id": "desloc",
+          "when": "Deslocamento e cardio",
+          "minutes": 30,
+          "title": "Áudio do dia: Wohin mit dem Sofa?",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Dia ativo:</b> você é quem carrega. Depois de cada pergunta <i>Wohin?</i>, pause e dê outra resposta."
+            },
+            {
+              "type": "audio",
+              "text": "Wohin mit dem Sofa? — Stell es bitte ans Fenster. — Hier? — Nein, nicht vor das Fenster, sondern links daneben. — So? — Ja, perfekt. Jetzt steht es gut. — Und der Teppich? — Den legen wir unter den Tisch. — Aber der Tisch steht noch im Flur! — Stimmt. Dann holen wir zuerst den Tisch. — Wohin kommt die große Pflanze? — In die Ecke, zwischen das Regal und die Tür. — Und das Bild von deiner Tante? — Hm. Häng es in den Keller. — In den Keller? — Psst! Sie kommt nie in den Keller. — Aber am Sonntag kommt sie zum Kaffee! — Oh nein. Dann hängt es am Sonntag im Wohnzimmer.",
+              "translation": "Onde vai o sofá? — Coloque junto à janela, por favor. — Aqui? — Não, não na frente da janela, mas à esquerda dela. — Assim? — Isso, perfeito. Agora está bem. — E o tapete? — Esse colocamos embaixo da mesa. — Mas a mesa ainda está no corredor! — Verdade. Então primeiro buscamos a mesa. — Onde vai a planta grande? — No canto, entre a estante e a porta. — E o quadro da sua tia? — Hum. Pendure no porão. — No porão? — Psiu! Ela nunca vai ao porão. — Mas domingo ela vem tomar café! — Ah, não. Então no domingo ele fica na sala."
+            }
+          ]
+        },
+        {
+          "id": "series",
+          "when": "Entre séries",
+          "minutes": 10,
+          "title": "Palavras novas",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Passe pelos cartões uma vez, ouvindo cada palavra. Depois comece a revisão: as 13 entram no seu baralho e voltam nos dias certos."
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "stellen, hat gestellt",
+                  "meaning": "colocar em pé"
+                },
+                {
+                  "term": "stehen, hat gestanden",
+                  "meaning": "estar em pé"
+                },
+                {
+                  "term": "legen, hat gelegt",
+                  "meaning": "colocar deitado"
+                },
+                {
+                  "term": "setzen, hat gesetzt",
+                  "meaning": "sentar (alguém)"
+                },
+                {
+                  "term": "sitzen, hat gesessen",
+                  "meaning": "estar sentado"
+                },
+                {
+                  "term": "hängen",
+                  "meaning": "pendurar; estar pendurado"
+                },
+                {
+                  "term": "stecken, hat gesteckt",
+                  "meaning": "enfiar; estar enfiado"
+                },
+                {
+                  "term": "schieben, hat geschoben",
+                  "meaning": "empurrar"
+                },
+                {
+                  "term": "die Kommode, -n",
+                  "meaning": "cômoda"
+                },
+                {
+                  "term": "der Vorhang, Vorhänge",
+                  "meaning": "cortina"
+                },
+                {
+                  "term": "die Matratze, -n",
+                  "meaning": "colchão"
+                },
+                {
+                  "term": "die Steckdose, -n",
+                  "meaning": "tomada"
+                },
+                {
+                  "term": "die Pflanze, -n",
+                  "meaning": "planta"
+                }
+              ]
+            },
+            {
+              "type": "review",
+              "newCards": true
+            }
+          ]
+        },
+        {
+          "id": "noite",
+          "when": "Bloco focado 2, noite",
+          "minutes": 20,
+          "title": "Nicos Weg B1 (ou reouvir o A2), episódios 4 a 6 + fala de 5 min",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> o que você aprendeu de manhã: escreva a regra e 3 frases."
+            },
+            {
+              "type": "text",
+              "html": "Siga o B1 se a escuta do mini-teste de fevereiro deu 80% ou mais. Se não deu, reouça os mesmos números do A2."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Nicos Weg B1: episódios 4 a 6, com os exercícios (12 min)",
+                  "url": "https://learngerman.dw.com/de/nicos-weg/c-36519718"
+                },
+                {
+                  "title": "Nicos Weg A2: episódios 4 a 6, para reouvir",
+                  "url": "https://learngerman.dw.com/en/nicos-weg/c-36519797"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>5 min falando sozinho:</b> arrume um cômodo com ordens a um amigo (<i>Stell…! Leg…! Häng…!</i>) e depois diga onde ficou cada coisa."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-03",
+      "label": "Qua",
+      "title": "Quarta, 3 de março",
+      "focus": "Leitura: e-mail sobre a mudança e o apartamento novo (formato Lesen A2); no fim, 2 posts reais do Reddit em alemão sobre o tema (até 8 palavras novas por post)",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "cafe",
+          "when": "Café",
+          "minutes": 5,
+          "title": "Revisão: cartões do dia",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Só as revisões de hoje. As palavras novas ficam para o intervalo entre séries."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        },
+        {
+          "id": "manha",
+          "when": "Bloco focado 1, manhã",
+          "minutes": 25,
+          "title": "Leitura: e-mail sobre a mudança e o apartamento novo (formato Lesen A2); no fim, 2 posts reais do Reddit em alemão sobre o tema (até 8 palavras novas por post)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> os quatro pares de verbos e uma frase com cada lado."
+            },
+            {
+              "type": "text",
+              "html": "Formato <b>Lesen A2, Teil 3</b>: um e-mail pessoal e cinco perguntas com três opções. Elas seguem a ordem do texto."
+            },
+            {
+              "type": "fill",
+              "id": "de09-3w",
+              "items": [
+                {
+                  "prompt": "Der Schrank steht im ___. (das Schlafzimmer)",
+                  "answers": [
+                    "Schlafzimmer"
+                  ]
+                },
+                {
+                  "prompt": "Wir haben die Kartons in ___ Keller gebracht. (o porão)",
+                  "answers": [
+                    "den"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "O e-mail da Marta"
+            },
+            {
+              "type": "text",
+              "html": "Liebe Ayse,<br>wir sind endlich umgezogen! Seit zwei Wochen wohnen wir in der Gartenstraße, gleich hinter dem Stadtpark. Die Wohnung ist kleiner als die alte, aber sie hat einen Balkon, und die Miete ist nicht so hoch.<br>Der Umzug war lustig: Mein Bruder hat den Umzugswagen gefahren und die falsche Straße genommen. Wir haben eine Stunde vor der Haustür gewartet! Dann hat das Sofa nicht durch die Tür gepasst. Jetzt steht es bei meinen Eltern in der Garage.<br>In der Küche fehlt noch der Herd, der kommt erst nächste Woche. Bis dahin kochen wir auf dem Balkon, mit dem Grill! Die Nachbarn sind sehr nett. Frau Kolb aus dem Erdgeschoss hat uns am ersten Tag Brot und Salz gebracht. Das ist hier eine Tradition.<br>Am 20. März machen wir eine Einweihungsparty. Kommst du? Du kannst bei uns übernachten, wir haben eine Matratze im Arbeitszimmer. Bring bitte nichts mit, nur gute Laune!<br>Liebe Grüße<br>Marta"
+            },
+            {
+              "type": "choice",
+              "id": "de09-3a",
+              "items": [
+                {
+                  "prompt": "Wie ist die neue Wohnung?",
+                  "options": [
+                    "Größer und teurer.",
+                    "Kleiner und billiger.",
+                    "Größer und billiger."
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Warum hat Marta vor der Haustür gewartet?",
+                  "options": [
+                    "Sie hat den Schlüssel verloren.",
+                    "Ihr Bruder ist falsch gefahren.",
+                    "Der Aufzug war kaputt."
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Wo ist das Sofa jetzt?",
+                  "options": [
+                    "Auf dem Balkon.",
+                    "Im Wohnzimmer.",
+                    "Bei Martas Eltern."
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "Was fehlt noch?",
+                  "options": [
+                    "Der Herd.",
+                    "Der Kühlschrank.",
+                    "Die Matratze."
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Was hat Frau Kolb gemacht?",
+                  "options": [
+                    "Sie hat gekocht.",
+                    "Sie hat Brot und Salz gebracht.",
+                    "Sie hat beim Umzug geholfen."
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Was soll Ayse zur Party mitbringen?",
+                  "options": [
+                    "Einen Salat.",
+                    "Eine Matratze.",
+                    "Nichts."
+                  ],
+                  "answer": 2,
+                  "audio": null
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Regras do prédio"
+            },
+            {
+              "type": "text",
+              "html": "<b>Hausordnung</b> · Von 13 bis 15 Uhr und ab 22 Uhr muss es im Haus ruhig sein. · Fahrräder gehören in den Keller, nicht in den Flur. · Der Müll kommt in den Hof: Papier in die blaue Tonne, Bio in die braune. · Bitte schließen Sie die Haustür ab 20 Uhr ab. · Bei Problemen rufen Sie den Hausmeister an, Herrn Zimmer, werktags von 8 bis 16 Uhr."
+            },
+            {
+              "type": "choice",
+              "id": "de09-3b",
+              "items": [
+                {
+                  "prompt": "Um 14 Uhr darf man laut Musik hören.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Das Fahrrad darf im Flur stehen.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Papier kommt in die blaue Tonne.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Am Sonntag arbeitet Herr Zimmer.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                }
+              ]
+            },
+            {
+              "type": "fill",
+              "id": "de09-3c",
+              "items": [
+                {
+                  "prompt": "Die Fahrräder stehen ___ Keller. (in + dem)",
+                  "answers": [
+                    "im"
+                  ]
+                },
+                {
+                  "prompt": "Papier wirft man in ___ blaue Tonne. (die)",
+                  "answers": [
+                    "die"
+                  ]
+                },
+                {
+                  "prompt": "Das Sofa steht in ___ Garage. (die)",
+                  "answers": [
+                    "der"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Feche o ciclo:</b> toque em Refazer e acerte os que errou. Depois crie um cartão para cada erro que se repetiu."
+            },
+            {
+              "type": "addcards",
+              "hint": "Frente: a frase com lacuna. Verso: a resposta e a regra em 3 palavras."
+            },
+            {
+              "type": "heading",
+              "text": "Leitura real: 2 posts do tema"
+            },
+            {
+              "type": "reading",
+              "hint": "Dois posts curtos sobre moradia ou mudança: r/de, r/fragreddit ou r/wohnen. Ler sem tradutor → escrever o palpite em português → só então traduzir e dar nota (0 a 3). No máximo <b>8 palavras</b> por post."
+            }
+          ]
+        },
+        {
+          "id": "desloc",
+          "when": "Deslocamento e cardio",
+          "minutes": 30,
+          "title": "Áudio do dia: Reouvir segunda e terça",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Reouça os áudios de segunda (Der Umzug) e terça (Wohin mit dem Sofa?). Eles estão nas páginas desses dias."
+            },
+            {
+              "type": "text",
+              "html": "Hoje, a cada lugar que ouvir, diga <i>wo</i> ou <i>wohin</i> antes da frase seguinte."
+            },
+            {
+              "type": "text",
+              "html": "Opção para variar: <i>Pimsleur German I</i>, Lesson 08 (cerca de 30 min), no lugar de reouvir."
+            }
+          ]
+        },
+        {
+          "id": "series",
+          "when": "Entre séries",
+          "minutes": 10,
+          "title": "Palavras novas",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Passe pelos cartões uma vez, ouvindo cada palavra. Depois comece a revisão: as 13 entram no seu baralho e voltam nos dias certos."
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "die Einweihungsparty, -s",
+                  "meaning": "festa de casa nova"
+                },
+                {
+                  "term": "der Hausmeister, -",
+                  "meaning": "zelador"
+                },
+                {
+                  "term": "die Hausordnung, -en",
+                  "meaning": "regras do prédio"
+                },
+                {
+                  "term": "die Klingel, -n",
+                  "meaning": "campainha"
+                },
+                {
+                  "term": "der Briefkasten, Briefkästen",
+                  "meaning": "caixa de correio"
+                },
+                {
+                  "term": "der Vertrag, Verträge",
+                  "meaning": "contrato"
+                },
+                {
+                  "term": "kündigen, hat gekündigt",
+                  "meaning": "rescindir; demitir(-se)"
+                },
+                {
+                  "term": "der Strom",
+                  "meaning": "eletricidade"
+                },
+                {
+                  "term": "die Tonne, -n",
+                  "meaning": "lixeira grande"
+                },
+                {
+                  "term": "abschließen, hat abgeschlossen",
+                  "meaning": "trancar; concluir"
+                },
+                {
+                  "term": "die Nachbarschaft",
+                  "meaning": "vizinhança"
+                },
+                {
+                  "term": "der Grill, -s",
+                  "meaning": "churrasqueira"
+                },
+                {
+                  "term": "die Laune, -n",
+                  "meaning": "humor (gute Laune)"
+                }
+              ]
+            },
+            {
+              "type": "review",
+              "newCards": true
+            }
+          ]
+        },
+        {
+          "id": "noite",
+          "when": "Bloco focado 2, noite",
+          "minutes": 30,
+          "title": "Nicos Weg B1 (ou reouvir o A2), episódios 7 a 9 + fala de 5 min + conversa de 10 min com a AI",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> o que você aprendeu de manhã: escreva a regra e 3 frases."
+            },
+            {
+              "type": "text",
+              "html": "Siga o B1 se a escuta do mini-teste de fevereiro deu 80% ou mais. Se não deu, reouça os mesmos números do A2."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Nicos Weg B1: episódios 7 a 9, com os exercícios (12 min)",
+                  "url": "https://learngerman.dw.com/de/nicos-weg/c-36519718"
+                },
+                {
+                  "title": "Nicos Weg A2: episódios 7 a 9, para reouvir",
+                  "url": "https://learngerman.dw.com/en/nicos-weg/c-36519797"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>5 min falando sozinho:</b> as regras do seu prédio ou da sua casa: o que vai para onde e o que não se pode fazer."
+            },
+            {
+              "type": "prompt",
+              "title": "Conversa de 10 min por voz",
+              "text": "Converse comigo por voz em alemão, nível A2, por 10 minutos, devagar. Tema: moradia e mudança (a minha casa, os vizinhos, a última mudança, o que falta e a casa ideal). Faça uma pergunta de cada vez e espere a minha resposta. Se eu travar, dê a palavra em alemão e continue. No fim, em português, diga 3 coisas que eu acertei e 3 correções com a regra em uma linha."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-04",
+      "label": "Qui",
+      "title": "Quinta, 4 de março",
+      "focus": "Descrever um cômodo: wo steht was?; revisão dos dois casos",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "cafe",
+          "when": "Café",
+          "minutes": 5,
+          "title": "Revisão: cartões do dia",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Só as revisões de hoje. As palavras novas ficam para o intervalo entre séries."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        },
+        {
+          "id": "manha",
+          "when": "Bloco focado 1, manhã",
+          "minutes": 25,
+          "title": "Descrever um cômodo: wo steht was?; revisão dos dois casos",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> o e-mail da Marta em 5 frases."
+            },
+            {
+              "type": "text",
+              "html": "Para <b>descrever um cômodo</b>, siga um caminho: da porta para a esquerda, ou do centro para as paredes. O lugar vem primeiro, e o verbo continua na posição 2:"
+            },
+            {
+              "type": "text",
+              "html": "<i><b>In der Mitte</b> steht ein Tisch. <b>Links neben der Tür</b> ist ein Regal. <b>An der Wand</b> hängen zwei Bilder.</i>"
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "in der Mitte",
+                  "no meio"
+                ],
+                [
+                  "in der Ecke",
+                  "no canto"
+                ],
+                [
+                  "links / rechts neben",
+                  "à esquerda / direita de"
+                ],
+                [
+                  "zwischen dem Bett und der Tür",
+                  "entre a cama e a porta"
+                ],
+                [
+                  "darüber, darunter, daneben",
+                  "em cima, embaixo, ao lado (disso)"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Revisão dos casos:</b> aus, bei, mit, nach, seit, von, zu = dativo · durch, für, gegen, ohne, um = acusativo · as 9 de hoje = depende da pergunta."
+            },
+            {
+              "type": "fill",
+              "id": "de09-4a",
+              "items": [
+                {
+                  "prompt": "In ___ Mitte steht ein Tisch. (die)",
+                  "answers": [
+                    "der"
+                  ]
+                },
+                {
+                  "prompt": "An ___ Wand hängt ein Spiegel.",
+                  "answers": [
+                    "der"
+                  ]
+                },
+                {
+                  "prompt": "Neben ___ Bett steht eine Lampe. (das)",
+                  "answers": [
+                    "dem"
+                  ]
+                },
+                {
+                  "prompt": "Zwischen ___ Fenster und der Tür ist ein Regal. (das)",
+                  "answers": [
+                    "dem"
+                  ]
+                },
+                {
+                  "prompt": "Auf ___ Boden liegt ein Teppich. (der)",
+                  "answers": [
+                    "dem"
+                  ]
+                },
+                {
+                  "prompt": "Über ___ Herd hängen die Töpfe. (der)",
+                  "answers": [
+                    "dem"
+                  ]
+                },
+                {
+                  "prompt": "Unter ___ Tisch schläft der Hund.",
+                  "answers": [
+                    "dem"
+                  ]
+                },
+                {
+                  "prompt": "Hinter ___ Sofa steht eine Pflanze. (das)",
+                  "answers": [
+                    "dem"
+                  ]
+                },
+                {
+                  "prompt": "Wir stellen den Tisch in ___ Mitte. (die)",
+                  "answers": [
+                    "die"
+                  ]
+                },
+                {
+                  "prompt": "Häng die Jacke bitte an ___ Haken! (der)",
+                  "answers": [
+                    "den"
+                  ]
+                },
+                {
+                  "prompt": "Ich komme mit ___ Leiter. (die)",
+                  "answers": [
+                    "der"
+                  ]
+                },
+                {
+                  "prompt": "Wir brauchen etwas für ___ Balkon.",
+                  "answers": [
+                    "den"
+                  ]
+                },
+                {
+                  "prompt": "Er geht ohne ___ Schlüssel aus dem Haus. (o, singular)",
+                  "answers": [
+                    "den"
+                  ]
+                },
+                {
+                  "prompt": "Comece com \"In der Ecke\": ein Sessel / stehen",
+                  "answers": [
+                    "In der Ecke steht ein Sessel"
+                  ]
+                },
+                {
+                  "prompt": "Comece com \"An der Wand\": zwei Bilder / hängen",
+                  "answers": [
+                    "An der Wand hängen zwei Bilder"
+                  ]
+                },
+                {
+                  "prompt": "Pergunta com \"Wo\": die Gläser / stehen",
+                  "answers": [
+                    "Wo stehen die Gläser"
+                  ]
+                },
+                {
+                  "prompt": "Pergunta com \"Wohin\": du / das Regal / stellen",
+                  "answers": [
+                    "Wohin stellst du das Regal"
+                  ]
+                },
+                {
+                  "prompt": "Responda com \"der Tisch\": Wo liegt das Handy? Auf …",
+                  "answers": [
+                    "Auf dem Tisch",
+                    "das Handy liegt auf dem Tisch"
+                  ]
+                },
+                {
+                  "prompt": "Responda com \"der Schrank\": Wohin legst du die Hemden? In …",
+                  "answers": [
+                    "In den Schrank",
+                    "ich lege die Hemden in den Schrank"
+                  ]
+                },
+                {
+                  "prompt": "Corrija: In der Ecke ein Stuhl steht.",
+                  "answers": [
+                    "In der Ecke steht ein Stuhl"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Feche o ciclo:</b> toque em Refazer e acerte os que errou. Depois crie um cartão para cada erro que se repetiu."
+            },
+            {
+              "type": "addcards",
+              "hint": "Frente: a frase com lacuna. Verso: a resposta e a regra em 3 palavras."
+            }
+          ]
+        },
+        {
+          "id": "desloc",
+          "when": "Deslocamento e cardio",
+          "minutes": 30,
+          "title": "Áudio do dia: Meine neue Küche",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Dia ativo:</b> shadowing. Depois feche os olhos e descreva a cozinha de memória."
+            },
+            {
+              "type": "audio",
+              "text": "Komm rein, ich zeige dir meine neue Küche! Links neben der Tür steht der Kühlschrank. Daneben ist die Spülmaschine. Ich habe zum ersten Mal eine Spülmaschine, das ist toll! Unter dem Fenster ist das Waschbecken, und auf dem Fensterbrett stehen meine Kräuter. Der Herd ist zwischen dem Waschbecken und dem Schrank. Über dem Herd hängen die Pfannen, das sieht schön aus, oder? In der Mitte steht der alte Tisch von meiner Oma. In der Schublade liegen die Messer und Gabeln. Und was ist hinter der Tür? Der Mülleimer. Den sieht man nicht. Setz dich, ich mache uns einen Kaffee.",
+              "translation": "Entre, vou te mostrar minha cozinha nova! À esquerda da porta fica a geladeira. Ao lado está a lava-louças. É a primeira vez que tenho lava-louças, é ótimo! Embaixo da janela fica a pia, e no parapeito estão as minhas ervas. O fogão fica entre a pia e o armário. Em cima do fogão estão penduradas as frigideiras, fica bonito, não? No meio está a mesa antiga da minha avó. Na gaveta ficam as facas e os garfos. E o que há atrás da porta? A lixeira. Essa ninguém vê. Sente-se, vou fazer um café para nós."
+            }
+          ]
+        },
+        {
+          "id": "series",
+          "when": "Entre séries",
+          "minutes": 10,
+          "title": "Palavras novas",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Passe pelos cartões uma vez, ouvindo cada palavra. Depois comece a revisão: as 13 entram no seu baralho e voltam nos dias certos."
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "die Spülmaschine, -n",
+                  "meaning": "lava-louças"
+                },
+                {
+                  "term": "der Backofen, Backöfen",
+                  "meaning": "forno (do fogão)"
+                },
+                {
+                  "term": "die Mikrowelle, -n",
+                  "meaning": "micro-ondas"
+                },
+                {
+                  "term": "das Waschbecken, -",
+                  "meaning": "pia"
+                },
+                {
+                  "term": "der Wasserhahn, Wasserhähne",
+                  "meaning": "torneira"
+                },
+                {
+                  "term": "die Schublade, -n",
+                  "meaning": "gaveta"
+                },
+                {
+                  "term": "der Mülleimer, -",
+                  "meaning": "lixeira"
+                },
+                {
+                  "term": "das Fensterbrett, -er",
+                  "meaning": "parapeito"
+                },
+                {
+                  "term": "die Kräuter (Pl.)",
+                  "meaning": "ervas"
+                },
+                {
+                  "term": "das Gewürz, -e",
+                  "meaning": "tempero"
+                },
+                {
+                  "term": "der Haken, -",
+                  "meaning": "gancho"
+                },
+                {
+                  "term": "aussehen, hat ausgesehen",
+                  "meaning": "parecer, ter aparência"
+                },
+                {
+                  "term": "rund",
+                  "meaning": "redondo"
+                }
+              ]
+            },
+            {
+              "type": "review",
+              "newCards": true
+            }
+          ]
+        },
+        {
+          "id": "noite",
+          "when": "Bloco focado 2, noite",
+          "minutes": 20,
+          "title": "Nicos Weg B1 (ou reouvir o A2), episódios 10 a 12 + fala de 5 min",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> o que você aprendeu de manhã: escreva a regra e 3 frases."
+            },
+            {
+              "type": "text",
+              "html": "Siga o B1 se a escuta do mini-teste de fevereiro deu 80% ou mais. Se não deu, reouça os mesmos números do A2."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Nicos Weg B1: episódios 10 a 12, com os exercícios (12 min)",
+                  "url": "https://learngerman.dw.com/de/nicos-weg/c-36519718"
+                },
+                {
+                  "title": "Nicos Weg A2: episódios 10 a 12, para reouvir",
+                  "url": "https://learngerman.dw.com/en/nicos-weg/c-36519797"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>5 min de fala, gravada (gravação da semana):</b> descreva um cômodo da sua casa, com pelo menos 8 lugares (<i>neben, über, zwischen…</i>). Depois mude três coisas de lugar e diga para onde vão."
+            },
+            {
+              "type": "text",
+              "html": "Transcreva sem corrigir nada e guarde: a correção é no fim de semana."
+            },
+            {
+              "type": "write",
+              "id": "de09-4w",
+              "minWords": 40,
+              "placeholder": "",
+              "detect": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-05",
+      "label": "Sex",
+      "title": "Sexta, 5 de março",
+      "focus": "Reforço: a parte mais fraca do mini-teste de fevereiro",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "cafe",
+          "when": "Café",
+          "minutes": 5,
+          "title": "Revisão: cartões do dia",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Só as revisões de hoje. As palavras novas ficam para o intervalo entre séries."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        },
+        {
+          "id": "manha",
+          "when": "Bloco focado 1, manhã",
+          "minutes": 25,
+          "title": "Reforço: a parte mais fraca do mini-teste de fevereiro",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Olhe as notas do mini-teste de fevereiro. Hoje você faz <b>só uma parte</b>: a mais fraca. Se empatar, comece pela gramática. As outras ficam como treino extra."
+            },
+            {
+              "type": "text",
+              "html": "<b>Mais fraca na base (gramática)?</b> Faça o exercício A, o primeiro da prática. <b>Leitura?</b> Exercício B. <b>Escuta?</b> Exercício C. <b>Escrita?</b> Tarefa D. <b>Fala?</b> Tarefa E."
+            },
+            {
+              "type": "fill",
+              "id": "de09-5a",
+              "items": [
+                {
+                  "prompt": "Ich ___ gestern zu Hause geblieben.",
+                  "answers": [
+                    "bin"
+                  ]
+                },
+                {
+                  "prompt": "Hast du die Miete schon ___? (bezahlen)",
+                  "answers": [
+                    "bezahlt"
+                  ]
+                },
+                {
+                  "prompt": "Das Paket ist für ___ Nachbarn. (os, plural)",
+                  "answers": [
+                    "die"
+                  ]
+                },
+                {
+                  "prompt": "Wir wohnen bei ___ Eltern. (meus)",
+                  "answers": [
+                    "meinen"
+                  ]
+                },
+                {
+                  "prompt": "Die Farbe gefällt ___ nicht. (wir)",
+                  "answers": [
+                    "uns"
+                  ]
+                },
+                {
+                  "prompt": "Kannst du ___ den Hammer geben? (ich)",
+                  "answers": [
+                    "mir"
+                  ]
+                },
+                {
+                  "prompt": "Ich gehe durch ___ Garten. (o)",
+                  "answers": [
+                    "den"
+                  ]
+                },
+                {
+                  "prompt": "Sie sind um zehn Uhr ___. (ankommen)",
+                  "answers": [
+                    "angekommen"
+                  ]
+                },
+                {
+                  "prompt": "Er hat das Zimmer ___. (renovieren)",
+                  "answers": [
+                    "renoviert"
+                  ]
+                },
+                {
+                  "prompt": "Passe para o Perfekt: Wir ziehen um.",
+                  "answers": [
+                    "Wir sind umgezogen"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "B. Leitura"
+            },
+            {
+              "type": "text",
+              "html": "<b>Zimmer frei in netter WG!</b><br>Wir (Lea, 26, und Tom, 29) suchen ab 1. April eine Mitbewohnerin oder einen Mitbewohner. Das Zimmer ist 14 m² groß und hat einen kleinen Balkon. Bett und Schrank kannst du von uns übernehmen. Die Miete ist 420 Euro, Strom und Internet sind inklusive. Wir kochen gern zusammen, aber jeder hat auch seine Ruhe. Rauchen darf man nur auf dem Balkon. Haustiere gehen leider nicht, denn Tom hat eine Allergie. Ruf uns an oder komm am Sonntag zwischen 14 und 17 Uhr vorbei!"
+            },
+            {
+              "type": "choice",
+              "id": "de09-5b",
+              "items": [
+                {
+                  "prompt": "In der WG wohnen jetzt zwei Personen.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Das Internet kostet extra.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "In der Küche darf man rauchen.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Mit einer Katze kann man dort nicht einziehen.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Am Sonntag um 16 Uhr kann man das Zimmer sehen.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "C. Escuta: cada áudio no máximo duas vezes"
+            },
+            {
+              "type": "choice",
+              "id": "de09-5c",
+              "items": [
+                {
+                  "prompt": "Was gibt es morgen nicht?",
+                  "options": [
+                    "Strom.",
+                    "Wasser.",
+                    "Internet."
+                  ],
+                  "answer": 1,
+                  "audio": "Hallo, hier ist der Hausmeister. Morgen von neun bis elf Uhr gibt es im ganzen Haus kein Wasser."
+                },
+                {
+                  "prompt": "Wohin kommt der Karton?",
+                  "options": [
+                    "In die Küche.",
+                    "In den Keller.",
+                    "Auf den Balkon."
+                  ],
+                  "answer": 2,
+                  "audio": "Wohin soll ich den Karton stellen? — Nicht in die Küche, bitte. Da ist kein Platz. Stell ihn auf den Balkon."
+                },
+                {
+                  "prompt": "Was ist das Problem?",
+                  "options": [
+                    "Das Kind ist laut.",
+                    "Die Musik ist laut.",
+                    "Die Tür ist offen."
+                  ],
+                  "answer": 1,
+                  "audio": "Entschuldigung, Ihre Musik ist sehr laut, und mein Kind schläft schon! — Oh, das tut mir leid. Ich mache sie sofort aus."
+                },
+                {
+                  "prompt": "Wann kann man die Wohnung sehen?",
+                  "options": [
+                    "Mittwochabend.",
+                    "Mittwochmorgen.",
+                    "Samstagabend."
+                  ],
+                  "answer": 0,
+                  "audio": "Die Wohnung ist noch frei. Sie können sie am Mittwoch um achtzehn Uhr dreißig sehen, oder am Samstagvormittag."
+                },
+                {
+                  "prompt": "Wo hat die Person vorher gewohnt?",
+                  "options": [
+                    "Hier.",
+                    "In Köln.",
+                    "In Kiel."
+                  ],
+                  "answer": 2,
+                  "audio": "Seit wann wohnen Sie hier? — Im Mai sind es drei Jahre. Vorher habe ich fünf Jahre in Kiel gewohnt."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "D. Escrita"
+            },
+            {
+              "type": "text",
+              "html": "<b>Aufgabe:</b> In Ihrer Wohnung ist die Heizung kaputt. Schreiben Sie dem Vermieter, Herrn Lorenz, eine E-Mail (30 bis 40 Wörter): Was ist das Problem? Seit wann? Wann sind Sie zu Hause?"
+            },
+            {
+              "type": "write",
+              "id": "de09-5d",
+              "minWords": 30,
+              "placeholder": "",
+              "detect": false
+            },
+            {
+              "type": "prompt",
+              "title": "Correção com a rubrica",
+              "text": "Corrija este texto em alemão (e-mail semiformal A2, Schreiben parte 2, 30 a 40 palavras). Rubrica: (1) gramática da semana, (2) vocabulário, (3) ordem da frase, (4) se dá para entender. Nota de 0 a 3 em cada. Liste os erros, explique em português em uma linha cada e NÃO me dê a versão corrigida inteira: eu vou reescrever as frases erradas sozinho.\n\n[cole o texto aqui]"
+            },
+            {
+              "type": "heading",
+              "text": "E. Fala"
+            },
+            {
+              "type": "prompt",
+              "title": "Prompt da fala",
+              "text": "Você é um colega curioso e fala só alemão, nível A2, por voz. Pergunte sobre o meu último mês: onde estive, o que fiz, com quem, o que deu errado. Peça detalhes e espere frases completas no Perfekt. No fim, em português, diga os 3 erros que mais atrapalham e dê nota de 0 a 3 para gramática, vocabulário e pronúncia."
+            }
+          ]
+        },
+        {
+          "id": "desloc",
+          "when": "Deslocamento e cardio",
+          "minutes": 30,
+          "title": "Áudio do dia: Reforço",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Áudio de reforço: ouça duas vezes sem ler, conte o que entendeu e só então ouça lendo."
+            },
+            {
+              "type": "audio",
+              "text": "In unserem Haus wohnen acht Familien. Früher haben wir uns nur im Aufzug gesehen und kurz Hallo gesagt. Dann hat Frau Demir aus dem zweiten Stock eine Idee gehabt: Sie hat ein großes Regal in den Flur gestellt. Jeder kann dort Dinge hineinlegen und etwas mitnehmen, Bücher, Spiele oder Lebensmittel. Zuerst ist nicht viel passiert. Aber nach einem Monat war das Regal voll, und wir haben oft davor gestanden und gesprochen. Im Sommer haben wir zusammen im Hof gegrillt. Heute kenne ich alle Nachbarn, und mein Fahrrad hat Herr Novak repariert.",
+              "translation": "No nosso prédio moram oito famílias. Antes só nos víamos no elevador e dizíamos um oi rápido. Aí a senhora Demir, do segundo andar, teve uma ideia: colocou uma estante grande no corredor. Todos podem deixar coisas lá e levar algo, livros, jogos ou alimentos. No começo não aconteceu muita coisa. Mas depois de um mês a estante estava cheia, e ficávamos muitas vezes na frente dela conversando. No verão fizemos churrasco juntos no pátio. Hoje conheço todos os vizinhos, e quem consertou a minha bicicleta foi o senhor Novak."
+            }
+          ]
+        },
+        {
+          "id": "series",
+          "when": "Entre séries",
+          "minutes": 10,
+          "title": "Palavras novas",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Passe pelos cartões uma vez, ouvindo cada palavra. Depois comece a revisão: as 13 entram no seu baralho e voltam nos dias certos."
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "die Wohngemeinschaft, -en",
+                  "meaning": "república (WG)"
+                },
+                {
+                  "term": "der Mitbewohner, - / die Mitbewohnerin, -nen",
+                  "meaning": "colega de apartamento"
+                },
+                {
+                  "term": "das Paket, -e",
+                  "meaning": "pacote"
+                },
+                {
+                  "term": "der Lärm",
+                  "meaning": "barulho"
+                },
+                {
+                  "term": "stören, hat gestört",
+                  "meaning": "incomodar"
+                },
+                {
+                  "term": "der Streit",
+                  "meaning": "briga"
+                },
+                {
+                  "term": "freundlich",
+                  "meaning": "simpático"
+                },
+                {
+                  "term": "gemeinsam",
+                  "meaning": "em comum, juntos"
+                },
+                {
+                  "term": "teilen, hat geteilt",
+                  "meaning": "dividir"
+                },
+                {
+                  "term": "sparen, hat gespart",
+                  "meaning": "economizar"
+                },
+                {
+                  "term": "die Ordnung",
+                  "meaning": "ordem"
+                },
+                {
+                  "term": "die Ruhe",
+                  "meaning": "sossego, silêncio"
+                },
+                {
+                  "term": "das Internet",
+                  "meaning": "internet"
+                }
+              ]
+            },
+            {
+              "type": "review",
+              "newCards": true
+            }
+          ]
+        },
+        {
+          "id": "noite",
+          "when": "Bloco focado 2, noite",
+          "minutes": 20,
+          "title": "Nicos Weg B1 (ou reouvir o A2), episódios 13 a 15 + fala de 5 min",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> o que você aprendeu de manhã: escreva a regra e 3 frases."
+            },
+            {
+              "type": "text",
+              "html": "Siga o B1 se a escuta do mini-teste de fevereiro deu 80% ou mais. Se não deu, reouça os mesmos números do A2."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Nicos Weg B1: episódios 13 a 15, com os exercícios (12 min)",
+                  "url": "https://learngerman.dw.com/de/nicos-weg/c-36519718"
+                },
+                {
+                  "title": "Nicos Weg A2: episódios 13 a 15, para reouvir",
+                  "url": "https://learngerman.dw.com/en/nicos-weg/c-36519797"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>5 min falando sozinho:</b> os seus vizinhos: quem mora onde, o que vocês já fizeram juntos e um problema que tiveram."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-06",
+      "label": "Sáb",
+      "title": "Sábado, 6 de março",
+      "focus": "Escrita, fala 4/3/2, leitura graduada e Sprechen",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "anki",
+          "when": "Café",
+          "minutes": 10,
+          "title": "Revisão: só os cartões do dia",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Hoje não entram palavras novas: só as revisões."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        },
+        {
+          "id": "esc",
+          "when": "Manhã, bloco 1",
+          "minutes": 25,
+          "title": "Escrita: convite para a festa de casa nova (Schreiben A2, parte 2)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Sem tradutor e sem IA até terminar."
+            },
+            {
+              "type": "text",
+              "html": "<b>Aufgabe (Schreiben A2, Teil 2):</b> Sie haben eine neue Wohnung und machen eine Party. Schreiben Sie Ihrem Nachbarn, Herrn Peters, eine Einladung (30 bis 40 Wörter):<br>– Laden Sie ihn ein: Wann ist die Party?<br>– Sagen Sie, dass es laut sein kann.<br>– Wo ist Ihre Wohnung? (Stock, Tür)"
+            },
+            {
+              "type": "text",
+              "html": "<b>Antes de entregar, confira:</b> tratamento por <b>Sie</b>, os três pontos, <b>im</b> ou <b>in den</b> no lugar certo, despedida formal."
+            },
+            {
+              "type": "write",
+              "id": "de09-6w",
+              "minWords": 30,
+              "placeholder": "Sehr geehrter Herr Peters, …",
+              "detect": false
+            },
+            {
+              "type": "prompt",
+              "title": "Correção com a rubrica",
+              "text": "Corrija este texto em alemão (e-mail semiformal A2, Schreiben parte 2, 30 a 40 palavras; semana 9: preposições de dois casos). Rubrica: (1) gramática da semana, (2) vocabulário, (3) ordem da frase, (4) se dá para entender. Nota de 0 a 3 em cada. Liste os erros, explique em português em uma linha cada e NÃO me dê a versão corrigida inteira: eu vou reescrever as frases erradas sozinho.\n\n[cole o texto aqui]"
+            },
+            {
+              "type": "text",
+              "html": "Depois da correção, reescreva as frases erradas <b>sem olhar</b> a explicação:"
+            },
+            {
+              "type": "write",
+              "id": "de09-6r",
+              "minWords": 5,
+              "placeholder": "As frases corrigidas",
+              "detect": false
+            }
+          ]
+        },
+        {
+          "id": "fala",
+          "when": "Manhã, bloco 1",
+          "minutes": 20,
+          "title": "Fala 4/3/2: a casa dos meus sonhos",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Conte a mesma história três vezes, cada vez mais rápido: 2 min, depois 1:30, depois 1 min."
+            },
+            {
+              "type": "text",
+              "html": "<b>Roteiro:</b> onde fica a casa (<i>am Meer, in den Bergen, in der Stadt</i>) · quantos cômodos · o que há em cada um e onde · o que há atrás e na frente · quem mora com você."
+            },
+            {
+              "type": "timer",
+              "id": "de09-6t",
+              "seconds": [
+                120,
+                90,
+                60
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Travou numa palavra? Anote em português e siga em frente. Procure só no fim."
+            }
+          ]
+        },
+        {
+          "id": "lei",
+          "when": "Tarde, bloco 2",
+          "minutes": 20,
+          "title": "Leitura real: 3 posts do Reddit em alemão do tema da semana",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 posts curtos</b> em <b>r/wohnen</b>, <b>r/de</b> ou <b>r/fragreddit</b>. No app do Reddit, toque em Compartilhar e escolha <b>Guardar no Idiomas</b>, ou copie o texto e cole abaixo. Terminou um, toque em <b>Ler outro post</b>."
+            },
+            {
+              "type": "reading",
+              "hint": "Ler sem tradutor → escrever em 1 ou 2 frases em português o que acha que o post diz → só então traduzir e dar nota ao palpite (0 a 3). No máximo <b>8 palavras</b> por post; elas vão para o baralho com a frase."
+            },
+            {
+              "type": "text",
+              "html": "A leitura graduada agora fica no domingo à noite."
+            }
+          ]
+        },
+        {
+          "id": "spr",
+          "when": "Tarde, bloco 2",
+          "minutes": 25,
+          "title": "Sprechen A2, partes 1 e 2 (perguntas pessoais e falar de si com um cartão), com a AI",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Teil 1:</b> você tira 4 cartões com uma palavra (por exemplo, <i>Beruf?</i>) e faz uma pergunta com cada um. <b>Teil 2:</b> você tira um cartão com uma pergunta e fala cerca de 2 minutos sobre você."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "Geburtstag?",
+                  "Wann hast du Geburtstag?"
+                ],
+                [
+                  "Wohnort?",
+                  "Wo wohnst du? Seit wann?"
+                ],
+                [
+                  "Beruf?",
+                  "Was machst du beruflich?"
+                ],
+                [
+                  "Hobby?",
+                  "Was machst du gern in deiner Freizeit?"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Converse por voz com a IA. Faça o role-play 2 ou 3 vezes seguidas."
+            },
+            {
+              "type": "prompt",
+              "title": "Prompt do role-play",
+              "text": "Você é examinador do Goethe-Zertifikat A2, Sprechen Teil 1 e Teil 2, e também faz o papel do outro candidato. Fale só alemão, por voz. Teil 1: diga quatro palavras-chave, uma por vez (Geburtstag, Wohnort, Beruf, Hobby); eu faço uma pergunta com cada uma e você responde. Depois inverta. Teil 2: dê-me o cartão 'Wie wohnen Sie? (Haus oder Wohnung? Mit wem? Lieblingszimmer? Nachbarn?)', ouça por dois minutos e faça duas perguntas. No fim, em português, me dê 3 correções e uma nota de 0 a 3 para conteúdo, gramática e pronúncia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-07",
+      "label": "Dom",
+      "title": "Domingo, 7 de março",
+      "focus": "Avaliação: Sprechen A2 e check semanal",
+      "evaluation": true,
+      "blocks": [
+        {
+          "id": "prova",
+          "when": "Prova",
+          "minutes": 35,
+          "title": "Sprechen A2 cronometrado e gravado: as 3 partes com a AI (15 min)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Prova de treino, cronometrada e gravada: as 3 partes em 15 min. Use os cartões oficiais das páginas 24 a 27 e grave no celular enquanto fala com a IA."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Goethe-Zertifikat A2, Prüfungstraining 2 (PDF)",
+                  "url": "https://www.goethe.de/pro/relaunch/prf/materialien/A2/A2_Uebungssatz_Erwachsene.pdf"
+                }
+              ]
+            },
+            {
+              "type": "timer",
+              "id": "de09-7p",
+              "seconds": [
+                900
+              ]
+            },
+            {
+              "type": "prompt",
+              "title": "Examinador das 3 partes",
+              "text": "Você é examinador do Goethe-Zertifikat A2, Sprechen, e também o outro candidato. Fale só alemão, por voz, no ritmo da prova. Teil 1 (cerca de 3 min): cada um faz quatro perguntas pessoais a partir de palavras-chave. Teil 2 (cerca de 5 min): eu falo de mim a partir de um cartão que vou ler para você, e você faz duas perguntas. Teil 3 (cerca de 5 min): planejamos algo juntos; eu leio a tarefa e a minha agenda, e você inventa a sua, com só um horário livre em comum. No fim, em português, avalie cada parte em cumprimento da tarefa e língua, avalie a pronúncia no geral, e estime uma nota de 0 a 25 para o módulo. Se não conseguir avaliar a pronúncia, diga."
+            },
+            {
+              "type": "text",
+              "html": "Os critérios oficiais estão na página 42. Passar exige 15 de 25."
+            },
+            {
+              "type": "numbers",
+              "id": "de09-7l",
+              "fields": [
+                "Sprechen: nota estimada (de 25)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "check",
+          "when": "Check semanal",
+          "minutes": 20,
+          "title": "Check da semana 9 (20 min, sem consulta)",
+          "parts": [
+            {
+              "type": "timer",
+              "id": "de09-7t",
+              "seconds": [
+                1200
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Gramática: 10 itens (4 min)"
+            },
+            {
+              "type": "fill",
+              "id": "de09-7g",
+              "items": [
+                {
+                  "prompt": "Das Handy liegt auf ___ Tisch.",
+                  "answers": [
+                    "dem"
+                  ]
+                },
+                {
+                  "prompt": "Ich lege das Handy auf ___ Tisch.",
+                  "answers": [
+                    "den"
+                  ]
+                },
+                {
+                  "prompt": "Wir gehen in ___ Garten.",
+                  "answers": [
+                    "den"
+                  ]
+                },
+                {
+                  "prompt": "Die Kinder spielen in ___ Garten.",
+                  "answers": [
+                    "dem"
+                  ]
+                },
+                {
+                  "prompt": "Das Bild hängt an ___ Wand.",
+                  "answers": [
+                    "der"
+                  ]
+                },
+                {
+                  "prompt": "Ich ___ den Stuhl in die Ecke. (stellen ou stehen)",
+                  "answers": [
+                    "stelle"
+                  ]
+                },
+                {
+                  "prompt": "Die Bücher ___ auf dem Boden. (legen ou liegen)",
+                  "answers": [
+                    "liegen"
+                  ]
+                },
+                {
+                  "prompt": "Heute Abend gehen wir ___ Kino. (in + das)",
+                  "answers": [
+                    "ins"
+                  ]
+                },
+                {
+                  "prompt": "Comece com \"Neben der Tür\": ein Regal / stehen",
+                  "answers": [
+                    "Neben der Tür steht ein Regal"
+                  ]
+                },
+                {
+                  "prompt": "Er hat auf dem Sofa ___. (sitzen, Perfekt)",
+                  "answers": [
+                    "gesessen"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Revisão espaçada: 3 itens de semanas antigas (1 min)"
+            },
+            {
+              "type": "fill",
+              "id": "de09-7s",
+              "items": [
+                {
+                  "prompt": "Ich ___ gestern nach Bonn gefahren.",
+                  "answers": [
+                    "bin"
+                  ]
+                },
+                {
+                  "prompt": "Kannst du ___ helfen? (er)",
+                  "answers": [
+                    "ihm"
+                  ]
+                },
+                {
+                  "prompt": "Das ist für ___. (ich)",
+                  "answers": [
+                    "mich"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Vocabulário: português → alemão, com artigo (4 min)"
+            },
+            {
+              "type": "fill",
+              "id": "de09-7v",
+              "items": [
+                {
+                  "prompt": "caixa de papelão",
+                  "answers": [
+                    "der Karton"
+                  ]
+                },
+                {
+                  "prompt": "ferramenta",
+                  "answers": [
+                    "das Werkzeug"
+                  ]
+                },
+                {
+                  "prompt": "martelo",
+                  "answers": [
+                    "der Hammer"
+                  ]
+                },
+                {
+                  "prompt": "escada portátil",
+                  "answers": [
+                    "die Leiter"
+                  ]
+                },
+                {
+                  "prompt": "cor; tinta",
+                  "answers": [
+                    "die Farbe"
+                  ]
+                },
+                {
+                  "prompt": "cortina",
+                  "answers": [
+                    "der Vorhang"
+                  ]
+                },
+                {
+                  "prompt": "colchão",
+                  "answers": [
+                    "die Matratze"
+                  ]
+                },
+                {
+                  "prompt": "tomada",
+                  "answers": [
+                    "die Steckdose"
+                  ]
+                },
+                {
+                  "prompt": "campainha",
+                  "answers": [
+                    "die Klingel"
+                  ]
+                },
+                {
+                  "prompt": "caixa de correio",
+                  "answers": [
+                    "der Briefkasten"
+                  ]
+                },
+                {
+                  "prompt": "contrato",
+                  "answers": [
+                    "der Vertrag"
+                  ]
+                },
+                {
+                  "prompt": "pia",
+                  "answers": [
+                    "das Waschbecken"
+                  ]
+                },
+                {
+                  "prompt": "gaveta",
+                  "answers": [
+                    "die Schublade"
+                  ]
+                },
+                {
+                  "prompt": "pacote",
+                  "answers": [
+                    "das Paket"
+                  ]
+                },
+                {
+                  "prompt": "barulho",
+                  "answers": [
+                    "der Lärm"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Habilidade da semana, Sprechen (4 min)"
+            },
+            {
+              "type": "text",
+              "html": "Grave 1 minuto, sem preparar: <i>Beschreiben Sie Ihr Wohnzimmer. Was steht, liegt und hängt wo?</i> Depois ouça e conte."
+            },
+            {
+              "type": "timer",
+              "id": "de09-7m",
+              "seconds": [
+                60
+              ]
+            },
+            {
+              "type": "numbers",
+              "id": "de09-7k",
+              "fields": [
+                "Preposições certas",
+                "Preposições erradas"
+              ]
+            },
+            {
+              "type": "summary",
+              "groups": [
+                {
+                  "label": "Gramática",
+                  "ids": [
+                    "de09-7g",
+                    "de09-7s"
+                  ]
+                },
+                {
+                  "label": "Vocabulário",
+                  "ids": [
+                    "de09-7v"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Correção da fala de quinta (7 min)"
+            },
+            {
+              "type": "text",
+              "html": "Copie a transcrição que você guardou na lição de quinta à noite e peça a correção. Reescreva só as frases erradas."
+            },
+            {
+              "type": "prompt",
+              "title": "Correção da gravação",
+              "text": "Esta é a transcrição da minha fala em alemão (nível A2, semana 9: preposições de dois casos e pares como stellen/stehen). Rubrica: (1) gramática da semana, (2) vocabulário, (3) ordem da frase, (4) se dá para entender. Nota de 0 a 3 em cada. Liste os erros, explique em português em uma linha cada e NÃO me dê a versão corrigida inteira: eu vou reescrever as frases erradas sozinho.\n\n[cole a transcrição aqui]"
+            },
+            {
+              "type": "numbers",
+              "id": "de09-7f",
+              "fields": [
+                "Nota da fala (de 12)"
+              ]
+            },
+            {
+              "type": "readingstats",
+              "days": 7
+            }
+          ]
+        },
+        {
+          "id": "retro",
+          "when": "Retro",
+          "minutes": 5,
+          "title": "Retro da semana",
+          "parts": [
+            {
+              "type": "form",
+              "id": "de09-7r",
+              "fields": [
+                "O que falhou",
+                "O que funcionou",
+                "Uma coisa que muda na semana 10"
+              ]
+            },
+            {
+              "type": "text",
+              "html": "As próximas lições já estão prontas. Se algo precisa mudar nelas, mande estas respostas aqui no projeto."
+            }
+          ]
+        },
+        {
+          "id": "grad",
+          "when": "Noite",
+          "minutes": 15,
+          "title": "Leitura graduada (extensiva)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "15 min do seu livro A2, sem dicionário, só pelo prazer e pelo volume. Com <b>3 ou mais</b> desconhecidas nas primeiras 100 palavras, troque por um mais fácil."
+            },
+            {
+              "type": "numbers",
+              "id": "de09-7n",
+              "fields": [
+                "Desconhecidas nas primeiras 100",
+                "Minutos lidos"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

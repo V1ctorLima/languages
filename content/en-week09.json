@@ -1,0 +1,1355 @@
+{
+  "language": "en",
+  "week": 9,
+  "title": "Adjetivos para descrever pessoas e situações",
+  "theme": "Tema: Perfis e pessoas.",
+  "hours": "cerca de 5h",
+  "tts": "en-US",
+  "start": "2027-03-01",
+  "materials": [
+    {
+      "title": "3 perfis ou obituários (a seção Obituary da The Economist é ótima para isso)",
+      "url": "https://www.economist.com/obituary"
+    },
+    {
+      "title": "2 episódios de podcast: The Intelligence ou Hidden Brain",
+      "url": "https://www.economist.com/podcasts"
+    },
+    {
+      "title": "Sábado: uma entrevista longa ou um perfil em vídeo, com Language Reactor e YouGlish",
+      "url": "https://www.languagereactor.com/"
+    },
+    {
+      "title": "Banco de palavras: 17 itens novos na semana, na revisão do app",
+      "url": null
+    }
+  ],
+  "genericWords": [
+    "nice",
+    "good",
+    "bad",
+    "difficult",
+    "very",
+    "really",
+    "interesting"
+  ],
+  "targetWords": [
+    "meticulous",
+    "approachable",
+    "approachabling",
+    "assertive",
+    "assertiving",
+    "level-headed",
+    "level headed",
+    "shrewd",
+    "outspoken",
+    "considerate",
+    "considerating",
+    "tenacious",
+    "aloof",
+    "abrasive",
+    "abrasiving",
+    "hot-headed",
+    "hot headed",
+    "charismatic",
+    "daunting",
+    "rewarding",
+    "strained",
+    "heated",
+    "grueling"
+  ],
+  "days": [
+    {
+      "date": "2027-03-01",
+      "label": "Seg",
+      "title": "Segunda, 1 de março",
+      "focus": "Coletar 15–20 itens do tema e entender cada um",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Coletar 15–20 itens do tema e entender cada um",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Nice</b> e <b>difficult</b> não descrevem ninguém. Esta semana, 17 adjetivos para dizer <b>como</b> a pessoa é e <b>que tipo</b> de situação você viveu."
+            },
+            {
+              "type": "text",
+              "html": "Vire cada cartão e pense em alguém de verdade: um chefe, um parente, um personagem. Não precisa dizer o nome."
+            },
+            {
+              "type": "heading",
+              "text": "Pessoas: em geral, um elogio"
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "meticulous",
+                  "meaning": "meticuloso"
+                },
+                {
+                  "term": "approachable",
+                  "meaning": "acessível, fácil de abordar"
+                },
+                {
+                  "term": "assertive",
+                  "meaning": "firme, que se impõe com respeito"
+                },
+                {
+                  "term": "level-headed",
+                  "meaning": "equilibrado, sensato"
+                },
+                {
+                  "term": "shrewd",
+                  "meaning": "astuto, perspicaz"
+                },
+                {
+                  "term": "considerate",
+                  "meaning": "atencioso, que pensa nos outros"
+                },
+                {
+                  "term": "tenacious",
+                  "meaning": "tenaz, persistente"
+                },
+                {
+                  "term": "charismatic",
+                  "meaning": "carismático"
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Pessoas: depende, ou é crítica"
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "outspoken",
+                  "meaning": "franco, que fala o que pensa"
+                },
+                {
+                  "term": "aloof",
+                  "meaning": "distante, frio"
+                },
+                {
+                  "term": "abrasive",
+                  "meaning": "áspero, ríspido"
+                },
+                {
+                  "term": "hot-headed",
+                  "meaning": "esquentado, de pavio curto"
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Situações"
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "daunting",
+                  "meaning": "intimidador, assustador (tarefa)"
+                },
+                {
+                  "term": "rewarding",
+                  "meaning": "gratificante"
+                },
+                {
+                  "term": "strained",
+                  "meaning": "tenso, desgastado (relação)"
+                },
+                {
+                  "term": "heated",
+                  "meaning": "acalorado"
+                },
+                {
+                  "term": "grueling",
+                  "meaning": "extenuante"
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "id": "en09-1m",
+              "items": [
+                {
+                  "prompt": "He never raises his voice and thinks before he acts. He's ___.",
+                  "options": [
+                    "level-headed",
+                    "hot-headed",
+                    "abrasive"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "She remembered that I don't eat meat. How ___!",
+                  "options": [
+                    "aloof",
+                    "considerate",
+                    "shrewd"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "She checks every comma three times. She's ___.",
+                  "options": [
+                    "meticulous",
+                    "charismatic",
+                    "outspoken"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "He barely greets anyone and eats alone. He seems ___.",
+                  "options": [
+                    "assertive",
+                    "tenacious",
+                    "aloof"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "They divorced badly, and things are still ___ between them.",
+                  "options": [
+                    "strained",
+                    "rewarding",
+                    "meticulous"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Speaking to five hundred people is a ___ task for a beginner.",
+                  "options": [
+                    "heated",
+                    "daunting",
+                    "considerate"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "when": "Fim do dia",
+          "minutes": 20,
+          "title": "Artigo 1: Perfis e pessoas",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Artigo 1 de 3: um perfil.</b> Leia inteiro sem parar. Só depois marque o que você entende mas não diria, e mande tudo num lote só para a IA. Responda de memória: quem é a pessoa, que contradição o autor mostra e com qual detalhe."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Guardian: The long read",
+                  "url": "https://www.theguardian.com/news/series/the-long-read"
+                },
+                {
+                  "title": "The Economist",
+                  "url": "https://www.economist.com/"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Extraia até 5 itens com o filtro “eu usaria isso para descrever alguém?”"
+            },
+            {
+              "type": "form",
+              "id": "en09-1x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-02",
+      "label": "Ter",
+      "title": "Terça, 2 de março",
+      "focus": "Registro, colocações e erro típico de quem fala português",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Registro, colocações e erro típico de quem fala português",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Registro:</b> dá para escrever num relatório ou só falar com um colega?"
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "<b>avaliação formal, referência</b>",
+                  "meticulous, approachable, assertive, level-headed, considerate, tenacious"
+                ],
+                [
+                  "<b>perfil jornalístico</b>",
+                  "shrewd, charismatic, outspoken, aloof, abrasive"
+                ],
+                [
+                  "<b>cuidado: soa a crítica</b>",
+                  "aloof, abrasive, hot-headed. Numa referência, prefira <i>direct</i> ou <i>reserved</i>"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Colocações que andam juntas:</b> a meticulous <b>planner</b> · an approachable <b>manager</b> · a shrewd <b>investor</b> · an outspoken <b>critic</b> · a tenacious <b>defender</b> · a charismatic <b>leader</b> · a daunting <b>task</b> · a rewarding <b>career</b> · strained <b>relations</b> · a heated <b>debate</b> · a grueling <b>schedule</b>"
+            },
+            {
+              "type": "text",
+              "html": "<b>Erros típicos de quem fala português</b> (o ✗ marca o erro):"
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "✗ She is very educated (= gentil)",
+                  "She is very <b>polite</b> (educated = instruída)"
+                ],
+                [
+                  "✗ He is sensible (= sensível)",
+                  "He is <b>sensitive</b> (sensible = sensato)"
+                ],
+                [
+                  "✗ a sympathetic man (= simpático)",
+                  "a <b>friendly</b> man (sympathetic = compreensivo)"
+                ],
+                [
+                  "✗ How is she like?",
+                  "<b>What</b> is she like? (<i>How is she?</i> pergunta da saúde)"
+                ],
+                [
+                  "✗ people is, a people",
+                  "people <b>are</b>, a <b>person</b>"
+                ],
+                [
+                  "✗ He is a person very calm",
+                  "He is a <b>very calm person</b>"
+                ]
+              ]
+            },
+            {
+              "type": "choice",
+              "id": "en09-2m",
+              "items": [
+                {
+                  "prompt": "___ is your new boss like?",
+                  "options": [
+                    "How",
+                    "What",
+                    "Who"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "She cries at films. She's very ___.",
+                  "options": [
+                    "sensible",
+                    "sensitive",
+                    "sympathetic"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "She gave me good, practical advice. She's very ___.",
+                  "options": [
+                    "sensible",
+                    "sensitive",
+                    "aloof"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Referência formal: \"She can be ___ with clients.\"",
+                  "options": [
+                    "abrasive",
+                    "hot-headed",
+                    "direct"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "We had a ___ debate about the budget.",
+                  "options": [
+                    "heated",
+                    "hot",
+                    "warmed"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "It was a ___ climb: nine hours without shade.",
+                  "options": [
+                    "shrewd",
+                    "approachable",
+                    "grueling"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "Most people here ___ friendly.",
+                  "options": [
+                    "is",
+                    "are",
+                    "be"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "A ___ negotiator, he spotted the weak point at once.",
+                  "options": [
+                    "shrewd",
+                    "strained",
+                    "daunting"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pod",
+          "when": "Deslocamento",
+          "minutes": 20,
+          "title": "Podcast sem legenda (The Intelligence ou Hidden Brain)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Sem legenda e sem pausar. Anote 2 expressões que descrevem o jeito de alguém."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Intelligence (The Economist: podcasts)",
+                  "url": "https://www.economist.com/podcasts"
+                },
+                {
+                  "title": "Hidden Brain",
+                  "url": "https://hiddenbrain.org/"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en09-2p",
+              "fields": [
+                "Expressão 1",
+                "Expressão 2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sha",
+          "when": "Quando sobrar",
+          "minutes": 10,
+          "title": "Shadowing",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Ouça uma vez. Depois fale junto com o áudio, imitando ritmo e entonação, 3 vezes."
+            },
+            {
+              "type": "audio",
+              "text": "My grandfather was not an approachable man. He was tall, he was aloof, and he answered questions with questions. Then one summer I broke his radio. I waited for the storm. He looked at it, he looked at me, and he said: good, now we can see how it works. We spent three days on the kitchen floor. It never played again, and I’ve never been happier.",
+              "translation": null
+            },
+            {
+              "type": "text",
+              "html": "Prefere áudio nativo? Use 1 min do podcast ou do vídeo da semana."
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-03",
+      "label": "Qua",
+      "title": "Quarta, 3 de março",
+      "focus": "2 frases suas com cada item",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "2 frases suas com cada item",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Escreva 2 frases com cada item, sobre pessoas e situações que você conhece (troque os nomes). Em 10 minutos cabem uns 8 itens: comece pelos que você mais usaria. Os outros ficam para sexta."
+            },
+            {
+              "type": "text",
+              "html": "Uma frase boa mostra o comportamento: <i>He is approachable: his door is open, and he actually looks up when you walk in.</i>"
+            },
+            {
+              "type": "write",
+              "id": "en09-3w",
+              "minWords": 80,
+              "placeholder": "My first boss was meticulous: she…",
+              "detect": true
+            },
+            {
+              "type": "prompt",
+              "title": "Correção da naturalidade",
+              "text": "Sou B2 de inglês e quero chegar ao C1. Avalie a naturalidade destas frases (sobre pessoas e situações que você conhece (troque os nomes)): para cada uma, diga se um nativo diria assim, qual colocação soaria melhor e por quê, em uma linha. Não reescreva o texto inteiro.\n\n[cole as frases aqui]"
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "when": "Fim do dia",
+          "minutes": 20,
+          "title": "Artigo 2: Perfis e pessoas",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Artigo 2 de 3: um obituário.</b> Leia inteiro sem parar. Só depois marque o que você entende mas não diria, e mande tudo num lote só para a IA. Responda de memória: o que a pessoa fez, como o texto mostra o caráter sem usar adjetivo e como ele termina."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Economist: Obituary",
+                  "url": "https://www.economist.com/obituary"
+                },
+                {
+                  "title": "The Guardian: Obituaries",
+                  "url": "https://www.theguardian.com/tone/obituaries"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Extraia até 5 itens com o filtro “eu usaria isso para descrever alguém?”"
+            },
+            {
+              "type": "form",
+              "id": "en09-3x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-04",
+      "label": "Qui",
+      "title": "Quinta, 4 de março",
+      "focus": "Criar os seus cartões",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Criar os seus cartões",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Frente: o sentido em português. Verso: a <b>sua</b> frase de ontem, com lacuna no item novo. Nada entra no banco sem frase. Itens de sentido parecido não entram no mesmo dia, para não se confundirem."
+            },
+            {
+              "type": "text",
+              "html": "Exemplo: <b>Frente</b> “intimidador (tarefa)” · <b>Verso</b> “Giving the first presentation in English was a d_______ task.”"
+            },
+            {
+              "type": "addcards",
+              "hint": "Frente: sentido em português. Verso: a sua frase com lacuna."
+            }
+          ]
+        },
+        {
+          "id": "pod",
+          "when": "Deslocamento",
+          "minutes": 20,
+          "title": "Podcast sem legenda (The Intelligence ou Hidden Brain)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Mesmo protocolo de terça: 2 expressões. Hoje, repare em como quem fala suaviza uma crítica: <i>a bit, can be, tends to</i>."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Intelligence (The Economist: podcasts)",
+                  "url": "https://www.economist.com/podcasts"
+                },
+                {
+                  "title": "Hidden Brain",
+                  "url": "https://hiddenbrain.org/"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en09-4p",
+              "fields": [
+                "Expressão 1",
+                "Expressão 2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sha",
+          "when": "Quando sobrar",
+          "minutes": 10,
+          "title": "Shadowing",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Ouça uma vez. Depois fale junto com o áudio, imitando ritmo e entonação, 3 vezes."
+            },
+            {
+              "type": "audio",
+              "text": "What’s she like to work with? Honestly, she’s demanding. She’s meticulous, and she’ll send back a report over a single comma. But she’s also the most considerate boss I’ve ever had. When my father was ill, she took my night shifts, three weeks in a row, and never told a soul. I only found out because the guard mentioned it.",
+              "translation": null
+            },
+            {
+              "type": "text",
+              "html": "Prefere áudio nativo? Use 1 min do podcast ou do vídeo da semana."
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-05",
+      "label": "Sex",
+      "title": "Sexta, 5 de março",
+      "focus": "Revisão do banco",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Revisão do banco",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões primeiro. Depois diga em voz alta uma frase nova com cada cartão que você errou, e complete as que faltaram na quarta."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            },
+            {
+              "type": "fill",
+              "id": "en09-5a",
+              "items": [
+                {
+                  "prompt": "Relations between the two brothers became s___.",
+                  "answers": [
+                    "strained"
+                  ]
+                },
+                {
+                  "prompt": "The c___ founder could fill any room.",
+                  "answers": [
+                    "charismatic"
+                  ]
+                },
+                {
+                  "prompt": "She was a s___ investor who sold just before the crash.",
+                  "answers": [
+                    "shrewd"
+                  ]
+                },
+                {
+                  "prompt": "You need to be more a___ and say no sometimes.",
+                  "answers": [
+                    "assertive"
+                  ]
+                },
+                {
+                  "prompt": "Teaching is tiring but deeply r___.",
+                  "answers": [
+                    "rewarding"
+                  ]
+                },
+                {
+                  "prompt": "As a h___ teenager, he got into plenty of fights.",
+                  "answers": [
+                    "hot-headed",
+                    "hot headed"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "when": "Fim do dia",
+          "minutes": 20,
+          "title": "Artigo 3: Perfis e pessoas",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Artigo 3 de 3: outro obituário, de alguém que você não conhecia.</b> Leia inteiro sem parar. Só depois marque o que você entende mas não diria, e mande tudo num lote só para a IA. Responda de memória: que cena resume a pessoa, que defeito aparece e qual é a melhor frase do texto."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Economist: Obituary",
+                  "url": "https://www.economist.com/obituary"
+                },
+                {
+                  "title": "The Guardian: Obituaries",
+                  "url": "https://www.theguardian.com/tone/obituaries"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Extraia até 5 itens com o filtro “eu diria isso de alguém que admiro?”"
+            },
+            {
+              "type": "form",
+              "id": "en09-5x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sha",
+          "when": "Quando sobrar",
+          "minutes": 10,
+          "title": "Shadowing",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Ouça uma vez. Depois fale junto com o áudio, imitando ritmo e entonação, 3 vezes."
+            },
+            {
+              "type": "audio",
+              "text": "The first year was grueling. I was nineteen, I was hot-headed, and I thought that being assertive meant being loud. My coach let me shout. Then one day she whispered her instructions, and the whole team leaned in to listen. I got the message. It was the most rewarding lesson of my career, and she never said a word about it.",
+              "translation": null
+            },
+            {
+              "type": "text",
+              "html": "Prefere áudio nativo? Use 1 min do podcast ou do vídeo da semana."
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-06",
+      "label": "Sáb",
+      "title": "Sábado, 6 de março",
+      "focus": "Vídeo, conversa com 8 itens e texto de 250 palavras",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "vid",
+          "when": "Bloco de 1h",
+          "minutes": 20,
+          "title": "Sessão de vídeo: uma entrevista longa ou um perfil em vídeo",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Escolha uma entrevista longa ou um perfil em vídeo e assista a 10 a 15 min. Teste: se você entende 60 a 80% dos 2 primeiros minutos sem legenda, é o nível certo. Assista primeiro sem legenda; depois com o Language Reactor, pausando no que não entendeu. Cada item novo vai para o YouGlish, para ouvir 3 nativos usando."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Language Reactor",
+                  "url": "https://www.languagereactor.com/"
+                },
+                {
+                  "title": "YouGlish",
+                  "url": "https://youglish.com/"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en09-6v",
+              "fields": [
+                "Item novo 1",
+                "Item novo 2",
+                "Item novo 3",
+                "Item novo 4"
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Feche com uma frase sua por item:"
+            },
+            {
+              "type": "write",
+              "id": "en09-6s",
+              "minWords": 20,
+              "placeholder": "",
+              "detect": true
+            }
+          ]
+        },
+        {
+          "id": "conv",
+          "when": "Bloco de 1h",
+          "minutes": 20,
+          "title": "Conversa por voz: descrever um colega e uma situação difícil no trabalho, com 8 itens",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Escolha um colega (sem dizer o nome), uma situação difícil que vocês viveram e os 8 itens obrigatórios. Deixe a lista à vista."
+            },
+            {
+              "type": "form",
+              "id": "en09-6i",
+              "fields": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5",
+                "6",
+                "7",
+                "8"
+              ]
+            },
+            {
+              "type": "prompt",
+              "title": "Prompt da conversa",
+              "text": "Vamos conversar em inglês por 10 minutos. Você é um amigo que vai começar a trabalhar na minha equipe. Pergunte como são as pessoas, peça exemplos do que elas fazem e me faça contar uma situação difícil que vivemos. Se eu usar 'nice' ou 'difficult', pergunte 'in what way?'. No meio, tire uma conclusão errada sobre um colega para eu corrigir. Eu preciso usar estes 8 itens: [cole os 8]. No fim, diga quais eu usei corretamente, quais soaram artificiais e quantas vezes eu disse palavras genéricas (nice, good, bad, difficult, very e really)."
+            },
+            {
+              "type": "numbers",
+              "id": "en09-6n",
+              "fields": [
+                "Itens usados corretamente (de 8)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "txt",
+          "when": "Bloco de 1h",
+          "minutes": 20,
+          "title": "Texto de 250 palavras: perfil de uma pessoa que você admira",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Perfil de uma pessoa que você admira:</b> mostre quem ela é pelo que ela faz. Escreva sem IA. A página marca os itens da semana que você usou e as palavras genéricas que ainda aparecem."
+            },
+            {
+              "type": "text",
+              "html": "<b>Estrutura:</b> 1. uma cena que mostra o caráter · 2. quem é e o que fez · 3. um defeito ou uma contradição · 4. o que você aprendeu com ela."
+            },
+            {
+              "type": "write",
+              "id": "en09-6w",
+              "minWords": 250,
+              "placeholder": "She never says goodbye on the phone…",
+              "detect": true
+            },
+            {
+              "type": "prompt",
+              "title": "Correção com a rubrica",
+              "text": "Corrija este texto em inglês: perfil de uma pessoa admirada, cerca de 250 palavras (meu nível: B2, meta C1). Dê nota de 0 a 5 em conteúdo, adequação ao gênero, organização e língua. Depois liste: erros de gramática, colocações pouco naturais e cada palavra genérica que poderia ser mais precisa. Uma linha por item; não reescreva o texto inteiro.\n\n[cole o texto aqui]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-07",
+      "label": "Dom",
+      "title": "Domingo, 7 de março",
+      "focus": "Leitura longa e check semanal",
+      "evaluation": true,
+      "blocks": [
+        {
+          "id": "long",
+          "when": "Leitura longa",
+          "minutes": 40,
+          "title": "Artigo longo e coleta de palavras",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Um perfil longo de alguém de quem você sabe pouco. Leia inteiro antes de marcar. Colete até 5 itens."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Guardian: The long read",
+                  "url": "https://www.theguardian.com/news/series/the-long-read"
+                },
+                {
+                  "title": "The Economist: Obituary",
+                  "url": "https://www.economist.com/obituary"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en09-7x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Sem olhar, resuma o texto em 3 frases:"
+            },
+            {
+              "type": "write",
+              "id": "en09-7y",
+              "minWords": 40,
+              "placeholder": "The author argues that…",
+              "detect": true
+            }
+          ]
+        },
+        {
+          "id": "check",
+          "when": "Check semanal",
+          "minutes": 20,
+          "title": "Check da semana 9 (20 min, sem consulta)",
+          "parts": [
+            {
+              "type": "timer",
+              "id": "en09-7t",
+              "seconds": [
+                1200
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Uso: 15 itens da semana (6 min). Complete a frase."
+            },
+            {
+              "type": "fill",
+              "id": "en09-7g",
+              "items": [
+                {
+                  "prompt": "The m___ planning paid off on the day.",
+                  "answers": [
+                    "meticulous"
+                  ]
+                },
+                {
+                  "prompt": "Don't send that reply while you're feeling h___.",
+                  "answers": [
+                    "hot-headed",
+                    "hot headed"
+                  ]
+                },
+                {
+                  "prompt": "She kept a___ from office gossip.",
+                  "answers": [
+                    "aloof"
+                  ]
+                },
+                {
+                  "prompt": "She is a t___ player who never gives up a ball.",
+                  "answers": [
+                    "tenacious"
+                  ]
+                },
+                {
+                  "prompt": "Brilliant but a___, he struggled to keep staff.",
+                  "answers": [
+                    "abrasive"
+                  ]
+                },
+                {
+                  "prompt": "Good managers are a___: people aren't afraid to ask.",
+                  "answers": [
+                    "approachable"
+                  ]
+                },
+                {
+                  "prompt": "My aunt is o___: you always know what she thinks.",
+                  "answers": [
+                    "outspoken"
+                  ]
+                },
+                {
+                  "prompt": "After the argument, there was a s___ silence.",
+                  "answers": [
+                    "strained"
+                  ]
+                },
+                {
+                  "prompt": "The team faces a g___ schedule: five games in eight days.",
+                  "answers": [
+                    "grueling",
+                    "gruelling"
+                  ]
+                },
+                {
+                  "prompt": "A c___ neighbour warns you before a party.",
+                  "answers": [
+                    "considerate"
+                  ]
+                },
+                {
+                  "prompt": "Voters liked her because she was c___ and funny.",
+                  "answers": [
+                    "charismatic"
+                  ]
+                },
+                {
+                  "prompt": "The debate got quite h___ towards the end.",
+                  "answers": [
+                    "heated"
+                  ]
+                },
+                {
+                  "prompt": "Thanks to a l___ pilot, everyone landed safely.",
+                  "answers": [
+                    "level-headed",
+                    "level headed"
+                  ]
+                },
+                {
+                  "prompt": "Buying the empty shop next door was a s___ move.",
+                  "answers": [
+                    "shrewd"
+                  ]
+                },
+                {
+                  "prompt": "The list of tasks looked d___ on Monday morning.",
+                  "answers": [
+                    "daunting"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Revisão espaçada: 5 itens de semanas antigas (2 min)"
+            },
+            {
+              "type": "fill",
+              "id": "en09-7s",
+              "items": [
+                {
+                  "prompt": "Flights have become more a___ since the new airline arrived.",
+                  "answers": [
+                    "affordable"
+                  ]
+                },
+                {
+                  "prompt": "It's easy to make plans and hard to follow ___ on them.",
+                  "answers": [
+                    "through"
+                  ]
+                },
+                {
+                  "prompt": "Lawmakers have finally closed the l___.",
+                  "answers": [
+                    "loophole"
+                  ]
+                },
+                {
+                  "prompt": "It was an e___ cold winter, even for Norway.",
+                  "answers": [
+                    "exceptionally"
+                  ]
+                },
+                {
+                  "prompt": "Book online and save yourself the h___.",
+                  "answers": [
+                    "hassle"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Conversa de 3 min com a IA (5 min)"
+            },
+            {
+              "type": "text",
+              "html": "Use a voz. Peça a nota logo depois e anote de 0 a 5 em cada critério."
+            },
+            {
+              "type": "prompt",
+              "title": "Prompt da conversa avaliada",
+              "text": "Você é examinador do Cambridge C1 Advanced, parte Speaking. Converse comigo em inglês por 3 minutos sobre pessoas que me marcaram e situações difíceis no trabalho. Uma pergunta de cada vez, com pelo menos uma que me peça para comparar e outra que me peça para especular. No fim, dê nota de 0 a 5 em: gramática, vocabulário, discurso, pronúncia e interação, com uma linha de justificativa e um exemplo meu para cada uma. Se não conseguir avaliar a pronúncia pelo áudio, diga isso em vez de dar nota."
+            },
+            {
+              "type": "timer",
+              "id": "en09-7f",
+              "seconds": [
+                180
+              ]
+            },
+            {
+              "type": "numbers",
+              "id": "en09-7n",
+              "fields": [
+                "Gramática (0 a 5)",
+                "Vocabulário (0 a 5)",
+                "Discurso (0 a 5)",
+                "Pronúncia (0 a 5)",
+                "Interação (0 a 5)"
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Leitura C1: 1 texto, 6 perguntas (6 min)"
+            },
+            {
+              "type": "text",
+              "html": "When Halina Brandt died last winter at the age of ninety-one, the town in which she had taught for four decades discovered that it could not agree on who she had been. To some, she was the strictest teacher they had ever known. To others, she was the only adult who had ever listened to them."
+            },
+            {
+              "type": "text",
+              "html": "Both accounts are accurate. She marked every essay twice, once in pencil and once, a day later, in ink, on the theory that nobody should be judged by a tired woman. Pupils who arrived late found the door locked; pupils who arrived hungry found bread in the top drawer of her desk. She never mentioned the bread, and it was understood that nobody else should either."
+            },
+            {
+              "type": "text",
+              "html": "She did not suffer fools gladly, least of all when they held office. In 1974, instructed to remove eleven books from the school library, she did so with great care, and then lent them out from her own kitchen, keeping a register of borrowers in a code that has yet to be deciphered. When an inspector came to call, she offered him tea and asked whether he had returned his own school books on time. He had not. She had checked."
+            },
+            {
+              "type": "text",
+              "html": "Former pupils speak of her voice, which was low and never raised. “If she got quieter, you started to pray,” recalls one, now a surgeon. What they feared was not punishment but her disappointment, which she expressed by removing her glasses and looking out of the window. Several admit that they still picture that gesture before making a difficult decision."
+            },
+            {
+              "type": "text",
+              "html": "She refused all honours, with one exception. On her eightieth birthday, the council proposed naming the library after her. She declined, but asked whether the opening hours might be extended instead. They were, and they have never been cut since. On the door, beneath the times, somebody has written in pencil: “Do not be late.” The cleaners have been told to leave it alone."
+            },
+            {
+              "type": "choice",
+              "id": "en09-7r",
+              "items": [
+                {
+                  "prompt": "What did the town discover after her death?",
+                  "options": [
+                    "That she had kept secrets from her family.",
+                    "That people had very different images of her.",
+                    "That nobody had really liked her."
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Why did she mark essays twice?",
+                  "options": [
+                    "To be fair to her pupils.",
+                    "Because she often lost her pencil.",
+                    "To satisfy the inspectors."
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "\"She did not suffer fools gladly\" means that she",
+                  "options": [
+                    "felt sorry for foolish people",
+                    "had little patience with foolish people",
+                    "was often treated as a fool"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "How did she respond to the instruction about the eleven books?",
+                  "options": [
+                    "She refused to remove them.",
+                    "She hid them in the school.",
+                    "She obeyed and then got round it."
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "What did pupils fear most?",
+                  "options": [
+                    "Being locked out.",
+                    "Letting her down.",
+                    "Her loud voice."
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "What does the pencil note on the library door show?",
+                  "options": [
+                    "Her influence is still felt with affection.",
+                    "The library is badly looked after.",
+                    "The opening hours are unpopular."
+                  ],
+                  "answer": 0,
+                  "audio": null
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Palavras genéricas no texto de sábado"
+            },
+            {
+              "type": "wordstats",
+              "source": "en09-6w"
+            },
+            {
+              "type": "summary",
+              "groups": [
+                {
+                  "label": "Uso do vocabulário",
+                  "ids": [
+                    "en09-7g",
+                    "en09-7s"
+                  ]
+                },
+                {
+                  "label": "Leitura",
+                  "ids": [
+                    "en09-7r"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

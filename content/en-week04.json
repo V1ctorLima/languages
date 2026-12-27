@@ -1,0 +1,1741 @@
+{
+  "language": "en",
+  "week": 4,
+  "title": "Revisão ativa de janeiro e mini-teste",
+  "theme": "Tema: Compras e consumo.",
+  "hours": "cerca de 5h",
+  "tts": "en-US",
+  "start": "2027-01-25",
+  "materials": [
+    {
+      "title": "1 artigo sobre comida e consumo",
+      "url": "https://www.theguardian.com/food"
+    },
+    {
+      "title": "2 episódios de podcast: The Intelligence ou Hidden Brain",
+      "url": "https://www.economist.com/podcasts"
+    },
+    {
+      "title": "Banco de palavras: 10 itens novos, por causa do mini-teste",
+      "url": null
+    }
+  ],
+  "genericWords": [
+    "good",
+    "bad",
+    "big",
+    "nice",
+    "very",
+    "really",
+    "thing",
+    "things",
+    "stuff",
+    "get",
+    "got",
+    "a lot of",
+    "important",
+    "problem"
+  ],
+  "targetWords": [
+    "bargain",
+    "durable",
+    "durabling",
+    "disposable",
+    "disposabling",
+    "impulse buy",
+    "shop around",
+    "shoped around",
+    "shops around",
+    "shoping around",
+    "stock up on",
+    "stocked up on",
+    "stocks up on",
+    "stocking up on",
+    "cut down on",
+    "cutting down on",
+    "cuted down on",
+    "cuts down on",
+    "cuting down on",
+    "affordable",
+    "affordabling",
+    "value for money",
+    "second-hand",
+    "second hand",
+    "carry out",
+    "significant",
+    "crucial",
+    "reveal",
+    "highlight",
+    "setback",
+    "flawed",
+    "numerous",
+    "handle",
+    "handling",
+    "meet a deadline",
+    "raise a concern",
+    "tackle",
+    "tackling",
+    "feasible",
+    "feasibling",
+    "thorough",
+    "roughly",
+    "outstanding",
+    "top-notch",
+    "top notch",
+    "well-crafted",
+    "well crafted",
+    "worthwhile",
+    "worthwhiling",
+    "worth every penny",
+    "live up to",
+    "mediocre",
+    "mediocring",
+    "underwhelming",
+    "shoddy",
+    "overpriced",
+    "fall short of",
+    "spacious",
+    "vast",
+    "hefty",
+    "charming",
+    "acquire",
+    "acquiring",
+    "retrieve",
+    "retrieving",
+    "gather",
+    "undergo",
+    "conduct",
+    "perform",
+    "monitor",
+    "ensure",
+    "ensuring",
+    "adjust",
+    "generate",
+    "generating",
+    "trigger",
+    "yield",
+    "assemble",
+    "assembling",
+    "convert",
+    "extract",
+    "refine",
+    "refining",
+    "enable",
+    "enabling",
+    "eliminate",
+    "eliminating"
+  ],
+  "days": [
+    {
+      "date": "2027-01-25",
+      "label": "Seg",
+      "title": "Segunda, 25 de janeiro",
+      "focus": "Revisão ativa: itens da 1ª semana do mês",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Revisão ativa: itens da 1ª semana do mês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Revisão ativa da semana 1.</b> Cubra a coluna da direita e tente dizer cada item a partir do português. Depois complete as 10 frases sem olhar."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "<b>Português</b>",
+                  "<b>Inglês</b>"
+                ],
+                [
+                  "realizar, executar",
+                  "carry out"
+                ],
+                [
+                  "significativo, considerável",
+                  "significant"
+                ],
+                [
+                  "crucial, decisivo",
+                  "crucial"
+                ],
+                [
+                  "revelar",
+                  "reveal"
+                ],
+                [
+                  "destacar",
+                  "highlight"
+                ],
+                [
+                  "contratempo, revés",
+                  "setback"
+                ],
+                [
+                  "falho, com defeito",
+                  "flawed"
+                ],
+                [
+                  "numerosos",
+                  "numerous"
+                ],
+                [
+                  "lidar com, cuidar de",
+                  "handle"
+                ],
+                [
+                  "cumprir um prazo",
+                  "meet a deadline"
+                ],
+                [
+                  "levantar uma preocupação",
+                  "raise a concern"
+                ],
+                [
+                  "enfrentar (um problema)",
+                  "tackle"
+                ],
+                [
+                  "viável",
+                  "feasible"
+                ],
+                [
+                  "minucioso, completo",
+                  "thorough"
+                ],
+                [
+                  "aproximadamente",
+                  "roughly"
+                ]
+              ]
+            },
+            {
+              "type": "fill",
+              "id": "en04-1m",
+              "items": [
+                {
+                  "prompt": "The audit may r___ further problems.",
+                  "answers": [
+                    "reveal"
+                  ]
+                },
+                {
+                  "prompt": "I'd like to h___ two points from the report.",
+                  "answers": [
+                    "highlight"
+                  ]
+                },
+                {
+                  "prompt": "There was a s___ drop in sales after the holidays.",
+                  "answers": [
+                    "significant"
+                  ]
+                },
+                {
+                  "prompt": "The city must t___ its housing crisis.",
+                  "answers": [
+                    "tackle"
+                  ]
+                },
+                {
+                  "prompt": "The study was f___: it only included men.",
+                  "answers": [
+                    "flawed"
+                  ]
+                },
+                {
+                  "prompt": "She has won n___ awards for her research.",
+                  "answers": [
+                    "numerous"
+                  ]
+                },
+                {
+                  "prompt": "The first ten minutes of an interview are c___.",
+                  "answers": [
+                    "crucial"
+                  ]
+                },
+                {
+                  "prompt": "Is it f___ to finish by June?",
+                  "answers": [
+                    "feasible"
+                  ]
+                },
+                {
+                  "prompt": "They will c___ the repairs overnight. (2 palavras)",
+                  "answers": [
+                    "carry out"
+                  ]
+                },
+                {
+                  "prompt": "Several parents r___ concerns about the new road.",
+                  "answers": [
+                    "raised"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Diga em voz alta uma frase sua com cada item que você errou."
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "when": "Fim do dia",
+          "minutes": 20,
+          "title": "Artigo 1: Compras e consumo",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Artigo 1 de 3: comida e consumo.</b> Leia inteiro sem parar. Só depois marque o que você entende mas não diria, e mande tudo num lote só para a IA. Responda de memória: o que mudou nos hábitos, por que mudou e quem ganha com isso."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Economist: Business",
+                  "url": "https://www.economist.com/business"
+                },
+                {
+                  "title": "The Guardian: Food",
+                  "url": "https://www.theguardian.com/food"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Extraia até 5 itens com o filtro “eu usaria isso para falar do que compro?”"
+            },
+            {
+              "type": "form",
+              "id": "en04-1x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-26",
+      "label": "Ter",
+      "title": "Terça, 26 de janeiro",
+      "focus": "Revisão ativa: itens da 2ª semana",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Revisão ativa: itens da 2ª semana",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Revisão ativa da semana 2.</b> Cubra a coluna da direita e tente dizer cada item a partir do português. Depois complete as 10 frases sem olhar."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "<b>Português</b>",
+                  "<b>Inglês</b>"
+                ],
+                [
+                  "excepcional",
+                  "outstanding"
+                ],
+                [
+                  "de primeira",
+                  "top-notch"
+                ],
+                [
+                  "bem-feito",
+                  "well-crafted"
+                ],
+                [
+                  "que vale o esforço",
+                  "worthwhile"
+                ],
+                [
+                  "que vale cada centavo",
+                  "worth every penny"
+                ],
+                [
+                  "estar à altura de",
+                  "live up to"
+                ],
+                [
+                  "medíocre",
+                  "mediocre"
+                ],
+                [
+                  "que decepciona",
+                  "underwhelming"
+                ],
+                [
+                  "malfeito",
+                  "shoddy"
+                ],
+                [
+                  "caro demais",
+                  "overpriced"
+                ],
+                [
+                  "ficar aquém de",
+                  "fall short of"
+                ],
+                [
+                  "espaçoso",
+                  "spacious"
+                ],
+                [
+                  "vasto, imenso",
+                  "vast"
+                ],
+                [
+                  "salgado, pesado",
+                  "hefty"
+                ],
+                [
+                  "encantador",
+                  "charming"
+                ]
+              ]
+            },
+            {
+              "type": "fill",
+              "id": "en04-2m",
+              "items": [
+                {
+                  "prompt": "The acting was m___, but the music saved the show.",
+                  "answers": [
+                    "mediocre"
+                  ]
+                },
+                {
+                  "prompt": "The bridge was closed because of s___ construction.",
+                  "answers": [
+                    "shoddy"
+                  ]
+                },
+                {
+                  "prompt": "The guide cost a lot, but she was w___ every penny.",
+                  "answers": [
+                    "worth"
+                  ]
+                },
+                {
+                  "prompt": "The orchestra gave an o___ performance.",
+                  "answers": [
+                    "outstanding"
+                  ]
+                },
+                {
+                  "prompt": "Volunteering there was a w___ experience.",
+                  "answers": [
+                    "worthwhile"
+                  ]
+                },
+                {
+                  "prompt": "He got a h___ fine for parking there.",
+                  "answers": [
+                    "hefty"
+                  ]
+                },
+                {
+                  "prompt": "The popcorn at the cinema is ridiculously o___.",
+                  "answers": [
+                    "overpriced"
+                  ]
+                },
+                {
+                  "prompt": "The hotel didn't l___ up to its reputation.",
+                  "answers": [
+                    "live"
+                  ]
+                },
+                {
+                  "prompt": "It was a w___ speech, with a joke in just the right place.",
+                  "answers": [
+                    "well-crafted",
+                    "well crafted"
+                  ]
+                },
+                {
+                  "prompt": "The sound system is t___, better than in most cinemas.",
+                  "answers": [
+                    "top-notch",
+                    "top notch"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Diga em voz alta uma frase sua com cada item que você errou."
+            }
+          ]
+        },
+        {
+          "id": "pod",
+          "when": "Deslocamento",
+          "minutes": 20,
+          "title": "Podcast sem legenda (The Intelligence ou Hidden Brain)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Sem legenda e sem pausar. Anote 2 expressões sobre dinheiro, preço ou escolha."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Intelligence (The Economist: podcasts)",
+                  "url": "https://www.economist.com/podcasts"
+                },
+                {
+                  "title": "Hidden Brain",
+                  "url": "https://hiddenbrain.org/"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en04-2p",
+              "fields": [
+                "Expressão 1",
+                "Expressão 2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sha",
+          "when": "Quando sobrar",
+          "minutes": 10,
+          "title": "Shadowing",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Ouça uma vez. Depois fale junto com o áudio, imitando ritmo e entonação, 3 vezes."
+            },
+            {
+              "type": "audio",
+              "text": "My grandmother never made an impulse buy in her life. If she needed a coat, she’d shop around for weeks, touch every sleeve, and ask how long it would last. Then she’d buy one, and wear it for twenty years. I used to laugh at her. Now I look at my wardrobe, full of cheap things I’ve worn twice, and I think: who was the smart one?",
+              "translation": null
+            },
+            {
+              "type": "text",
+              "html": "Prefere áudio nativo? Use 1 min do podcast ou do vídeo da semana."
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-27",
+      "label": "Qua",
+      "title": "Quarta, 27 de janeiro",
+      "focus": "Revisão ativa: itens da 3ª semana",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Revisão ativa: itens da 3ª semana",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Revisão ativa da semana 3.</b> Cubra a coluna da direita e tente dizer cada item a partir do português. Depois complete as 10 frases sem olhar."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "<b>Português</b>",
+                  "<b>Inglês</b>"
+                ],
+                [
+                  "adquirir (habilidade, empresa, bem)",
+                  "acquire"
+                ],
+                [
+                  "recuperar, buscar de volta",
+                  "retrieve"
+                ],
+                [
+                  "reunir, coletar",
+                  "gather"
+                ],
+                [
+                  "passar por (mudança, cirurgia, teste)",
+                  "undergo"
+                ],
+                [
+                  "conduzir, realizar (pesquisa, entrevista)",
+                  "conduct"
+                ],
+                [
+                  "realizar, desempenhar",
+                  "perform"
+                ],
+                [
+                  "monitorar",
+                  "monitor"
+                ],
+                [
+                  "garantir, assegurar",
+                  "ensure"
+                ],
+                [
+                  "ajustar",
+                  "adjust"
+                ],
+                [
+                  "gerar",
+                  "generate"
+                ],
+                [
+                  "desencadear",
+                  "trigger"
+                ],
+                [
+                  "render, produzir (resultado)",
+                  "yield"
+                ],
+                [
+                  "montar",
+                  "assemble"
+                ],
+                [
+                  "converter, transformar",
+                  "convert"
+                ],
+                [
+                  "extrair",
+                  "extract"
+                ],
+                [
+                  "refinar, aperfeiçoar",
+                  "refine"
+                ],
+                [
+                  "permitir, possibilitar",
+                  "enable"
+                ],
+                [
+                  "eliminar",
+                  "eliminate"
+                ]
+              ]
+            },
+            {
+              "type": "fill",
+              "id": "en04-3m",
+              "items": [
+                {
+                  "prompt": "Every new drug has to u___ years of testing.",
+                  "answers": [
+                    "undergo"
+                  ]
+                },
+                {
+                  "prompt": "You can a___ the height of the chair.",
+                  "answers": [
+                    "adjust"
+                  ]
+                },
+                {
+                  "prompt": "Nurses m___ his heart rate through the night.",
+                  "answers": [
+                    "monitored"
+                  ]
+                },
+                {
+                  "prompt": "The machine is used to e___ oil from seeds.",
+                  "answers": [
+                    "extract"
+                  ]
+                },
+                {
+                  "prompt": "Children a___ language without formal lessons.",
+                  "answers": [
+                    "acquire"
+                  ]
+                },
+                {
+                  "prompt": "Strong smells can t___ a migraine.",
+                  "answers": [
+                    "trigger"
+                  ]
+                },
+                {
+                  "prompt": "They c___ interviews with fifty former employees last month.",
+                  "answers": [
+                    "conducted"
+                  ]
+                },
+                {
+                  "prompt": "The new seeds y___ twice as much grain.",
+                  "answers": [
+                    "yield"
+                  ]
+                },
+                {
+                  "prompt": "Good planning can e___ most delays.",
+                  "answers": [
+                    "eliminate"
+                  ]
+                },
+                {
+                  "prompt": "Before we decide, we need to g___ more data.",
+                  "answers": [
+                    "gather"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Diga em voz alta uma frase sua com cada item que você errou."
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "when": "Fim do dia",
+          "minutes": 20,
+          "title": "Artigo 2: Compras e consumo",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Artigo 2 de 3: por que compramos o que compramos.</b> Leia inteiro sem parar. Só depois marque o que você entende mas não diria, e mande tudo num lote só para a IA. Responda de memória: qual comportamento o texto descreve, qual é a explicação e que prova ele dá."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "BBC Worklife",
+                  "url": "https://www.bbc.com/worklife"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Extraia até 5 itens com o filtro “eu usaria isso para falar do que compro?”"
+            },
+            {
+              "type": "form",
+              "id": "en04-3x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-28",
+      "label": "Qui",
+      "title": "Quinta, 28 de janeiro",
+      "focus": "Coletar 10 itens do tema",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Coletar 10 itens do tema",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Semana de mini-teste: só <b>10 itens novos</b>, sobre compras e consumo. Vire os cartões e complete as frases."
+            },
+            {
+              "type": "text",
+              "html": "<b>Cuidado:</b> cheap também quer dizer \"vagabundo\". Para elogiar o preço, diga <b>affordable</b> ou <b>good value for money</b>."
+            },
+            {
+              "type": "heading",
+              "text": "Preço"
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "bargain",
+                  "meaning": "pechincha"
+                },
+                {
+                  "term": "affordable",
+                  "meaning": "acessível (preço)"
+                },
+                {
+                  "term": "value for money",
+                  "meaning": "bom custo-benefício"
+                },
+                {
+                  "term": "shop around",
+                  "meaning": "pesquisar preços"
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Hábito"
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "impulse buy",
+                  "meaning": "compra por impulso"
+                },
+                {
+                  "term": "stock up on",
+                  "meaning": "abastecer-se de"
+                },
+                {
+                  "term": "cut down on",
+                  "meaning": "reduzir (consumo)"
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "O produto"
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "durable",
+                  "meaning": "durável, resistente"
+                },
+                {
+                  "term": "disposable",
+                  "meaning": "descartável"
+                },
+                {
+                  "term": "second-hand",
+                  "meaning": "de segunda mão"
+                }
+              ]
+            },
+            {
+              "type": "fill",
+              "id": "en04-4m",
+              "items": [
+                {
+                  "prompt": "At half price, this coat was a real b___.",
+                  "answers": [
+                    "bargain"
+                  ]
+                },
+                {
+                  "prompt": "Leather is more d___ than plastic.",
+                  "answers": [
+                    "durable"
+                  ]
+                },
+                {
+                  "prompt": "The café has stopped using d___ cups.",
+                  "answers": [
+                    "disposable"
+                  ]
+                },
+                {
+                  "prompt": "The guitar was an i___ buy, and I've never played it.",
+                  "answers": [
+                    "impulse"
+                  ]
+                },
+                {
+                  "prompt": "If you s___ around, you can save up to 30%.",
+                  "answers": [
+                    "shop"
+                  ]
+                },
+                {
+                  "prompt": "Before the storm, everyone s___ up on water and candles.",
+                  "answers": [
+                    "stocked"
+                  ]
+                },
+                {
+                  "prompt": "My doctor told me to c___ down on sugar.",
+                  "answers": [
+                    "cut"
+                  ]
+                },
+                {
+                  "prompt": "The city needs more a___ housing.",
+                  "answers": [
+                    "affordable"
+                  ]
+                },
+                {
+                  "prompt": "The set lunch is excellent v___ for money.",
+                  "answers": [
+                    "value"
+                  ]
+                },
+                {
+                  "prompt": "She buys most of her clothes s___.",
+                  "answers": [
+                    "second-hand",
+                    "second hand",
+                    "secondhand"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "addcards",
+              "hint": "Frente: sentido em português. Verso: uma frase sua com lacuna."
+            }
+          ]
+        },
+        {
+          "id": "pod",
+          "when": "Deslocamento",
+          "minutes": 20,
+          "title": "Podcast sem legenda (The Intelligence ou Hidden Brain)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Mesmo protocolo de terça, já no ritmo da prova: ouça 5 minutos uma única vez e resuma em voz alta em 30 segundos."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Intelligence (The Economist: podcasts)",
+                  "url": "https://www.economist.com/podcasts"
+                },
+                {
+                  "title": "Hidden Brain",
+                  "url": "https://hiddenbrain.org/"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en04-4p",
+              "fields": [
+                "Expressão 1",
+                "Expressão 2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sha",
+          "when": "Quando sobrar",
+          "minutes": 10,
+          "title": "Shadowing",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Ouça uma vez. Depois fale junto com o áudio, imitando ritmo e entonação, 3 vezes."
+            },
+            {
+              "type": "audio",
+              "text": "Supermarkets are designed to make you stay. The milk is at the back, so you walk past everything else. The bread smells wonderful, and that’s no accident. The expensive brands sit at eye level, while the affordable ones hide near the floor. So here’s my advice: write a list, eat before you go, and never, ever stock up on anything just because the sign is yellow.",
+              "translation": null
+            },
+            {
+              "type": "text",
+              "html": "Prefere áudio nativo? Use 1 min do podcast ou do vídeo da semana."
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-29",
+      "label": "Sex",
+      "title": "Sexta, 29 de janeiro",
+      "focus": "Leve: só revisão",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Leve: só revisão",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Dia leve: só as revisões. Se zerar antes dos 10 minutos, pare."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            },
+            {
+              "type": "fill",
+              "id": "en04-5a",
+              "items": [
+                {
+                  "prompt": "Don't take the first offer: shop a___.",
+                  "answers": [
+                    "around"
+                  ]
+                },
+                {
+                  "prompt": "A s___ car can be a smart choice for a new driver.",
+                  "answers": [
+                    "second-hand",
+                    "second hand",
+                    "secondhand"
+                  ]
+                },
+                {
+                  "prompt": "We always stock ___ coffee when it's on sale. (2 palavras)",
+                  "answers": [
+                    "up on"
+                  ]
+                },
+                {
+                  "prompt": "You can still find a b___ if you go to the market early.",
+                  "answers": [
+                    "bargain"
+                  ]
+                },
+                {
+                  "prompt": "Customers want value for m___, not just low prices.",
+                  "answers": [
+                    "money"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "when": "Fim do dia",
+          "minutes": 20,
+          "title": "Artigo 3: Compras e consumo",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Artigo 3 de 3: um texto curto e leve, à sua escolha.</b> Leia inteiro sem parar. Só depois marque o que você entende mas não diria, e mande tudo num lote só para a IA. Responda de memória: qual é a ideia central em uma frase. Hoje é dia leve: se cansar, pare na metade."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Guardian: Food",
+                  "url": "https://www.theguardian.com/food"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Extraia até 5 itens com o filtro “eu usaria isso numa conversa?”"
+            },
+            {
+              "type": "form",
+              "id": "en04-5x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sha",
+          "when": "Quando sobrar",
+          "minutes": 10,
+          "title": "Shadowing",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Ouça uma vez. Depois fale junto com o áudio, imitando ritmo e entonação, 3 vezes."
+            },
+            {
+              "type": "audio",
+              "text": "I bought this table second-hand for thirty euros. It was scratched, wobbly, and frankly ugly. I spent one weekend sanding it and another painting it. Was it a bargain? If you count my time, probably not. But every guest asks where I got it, and nobody has ever asked me that about a chair in a box.",
+              "translation": null
+            },
+            {
+              "type": "text",
+              "html": "Prefere áudio nativo? Use 1 min do podcast ou do vídeo da semana."
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-30",
+      "label": "Sáb",
+      "title": "Sábado, 30 de janeiro",
+      "focus": "Leve",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "leve",
+          "when": "Livre",
+          "minutes": 0,
+          "title": "Sem inglês: dia do mini-teste de alemão",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Hoje não tem inglês: é o dia do mini-teste de alemão."
+            },
+            {
+              "type": "text",
+              "html": "Amanhã de manhã é o de inglês: 85 minutos seguidos. Separe fone de ouvido, água e um lugar silencioso."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-31",
+      "label": "Dom",
+      "title": "Domingo, 31 de janeiro",
+      "focus": "Mini-teste mensal de inglês",
+      "evaluation": true,
+      "blocks": [
+        {
+          "id": "mini",
+          "when": "Manhã",
+          "minutes": 85,
+          "title": "Mini-teste mensal (4 habilidades + conversa, cronometrado)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Mini-teste mensal: as 4 habilidades, cronometradas, sem dicionário e sem pausa. O cronômetro tem 5 rodadas: leitura 15 min, escuta 10, escrita 30, fala 10 e base 15."
+            },
+            {
+              "type": "timer",
+              "id": "en04-8t",
+              "seconds": [
+                900,
+                600,
+                1800,
+                600,
+                900
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "1. Leitura (15 min)"
+            },
+            {
+              "type": "text",
+              "html": "<b>The Repair Café</b>"
+            },
+            {
+              "type": "text",
+              "html": "On the first Saturday of the month, the community hall in my neighbourhood fills with broken things. People queue with toasters that no longer toast, lamps with severed cords, a beloved teddy bear missing an ear. At six long tables, volunteers with screwdrivers and sewing kits wait to receive them. Nobody pays, although a jar by the door collects coins for coffee. If all goes well, the visitor leaves with an object that works. If it does not, she leaves at least with an explanation."
+            },
+            {
+              "type": "text",
+              "html": "I had come as a sceptic. Having written about consumer trends for most of my career, I assumed that such gatherings were largely symbolic: a pleasant way for comfortable people to feel virtuous on a Saturday morning. The arithmetic certainly supports my prejudice. In a good month, the volunteers rescue some forty objects. In the same month, the households within walking distance throw away several tonnes. As a solution to waste, the repair café is a teaspoon in a flood."
+            },
+            {
+              "type": "text",
+              "html": "What I had not anticipated was how little the regulars talk about waste. Ask Ivo, a retired electrician who has not missed a session in four years, why he comes, and he will tell you about the vacuum cleaner. A student had brought it in, convinced that the motor was dead. Ivo handed him the screwdriver and told him to open it himself. The motor was fine; a sock had been blocking the hose. “You should have seen his face,” Ivo says. “Not because it was working. Because he had looked inside.”"
+            },
+            {
+              "type": "text",
+              "html": "It is that act of looking inside which modern products discourage. Batteries are glued in place. Screws have been replaced by seals that shatter when forced. The official justification is safety, or slimness, or resistance to water, and there is some truth in each. Yet the effect is to turn owners into mere users, people who hold a thing without having any claim to understand it. When it stops, we feel not curiosity but helplessness, and helplessness sends us back to the shop."
+            },
+            {
+              "type": "text",
+              "html": "Legislators have begun to take notice. Several governments now oblige manufacturers of certain appliances to supply spare parts for years after a model has been discontinued. Campaigners have welcomed the rules, and so they should. But a law can only guarantee that a part exists. It cannot provide the confidence to fit it, and confidence, I came to realise, is what is really being handed out in that hall. The toasters are a pretext."
+            },
+            {
+              "type": "text",
+              "html": "I tested this theory on a girl of about nine, who had brought in a talking doll that had fallen silent. While her father answered emails, she and a volunteer took out four screws and lifted the plastic back. The fault was a single loose wire. When the doll finally spoke, the girl barely reacted. She wanted to know what the other wires were for, and it took her father two attempts to get her to leave."
+            },
+            {
+              "type": "text",
+              "html": "There are failures, of course. I watched a woman carry in a coffee machine that had been a wedding present, and I watched three volunteers bend over it for an hour before admitting defeat. I expected her to be disappointed. Instead, she asked if she might keep the pump, which they had removed and which she turned over in her fingers as though it were a shell from a beach. She had drunk coffee from that machine every day for eleven years, she told me, and had never once wondered what was in it."
+            },
+            {
+              "type": "text",
+              "html": "Economists would point out that her hour, and theirs, was worth far more than the machine. They would be right, just as they would be right to say that nobody should grow their own tomatoes. Some activities make sense only if you refuse to price them. The mistake is to conclude that they therefore make no sense at all."
+            },
+            {
+              "type": "text",
+              "html": "I left with a working radio and a modest burn on my thumb, the first of which I owe to Ivo, the second to my own impatience. The radio is not a good one. The sound is thin, and a replacement would cost less than my lunch. I listen to it every morning."
+            },
+            {
+              "type": "choice",
+              "id": "en04-8l",
+              "items": [
+                {
+                  "prompt": "What do we learn about the repair café in the first paragraph?",
+                  "options": [
+                    "Visitors must pay for the repairs.",
+                    "Repairs are not always successful.",
+                    "Only electrical objects are accepted."
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Why was the writer sceptical at first?",
+                  "options": [
+                    "They had been to similar events before.",
+                    "They distrusted the volunteers' skills.",
+                    "They thought such events achieved little beyond good feelings."
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "The phrase \"a teaspoon in a flood\" suggests that the café's effect on waste is",
+                  "options": [
+                    "tiny compared with the problem",
+                    "slow but certain",
+                    "harmful in the long term"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Why does Ivo tell the story of the vacuum cleaner?",
+                  "options": [
+                    "To show that students are careless.",
+                    "To show the pleasure of finding out for oneself.",
+                    "To complain about badly made motors."
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "What is the writer's attitude to manufacturers' justifications?",
+                  "options": [
+                    "They are all lies.",
+                    "They are completely convincing.",
+                    "They are partly true but have bad consequences."
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "What does the writer say about the new laws?",
+                  "options": [
+                    "They are welcome but cannot give people confidence.",
+                    "They have made repair cafés unnecessary.",
+                    "They have been ignored by manufacturers."
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "How did the woman with the coffee machine react to the failure?",
+                  "options": [
+                    "She was angry with the volunteers.",
+                    "She became curious about what was inside.",
+                    "She regretted having brought it."
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Which statement best sums up the writer's conclusion?",
+                  "options": [
+                    "Repairing things saves more money than economists think.",
+                    "People should value their time more highly.",
+                    "Some things are worth doing even if they make no economic sense."
+                  ],
+                  "answer": 2,
+                  "audio": null
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "2. Escuta (10 min): cada áudio no máximo duas vezes"
+            },
+            {
+              "type": "text",
+              "html": "Seis trechos escritos para esta prova. A leitura é da voz do seu navegador ou celular, mais clara do que a de um podcast: se quiser um retrato mais duro, faça também 5 minutos de Hidden Brain."
+            },
+            {
+              "type": "choice",
+              "id": "en04-8h",
+              "items": [
+                {
+                  "prompt": "What does the woman want?",
+                  "options": [
+                    "A refund.",
+                    "A replacement.",
+                    "A discount."
+                  ],
+                  "answer": 1,
+                  "audio": "I know the sign says no refunds, but honestly, the zip broke the first time I wore it. I'm not asking for my money back. I just want one that works."
+                },
+                {
+                  "prompt": "What made the difference?",
+                  "options": [
+                    "A lower price.",
+                    "A new name.",
+                    "Its position in the shop."
+                  ],
+                  "answer": 2,
+                  "audio": "We looked at price, we looked at packaging, we even changed the name. What finally moved sales was putting the product next to the tea instead of the biscuits. Go figure."
+                },
+                {
+                  "prompt": "Why has the man stopped buying new phones?",
+                  "options": [
+                    "They are too expensive.",
+                    "He is tired of getting used to them.",
+                    "His old ones last longer."
+                  ],
+                  "answer": 1,
+                  "audio": "I used to be the first in line for every new phone. These days I wait until mine actually dies. It's not that I can't afford it. I just got tired of learning where the buttons are."
+                },
+                {
+                  "prompt": "What is the speaker's point?",
+                  "options": [
+                    "Buying used clothes can still be overconsumption.",
+                    "Second-hand clothes are of poor quality.",
+                    "The apps should be cheaper."
+                  ],
+                  "answer": 0,
+                  "audio": "Critics say second-hand clothing apps are good for the planet. I'd be more cautious. If I buy three jackets because they're cheap and used, I've still bought three jackets."
+                },
+                {
+                  "prompt": "What was the restaurant like?",
+                  "options": [
+                    "Excellent.",
+                    "Dreadful.",
+                    "Unmemorable."
+                  ],
+                  "answer": 2,
+                  "audio": "The restaurant had wonderful reviews, so perhaps we were expecting too much. The food was perfectly fine, the service was perfectly fine, and I couldn't tell you a single thing we ate."
+                },
+                {
+                  "prompt": "How does the speaker feel about the decision?",
+                  "options": [
+                    "Proud.",
+                    "Regretful.",
+                    "Indifferent."
+                  ],
+                  "answer": 1,
+                  "audio": "If you'd asked me ten years ago whether people would pay a monthly fee for razor blades, I'd have laughed. In fact I did laugh. Then the founder asked me to invest, and I said no. Expensive laugh, that one."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "3. Escrita (30 min)"
+            },
+            {
+              "type": "text",
+              "html": "<b>Task:</b> A magazine is publishing a series called <i>Do we buy too much?</i> Write an article of about 250 words. Describe one habit of yours or of people you know, explain what causes it, and say what, if anything, should change."
+            },
+            {
+              "type": "text",
+              "html": "Use <b>pelo menos 10 itens do banco</b>. A página conta para você."
+            },
+            {
+              "type": "write",
+              "id": "en04-8w",
+              "minWords": 250,
+              "placeholder": "Last month, I opened a cupboard and found…",
+              "detect": true
+            },
+            {
+              "type": "wordstats",
+              "source": "en04-8w"
+            },
+            {
+              "type": "prompt",
+              "title": "Nota da escrita",
+              "text": "Corrija este texto em inglês: artigo de revista sobre consumo, cerca de 250 palavras (meu nível: B2, meta C1). Dê nota de 0 a 5 em conteúdo, adequação ao gênero, organização e língua. Depois liste: erros de gramática, colocações pouco naturais e cada palavra genérica que poderia ser mais precisa. Marque também os itens de vocabulário usados de forma pouco natural. Converta a média para 0 a 100. Uma linha por item; não reescreva o texto inteiro.\n\n[cole o texto aqui]"
+            },
+            {
+              "type": "heading",
+              "text": "4. Fala (10 min, gravada)"
+            },
+            {
+              "type": "text",
+              "html": "Formato do Speaking do C1 Advanced. Grave no celular enquanto conversa com a IA."
+            },
+            {
+              "type": "prompt",
+              "title": "Prompt da entrevista",
+              "text": "Você é examinador do Cambridge C1 Advanced, parte Speaking. Faça comigo uma entrevista em inglês de 10 minutos, por voz, no formato da prova. Parte 1 (2 min): perguntas pessoais. Parte 2 (2 min): descreva em palavras duas fotos sobre pessoas fazendo compras em lugares muito diferentes, peça que eu as compare e especule, e me deixe falar 1 minuto sem interromper. Parte 3 (3 min): dê cinco opções para a pergunta 'What influences people most when they decide what to buy?', discuta comigo como outro candidato e cheguem a uma decisão. Parte 4 (3 min): perguntas abstratas ligadas à parte 3. Não me corrija durante a prova. No fim, dê nota de 0 a 5 em gramática, vocabulário, discurso, pronúncia e interação, com um exemplo meu para cada, e a lista dos meus erros de colocação. Se não conseguir avaliar a pronúncia pelo áudio, diga."
+            },
+            {
+              "type": "numbers",
+              "id": "en04-8f",
+              "fields": [
+                "Gramática (0 a 5)",
+                "Vocabulário (0 a 5)",
+                "Discurso (0 a 5)",
+                "Pronúncia (0 a 5)",
+                "Interação (0 a 5)"
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "5. Base (15 min): 30 itens do banco"
+            },
+            {
+              "type": "fill",
+              "id": "en04-8b",
+              "items": [
+                {
+                  "prompt": "Despite an early s___, the launch went ahead.",
+                  "answers": [
+                    "setback"
+                  ]
+                },
+                {
+                  "prompt": "Nobody r___ any concerns at the meeting.",
+                  "answers": [
+                    "raised"
+                  ]
+                },
+                {
+                  "prompt": "His argument is f___, because it ignores the cost.",
+                  "answers": [
+                    "flawed"
+                  ]
+                },
+                {
+                  "prompt": "Who will h___ the press on the day?",
+                  "answers": [
+                    "handle"
+                  ]
+                },
+                {
+                  "prompt": "The photos r___ how much the glacier has shrunk.",
+                  "answers": [
+                    "reveal"
+                  ]
+                },
+                {
+                  "prompt": "Sleep plays a c___ role in memory.",
+                  "answers": [
+                    "crucial"
+                  ]
+                },
+                {
+                  "prompt": "After a t___ search, they found the missing file.",
+                  "answers": [
+                    "thorough"
+                  ]
+                },
+                {
+                  "prompt": "We made n___ attempts to contact them.",
+                  "answers": [
+                    "numerous"
+                  ]
+                },
+                {
+                  "prompt": "If we lose another day, we won't m___ the deadline.",
+                  "answers": [
+                    "meet"
+                  ]
+                },
+                {
+                  "prompt": "Engineers have to c___ a safety check every month. (2 palavras)",
+                  "answers": [
+                    "carry out"
+                  ]
+                },
+                {
+                  "prompt": "The village is c___, especially in winter.",
+                  "answers": [
+                    "charming"
+                  ]
+                },
+                {
+                  "prompt": "There is a h___ fee if you cancel late.",
+                  "answers": [
+                    "hefty"
+                  ]
+                },
+                {
+                  "prompt": "I sent it back: the stitching was s___.",
+                  "answers": [
+                    "shoddy"
+                  ]
+                },
+                {
+                  "prompt": "This mattress was worth e___ penny.",
+                  "answers": [
+                    "every"
+                  ]
+                },
+                {
+                  "prompt": "Her results this year have been o___.",
+                  "answers": [
+                    "outstanding"
+                  ]
+                },
+                {
+                  "prompt": "We need a more s___ office for the new team.",
+                  "answers": [
+                    "spacious"
+                  ]
+                },
+                {
+                  "prompt": "Airport sandwiches are always o___.",
+                  "answers": [
+                    "overpriced"
+                  ]
+                },
+                {
+                  "prompt": "Is it w___ to repair such an old laptop?",
+                  "answers": [
+                    "worthwhile"
+                  ]
+                },
+                {
+                  "prompt": "The offer was u___: two percent, over three years.",
+                  "answers": [
+                    "underwhelming"
+                  ]
+                },
+                {
+                  "prompt": "Why settle for a m___ coffee when there's a great place next door?",
+                  "answers": [
+                    "mediocre"
+                  ]
+                },
+                {
+                  "prompt": "The announcement g___ a lot of media interest last week.",
+                  "answers": [
+                    "generated"
+                  ]
+                },
+                {
+                  "prompt": "They c___ the old factory into flats in 2019.",
+                  "answers": [
+                    "converted"
+                  ]
+                },
+                {
+                  "prompt": "It is hard to e___ a clear answer from that report.",
+                  "answers": [
+                    "extract"
+                  ]
+                },
+                {
+                  "prompt": "The researchers g___ samples from forty rivers last summer.",
+                  "answers": [
+                    "gathered"
+                  ]
+                },
+                {
+                  "prompt": "The station will u___ major renovation next spring.",
+                  "answers": [
+                    "undergo"
+                  ]
+                },
+                {
+                  "prompt": "The university will c___ a study on sleep.",
+                  "answers": [
+                    "conduct"
+                  ]
+                },
+                {
+                  "prompt": "The phones are designed here but a___ abroad.",
+                  "answers": [
+                    "assembled"
+                  ]
+                },
+                {
+                  "prompt": "The museum a___ the painting at an auction last year.",
+                  "answers": [
+                    "acquired"
+                  ]
+                },
+                {
+                  "prompt": "Divers r___ the box from the bottom of the lake yesterday.",
+                  "answers": [
+                    "retrieved"
+                  ]
+                },
+                {
+                  "prompt": "A single tweet t___ the whole crisis last year.",
+                  "answers": [
+                    "triggered"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "notas",
+          "when": "Depois",
+          "minutes": 10,
+          "title": "Gravar as notas",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Transforme cada parte em nota de 0 a 100 e anote:"
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "<b>Parte</b>",
+                  "<b>Como calcular</b>"
+                ],
+                [
+                  "Leitura",
+                  "acertos ÷ 8 × 100"
+                ],
+                [
+                  "Escuta",
+                  "acertos ÷ 6 × 100"
+                ],
+                [
+                  "Escrita",
+                  "a nota de 0 a 100 da IA"
+                ],
+                [
+                  "Fala",
+                  "soma dos 5 critérios (0 a 25) × 4"
+                ],
+                [
+                  "Base",
+                  "acertos ÷ 30 × 100"
+                ]
+              ]
+            },
+            {
+              "type": "numbers",
+              "id": "en04-8n",
+              "fields": [
+                "Leitura (0 a 100)",
+                "Escuta (0 a 100)",
+                "Escrita (0 a 100)",
+                "Fala (0 a 100)",
+                "Base (0 a 100)"
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Mande as cinco notas aqui no projeto</b>, com as 5 notas de fala e os erros de colocação que a IA apontou. Leitura, escuta, escrita e fala viram linhas no <b>notas.json</b>, que o Goals for Life lê; o resto vai na observação."
+            },
+            {
+              "type": "form",
+              "id": "en04-8r",
+              "fields": [
+                "A habilidade mais fraca",
+                "3 erros que se repetem",
+                "Itens que você sabe, mas não usou",
+                "Uma coisa que muda no mês que vem"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
