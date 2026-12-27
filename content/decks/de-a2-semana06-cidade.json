@@ -1,0 +1,225 @@
+{
+ "id": "de-a2-semana06-cidade",
+ "language": "de",
+ "title": "Semana 6: cidade e direções",
+ "description": "Lugares e caminhos, para a semana das preposições com dativo e acusativo.",
+ "direction": "recognize",
+ "cards": [
+  {
+   "front": "der Weg, -e",
+   "back": "o caminho",
+   "example": "Können Sie mir den Weg zum Bahnhof zeigen?",
+   "exampleTranslation": "Pode me mostrar o caminho para a estação?"
+  },
+  {
+   "front": "die Kreuzung, -en",
+   "back": "o cruzamento",
+   "example": "Gehen Sie bis zur Kreuzung!",
+   "exampleTranslation": "Vá até o cruzamento!"
+  },
+  {
+   "front": "die Ampel, -n",
+   "back": "o semáforo",
+   "example": "Nach der Ampel gehen Sie links.",
+   "exampleTranslation": "Depois do semáforo, vire à esquerda."
+  },
+  {
+   "front": "die Brücke, -n",
+   "back": "a ponte",
+   "example": "Fahren Sie über die Brücke!",
+   "exampleTranslation": "Passe pela ponte!"
+  },
+  {
+   "front": "der Fluss, Flüsse",
+   "back": "o rio",
+   "example": "Wir gehen gern am Fluss spazieren.",
+   "exampleTranslation": "Gostamos de passear à beira do rio."
+  },
+  {
+   "front": "das Rathaus, Rathäuser",
+   "back": "a prefeitura",
+   "example": "Vom Rathaus sind es nur zehn Minuten.",
+   "exampleTranslation": "Da prefeitura são só dez minutos."
+  },
+  {
+   "front": "das Museum, Museen",
+   "back": "o museu",
+   "example": "Ohne Ticket kommt man nicht ins Museum.",
+   "exampleTranslation": "Sem ingresso não se entra no museu."
+  },
+  {
+   "front": "die U-Bahn, -en",
+   "back": "o metrô",
+   "example": "Mit der U-Bahn geht es schneller.",
+   "exampleTranslation": "De metrô é mais rápido."
+  },
+  {
+   "front": "die S-Bahn, -en",
+   "back": "o trem urbano",
+   "example": "Die S-Bahn fährt alle zehn Minuten.",
+   "exampleTranslation": "O trem urbano passa a cada dez minutos."
+  },
+  {
+   "front": "die Straßenbahn, -en",
+   "back": "o bonde",
+   "example": "Nehmen Sie die Straßenbahn zum Zoo!",
+   "exampleTranslation": "Pegue o bonde para o zoológico!"
+  },
+  {
+   "front": "der Fahrplan, Fahrpläne",
+   "back": "a tabela de horários",
+   "example": "Der Fahrplan hängt an der Haltestelle.",
+   "exampleTranslation": "A tabela de horários está no ponto."
+  },
+  {
+   "front": "das Gleis, -e",
+   "back": "a plataforma, a via",
+   "example": "Der Zug fährt heute von Gleis 5.",
+   "exampleTranslation": "O trem sai hoje da plataforma 5."
+  },
+  {
+   "front": "der Stadtplan, Stadtpläne",
+   "back": "o mapa da cidade",
+   "example": "Ohne Stadtplan finde ich das nie.",
+   "exampleTranslation": "Sem mapa nunca vou achar."
+  },
+  {
+   "front": "das Zentrum, Zentren",
+   "back": "o centro",
+   "example": "Wir fahren mit dem Bus ins Zentrum.",
+   "exampleTranslation": "Vamos de ônibus ao centro."
+  },
+  {
+   "front": "die Altstadt",
+   "back": "o centro histórico",
+   "example": "Durch die Altstadt fahren keine Autos.",
+   "exampleTranslation": "Não passam carros pelo centro histórico."
+  },
+  {
+   "front": "umsteigen (steigt um)",
+   "back": "fazer baldeação",
+   "example": "Am Hauptbahnhof müssen Sie umsteigen.",
+   "exampleTranslation": "Na estação central é preciso fazer baldeação."
+  },
+  {
+   "front": "einsteigen (steigt ein)",
+   "back": "embarcar",
+   "example": "Bitte steigen Sie schnell ein!",
+   "exampleTranslation": "Embarque rápido, por favor!"
+  },
+  {
+   "front": "aussteigen (steigt aus)",
+   "back": "descer (do transporte)",
+   "example": "An der nächsten Haltestelle steige ich aus.",
+   "exampleTranslation": "Desço no próximo ponto."
+  },
+  {
+   "front": "abbiegen (biegt ab)",
+   "back": "virar (numa rua)",
+   "example": "Biegen Sie an der Ecke rechts ab!",
+   "exampleTranslation": "Vire à direita na esquina!"
+  },
+  {
+   "front": "überqueren",
+   "back": "atravessar",
+   "example": "Überqueren Sie die Straße an der Ampel!",
+   "exampleTranslation": "Atravesse a rua no semáforo!"
+  },
+  {
+   "front": "zu Fuß",
+   "back": "a pé",
+   "example": "Zu Fuß brauche ich eine Viertelstunde.",
+   "exampleTranslation": "A pé levo quinze minutos."
+  },
+  {
+   "front": "entlang",
+   "back": "ao longo de",
+   "example": "Gehen Sie immer den Fluss entlang!",
+   "exampleTranslation": "Siga sempre ao longo do rio!"
+  },
+  {
+   "front": "bis zu",
+   "back": "até",
+   "example": "Der Bus fährt bis zum Flughafen.",
+   "exampleTranslation": "O ônibus vai até o aeroporto."
+  },
+  {
+   "front": "Wie komme ich zu …?",
+   "back": "Como chego a …?",
+   "example": "Wie komme ich zum Rathaus?",
+   "exampleTranslation": "Como chego à prefeitura?"
+  },
+  {
+   "front": "sich verlaufen",
+   "back": "perder-se (a pé)",
+   "example": "In der Altstadt verlaufe ich mich immer.",
+   "exampleTranslation": "No centro histórico eu sempre me perco."
+  },
+  {
+   "front": "die Richtung, -en",
+   "back": "a direção",
+   "example": "Fahren Sie in Richtung Zentrum!",
+   "exampleTranslation": "Siga em direção ao centro!"
+  },
+  {
+   "front": "das Schild, -er",
+   "back": "a placa",
+   "example": "Auf dem Schild steht „Ausgang“.",
+   "exampleTranslation": "Na placa está escrito \"saída\"."
+  },
+  {
+   "front": "die Fußgängerzone, -n",
+   "back": "o calçadão",
+   "example": "Durch die Fußgängerzone darf man nicht fahren.",
+   "exampleTranslation": "Não é permitido passar de carro pelo calçadão."
+  },
+  {
+   "front": "die Einbahnstraße, -n",
+   "back": "a rua de mão única",
+   "example": "Achtung, das ist eine Einbahnstraße!",
+   "exampleTranslation": "Atenção, esta é uma rua de mão única!"
+  },
+  {
+   "front": "das Kaufhaus, Kaufhäuser",
+   "back": "a loja de departamentos",
+   "example": "Ich komme gerade aus dem Kaufhaus.",
+   "exampleTranslation": "Estou vindo da loja de departamentos."
+  },
+  {
+   "front": "das Stadion, Stadien",
+   "back": "o estádio",
+   "example": "Mit der U-Bahn kommt man direkt zum Stadion.",
+   "exampleTranslation": "De metrô se chega direto ao estádio."
+  },
+  {
+   "front": "die Tankstelle, -n",
+   "back": "o posto de gasolina",
+   "example": "An der Tankstelle biegen Sie links ab.",
+   "exampleTranslation": "No posto, vire à esquerda."
+  },
+  {
+   "front": "der Stau, -s",
+   "back": "o congestionamento",
+   "example": "Wegen Bauarbeiten gibt es heute Stau.",
+   "exampleTranslation": "Por causa de obras há congestionamento hoje."
+  },
+  {
+   "front": "die Autobahn, -en",
+   "back": "a autoestrada",
+   "example": "Auf der Autobahn ist heute viel Verkehr.",
+   "exampleTranslation": "Há muito trânsito na autoestrada hoje."
+  },
+  {
+   "front": "der Verkehr",
+   "back": "o trânsito",
+   "example": "Ohne Verkehr dauert es nur zehn Minuten.",
+   "exampleTranslation": "Sem trânsito leva só dez minutos."
+  },
+  {
+   "front": "an … vorbei",
+   "back": "passando por",
+   "example": "Gehen Sie am Museum vorbei!",
+   "exampleTranslation": "Passe pelo museu!"
+  }
+ ]
+}

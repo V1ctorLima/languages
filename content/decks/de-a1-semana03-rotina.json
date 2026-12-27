@@ -1,0 +1,201 @@
+{
+ "id": "de-a1-semana03-rotina",
+ "language": "de",
+ "title": "Semana 3: rotina e horas",
+ "description": "O dia, as horas e os compromissos, para a semana dos verbos modais.",
+ "direction": "recognize",
+ "cards": [
+  {
+   "front": "die Stunde, -n",
+   "back": "a hora (duração)",
+   "example": "Ich muss eine Stunde warten.",
+   "exampleTranslation": "Tenho que esperar uma hora."
+  },
+  {
+   "front": "die Minute, -n",
+   "back": "o minuto",
+   "example": "Der Bus kommt in fünf Minuten.",
+   "exampleTranslation": "O ônibus vem em cinco minutos."
+  },
+  {
+   "front": "Viertel vor",
+   "back": "quinze para",
+   "example": "Es ist Viertel vor neun.",
+   "exampleTranslation": "São quinze para as nove."
+  },
+  {
+   "front": "Viertel nach",
+   "back": "e quinze",
+   "example": "Der Film beginnt um Viertel nach acht.",
+   "exampleTranslation": "O filme começa às oito e quinze."
+  },
+  {
+   "front": "Wie spät ist es?",
+   "back": "Que horas são?",
+   "example": "Entschuldigung, wie spät ist es?",
+   "exampleTranslation": "Com licença, que horas são?"
+  },
+  {
+   "front": "um wie viel Uhr",
+   "back": "a que horas",
+   "example": "Um wie viel Uhr musst du gehen?",
+   "exampleTranslation": "A que horas você tem que ir?"
+  },
+  {
+   "front": "der Vormittag, -e",
+   "back": "o fim da manhã",
+   "example": "Am Vormittag muss ich arbeiten.",
+   "exampleTranslation": "De manhã tenho que trabalhar."
+  },
+  {
+   "front": "der Mittag, -e",
+   "back": "o meio-dia",
+   "example": "Am Mittag kann ich nicht.",
+   "exampleTranslation": "Ao meio-dia não posso."
+  },
+  {
+   "front": "der Nachmittag, -e",
+   "back": "a tarde",
+   "example": "Am Nachmittag will sie Sport machen.",
+   "exampleTranslation": "À tarde ela quer fazer esporte."
+  },
+  {
+   "front": "die Mitternacht",
+   "back": "a meia-noite",
+   "example": "Der Zug fährt um Mitternacht.",
+   "exampleTranslation": "O trem parte à meia-noite."
+  },
+  {
+   "front": "der Alltag",
+   "back": "o dia a dia",
+   "example": "Mein Alltag ist ziemlich ruhig.",
+   "exampleTranslation": "Meu dia a dia é bem tranquilo."
+  },
+  {
+   "front": "der Feierabend, -e",
+   "back": "o fim do expediente",
+   "example": "Um sechs Uhr habe ich Feierabend.",
+   "exampleTranslation": "Às seis termino o expediente."
+  },
+  {
+   "front": "die Pause, -n",
+   "back": "a pausa, o intervalo",
+   "example": "Wir müssen jetzt eine Pause machen.",
+   "exampleTranslation": "Temos que fazer uma pausa agora."
+  },
+  {
+   "front": "der Kalender, -",
+   "back": "o calendário, a agenda",
+   "example": "Der Termin steht im Kalender.",
+   "exampleTranslation": "O compromisso está na agenda."
+  },
+  {
+   "front": "die Verabredung, -en",
+   "back": "o encontro marcado",
+   "example": "Heute Abend habe ich eine Verabredung.",
+   "exampleTranslation": "Hoje à noite tenho um encontro marcado."
+  },
+  {
+   "front": "früh",
+   "back": "cedo",
+   "example": "Ich muss morgen früh ins Büro.",
+   "exampleTranslation": "Amanhã cedo tenho que ir ao escritório."
+  },
+  {
+   "front": "spät",
+   "back": "tarde",
+   "example": "Es ist schon spät.",
+   "exampleTranslation": "Já é tarde."
+  },
+  {
+   "front": "pünktlich",
+   "back": "pontual",
+   "example": "Du musst pünktlich sein.",
+   "exampleTranslation": "Você tem que ser pontual."
+  },
+  {
+   "front": "zuerst",
+   "back": "primeiro",
+   "example": "Zuerst will ich duschen.",
+   "exampleTranslation": "Primeiro quero tomar banho."
+  },
+  {
+   "front": "danach",
+   "back": "depois disso",
+   "example": "Danach trinke ich einen Kaffee.",
+   "exampleTranslation": "Depois disso tomo um café."
+  },
+  {
+   "front": "täglich",
+   "back": "diariamente",
+   "example": "Ich lerne täglich zwanzig Minuten.",
+   "exampleTranslation": "Estudo vinte minutos por dia."
+  },
+  {
+   "front": "meistens",
+   "back": "na maioria das vezes",
+   "example": "Meistens koche ich am Abend.",
+   "exampleTranslation": "Na maioria das vezes cozinho à noite."
+  },
+  {
+   "front": "selten",
+   "back": "raramente",
+   "example": "Er kommt selten zu spät.",
+   "exampleTranslation": "Ele raramente chega atrasado."
+  },
+  {
+   "front": "nächste Woche",
+   "back": "semana que vem",
+   "example": "Nächste Woche kann ich kommen.",
+   "exampleTranslation": "Semana que vem posso ir."
+  },
+  {
+   "front": "übermorgen",
+   "back": "depois de amanhã",
+   "example": "Übermorgen darf ich zu Hause bleiben.",
+   "exampleTranslation": "Depois de amanhã posso ficar em casa."
+  },
+  {
+   "front": "duschen",
+   "back": "tomar banho",
+   "example": "Ich dusche immer am Morgen.",
+   "exampleTranslation": "Sempre tomo banho de manhã."
+  },
+  {
+   "front": "frühstücken",
+   "back": "tomar café da manhã",
+   "example": "Wir frühstücken um sieben Uhr.",
+   "exampleTranslation": "Tomamos café da manhã às sete."
+  },
+  {
+   "front": "putzen",
+   "back": "limpar, faxinar",
+   "example": "Am Samstag muss ich die Küche putzen.",
+   "exampleTranslation": "No sábado tenho que limpar a cozinha."
+  },
+  {
+   "front": "dürfen (darf)",
+   "back": "poder, ter permissão",
+   "example": "Darf ich hier parken?",
+   "exampleTranslation": "Posso estacionar aqui?"
+  },
+  {
+   "front": "sollen (soll)",
+   "back": "dever (a pedido de alguém)",
+   "example": "Ich soll um neun Uhr da sein.",
+   "exampleTranslation": "Devo estar lá às nove."
+  },
+  {
+   "front": "frei haben",
+   "back": "estar de folga",
+   "example": "Am Freitag habe ich frei.",
+   "exampleTranslation": "Na sexta estou de folga."
+  },
+  {
+   "front": "Zeit haben",
+   "back": "ter tempo",
+   "example": "Hast du morgen Zeit?",
+   "exampleTranslation": "Você tem tempo amanhã?"
+  }
+ ]
+}
