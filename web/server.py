@@ -2,7 +2,8 @@
 
 Só biblioteca padrão. Dois grupos de rotas:
   /api/...  usado pelo site. Não confere login: quem confere é o proxy na frente (Authentik).
-  /app/...  usado pelo app Android, com o código de pareamento em "Authorization: Bearer".
+  /app/...  usado pelo app Android, com o código de pareamento em "X-Idiomas-Code"
+               (o "Authorization" fica livre para o login do proxy da frente).
 
 O servidor não entende o progresso. Ele guarda um documento JSON com um número de revisão e só aceita
 uma gravação feita em cima da revisão atual; quem junta as mudanças dos dois lados é cada cliente.
@@ -163,8 +164,8 @@ def make_handler(store, files, auth_header="", base=""):
         def allowed(self, path):
             """Confere o acesso de cada grupo de rotas. Responde e devolve False se não puder."""
             if path.startswith("/app/"):
-                given = self.headers.get("Authorization", "")
-                if hmac.compare_digest(given.encode(), f"Bearer {store.token}".encode()):
+                given = self.headers.get("X-Idiomas-Code", "")
+                if hmac.compare_digest(given.encode(), store.token.encode()):
                     return True
                 self.fail(401, "Código de pareamento inválido.")
                 return False

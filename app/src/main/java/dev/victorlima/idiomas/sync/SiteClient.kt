@@ -14,12 +14,20 @@ import kotlinx.serialization.json.JsonPrimitive
 import java.io.IOException
 import java.net.HttpURLConnection
 import java.net.URL
+import java.util.Base64
 import java.util.UUID
 
-/** A conversa com o servidor do site. Sem nada do Android, para ser testada contra o servidor de verdade. */
-class SiteClient(private val url: String, private val code: String) {
+/**
+ * A conversa com o servidor do site. O código de pareamento vai num cabeçalho próprio, porque o Authentik lê o
+ * "Authorization": nele vai [login], no formato "usuário:senha de app". Sem nada do Android, para ser testada contra o servidor
+ * de verdade.
+ */
+class SiteClient(private val url: String, private val code: String, private val login: String = "") {
     /** Um erro que tentar de novo não resolve sozinho, com a mensagem pronta para a tela. */
-    class Problem(message: String) : Exception(message)
+    open class Problem(message: String) : Exception(message)
+
+    /** Um login na frente do site (o Authentik) barrou o pedido: falta o usuário e a senha de app, ou não valem. */
+    class LoginNeeded(message: String) : Problem(message)
 
     /** Busca, junta e envia. [sync] lê e grava o progresso e o estado da sincronização numa transação só. */
     suspend fun exchange(sync: suspend ((SyncState) -> SyncState) -> SyncState) {
@@ -44,6 +52,10 @@ class SiteClient(private val url: String, private val code: String) {
         throw Problem("O site está mudando ao mesmo tempo. Tento de novo depois.")
     }
 
+    private fun loginNeeded() = LoginNeeded(
+        if (login.isBlank()) "O site fica atrás do Authentik: informe o usuário e uma senha de app." else "O Authentik não aceitou o usuário ou a senha de app.",
+    )
+
     /** Devolve o corpo da resposta, ou null se o progresso mudou do outro lado (409). */
     private suspend fun http(method: String, body: String? = null): String? = withContext(Dispatchers.IO) {
         val c = URL("$url/app/state").openConnection() as HttpURLConnection
@@ -51,7 +63,8 @@ class SiteClient(private val url: String, private val code: String) {
             c.requestMethod = method
             c.instanceFollowRedirects = false
             c.connectTimeout = 10_000; c.readTimeout = 20_000
-            c.setRequestProperty("Authorization", "Bearer $code")
+            c.setRequestProperty("X-Idiomas-Code", code)
+            if (login.isNotBlank()) c.setRequestProperty("Authorization", "Basic " + Base64.getEncoder().encodeToString(login.toByteArray()))
             if (body != null) {
                 c.doOutput = true
                 c.setRequestProperty("Content-Type", "application/json")
@@ -60,8 +73,12 @@ class SiteClient(private val url: String, private val code: String) {
             when (val status = c.responseCode) {
                 200 -> c.inputStream.use { it.readBytes().decodeToString() }
                 409 -> null
-                401 -> throw Problem("O código não vale mais. No site, abra Ajustes e ligue o app de novo.")
-                in 300..399, 403 -> throw Problem("O login do servidor barrou o app. O caminho /app/ precisa ficar fora do Authentik.")
+                // O servidor do site responde JSON com "erro"; o login da frente, não.
+                401 -> if (c.errorStream?.use { it.readBytes().decodeToString() }.orEmpty().startsWith("{\"erro\"")) {
+                    throw Problem("O código não vale mais. No site, abra Ajustes e ligue o app de novo.")
+                } else throw loginNeeded()
+                in 300..399 -> throw loginNeeded()
+                403 -> throw LoginNeeded("Esse usuário não tem acesso ao site no Authentik.")
                 in 500..599 -> throw IOException("erro $status")
                 else -> throw Problem("O site respondeu com erro $status.")
             }

@@ -161,6 +161,7 @@ export function settingsPage(app) {
           h("p.muted", "Neste celular, toque em Ligar o app. Em outro aparelho, abra o app em Configurações › Site e digite o endereço e o código."),
           h("div", h("a.btn.primary", { href: `idiomas://parear?url=${encodeURIComponent(url)}&codigo=${encodeURIComponent(code)}` }, icon("phone"), "Ligar o app")),
           h("label.labeled", h("span", "Endereço"), h("input", { readOnly: true, value: url })), h("label.labeled", h("span", "Código"), h("input", { readOnly: true, value: code })),
+          h("p.muted.small", "Se o app pedir usuário e senha de app, crie a senha no Authentik, em Configurações › Tokens e senhas de aplicativo. A sua senha normal não serve."),
           h("p.muted.small", "Quem tem o código lê e muda o seu progresso. Se ele vazar, gere outro: o app para de sincronizar até receber o novo."),
           h("div", button("Gerar outro código", async () => {
             try { show((await app.api("api/pairing", { method: "POST", headers: { "Content-Type": "application/json" }, body: "{}" })).token); toast("Código novo. O antigo não vale mais."); } catch { toast("Não consegui gerar o código agora."); }

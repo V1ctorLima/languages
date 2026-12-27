@@ -6,6 +6,7 @@ import dev.victorlima.idiomas.data.SyncState
 import kotlinx.coroutines.runBlocking
 import org.junit.After
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
 import org.junit.Assert.assertThrows
 import org.junit.Before
 import org.junit.Rule
@@ -17,7 +18,8 @@ import java.net.ServerSocket
 /** Dois aparelhos conversando com o servidor de verdade (web/server.py). */
 class SiteClientTest {
     @get:Rule val tmp = TemporaryFolder()
-    private lateinit var server: Process
+    private val processes = mutableListOf<Process>()
+    private var port = 0
     private lateinit var url: String
 
     private class Device(var state: SyncState = SyncState(Progress(), SyncMeta())) {
@@ -28,19 +30,25 @@ class SiteClientTest {
     }
 
     @Before fun start() {
-        val port = ServerSocket(0).use { it.localPort }
+        port = freePort()
         url = "http://127.0.0.1:$port/estudar"
-        server = ProcessBuilder("python3", File("../web/server.py").path)
-            .apply { environment() += mapOf("PORT" to "$port", "DATA_DIR" to tmp.root.path, "BASE_PATH" to "/estudar") }
-            .redirectErrorStream(true).redirectOutput(tmp.newFile("log")).start()
+        launch(port, listOf("../web/server.py"), mapOf("PORT" to "$port", "DATA_DIR" to tmp.root.path, "BASE_PATH" to "/estudar"))
+    }
+
+    private fun freePort() = ServerSocket(0).use { it.localPort }
+
+    private fun launch(port: Int, command: List<String>, env: Map<String, String> = emptyMap()) {
+        val log = tmp.newFile("log$port")
+        processes += ProcessBuilder(listOf("python3") + command).apply { environment() += env }
+            .redirectErrorStream(true).redirectOutput(log).start()
         repeat(100) {
             if (runCatching { java.net.Socket("127.0.0.1", port).close() }.isSuccess) return
             Thread.sleep(100)
         }
-        error("o servidor não subiu: " + File(tmp.root, "log").readText())
+        error("o servidor não subiu: " + log.readText())
     }
 
-    @After fun stop() { server.destroy() }
+    @After fun stop() { processes.forEach { it.destroy() } }
 
     @Test fun twoDevicesEndUpEqual() {
         val client = SiteClient(url, File(tmp.root, "token").readText())
@@ -53,6 +61,24 @@ class SiteClientTest {
     }
 
     @Test fun wrongCodeIsRefused() {
-        assertThrows(SiteClient.Problem::class.java) { Device().sync(SiteClient(url, "errado")) }
+        val e = assertThrows(SiteClient.Problem::class.java) { Device().sync(SiteClient(url, "errado")) }
+        assertFalse(e is SiteClient.LoginNeeded)
+    }
+
+    @Test fun passesTheLoginInFrontWithAnAppPassword() {
+        val front = freePort()
+        launch(front, listOf("../web/tests/login_proxy.py", "$front", "$port", "victor:senha"))
+        val address = "http://127.0.0.1:$front/estudar"
+        val code = File(tmp.root, "token").readText()
+        val a = Device(); val b = Device()
+        a.study(10)
+        assertThrows(SiteClient.LoginNeeded::class.java) { a.sync(SiteClient(address, code)) }
+        assertThrows(SiteClient.LoginNeeded::class.java) { a.sync(SiteClient(address, code, "victor:outra")) }
+        // Com o login certo, quem recusa é o site, por causa do código.
+        val e = assertThrows(SiteClient.Problem::class.java) { a.sync(SiteClient(address, "errado", "victor:senha")) }
+        assertFalse(e is SiteClient.LoginNeeded)
+        a.sync(SiteClient(address, code, "victor:senha"))
+        b.sync(SiteClient(url, code))
+        assertEquals(10, b.state.progress.minutes["d"])
     }
 }
