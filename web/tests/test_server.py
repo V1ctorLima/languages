@@ -71,7 +71,7 @@ class ServerTest(unittest.TestCase):
     def test_app_needs_token_and_rotation_revokes(self):
         self.assertEqual(self.call("GET", "/app/state")[0], 401)
         token = json.loads(self.call("GET", "/api/pairing")[1])["token"]
-        head = {"Authorization": f"Bearer {token}"}
+        head = {"X-Idiomas-Code": token}
         self.assertEqual(self.call("GET", "/app/state", headers=head)[0], 200)
         self.assertEqual(self.call("GET", "/app/pairing", headers=head)[0], 404)
         self.assertEqual(self.call("POST", "/api/pairing", {})[0], 200)

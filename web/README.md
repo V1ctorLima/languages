@@ -14,7 +14,7 @@ A regra está em `site/js/merge.js` e em `app/.../data/ProgressMerge.kt`, e as d
 `tests/merge-cases.json`. O mesmo vale para a agenda dos cartões (`tests/srs-cases.json`).
 
 O servidor não confere o login do site: ele confia no proxy da frente e, por isso, só deve ouvir em `127.0.0.1`.
-Em `/app/` quem confere é ele, com o código que o site mostra em Ajustes › App Android.
+Em `/app/` ele também exige o código que o site mostra em Configurações › App Android.
 
 ## Instalar
 
@@ -26,13 +26,12 @@ Ouve em `127.0.0.1:8095`. O volume `idiomas-dados` tem `state.json`, o código (
 últimos 30 dias de uso em `backups/`. Vale incluir no backup do NAS.
 
 No Caddy, dentro do endereço do Kiez, antes da rota geral. O servidor já entende o prefixo `/estudar`, então não o
-retire. `/estudar/app/` fica **fora** do Authentik, porque o app Android não passa pela tela de login:
+retire. Tudo fica atrás do Authentik:
 
 ```caddyfile
 @estudar path /estudar /estudar/*
 handle @estudar {
-	@site not path /estudar/app/*
-	forward_auth @site <authentik> {
+	forward_auth <authentik> {
 		# as mesmas linhas usadas no Kiez
 	}
 	reverse_proxy 127.0.0.1:8095
@@ -42,8 +41,19 @@ handle @estudar {
 Se o `forward_auth` copia o cabeçalho `X-Authentik-Username`, ponha `IDIOMAS_AUTH_HEADER=X-Authentik-Username` no
 `.env`: assim o site recusa um pedido que chegar sem passar pelo login.
 
-Para conferir: sem login, `/estudar/` desvia para o Authentik, `/estudar/api/state` também, e `/estudar/app/state`
-responde 401.
+Para conferir: sem login, `/estudar/`, `/estudar/api/state` e `/estudar/app/state` desviam para o Authentik.
+
+### O app atrás do Authentik
+
+O app não passa pela tela de login. Ele manda o usuário e uma **senha de app** em `Authorization: Basic`, e o código
+de pareamento em `X-Idiomas-Code`. Do lado do Authentik:
+
+1. No provedor de proxy, "Intercept header authentication" fica ligado (é o padrão).
+2. Crie a senha de app nas configurações do seu usuário, em Credentials › Tokens and App passwords › New App Password.
+   A senha normal não serve. Escolha a validade em "Expires on": quando ela vence, o app volta a pedir uma nova.
+
+Para conferir: `curl -u usuario:senha-de-app https://…/estudar/app/state` responde 401 com `{"erro": …}`, que é o site
+pedindo o código. Se desviar ou responder 401 sem esse texto, quem barrou foi o Authentik.
 
 ## Rodar no computador
 
