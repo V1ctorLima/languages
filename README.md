@@ -21,6 +21,11 @@ Cada push na branch padrão gera uma release `v0.1.N` com o `idiomas.apk` pelo G
 | **Trilha** | As 8 primeiras semanas por idioma, com testes mensais, simulado e a prova. |
 | **Progresso** | Sequência de dias, minutos, tarefas por idioma e as notas dos checks, prontas para copiar para o `notas.json`. |
 
+## No navegador
+
+A pasta [`web/`](web) tem o site com as mesmas lições e cartões, para rodar num servidor em casa. Com o app ligado a ele
+(Configurações › Site), o progresso é o mesmo nos dois.
+
 ## Lições
 
 As lições ficam em [`content/`](content), um arquivo por idioma e semana (`de-week01.json`, `en-week01.json`).

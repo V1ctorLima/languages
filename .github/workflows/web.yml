@@ -1,0 +1,59 @@
+name: Site
+
+on:
+  push:
+    paths: [web/**, content/**, .dockerignore, .github/workflows/web.yml]
+  pull_request:
+    paths: [web/**, content/**, .dockerignore, .github/workflows/web.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Testes do servidor e das regras
+        run: |
+          python3 -m unittest web/tests/test_server.py
+          node --test web/tests/core.test.js
+          node web/tests/make-srs-cases.js
+          git diff --exit-code web/tests/srs-cases.json
+      - name: O contêiner sobe e o site funciona no navegador
+        run: |
+          docker compose -f web/docker-compose.yml up -d --build --wait --wait-timeout 120
+          npm install --prefix /tmp/pw playwright@1.56
+          npx --prefix /tmp/pw playwright install --with-deps chromium
+          NODE_PATH=/tmp/pw/node_modules node web/tests/smoke.js http://localhost:8095/
+
+  publicar:
+    needs: conferir
+    if: github.event_name != 'pull_request' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@v5
+      - uses: docker/setup-buildx-action@v3
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ github.token }}
+      - uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: web/Dockerfile
+          platforms: linux/amd64,linux/arm64
+          push: true
+          provenance: false
+          tags: |
+            ghcr.io/v1ctorlima/idiomas-web:latest
+            ghcr.io/v1ctorlima/idiomas-web:1.${{ github.run_number }}
+          labels: org.opencontainers.image.source=https://github.com/${{ github.repository }}
