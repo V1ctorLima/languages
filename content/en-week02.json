@@ -1,0 +1,1355 @@
+{
+  "language": "en",
+  "week": 2,
+  "title": "Alternativas para good, bad, big, nice",
+  "theme": "Tema: Avaliar lugares e produtos.",
+  "hours": "cerca de 5h",
+  "tts": "en-US",
+  "start": "2027-01-11",
+  "materials": [
+    {
+      "title": "3 resenhas: um livro, um restaurante e um produto (por exemplo, da seção Culture da The Economist)",
+      "url": "https://www.economist.com/culture"
+    },
+    {
+      "title": "2 episódios de podcast: The Intelligence ou Hidden Brain",
+      "url": "https://www.economist.com/podcasts"
+    },
+    {
+      "title": "Sábado: um vídeo de review de produto, com Language Reactor e YouGlish",
+      "url": "https://www.languagereactor.com/"
+    },
+    {
+      "title": "Banco de palavras: 18 itens novos na semana, na revisão do app",
+      "url": null
+    }
+  ],
+  "genericWords": [
+    "good",
+    "bad",
+    "big",
+    "nice",
+    "very",
+    "really",
+    "great",
+    "amazing",
+    "interesting",
+    "thing",
+    "things",
+    "get",
+    "got",
+    "a lot of"
+  ],
+  "targetWords": [
+    "outstanding",
+    "top-notch",
+    "well-crafted",
+    "worthwhile",
+    "worth every penny",
+    "live up to",
+    "lives up to",
+    "lived up to",
+    "mediocre",
+    "underwhelming",
+    "shoddy",
+    "overpriced",
+    "fall short",
+    "falls short",
+    "fell short",
+    "spacious",
+    "vast",
+    "hefty",
+    "charming",
+    "cozy",
+    "cosy",
+    "inviting",
+    "delightful"
+  ],
+  "days": [
+    {
+      "date": "2027-01-11",
+      "label": "Seg",
+      "title": "Segunda, 11 de janeiro",
+      "focus": "Coletar 15–20 itens do tema e entender cada um",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Coletar 15–20 itens do tema e entender cada um",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Quatro palavras fazem quase todo o trabalho quando a gente avalia algo: <b>good, bad, big, nice</b>. Aqui estão 18 trocas. Vire cada cartão e diga em voz alta um lugar ou produto que combine com ele."
+            },
+            {
+              "type": "heading",
+              "text": "Em vez de good"
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "outstanding",
+                  "meaning": "excepcional, muito acima da média"
+                },
+                {
+                  "term": "top-notch",
+                  "meaning": "de primeira (informal)"
+                },
+                {
+                  "term": "well-crafted",
+                  "meaning": "bem-feito, com capricho"
+                },
+                {
+                  "term": "worthwhile",
+                  "meaning": "que vale o tempo ou o esforço"
+                },
+                {
+                  "term": "worth every penny",
+                  "meaning": "que vale cada centavo"
+                },
+                {
+                  "term": "live up to (expectations)",
+                  "meaning": "estar à altura (das expectativas)"
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Em vez de bad"
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "mediocre",
+                  "meaning": "medíocre, sem graça"
+                },
+                {
+                  "term": "underwhelming",
+                  "meaning": "que decepciona, abaixo do esperado"
+                },
+                {
+                  "term": "shoddy",
+                  "meaning": "malfeito, de má qualidade"
+                },
+                {
+                  "term": "overpriced",
+                  "meaning": "caro demais pelo que oferece"
+                },
+                {
+                  "term": "fall short of",
+                  "meaning": "ficar aquém de"
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Em vez de big"
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "spacious",
+                  "meaning": "espaçoso (lugares)"
+                },
+                {
+                  "term": "vast",
+                  "meaning": "vasto, imenso"
+                },
+                {
+                  "term": "hefty",
+                  "meaning": "salgado, pesado (preço, multa, peso)"
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Em vez de nice"
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "charming",
+                  "meaning": "encantador, com charme"
+                },
+                {
+                  "term": "cozy",
+                  "meaning": "aconchegante (cosy no inglês britânico)"
+                },
+                {
+                  "term": "inviting",
+                  "meaning": "convidativo"
+                },
+                {
+                  "term": "delightful",
+                  "meaning": "delicioso, encantador (experiência)"
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "id": "en02-1m",
+              "items": [
+                {
+                  "prompt": "The hotel cost $400 a night and the towels had holes. It was ___.",
+                  "options": [
+                    "overpriced",
+                    "worthwhile",
+                    "spacious"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Everyone praised the film, but I nearly fell asleep. It was ___.",
+                  "options": [
+                    "hefty",
+                    "underwhelming",
+                    "inviting"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "The handle broke after two days. That is ___ workmanship.",
+                  "options": [
+                    "shoddy",
+                    "charming",
+                    "vast"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Low lights, armchairs, a fireplace: such a ___ little bar.",
+                  "options": [
+                    "mediocre",
+                    "hefty",
+                    "cozy"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "The laptop was expensive, but I use it ten hours a day. It was ___.",
+                  "options": [
+                    "overpriced",
+                    "worth every penny",
+                    "underwhelming"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Ten of us fit easily in the living room. It is really ___.",
+                  "options": [
+                    "spacious",
+                    "shoddy",
+                    "top-notch"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "when": "Fim do dia",
+          "minutes": 20,
+          "title": "Artigo 1: Avaliar lugares e produtos",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Artigo 1 de 3: uma resenha de livro.</b> Leia inteiro sem parar. Só depois marque o que você entende mas não diria, e mande tudo num lote só para a IA. Responda de memória: qual é o veredito, quais são os 2 argumentos e o que o autor critica."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Economist: Culture",
+                  "url": "https://www.economist.com/culture"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Extraia até 5 itens com o filtro “eu usaria isso para avaliar alguma coisa?”"
+            },
+            {
+              "type": "form",
+              "id": "en02-1x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-12",
+      "label": "Ter",
+      "title": "Terça, 12 de janeiro",
+      "focus": "Registro, colocações e erro típico de quem fala português",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Registro, colocações e erro típico de quem fala português",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Registro:</b> dá para escrever num relatório ou só falar com um amigo?"
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "<b>neutro ou formal</b>",
+                  "outstanding, worthwhile, mediocre, spacious, vast, fall short of"
+                ],
+                [
+                  "<b>conversa e resenha</b>",
+                  "well-crafted, underwhelming, overpriced, charming, cozy, inviting, delightful"
+                ],
+                [
+                  "<b>informal</b>",
+                  "top-notch, shoddy, worth every penny, hefty (preço)"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Colocações que andam juntas:</b> outstanding <b>service</b> · a well-crafted <b>story</b> · a worthwhile <b>investment</b> · live up to <b>the hype</b> · fall short of <b>expectations</b> · shoddy <b>workmanship</b> · a hefty <b>price tag</b> · a vast <b>selection</b> · a charming <b>neighborhood</b> · an inviting <b>atmosphere</b>"
+            },
+            {
+              "type": "text",
+              "html": "<b>Erros típicos de quem fala português</b> (o ✗ marca o erro):"
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "✗ very outstanding",
+                  "<b>absolutely</b> outstanding (já é extremo, não aceita very)"
+                ],
+                [
+                  "✗ It worths the price",
+                  "It <b>is worth</b> the price"
+                ],
+                [
+                  "✗ worth to visit",
+                  "worth <b>visiting</b>"
+                ],
+                [
+                  "✗ an expensive price",
+                  "a <b>high</b> price / a <b>hefty</b> price tag"
+                ],
+                [
+                  "✗ It didn’t correspond to my expectations",
+                  "It <b>didn’t live up to</b> my expectations"
+                ]
+              ]
+            },
+            {
+              "type": "choice",
+              "id": "en02-2m",
+              "items": [
+                {
+                  "prompt": "The museum is worth ___.",
+                  "options": [
+                    "to visit",
+                    "visiting",
+                    "visit"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "The food was ___ outstanding.",
+                  "options": [
+                    "very",
+                    "a lot",
+                    "absolutely"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "The sequel didn’t live ___ the hype.",
+                  "options": [
+                    "up to",
+                    "up for",
+                    "to"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "The battery life falls short ___ what they promised.",
+                  "options": [
+                    "from",
+                    "of",
+                    "to"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "It comes with a ___ price tag.",
+                  "options": [
+                    "hefty",
+                    "spacious",
+                    "vast"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "The store has a ___ selection of teas.",
+                  "options": [
+                    "spacious",
+                    "hefty",
+                    "vast"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "Relatório formal: “The training proved ___.”",
+                  "options": [
+                    "worthwhile",
+                    "top-notch",
+                    "worth every penny"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "It ___ every penny.",
+                  "options": [
+                    "worths",
+                    "is worth",
+                    "is worthwhile"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pod",
+          "when": "Deslocamento",
+          "minutes": 20,
+          "title": "Podcast sem legenda (The Intelligence ou Hidden Brain)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Sem legenda e sem pausar. Anote 2 expressões que alguém usa para elogiar ou criticar."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Intelligence (The Economist: podcasts)",
+                  "url": "https://www.economist.com/podcasts"
+                },
+                {
+                  "title": "Hidden Brain",
+                  "url": "https://hiddenbrain.org/"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en02-2p",
+              "fields": [
+                "Expressão 1",
+                "Expressão 2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sha",
+          "when": "Quando sobrar",
+          "minutes": 10,
+          "title": "Shadowing",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Ouça uma vez. Depois fale junto com o áudio, imitando ritmo e entonação, 3 vezes."
+            },
+            {
+              "type": "audio",
+              "text": "I had walked past this café a hundred times before I finally went in. From the outside, it looks mediocre at best. Inside, though, it’s surprisingly spacious, with an inviting smell of fresh bread. The coffee was outstanding, and the staff were delightful. My only complaint? The cakes are a little overpriced. Still, I’ve been back three times this week, so make of that what you will.",
+              "translation": null
+            },
+            {
+              "type": "text",
+              "html": "Prefere áudio nativo? Use 1 min do podcast ou do vídeo da semana."
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-13",
+      "label": "Qua",
+      "title": "Quarta, 13 de janeiro",
+      "focus": "2 frases suas com cada item",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "2 frases suas com cada item",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Escreva 2 frases com cada item, sobre lugares e produtos que você conhece de verdade. Em 10 minutos cabem uns 8 itens: comece pelos que você mais usaria. Os outros ficam para sexta."
+            },
+            {
+              "type": "text",
+              "html": "Uma frase boa mostra o porquê: <i>The chairs look shoddy: one leg is already loose.</i>"
+            },
+            {
+              "type": "write",
+              "id": "en02-3w",
+              "minWords": 80,
+              "placeholder": "The restaurant near my office is overpriced: …",
+              "detect": true
+            },
+            {
+              "type": "prompt",
+              "title": "Correção da naturalidade",
+              "text": "Sou B2 de inglês e quero chegar ao C1. Avalie a naturalidade destas frases sobre lugares e produtos: para cada uma, diga se um nativo diria assim, qual colocação soaria melhor e por quê, em uma linha. Não reescreva o texto inteiro.\n\n[cole as frases aqui]"
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "when": "Fim do dia",
+          "minutes": 20,
+          "title": "Artigo 2: Avaliar lugares e produtos",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Artigo 2 de 3: uma crítica de restaurante.</b> Leia inteiro sem parar. Só depois marque o que você entende mas não diria, e mande tudo num lote só para a IA. Responda de memória: qual é o veredito, quais são os 2 argumentos e o que o autor critica."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Guardian: críticas de Grace Dent",
+                  "url": "https://www.theguardian.com/profile/gracedent"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Extraia até 5 itens com o filtro “eu usaria isso para avaliar alguma coisa?”"
+            },
+            {
+              "type": "form",
+              "id": "en02-3x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-14",
+      "label": "Qui",
+      "title": "Quinta, 14 de janeiro",
+      "focus": "Criar os seus cartões",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Criar os seus cartões",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Frente: a palavra genérica e o sentido em português. Verso: a <b>sua</b> frase de ontem, com lacuna no item novo. Nada entra no banco sem frase. Trocas da mesma palavra não entram no mesmo dia, para não se confundirem."
+            },
+            {
+              "type": "text",
+              "html": "Exemplo: <b>Frente</b> “bad (abaixo do esperado)” · <b>Verso</b> “The new phone was u_______: same camera, higher price.”"
+            },
+            {
+              "type": "addcards",
+              "hint": "Frente: palavra genérica + sentido. Verso: a sua frase com lacuna."
+            }
+          ]
+        },
+        {
+          "id": "pod",
+          "when": "Deslocamento",
+          "minutes": 20,
+          "title": "Podcast sem legenda (The Intelligence ou Hidden Brain)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Mesmo protocolo de terça: sem legenda, sem pausar, 2 expressões. Se terça foi The Intelligence, hoje experimente Hidden Brain."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Intelligence (The Economist: podcasts)",
+                  "url": "https://www.economist.com/podcasts"
+                },
+                {
+                  "title": "Hidden Brain",
+                  "url": "https://hiddenbrain.org/"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en02-4p",
+              "fields": [
+                "Expressão 1",
+                "Expressão 2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sha",
+          "when": "Quando sobrar",
+          "minutes": 10,
+          "title": "Shadowing",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Ouça uma vez. Depois fale junto com o áudio, imitando ritmo e entonação, 3 vezes."
+            },
+            {
+              "type": "audio",
+              "text": "These headphones come with a hefty price tag, so my expectations were high. Do they live up to the hype? Mostly, yes. The sound is outstanding, and the case is beautifully well-crafted. The app, however, falls short. It’s slow, it’s confusing, and it crashed twice in one afternoon. Are they worth every penny? If you travel every week, absolutely. If you don’t, wait for a sale.",
+              "translation": null
+            },
+            {
+              "type": "text",
+              "html": "Prefere áudio nativo? Use 1 min do podcast ou do vídeo da semana."
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-15",
+      "label": "Sex",
+      "title": "Sexta, 15 de janeiro",
+      "focus": "Revisão do banco",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Revisão do banco",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões primeiro. Depois diga em voz alta uma frase nova com cada cartão que você errou, e complete as que faltaram na quarta."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            },
+            {
+              "type": "fill",
+              "id": "en02-5a",
+              "items": [
+                {
+                  "prompt": "Bem-feito: a w___ story with a clever ending.",
+                  "answers": [
+                    "well-crafted"
+                  ]
+                },
+                {
+                  "prompt": "Ficou aquém: The service f___ of our expectations. (2 palavras)",
+                  "answers": [
+                    "fell short"
+                  ]
+                },
+                {
+                  "prompt": "Convidativo: The lobby has a warm, i___ atmosphere.",
+                  "answers": [
+                    "inviting"
+                  ]
+                },
+                {
+                  "prompt": "De primeira: Their customer support is t___.",
+                  "answers": [
+                    "top-notch",
+                    "top notch"
+                  ]
+                },
+                {
+                  "prompt": "Que vale o esforço: It was a long trip, but a w___ one.",
+                  "answers": [
+                    "worthwhile"
+                  ]
+                },
+                {
+                  "prompt": "Encantador: a c___ little town by the river.",
+                  "answers": [
+                    "charming"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "when": "Fim do dia",
+          "minutes": 20,
+          "title": "Artigo 3: Avaliar lugares e produtos",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Artigo 3 de 3: um review de produto.</b> Leia inteiro sem parar. Só depois marque o que você entende mas não diria, e mande tudo num lote só para a IA. Responda de memória: qual é o veredito, quais são os 2 argumentos e o que o autor critica."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Wirecutter (The New York Times)",
+                  "url": "https://www.nytimes.com/wirecutter/"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Extraia até 5 itens com o filtro “eu usaria isso para avaliar alguma coisa?”"
+            },
+            {
+              "type": "form",
+              "id": "en02-5x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sha",
+          "when": "Quando sobrar",
+          "minutes": 10,
+          "title": "Shadowing",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Ouça uma vez. Depois fale junto com o áudio, imitando ritmo e entonação, 3 vezes."
+            },
+            {
+              "type": "audio",
+              "text": "We booked the apartment because the photos were charming. In person, it was a different story. The living room was cozy, I’ll give them that, but the furniture was shoddy and the shower was, let’s say, underwhelming. To be fair, the location is top-notch, and the host was delightful. Would I stay there again? For half the price, perhaps.",
+              "translation": null
+            },
+            {
+              "type": "text",
+              "html": "Prefere áudio nativo? Use 1 min do podcast ou do vídeo da semana."
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-16",
+      "label": "Sáb",
+      "title": "Sábado, 16 de janeiro",
+      "focus": "Vídeo, conversa com 8 itens e texto de 250 palavras",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "vid",
+          "when": "Bloco de 1h",
+          "minutes": 20,
+          "title": "Sessão de vídeo: um vídeo de review de produto",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Escolha um review de produto de 10 a 15 min, de algo que você compraria. Teste: se você entende 60 a 80% dos 2 primeiros minutos sem legenda, é o nível certo. Assista primeiro sem legenda; depois com o Language Reactor, pausando no que não entendeu. Cada item novo vai para o YouGlish, para ouvir 3 nativos usando."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Language Reactor",
+                  "url": "https://www.languagereactor.com/"
+                },
+                {
+                  "title": "YouGlish",
+                  "url": "https://youglish.com/"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en02-6v",
+              "fields": [
+                "Item novo 1",
+                "Item novo 2",
+                "Item novo 3",
+                "Item novo 4"
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Feche com uma frase sua por item:"
+            },
+            {
+              "type": "write",
+              "id": "en02-6s",
+              "minWords": 20,
+              "placeholder": "",
+              "detect": true
+            }
+          ]
+        },
+        {
+          "id": "conv",
+          "when": "Bloco de 1h",
+          "minutes": 20,
+          "title": "Conversa por voz: avaliar um lugar ou produto, com 8 itens",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Escolha um lugar ou produto e os 8 itens obrigatórios. Deixe a lista à vista."
+            },
+            {
+              "type": "form",
+              "id": "en02-6i",
+              "fields": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5",
+                "6",
+                "7",
+                "8"
+              ]
+            },
+            {
+              "type": "prompt",
+              "title": "Prompt da conversa",
+              "text": "Vamos conversar em inglês por 10 minutos. Você está pensando em ir a um lugar (ou comprar um produto) que eu conheço, e é difícil de convencer. Pergunte o que eu acho, uma pergunta de cada vez, e discorde de mim pelo menos duas vezes. Eu preciso usar estes 8 itens: [cole os 8]. No fim, diga quais eu usei corretamente, quais soaram artificiais e quantas vezes eu ainda disse good, bad, big, nice, very e really."
+            },
+            {
+              "type": "numbers",
+              "id": "en02-6n",
+              "fields": [
+                "Itens usados corretamente (de 8)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "txt",
+          "when": "Bloco de 1h",
+          "minutes": 20,
+          "title": "Texto de 250 palavras: review de um restaurante",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Escreva sem IA: um review de um restaurante que você conhece. A página marca os itens da semana que você usou e as palavras genéricas que ainda aparecem. Esse texto é usado no check de domingo."
+            },
+            {
+              "type": "text",
+              "html": "<b>Estrutura:</b> 1. a primeira impressão · 2. a comida · 3. o serviço e o preço · 4. para quem você recomenda, e para quem não."
+            },
+            {
+              "type": "write",
+              "id": "en02-6w",
+              "minWords": 250,
+              "placeholder": "I had walked past the place for years before…",
+              "detect": true
+            },
+            {
+              "type": "prompt",
+              "title": "Correção com a rubrica",
+              "text": "Corrija este review de restaurante de 250 palavras (meu nível: B2, meta C1). Dê nota de 0 a 5 em conteúdo, adequação ao gênero, organização e língua. Depois liste: erros de gramática, colocações pouco naturais e cada palavra genérica que poderia ser mais precisa. Uma linha por item; não reescreva o texto inteiro.\n\n[cole o texto aqui]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-17",
+      "label": "Dom",
+      "title": "Domingo, 17 de janeiro",
+      "focus": "Leitura longa e check semanal",
+      "evaluation": true,
+      "blocks": [
+        {
+          "id": "long",
+          "when": "Leitura longa",
+          "minutes": 40,
+          "title": "Artigo longo e coleta de palavras",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Um texto de 2.000 palavras ou mais: uma resenha longa ou um ensaio sobre arte, comida ou tecnologia. Leia inteiro antes de marcar. Colete até 5 itens."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Economist: Culture",
+                  "url": "https://www.economist.com/culture"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en02-7x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Sem olhar, resuma o texto em 3 frases:"
+            },
+            {
+              "type": "write",
+              "id": "en02-7y",
+              "minWords": 40,
+              "placeholder": "The author argues that…",
+              "detect": true
+            }
+          ]
+        },
+        {
+          "id": "check",
+          "when": "Check semanal",
+          "minutes": 20,
+          "title": "Check da semana 2 (20 min, sem consulta)",
+          "parts": [
+            {
+              "type": "timer",
+              "id": "en02-7t",
+              "seconds": [
+                1200
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Uso: 15 itens da semana (6 min). Complete a palavra."
+            },
+            {
+              "type": "fill",
+              "id": "en02-7g",
+              "items": [
+                {
+                  "prompt": "The view from the top was absolutely o___.",
+                  "answers": [
+                    "outstanding"
+                  ]
+                },
+                {
+                  "prompt": "Ten dollars for a coffee? This place is o___.",
+                  "answers": [
+                    "overpriced"
+                  ]
+                },
+                {
+                  "prompt": "After all that hype, the show was u___.",
+                  "answers": [
+                    "underwhelming"
+                  ]
+                },
+                {
+                  "prompt": "The kitchen is s___ enough for six people.",
+                  "answers": [
+                    "spacious"
+                  ]
+                },
+                {
+                  "prompt": "The repair came with a h___ price tag.",
+                  "answers": [
+                    "hefty"
+                  ]
+                },
+                {
+                  "prompt": "The shelf collapsed: s___ workmanship.",
+                  "answers": [
+                    "shoddy"
+                  ]
+                },
+                {
+                  "prompt": "The course was hard, but thoroughly w___.",
+                  "answers": [
+                    "worthwhile"
+                  ]
+                },
+                {
+                  "prompt": "The hotel didn’t live ___ our expectations. (2 palavras)",
+                  "answers": [
+                    "up to"
+                  ]
+                },
+                {
+                  "prompt": "The results fell ___ our target. (2 palavras)",
+                  "answers": [
+                    "short of"
+                  ]
+                },
+                {
+                  "prompt": "It cost a fortune, but it was worth every p___.",
+                  "answers": [
+                    "penny"
+                  ]
+                },
+                {
+                  "prompt": "The food was neither good nor awful, just m___.",
+                  "answers": [
+                    "mediocre"
+                  ]
+                },
+                {
+                  "prompt": "The library has a v___ collection of maps.",
+                  "answers": [
+                    "vast"
+                  ]
+                },
+                {
+                  "prompt": "We curled up by the fire in a c___ cabin.",
+                  "answers": [
+                    "cozy",
+                    "cosy"
+                  ]
+                },
+                {
+                  "prompt": "It’s a w___ novel: not one wasted sentence.",
+                  "answers": [
+                    "well-crafted",
+                    "well crafted"
+                  ]
+                },
+                {
+                  "prompt": "We spent a d___ afternoon in the garden.",
+                  "answers": [
+                    "delightful"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Revisão espaçada: 5 itens da semana 1 (2 min)"
+            },
+            {
+              "type": "fill",
+              "id": "en02-7s",
+              "items": [
+                {
+                  "prompt": "The team will c___ a survey in March. (2 palavras)",
+                  "answers": [
+                    "carry out"
+                  ]
+                },
+                {
+                  "prompt": "Losing the client was a serious s___.",
+                  "answers": [
+                    "setback"
+                  ]
+                },
+                {
+                  "prompt": "Good lighting is c___ for a video call.",
+                  "answers": [
+                    "crucial"
+                  ]
+                },
+                {
+                  "prompt": "The survey r___ that most users never open the menu.",
+                  "answers": [
+                    "reveals",
+                    "revealed"
+                  ]
+                },
+                {
+                  "prompt": "We received n___ requests for this feature.",
+                  "answers": [
+                    "numerous"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Conversa de 3 min com a IA (5 min)"
+            },
+            {
+              "type": "text",
+              "html": "Use a voz. Peça a nota logo depois e anote de 0 a 5 em cada critério."
+            },
+            {
+              "type": "prompt",
+              "title": "Prompt da conversa avaliada",
+              "text": "Você é examinador do Cambridge C1 Advanced, parte Speaking. Converse comigo em inglês por 3 minutos sobre lugares e produtos que valeram ou não o preço. Uma pergunta de cada vez, com pelo menos uma que me peça para comparar e outra que me peça para especular. No fim, dê nota de 0 a 5 em: gramática, vocabulário, discurso, pronúncia e interação, com uma linha de justificativa e um exemplo meu para cada uma. Se não conseguir avaliar a pronúncia pelo áudio, diga isso em vez de dar nota."
+            },
+            {
+              "type": "timer",
+              "id": "en02-7f",
+              "seconds": [
+                180
+              ]
+            },
+            {
+              "type": "numbers",
+              "id": "en02-7n",
+              "fields": [
+                "Gramática (0 a 5)",
+                "Vocabulário (0 a 5)",
+                "Discurso (0 a 5)",
+                "Pronúncia (0 a 5)",
+                "Interação (0 a 5)"
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Leitura C1: 1 texto, 6 perguntas (6 min)"
+            },
+            {
+              "type": "text",
+              "html": "Online ratings were supposed to make us better shoppers. Instead of trusting a glossy advertisement, we could rely on the honest verdict of thousands of strangers. Two decades on, the system has become a victim of its own success. When nearly every restaurant, hairdresser and toaster scores 4.6 out of five, the number tells us almost nothing."
+            },
+            {
+              "type": "text",
+              "html": "Part of the problem is social. On platforms where buyer and seller actually meet, a harsh rating feels like a personal insult, so customers round up. Drivers are awarded five stars simply for arriving. Anything less has come to signify disaster, which leaves no room for the merely decent. People with moderate opinions, meanwhile, rarely bother to write at all, and so the delighted and the furious are left to speak for everyone else."
+            },
+            {
+              "type": "text",
+              "html": "Money makes matters worse. A small rise in a restaurant’s average can fill tables on a quiet night, and the temptation to buy praise is correspondingly strong. Platforms do remove fake reviews, but the fakes are cheap to produce and increasingly hard to spot."
+            },
+            {
+              "type": "text",
+              "html": "It would be a mistake, however, to give up on reviews altogether. The trick is to stop reading them as votes and start reading them as testimony. A score is an average of people whose tastes you do not know; a paragraph reveals who is speaking. If a reviewer complains that a bar was “far too quiet”, someone in search of a peaceful drink has just found the perfect place. The complaint is more useful than the praise precisely because it is specific."
+            },
+            {
+              "type": "text",
+              "html": "This is also what professional critics have always understood. The good ones do not merely announce whether a meal was worth the money. They describe it closely enough for readers to disagree with them. You may finish a scathing review quite certain that you would love the restaurant, and in that case the critic has not failed; she has done her job."
+            },
+            {
+              "type": "text",
+              "html": "So the next time you are tempted to leave five stars and move on, resist. Say what you ordered, what surprised you and what you would skip. Strangers will not learn what you are worth as a judge, but they may learn whether to trust you. That is more than any number has ever told them."
+            },
+            {
+              "type": "choice",
+              "id": "en02-7r",
+              "items": [
+                {
+                  "prompt": "Why does the writer call the rating system “a victim of its own success”?",
+                  "options": [
+                    "Too few people use it nowadays.",
+                    "Scores are so uniformly high that they no longer inform.",
+                    "Advertisers have taken control of it."
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "According to the text, what does a rating below five stars now suggest?",
+                  "options": [
+                    "That something went badly wrong.",
+                    "That the service was decent.",
+                    "That the customer is honest."
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Who is under-represented in online reviews?",
+                  "options": [
+                    "People who loved the product.",
+                    "People who were angry.",
+                    "People with moderate views."
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "What point does the “far too quiet” example make?",
+                  "options": [
+                    "Negative reviews are usually unfair.",
+                    "A specific complaint can help a reader with different tastes.",
+                    "Bars should be described by professionals."
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "What does the writer say about good critics?",
+                  "options": [
+                    "They give readers enough detail to form their own view.",
+                    "They avoid discussing value for money.",
+                    "They fail when readers disagree with them."
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "In this text, “scathing” is closest in meaning to",
+                  "options": [
+                    "detailed",
+                    "careless",
+                    "severely critical"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Palavras genéricas no texto de sábado"
+            },
+            {
+              "type": "wordstats",
+              "source": "en02-6w"
+            },
+            {
+              "type": "summary",
+              "groups": [
+                {
+                  "label": "Uso do vocabulário",
+                  "ids": [
+                    "en02-7g",
+                    "en02-7s"
+                  ]
+                },
+                {
+                  "label": "Leitura",
+                  "ids": [
+                    "en02-7r"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
