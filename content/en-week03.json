@@ -1,0 +1,1308 @@
+{
+  "language": "en",
+  "week": 3,
+  "title": "Verbos precisos no lugar de get, do, make",
+  "theme": "Tema: Explicar processos.",
+  "hours": "cerca de 5h",
+  "tts": "en-US",
+  "start": "2027-01-18",
+  "materials": [
+    {
+      "title": "3 explainers da The Economist",
+      "url": "https://www.economist.com/the-economist-explains"
+    },
+    {
+      "title": "2 episódios de podcast: The Intelligence ou Hidden Brain",
+      "url": "https://www.economist.com/podcasts"
+    },
+    {
+      "title": "Sábado: um vídeo de ciência ou engenharia, com Language Reactor e YouGlish",
+      "url": "https://www.languagereactor.com/"
+    },
+    {
+      "title": "Banco de palavras: 18 itens novos na semana, na revisão do app",
+      "url": null
+    }
+  ],
+  "genericWords": [
+    "get",
+    "got",
+    "getting",
+    "do",
+    "did",
+    "does",
+    "doing",
+    "make",
+    "made",
+    "making",
+    "very",
+    "really"
+  ],
+  "targetWords": [
+    "acquire",
+    "acquiring",
+    "retrieve",
+    "retrieving",
+    "gather",
+    "undergo",
+    "conduct",
+    "perform",
+    "monitor",
+    "ensure",
+    "ensuring",
+    "adjust",
+    "generate",
+    "generating",
+    "trigger",
+    "yield",
+    "assemble",
+    "assembling",
+    "convert",
+    "extract",
+    "refine",
+    "refining",
+    "enable",
+    "enabling",
+    "eliminate",
+    "eliminating"
+  ],
+  "days": [
+    {
+      "date": "2027-01-18",
+      "label": "Seg",
+      "title": "Segunda, 18 de janeiro",
+      "focus": "Coletar 15–20 itens do tema e entender cada um",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Coletar 15–20 itens do tema e entender cada um",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Get, do e make</b> cabem em qualquer frase, e por isso não dizem quase nada. Para explicar um processo, troque pelo verbo exato. São 18 trocas."
+            },
+            {
+              "type": "text",
+              "html": "Vire cada cartão e diga em voz alta o que se faz com aquele verbo no seu trabalho: <i>We retrieve the data from…</i>"
+            },
+            {
+              "type": "heading",
+              "text": "Em vez de get"
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "acquire",
+                  "meaning": "adquirir (habilidade, empresa, bem)"
+                },
+                {
+                  "term": "retrieve",
+                  "meaning": "recuperar, buscar de volta"
+                },
+                {
+                  "term": "gather",
+                  "meaning": "reunir, coletar"
+                },
+                {
+                  "term": "undergo",
+                  "meaning": "passar por (mudança, cirurgia, teste)"
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Em vez de do"
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "conduct",
+                  "meaning": "conduzir, realizar (pesquisa, entrevista)"
+                },
+                {
+                  "term": "perform",
+                  "meaning": "realizar, desempenhar"
+                },
+                {
+                  "term": "monitor",
+                  "meaning": "monitorar"
+                },
+                {
+                  "term": "ensure",
+                  "meaning": "garantir, assegurar"
+                },
+                {
+                  "term": "adjust",
+                  "meaning": "ajustar"
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Em vez de make"
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "generate",
+                  "meaning": "gerar"
+                },
+                {
+                  "term": "trigger",
+                  "meaning": "desencadear"
+                },
+                {
+                  "term": "yield",
+                  "meaning": "render, produzir (resultado)"
+                },
+                {
+                  "term": "assemble",
+                  "meaning": "montar"
+                },
+                {
+                  "term": "convert",
+                  "meaning": "converter, transformar"
+                },
+                {
+                  "term": "extract",
+                  "meaning": "extrair"
+                },
+                {
+                  "term": "refine",
+                  "meaning": "refinar, aperfeiçoar"
+                },
+                {
+                  "term": "enable",
+                  "meaning": "permitir, possibilitar"
+                },
+                {
+                  "term": "eliminate",
+                  "meaning": "eliminar"
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "id": "en03-1m",
+              "items": [
+                {
+                  "prompt": "We need to ___ information from all the teams before Friday.",
+                  "options": [
+                    "gather",
+                    "undergo",
+                    "trigger"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "The patient will ___ surgery next week.",
+                  "options": [
+                    "perform",
+                    "undergo",
+                    "acquire"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "One spark can ___ an explosion.",
+                  "options": [
+                    "ensure",
+                    "retrieve",
+                    "trigger"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "The app ___ speech into text.",
+                  "options": [
+                    "converts",
+                    "gathers",
+                    "monitors"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "We ___ the draft three times until every sentence worked.",
+                  "options": [
+                    "extracted",
+                    "refined",
+                    "yielded"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "I ___ my old photos from a broken hard drive.",
+                  "options": [
+                    "assembled",
+                    "triggered",
+                    "retrieved"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "when": "Fim do dia",
+          "minutes": 20,
+          "title": "Artigo 1: Explicar processos",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Artigo 1 de 3: um explainer de economia ou política.</b> Leia inteiro sem parar. Só depois marque o que você entende mas não diria, e mande tudo num lote só para a IA. Responda de memória: qual pergunta o texto responde, quais são os passos do processo e o que o autor deixa em aberto."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Economist explains",
+                  "url": "https://www.economist.com/the-economist-explains"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Extraia até 5 itens com o filtro “eu usaria isso para explicar como algo funciona?”"
+            },
+            {
+              "type": "form",
+              "id": "en03-1x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-19",
+      "label": "Ter",
+      "title": "Terça, 19 de janeiro",
+      "focus": "Registro, colocações e erro típico de quem fala português",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Registro, colocações e erro típico de quem fala português",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Registro:</b> dá para escrever num relatório ou só falar com um colega?"
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "<b>formal ou técnico</b>",
+                  "acquire, retrieve, undergo, conduct, yield, extract"
+                ],
+                [
+                  "<b>neutro, serve para tudo</b>",
+                  "gather, perform, monitor, ensure, adjust, generate, trigger, assemble, convert, refine, enable, eliminate"
+                ],
+                [
+                  "<b>na conversa</b>",
+                  "get, do e make continuam naturais: <i>Did you get my message?</i>"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Colocações que andam juntas:</b> acquire <b>a skill</b> · retrieve <b>data</b> · gather <b>evidence</b> · undergo <b>treatment</b> · conduct <b>an interview</b> · perform <b>a task</b> · monitor <b>progress</b> · adjust <b>the settings</b> · generate <b>revenue</b> · trigger <b>an alarm</b> · yield <b>results</b> · extract <b>value</b> · eliminate <b>waste</b>"
+            },
+            {
+              "type": "text",
+              "html": "<b>Erros típicos de quem fala português</b> (o ✗ marca o erro):"
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "✗ make a research",
+                  "<b>conduct / do</b> research (sem artigo, sem plural)"
+                ],
+                [
+                  "✗ do a question",
+                  "<b>ask</b> a question"
+                ],
+                [
+                  "✗ It enables to work faster",
+                  "It enables <b>us</b> to work faster (sempre com objeto)"
+                ],
+                [
+                  "✗ ensure that will work",
+                  "ensure that <b>it</b> will work"
+                ],
+                [
+                  "✗ convert in PDF",
+                  "convert <b>into / to</b> PDF"
+                ],
+                [
+                  "✗ realize the experiment (= fazer)",
+                  "<b>conduct</b> the experiment (realize = perceber)"
+                ]
+              ]
+            },
+            {
+              "type": "choice",
+              "id": "en03-2m",
+              "items": [
+                {
+                  "prompt": "The new system enables ___ from home.",
+                  "options": [
+                    "to work",
+                    "staff to work",
+                    "working"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "They ___ a survey of 2,000 drivers.",
+                  "options": [
+                    "made",
+                    "conducted",
+                    "realized"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "The trial has yielded promising ___.",
+                  "options": [
+                    "results",
+                    "alarms",
+                    "settings"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Water is converted ___ steam.",
+                  "options": [
+                    "in",
+                    "into",
+                    "at"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Please ensure that ___ switched off.",
+                  "options": [
+                    "the lights are",
+                    "are the lights",
+                    "lights be"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "The building is ___ major repairs.",
+                  "options": [
+                    "performing",
+                    "acquiring",
+                    "undergoing"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "Chat informal: \"Did you ___ my email?\"",
+                  "options": [
+                    "get",
+                    "acquire",
+                    "retrieve"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Motion ___ the alarm.",
+                  "options": [
+                    "conducts",
+                    "refines",
+                    "triggers"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pod",
+          "when": "Deslocamento",
+          "minutes": 20,
+          "title": "Podcast sem legenda (The Intelligence ou Hidden Brain)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Sem legenda e sem pausar. Anote 2 verbos que alguém usa para explicar como algo funciona."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Intelligence (The Economist: podcasts)",
+                  "url": "https://www.economist.com/podcasts"
+                },
+                {
+                  "title": "Hidden Brain",
+                  "url": "https://hiddenbrain.org/"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en03-2p",
+              "fields": [
+                "Expressão 1",
+                "Expressão 2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sha",
+          "when": "Quando sobrar",
+          "minutes": 10,
+          "title": "Shadowing",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Ouça uma vez. Depois fale junto com o áudio, imitando ritmo e entonação, 3 vezes."
+            },
+            {
+              "type": "audio",
+              "text": "Have you ever wondered how noise-cancelling headphones work? Tiny microphones monitor the sound around you. A chip then generates a second sound wave, which is the exact opposite of the first. When the two meet, they eliminate each other, and all you hear is silence. Well, almost. Steady noise, like an engine, is easy. A crying baby, unfortunately, is not.",
+              "translation": null
+            },
+            {
+              "type": "text",
+              "html": "Prefere áudio nativo? Use 1 min do podcast ou do vídeo da semana."
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-20",
+      "label": "Qua",
+      "title": "Quarta, 20 de janeiro",
+      "focus": "2 frases suas com cada item",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "2 frases suas com cada item",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Escreva 2 frases com cada item, sobre um processo que você conhece de verdade. Em 10 minutos cabem uns 8 itens: comece pelos que você mais usaria. Os outros ficam para sexta."
+            },
+            {
+              "type": "text",
+              "html": "Uma frase boa diz o passo e o motivo: <i>We monitor the server at night because most failures happen then.</i>"
+            },
+            {
+              "type": "write",
+              "id": "en03-3w",
+              "minWords": 80,
+              "placeholder": "Every morning, the system gathers…",
+              "detect": true
+            },
+            {
+              "type": "prompt",
+              "title": "Correção da naturalidade",
+              "text": "Sou B2 de inglês e quero chegar ao C1. Avalie a naturalidade destas frases (sobre um processo que você conhece de verdade): para cada uma, diga se um nativo diria assim, qual colocação soaria melhor e por quê, em uma linha. Não reescreva o texto inteiro.\n\n[cole as frases aqui]"
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "when": "Fim do dia",
+          "minutes": 20,
+          "title": "Artigo 2: Explicar processos",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Artigo 2 de 3: um explainer de ciência.</b> Leia inteiro sem parar. Só depois marque o que você entende mas não diria, e mande tudo num lote só para a IA. Responda de memória: o que acontece primeiro, o que isso provoca e qual é o resultado."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Economist: Science and technology",
+                  "url": "https://www.economist.com/science-and-technology"
+                },
+                {
+                  "title": "Quanta Magazine",
+                  "url": "https://www.quantamagazine.org/"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Extraia até 5 itens com o filtro “eu usaria isso para explicar como algo funciona?”"
+            },
+            {
+              "type": "form",
+              "id": "en03-3x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-21",
+      "label": "Qui",
+      "title": "Quinta, 21 de janeiro",
+      "focus": "Criar os seus cartões",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Criar os seus cartões",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Frente: o sentido em português. Verso: a <b>sua</b> frase de ontem, com lacuna no item novo. Nada entra no banco sem frase. Itens de sentido parecido não entram no mesmo dia, para não se confundirem."
+            },
+            {
+              "type": "text",
+              "html": "Exemplo: <b>Frente</b> “passar por (mudança, teste)” · <b>Verso</b> “Every new release has to u_______ two weeks of testing.”"
+            },
+            {
+              "type": "addcards",
+              "hint": "Frente: sentido em português. Verso: a sua frase com lacuna."
+            }
+          ]
+        },
+        {
+          "id": "pod",
+          "when": "Deslocamento",
+          "minutes": 20,
+          "title": "Podcast sem legenda (The Intelligence ou Hidden Brain)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Mesmo protocolo de terça: sem legenda, sem pausar, 2 expressões. Tente ouvir como a pessoa liga um passo ao outro: <i>which in turn…, once that happens…</i>"
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Intelligence (The Economist: podcasts)",
+                  "url": "https://www.economist.com/podcasts"
+                },
+                {
+                  "title": "Hidden Brain",
+                  "url": "https://hiddenbrain.org/"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en03-4p",
+              "fields": [
+                "Expressão 1",
+                "Expressão 2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sha",
+          "when": "Quando sobrar",
+          "minutes": 10,
+          "title": "Shadowing",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Ouça uma vez. Depois fale junto com o áudio, imitando ritmo e entonação, 3 vezes."
+            },
+            {
+              "type": "audio",
+              "text": "Making chocolate begins with a surprise: fresh cocoa beans don’t taste of chocolate at all. First, they undergo several days of fermentation, which triggers the chemical changes that create the flavour. Then they’re dried, roasted and ground into a paste. Machines extract some of the fat, and the rest is refined for hours, sometimes days, until your tongue can no longer feel a single grain.",
+              "translation": null
+            },
+            {
+              "type": "text",
+              "html": "Prefere áudio nativo? Use 1 min do podcast ou do vídeo da semana."
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-22",
+      "label": "Sex",
+      "title": "Sexta, 22 de janeiro",
+      "focus": "Revisão do banco",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Revisão do banco",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões primeiro. Depois diga em voz alta uma frase nova com cada cartão que você errou, e complete as que faltaram na quarta."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            },
+            {
+              "type": "fill",
+              "id": "en03-5a",
+              "items": [
+                {
+                  "prompt": "Double-check the address to e___ that it arrives.",
+                  "answers": [
+                    "ensure"
+                  ]
+                },
+                {
+                  "prompt": "They c___ interviews with fifty former employees last month.",
+                  "answers": [
+                    "conducted"
+                  ]
+                },
+                {
+                  "prompt": "The new seeds y___ twice as much grain.",
+                  "answers": [
+                    "yield"
+                  ]
+                },
+                {
+                  "prompt": "The machine is used to e___ oil from seeds.",
+                  "answers": [
+                    "extract"
+                  ]
+                },
+                {
+                  "prompt": "The wind farm g___ enough power for a small town.",
+                  "answers": [
+                    "generates"
+                  ]
+                },
+                {
+                  "prompt": "Good planning can e___ most delays.",
+                  "answers": [
+                    "eliminate"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "when": "Fim do dia",
+          "minutes": 20,
+          "title": "Artigo 3: Explicar processos",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Artigo 3 de 3: como se faz um objeto do dia a dia.</b> Leia inteiro sem parar. Só depois marque o que você entende mas não diria, e mande tudo num lote só para a IA. Responda de memória: quais são as etapas, quais materiais entram e onde o processo costuma falhar."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Economist explains",
+                  "url": "https://www.economist.com/the-economist-explains"
+                },
+                {
+                  "title": "BBC Future",
+                  "url": "https://www.bbc.com/future"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Extraia até 5 itens com o filtro “eu usaria isso para explicar o meu trabalho?”"
+            },
+            {
+              "type": "form",
+              "id": "en03-5x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sha",
+          "when": "Quando sobrar",
+          "minutes": 10,
+          "title": "Shadowing",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Ouça uma vez. Depois fale junto com o áudio, imitando ritmo e entonação, 3 vezes."
+            },
+            {
+              "type": "audio",
+              "text": "Here’s how we handle a complaint. First, we gather the facts, and I mean facts, not opinions. Next, someone retrieves the order history. If the mistake is ours, we adjust the bill the same day. Finally, once a month, we conduct a short review to refine the process. It isn’t glamorous, but it has cut complaints by half.",
+              "translation": null
+            },
+            {
+              "type": "text",
+              "html": "Prefere áudio nativo? Use 1 min do podcast ou do vídeo da semana."
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-23",
+      "label": "Sáb",
+      "title": "Sábado, 23 de janeiro",
+      "focus": "Vídeo, conversa com 8 itens e texto de 250 palavras",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "vid",
+          "when": "Bloco de 1h",
+          "minutes": 20,
+          "title": "Sessão de vídeo: um vídeo de ciência ou engenharia que explica um processo",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Escolha um vídeo de ciência ou engenharia, de 10 a 15 min, que explica como algo funciona. Teste: se você entende 60 a 80% dos 2 primeiros minutos sem legenda, é o nível certo. Assista primeiro sem legenda; depois com o Language Reactor, pausando no que não entendeu. Cada item novo vai para o YouGlish, para ouvir 3 nativos usando."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Language Reactor",
+                  "url": "https://www.languagereactor.com/"
+                },
+                {
+                  "title": "YouGlish",
+                  "url": "https://youglish.com/"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en03-6v",
+              "fields": [
+                "Item novo 1",
+                "Item novo 2",
+                "Item novo 3",
+                "Item novo 4"
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Feche com uma frase sua por item:"
+            },
+            {
+              "type": "write",
+              "id": "en03-6s",
+              "minWords": 20,
+              "placeholder": "",
+              "detect": true
+            }
+          ]
+        },
+        {
+          "id": "conv",
+          "when": "Bloco de 1h",
+          "minutes": 20,
+          "title": "Conversa por voz: explicar um processo do trabalho, com 8 itens",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Escolha um processo do seu trabalho que um leigo não entenderia e os 8 itens obrigatórios. Deixe a lista à vista."
+            },
+            {
+              "type": "form",
+              "id": "en03-6i",
+              "fields": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5",
+                "6",
+                "7",
+                "8"
+              ]
+            },
+            {
+              "type": "prompt",
+              "title": "Prompt da conversa",
+              "text": "Vamos conversar em inglês por 10 minutos. Você é um colega novo, curioso e sem conhecimento técnico, e eu vou explicar um processo do meu trabalho. Interrompa quando algo não ficar claro, pergunte 'e se isso falhar?' pelo menos duas vezes e, no fim, repita o processo com as suas palavras, com um erro de propósito para eu corrigir. Eu preciso usar estes 8 itens: [cole os 8]. No fim, diga quais eu usei corretamente, quais soaram artificiais e quantas vezes eu disse palavras genéricas (get, do, make, very e really)."
+            },
+            {
+              "type": "numbers",
+              "id": "en03-6n",
+              "fields": [
+                "Itens usados corretamente (de 8)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "txt",
+          "when": "Bloco de 1h",
+          "minutes": 20,
+          "title": "Texto de 250 palavras: e-mail formal pedindo algo",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>E-mail formal pedindo algo:</b> escreva ao gerente de uma empresa pedindo acesso a dados, uma visita técnica ou uma extensão de prazo. Escreva sem IA. A página marca os itens da semana que você usou e as palavras genéricas que ainda aparecem."
+            },
+            {
+              "type": "text",
+              "html": "<b>Estrutura:</b> 1. quem você é e o que pede, já na primeira frase · 2. por que precisa e como vai usar · 3. o que facilita o sim (prazo, confidencialidade, custo zero) · 4. o próximo passo, com data."
+            },
+            {
+              "type": "write",
+              "id": "en03-6w",
+              "minWords": 250,
+              "placeholder": "Dear Ms Whitfield, I am writing to request…",
+              "detect": true
+            },
+            {
+              "type": "prompt",
+              "title": "Correção com a rubrica",
+              "text": "Corrija este texto em inglês: e-mail formal de pedido, cerca de 250 palavras (meu nível: B2, meta C1). Dê nota de 0 a 5 em conteúdo, adequação ao gênero, organização e língua. Depois liste: erros de gramática, colocações pouco naturais e cada palavra genérica que poderia ser mais precisa. Uma linha por item; não reescreva o texto inteiro.\n\n[cole o texto aqui]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-24",
+      "label": "Dom",
+      "title": "Domingo, 24 de janeiro",
+      "focus": "Leitura longa e check semanal",
+      "evaluation": true,
+      "blocks": [
+        {
+          "id": "long",
+          "when": "Leitura longa",
+          "minutes": 40,
+          "title": "Artigo longo e coleta de palavras",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Um texto de 2.000 palavras ou mais que explica como algo complexo funciona. Leia inteiro antes de marcar. Colete até 5 itens."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Quanta Magazine",
+                  "url": "https://www.quantamagazine.org/"
+                },
+                {
+                  "title": "The Economist: Science and technology",
+                  "url": "https://www.economist.com/science-and-technology"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en03-7x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Sem olhar, resuma o texto em 3 frases:"
+            },
+            {
+              "type": "write",
+              "id": "en03-7y",
+              "minWords": 40,
+              "placeholder": "The author argues that…",
+              "detect": true
+            }
+          ]
+        },
+        {
+          "id": "check",
+          "when": "Check semanal",
+          "minutes": 20,
+          "title": "Check da semana 3 (20 min, sem consulta)",
+          "parts": [
+            {
+              "type": "timer",
+              "id": "en03-7t",
+              "seconds": [
+                1200
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Uso: 15 itens da semana (6 min). Complete a frase."
+            },
+            {
+              "type": "fill",
+              "id": "en03-7g",
+              "items": [
+                {
+                  "prompt": "The researchers g___ samples from forty rivers last summer.",
+                  "answers": [
+                    "gathered"
+                  ]
+                },
+                {
+                  "prompt": "The museum a___ the painting at an auction last year.",
+                  "answers": [
+                    "acquired"
+                  ]
+                },
+                {
+                  "prompt": "She keeps trying to r___ her technique.",
+                  "answers": [
+                    "refine"
+                  ]
+                },
+                {
+                  "prompt": "The university will c___ a study on sleep.",
+                  "answers": [
+                    "conduct"
+                  ]
+                },
+                {
+                  "prompt": "We had to a___ the recipe because the oven was hotter.",
+                  "answers": [
+                    "adjust"
+                  ]
+                },
+                {
+                  "prompt": "The station will u___ major renovation next spring.",
+                  "answers": [
+                    "undergo"
+                  ]
+                },
+                {
+                  "prompt": "The phones are designed here but a___ abroad.",
+                  "answers": [
+                    "assembled"
+                  ]
+                },
+                {
+                  "prompt": "These rules e___ that everyone is treated fairly.",
+                  "answers": [
+                    "ensure"
+                  ]
+                },
+                {
+                  "prompt": "They c___ the old factory into flats in 2019.",
+                  "answers": [
+                    "converted"
+                  ]
+                },
+                {
+                  "prompt": "The announcement g___ a lot of media interest last week.",
+                  "answers": [
+                    "generated"
+                  ]
+                },
+                {
+                  "prompt": "A single tweet t___ the whole crisis last year.",
+                  "answers": [
+                    "triggered"
+                  ]
+                },
+                {
+                  "prompt": "Months of negotiation finally y___ an agreement.",
+                  "answers": [
+                    "yielded"
+                  ]
+                },
+                {
+                  "prompt": "Surgeons p___ the operation in under an hour yesterday.",
+                  "answers": [
+                    "performed"
+                  ]
+                },
+                {
+                  "prompt": "Divers r___ the box from the bottom of the lake yesterday.",
+                  "answers": [
+                    "retrieved"
+                  ]
+                },
+                {
+                  "prompt": "It is hard to e___ a clear answer from that report.",
+                  "answers": [
+                    "extract"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Revisão espaçada: 5 itens de semanas antigas (2 min)"
+            },
+            {
+              "type": "fill",
+              "id": "en03-7s",
+              "items": [
+                {
+                  "prompt": "The photos r___ how much the glacier has shrunk.",
+                  "answers": [
+                    "reveal"
+                  ]
+                },
+                {
+                  "prompt": "Nobody r___ any concerns at the meeting.",
+                  "answers": [
+                    "raised"
+                  ]
+                },
+                {
+                  "prompt": "I sent it back: the stitching was s___.",
+                  "answers": [
+                    "shoddy"
+                  ]
+                },
+                {
+                  "prompt": "A w___ email gets a reply.",
+                  "answers": [
+                    "well-crafted",
+                    "well crafted"
+                  ]
+                },
+                {
+                  "prompt": "Why settle for a m___ coffee when there's a great place next door?",
+                  "answers": [
+                    "mediocre"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Conversa de 3 min com a IA (5 min)"
+            },
+            {
+              "type": "text",
+              "html": "Use a voz. Peça a nota logo depois e anote de 0 a 5 em cada critério."
+            },
+            {
+              "type": "prompt",
+              "title": "Prompt da conversa avaliada",
+              "text": "Você é examinador do Cambridge C1 Advanced, parte Speaking. Converse comigo em inglês por 3 minutos sobre como as coisas são feitas e como a tecnologia muda processos. Uma pergunta de cada vez, com pelo menos uma que me peça para comparar e outra que me peça para especular. No fim, dê nota de 0 a 5 em: gramática, vocabulário, discurso, pronúncia e interação, com uma linha de justificativa e um exemplo meu para cada uma. Se não conseguir avaliar a pronúncia pelo áudio, diga isso em vez de dar nota."
+            },
+            {
+              "type": "timer",
+              "id": "en03-7f",
+              "seconds": [
+                180
+              ]
+            },
+            {
+              "type": "numbers",
+              "id": "en03-7n",
+              "fields": [
+                "Gramática (0 a 5)",
+                "Vocabulário (0 a 5)",
+                "Discurso (0 a 5)",
+                "Pronúncia (0 a 5)",
+                "Interação (0 a 5)"
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Escuta: 3 min de podcast real (6 min)"
+            },
+            {
+              "type": "text",
+              "html": "Escolha um episódio que você ainda não ouviu e que tenha <b>transcrição</b>. Antes de ouvir, copie <b>sem ler</b> o trecho de 3 minutos e peça as perguntas. Ouça duas vezes, no máximo, e só então responda."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Hidden Brain",
+                  "url": "https://hiddenbrain.org/"
+                },
+                {
+                  "title": "NPR: podcasts com transcrição",
+                  "url": "https://www.npr.org/podcasts/"
+                }
+              ]
+            },
+            {
+              "type": "prompt",
+              "title": "Gerar as 5 perguntas",
+              "text": "Esta é a transcrição de um trecho de 3 minutos de podcast. Escreva 5 perguntas de compreensão em inglês no estilo do Cambridge C1 Listening, com 3 opções cada: uma sobre a ideia principal, duas sobre detalhes, uma sobre a opinião de quem fala e uma sobre o sentido de uma expressão. Não mostre o gabarito nem cite a transcrição. Espere as minhas respostas e só então corrija, com a frase que prova cada uma.\n\n[cole a transcrição aqui, sem ler]"
+            },
+            {
+              "type": "form",
+              "id": "en03-7l",
+              "fields": [
+                "Resposta 1",
+                "Resposta 2",
+                "Resposta 3",
+                "Resposta 4",
+                "Resposta 5"
+              ]
+            },
+            {
+              "type": "numbers",
+              "id": "en03-7ln",
+              "fields": [
+                "Escuta: acertos (de 5)"
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Palavras genéricas no texto de sábado"
+            },
+            {
+              "type": "wordstats",
+              "source": "en03-6w"
+            },
+            {
+              "type": "summary",
+              "groups": [
+                {
+                  "label": "Uso do vocabulário",
+                  "ids": [
+                    "en03-7g",
+                    "en03-7s"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

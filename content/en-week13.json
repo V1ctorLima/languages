@@ -1,0 +1,2410 @@
+{
+  "language": "en",
+  "week": 13,
+  "title": "Revisão do banco de palavras e teste de vocabulário",
+  "theme": "Tema: Fechar o T1.",
+  "hours": "cerca de 5h",
+  "tts": "en-US",
+  "start": "2027-03-29",
+  "materials": [
+    {
+      "title": "1 artigo longo",
+      "url": "https://aeon.co/essays"
+    },
+    {
+      "title": "2 episódios de podcast: The Intelligence ou Hidden Brain",
+      "url": "https://www.economist.com/podcasts"
+    },
+    {
+      "title": "Sábado: um vídeo livre, com Language Reactor e YouGlish",
+      "url": "https://www.languagereactor.com/"
+    },
+    {
+      "title": "Banco de palavras: 15 itens novos e os 5 mais fracos do simulado",
+      "url": null
+    }
+  ],
+  "genericWords": [
+    "good",
+    "bad",
+    "big",
+    "nice",
+    "very",
+    "really",
+    "thing",
+    "things",
+    "stuff",
+    "get",
+    "got",
+    "a lot of",
+    "important",
+    "problem"
+  ],
+  "targetWords": [
+    "gauge",
+    "gauging",
+    "consolidate",
+    "consolidating",
+    "make headway",
+    "made headway",
+    "making headway",
+    "makeed headway",
+    "makes headway",
+    "makeing headway",
+    "lag behind",
+    "lagged behind",
+    "laged behind",
+    "lags behind",
+    "laging behind",
+    "plateau",
+    "retain",
+    "lapse",
+    "lapsing",
+    "honed",
+    "honing",
+    "hone my",
+    "hone your",
+    "brush up on",
+    "brushed up on",
+    "brushs up on",
+    "brushing up on",
+    "stick with",
+    "stuck with",
+    "sticked with",
+    "sticks with",
+    "sticking with",
+    "grasp",
+    "second nature",
+    "get the hang of",
+    "got the hang of",
+    "geted the hang of",
+    "gets the hang of",
+    "geting the hang of",
+    "stumbling block",
+    "benchmark"
+  ],
+  "days": [
+    {
+      "date": "2027-03-29",
+      "label": "Seg",
+      "title": "Segunda, 29 de março",
+      "focus": "Coletar 15–20 itens do tema e entender cada um",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Coletar 15–20 itens do tema e entender cada um",
+          "parts": [
+            {
+              "type": "text",
+              "html": "O trimestre fecha com 15 itens para <b>falar do próprio progresso</b>: o que avançou, o que travou e o que virou automático. É também assunto certo no Speaking e em entrevista de emprego."
+            },
+            {
+              "type": "text",
+              "html": "Antes, abra as notas do simulado. Os <b>5 itens mais fracos</b> do seu banco entram na lista desta semana, junto com os novos."
+            },
+            {
+              "type": "form",
+              "id": "en13-1i",
+              "fields": [
+                "Item fraco 1",
+                "Item fraco 2",
+                "Item fraco 3",
+                "Item fraco 4",
+                "Item fraco 5"
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Medir e avançar"
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "gauge",
+                  "meaning": "medir, avaliar"
+                },
+                {
+                  "term": "benchmark",
+                  "meaning": "parâmetro de comparação"
+                },
+                {
+                  "term": "make headway",
+                  "meaning": "avançar, progredir"
+                },
+                {
+                  "term": "consolidate",
+                  "meaning": "consolidar"
+                },
+                {
+                  "term": "hone",
+                  "meaning": "afiar, aprimorar"
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Travar"
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "plateau",
+                  "meaning": "estagnar; platô"
+                },
+                {
+                  "term": "lag behind",
+                  "meaning": "ficar para trás"
+                },
+                {
+                  "term": "lapse",
+                  "meaning": "lapso, descuido"
+                },
+                {
+                  "term": "stumbling block",
+                  "meaning": "obstáculo, pedra no caminho"
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Aprender e manter"
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "grasp",
+                  "meaning": "compreender; domínio"
+                },
+                {
+                  "term": "retain",
+                  "meaning": "reter, conservar"
+                },
+                {
+                  "term": "stick with",
+                  "meaning": "persistir em"
+                },
+                {
+                  "term": "brush up on",
+                  "meaning": "refrescar, relembrar"
+                },
+                {
+                  "term": "get the hang of",
+                  "meaning": "pegar o jeito de"
+                },
+                {
+                  "term": "second nature",
+                  "meaning": "algo automático"
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "id": "en13-1m",
+              "items": [
+                {
+                  "prompt": "After two months without improving, I realised I had reached a ___.",
+                  "options": [
+                    "plateau",
+                    "benchmark",
+                    "lapse"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Typing without looking is ___ to me now.",
+                  "options": [
+                    "stumbling block",
+                    "second nature",
+                    "headway"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "My Spanish is rusty. I should ___ it before the trip.",
+                  "options": [
+                    "stick with",
+                    "lag behind",
+                    "brush up on"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "It's odd at first, but you'll soon ___ it.",
+                  "options": [
+                    "get the hang of",
+                    "plateau",
+                    "gauge"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "We've finally made some ___ with the contract.",
+                  "options": [
+                    "benchmark",
+                    "headway",
+                    "lapse"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "I read a lot but ___ very little of it.",
+                  "options": [
+                    "hone",
+                    "consolidate",
+                    "retain"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "when": "Fim do dia",
+          "minutes": 20,
+          "title": "Artigo 1: Fechar o T1",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Artigo 1 de 3: correção do simulado e um texto curto.</b> Leia inteiro sem parar. Só depois marque o que você entende mas não diria, e mande tudo num lote só para a IA. Responda de memória: primeiro, 10 minutos nos erros do Reading: por que a alternativa certa é a certa? Depois, no artigo, qual é a tese e qual é a melhor frase?"
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Economist: Leaders",
+                  "url": "https://www.economist.com/leaders"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Extraia até 5 itens com o filtro “isto teria me ajudado no simulado?”"
+            },
+            {
+              "type": "form",
+              "id": "en13-1x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-30",
+      "label": "Ter",
+      "title": "Terça, 30 de março",
+      "focus": "Registro, colocações e erro típico de quem fala português",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Registro, colocações e erro típico de quem fala português",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Registro:</b> dá para escrever num relatório ou só falar com um colega?"
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "<b>formal, relatório</b>",
+                  "gauge, consolidate, retain, benchmark, make headway"
+                ],
+                [
+                  "<b>neutro</b>",
+                  "grasp, hone, plateau, lag behind, lapse, stumbling block, second nature"
+                ],
+                [
+                  "<b>na conversa</b>",
+                  "get the hang of, stick with, brush up on"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Colocações que andam juntas:</b> gauge <b>progress</b> · consolidate <b>your knowledge</b> · make <b>little / real</b> headway · reach <b>a plateau</b> · retain <b>information</b> · a lapse <b>of concentration</b> · hone <b>your skills</b> · grasp <b>a concept</b> · set <b>a benchmark</b> · a <b>major</b> stumbling block"
+            },
+            {
+              "type": "text",
+              "html": "<b>Erros típicos de quem fala português</b> (o ✗ marca o erro):"
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "✗ I have learned English for ten years (e ainda aprendo)",
+                  "I <b>have been learning</b> English for ten years"
+                ],
+                [
+                  "✗ make progresses",
+                  "make <b>progress</b> (sem plural)"
+                ],
+                [
+                  "✗ I improved my English a lot this month (ainda em curso)",
+                  "I <b>have improved</b> my English a lot this month"
+                ],
+                [
+                  "✗ I learned by heart it",
+                  "I learned <b>it</b> by heart"
+                ],
+                [
+                  "✗ get the hang of do it",
+                  "get the hang of <b>doing</b> it"
+                ],
+                [
+                  "✗ I pretend to take the exam (= pretendo)",
+                  "I <b>intend</b> to take the exam (pretend = fingir)"
+                ]
+              ]
+            },
+            {
+              "type": "choice",
+              "id": "en13-2m",
+              "items": [
+                {
+                  "prompt": "I ___ German since January.",
+                  "options": [
+                    "learn",
+                    "am learning",
+                    "have been learning"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "She has made remarkable ___.",
+                  "options": [
+                    "progresses",
+                    "progress",
+                    "a progress"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "You'll get the hang of ___ it.",
+                  "options": [
+                    "using",
+                    "use",
+                    "to use"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "I ___ to take the C1 exam next year.",
+                  "options": [
+                    "pretend",
+                    "intend",
+                    "attend"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "My listening lags ___ my reading.",
+                  "options": [
+                    "after",
+                    "behind",
+                    "under"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "It was a brief lapse ___ concentration.",
+                  "options": [
+                    "of",
+                    "in",
+                    "from"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "It's a good way to ___ progress.",
+                  "options": [
+                    "gauge",
+                    "retain",
+                    "plateau"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Relatório: \"The team has ___ its position in the market.\"",
+                  "options": [
+                    "got the hang of",
+                    "stuck with",
+                    "consolidated"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pod",
+          "when": "Deslocamento",
+          "minutes": 20,
+          "title": "Podcast sem legenda (The Intelligence ou Hidden Brain)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Sem legenda e sem pausar. Anote 2 expressões sobre aprender, mudar ou desistir."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Intelligence (The Economist: podcasts)",
+                  "url": "https://www.economist.com/podcasts"
+                },
+                {
+                  "title": "Hidden Brain",
+                  "url": "https://hiddenbrain.org/"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en13-2p",
+              "fields": [
+                "Expressão 1",
+                "Expressão 2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sha",
+          "when": "Quando sobrar",
+          "minutes": 10,
+          "title": "Shadowing",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Ouça uma vez. Depois fale junto com o áudio, imitando ritmo e entonação, 3 vezes."
+            },
+            {
+              "type": "audio",
+              "text": "Learning a language is a strange kind of travel. For months you make headway every day. Then, somewhere in the middle, you reach a plateau, and nothing seems to move. This is where most people give up. But the plateau isn’t the end of the road. You’re consolidating. The words you struggled to retain in January are becoming second nature, so quietly that you haven’t noticed.",
+              "translation": null
+            },
+            {
+              "type": "text",
+              "html": "Prefere áudio nativo? Use 1 min do podcast ou do vídeo da semana."
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-31",
+      "label": "Qua",
+      "title": "Quarta, 31 de março",
+      "focus": "2 frases suas com cada item",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "2 frases suas com cada item",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Escreva 2 frases com cada item, sobre o que você aprendeu neste trimestre, em inglês, alemão ou no trabalho. Em 10 minutos cabem uns 8 itens: comece pelos que você mais usaria. Os outros ficam para sexta."
+            },
+            {
+              "type": "text",
+              "html": "Uma frase boa tem prova: <i>My listening has made headway: I followed a whole episode without pausing.</i>"
+            },
+            {
+              "type": "write",
+              "id": "en13-3w",
+              "minWords": 80,
+              "placeholder": "In January, I could barely…",
+              "detect": true
+            },
+            {
+              "type": "prompt",
+              "title": "Correção da naturalidade",
+              "text": "Sou B2 de inglês e quero chegar ao C1. Avalie a naturalidade destas frases (sobre o que você aprendeu neste trimestre, em inglês, alemão ou no trabalho): para cada uma, diga se um nativo diria assim, qual colocação soaria melhor e por quê, em uma linha. Não reescreva o texto inteiro.\n\n[cole as frases aqui]"
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "when": "Fim do dia",
+          "minutes": 20,
+          "title": "Artigo 2: Fechar o T1",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Artigo 2 de 3: aprender e lembrar.</b> Leia inteiro sem parar. Só depois marque o que você entende mas não diria, e mande tudo num lote só para a IA. Responda de memória: que ideia sobre aprendizagem o texto defende, com que prova e o que você mudaria na sua rotina."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "BBC Future",
+                  "url": "https://www.bbc.com/future"
+                },
+                {
+                  "title": "Aeon",
+                  "url": "https://aeon.co/essays"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Extraia até 5 itens com o filtro “eu usaria isso para falar do meu progresso?”"
+            },
+            {
+              "type": "form",
+              "id": "en13-3x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-04-01",
+      "label": "Qui",
+      "title": "Quinta, 1 de abril",
+      "focus": "Criar os seus cartões",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Criar os seus cartões",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Frente: o sentido em português. Verso: a <b>sua</b> frase de ontem, com lacuna no item novo. Nada entra no banco sem frase. Itens de sentido parecido não entram no mesmo dia, para não se confundirem."
+            },
+            {
+              "type": "text",
+              "html": "Exemplo: <b>Frente</b> “ficar para trás” · <b>Verso</b> “My writing still l_______ behind my reading.” Faça também um cartão para cada erro do simulado."
+            },
+            {
+              "type": "addcards",
+              "hint": "Frente: sentido em português. Verso: a sua frase com lacuna."
+            }
+          ]
+        },
+        {
+          "id": "pod",
+          "when": "Deslocamento",
+          "minutes": 20,
+          "title": "Podcast sem legenda (The Intelligence ou Hidden Brain)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Mesmo protocolo de terça: 2 expressões. Depois ouça de novo, com a transcrição, o trecho do simulado que você mais errou."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Intelligence (The Economist: podcasts)",
+                  "url": "https://www.economist.com/podcasts"
+                },
+                {
+                  "title": "Hidden Brain",
+                  "url": "https://hiddenbrain.org/"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en13-4p",
+              "fields": [
+                "Expressão 1",
+                "Expressão 2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sha",
+          "when": "Quando sobrar",
+          "minutes": 10,
+          "title": "Shadowing",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Ouça uma vez. Depois fale junto com o áudio, imitando ritmo e entonação, 3 vezes."
+            },
+            {
+              "type": "audio",
+              "text": "My first driving lesson lasted four minutes. I hit a bin. My instructor, a patient man named Gus, wrote something in his notebook, and said: well, now we have a benchmark. He was right. Every week after that, however badly I drove, I could say that I hadn’t hit the bin. I got the hang of it eventually. I still wave at that bin.",
+              "translation": null
+            },
+            {
+              "type": "text",
+              "html": "Prefere áudio nativo? Use 1 min do podcast ou do vídeo da semana."
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-04-02",
+      "label": "Sex",
+      "title": "Sexta, 2 de abril",
+      "focus": "Revisão do banco",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Revisão do banco",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões primeiro. Depois diga em voz alta uma frase nova com cada cartão que você errou, e complete as que faltaram na quarta."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            },
+            {
+              "type": "fill",
+              "id": "en13-5a",
+              "items": [
+                {
+                  "prompt": "Learners often p___ at B2 because they can get by.",
+                  "answers": [
+                    "plateau"
+                  ]
+                },
+                {
+                  "prompt": "The exam gives you a useful b___.",
+                  "answers": [
+                    "benchmark"
+                  ]
+                },
+                {
+                  "prompt": "It took me years to g___ how articles work.",
+                  "answers": [
+                    "grasp"
+                  ]
+                },
+                {
+                  "prompt": "It's tricky at first, but you'll get the h___ of it.",
+                  "answers": [
+                    "hang"
+                  ]
+                },
+                {
+                  "prompt": "We're finally making h___ on the backlog.",
+                  "answers": [
+                    "headway"
+                  ]
+                },
+                {
+                  "prompt": "My speaking still l___ behind my reading.",
+                  "answers": [
+                    "lags"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "when": "Fim do dia",
+          "minutes": 20,
+          "title": "Artigo 3: Fechar o T1",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Artigo 3 de 3: livre.</b> Leia inteiro sem parar. Só depois marque o que você entende mas não diria, e mande tudo num lote só para a IA. Responda de memória: qual é a tese, o que você discutiria com o autor e quais itens do banco apareceram."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Economist",
+                  "url": "https://www.economist.com/"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Extraia até 5 itens com o filtro “eu usaria isso no próximo trimestre?”"
+            },
+            {
+              "type": "form",
+              "id": "en13-5x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sha",
+          "when": "Quando sobrar",
+          "minutes": 10,
+          "title": "Shadowing",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Ouça uma vez. Depois fale junto com o áudio, imitando ritmo e entonação, 3 vezes."
+            },
+            {
+              "type": "audio",
+              "text": "How do you gauge progress when you can’t see it? Try this. Record yourself for one minute today. Talk about anything. Don’t listen to it. In three months, record the same minute again, and then play both. You’ll hear lapses, sure. But you’ll also hear someone who has stopped translating. Stick with it. That person is you.",
+              "translation": null
+            },
+            {
+              "type": "text",
+              "html": "Prefere áudio nativo? Use 1 min do podcast ou do vídeo da semana."
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-04-03",
+      "label": "Sáb",
+      "title": "Sábado, 3 de abril",
+      "focus": "Vídeo, conversa com 8 itens e texto de 250 palavras",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "vid",
+          "when": "Bloco de 1h",
+          "minutes": 20,
+          "title": "Sessão de vídeo: um vídeo livre",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Vídeo livre, de 10 a 15 min, do assunto que você quiser. Teste: se você entende 60 a 80% dos 2 primeiros minutos sem legenda, é o nível certo. Assista primeiro sem legenda; depois com o Language Reactor, pausando no que não entendeu. Cada item novo vai para o YouGlish, para ouvir 3 nativos usando."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Language Reactor",
+                  "url": "https://www.languagereactor.com/"
+                },
+                {
+                  "title": "YouGlish",
+                  "url": "https://youglish.com/"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en13-6v",
+              "fields": [
+                "Item novo 1",
+                "Item novo 2",
+                "Item novo 3",
+                "Item novo 4"
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Feche com uma frase sua por item:"
+            },
+            {
+              "type": "write",
+              "id": "en13-6s",
+              "minWords": 20,
+              "placeholder": "",
+              "detect": true
+            }
+          ]
+        },
+        {
+          "id": "conv",
+          "when": "Bloco de 1h",
+          "minutes": 20,
+          "title": "Conversa por voz: os itens mais fracos do simulado, com 8 itens",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Escolha os <b>8 itens mais fracos do trimestre</b>: os que você errou no simulado ou na revisão. Deixe a lista à vista."
+            },
+            {
+              "type": "form",
+              "id": "en13-6i",
+              "fields": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5",
+                "6",
+                "7",
+                "8"
+              ]
+            },
+            {
+              "type": "prompt",
+              "title": "Prompt da conversa",
+              "text": "Vamos conversar em inglês por 10 minutos. Você é o meu mentor e estamos fechando o trimestre. Pergunte o que melhorou, o que estagnou, o que o simulado mostrou e o que muda até junho, uma pergunta de cada vez. Peça provas quando eu disser que melhorei e me ajude a definir uma meta mensurável. Eu preciso usar estes 8 itens: [cole os 8]. No fim, diga quais eu usei corretamente, quais soaram artificiais e quantas vezes eu disse palavras genéricas (good, bad, thing, get, very e really)."
+            },
+            {
+              "type": "numbers",
+              "id": "en13-6n",
+              "fields": [
+                "Itens usados corretamente (de 8)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "txt",
+          "when": "Bloco de 1h",
+          "minutes": 20,
+          "title": "Texto de 250 palavras: os erros do simulado reescritos",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Os erros do simulado, reescritos:</b> escolha o pior dos dois textos do Writing e escreva de novo, do zero, com a lista de erros ao lado. Escreva sem IA. A página marca os itens da semana que você usou e as palavras genéricas que ainda aparecem."
+            },
+            {
+              "type": "text",
+              "html": "<b>Estrutura:</b> 1. releia a tarefa e confira se respondeu a tudo · 2. refaça o plano em 5 linhas · 3. reescreva sem copiar parágrafos inteiros · 4. troque pelo menos 6 palavras genéricas por itens do banco."
+            },
+            {
+              "type": "write",
+              "id": "en13-6w",
+              "minWords": 250,
+              "placeholder": "Second attempt: …",
+              "detect": true
+            },
+            {
+              "type": "prompt",
+              "title": "Correção com a rubrica",
+              "text": "Corrija este texto em inglês: segunda versão de um texto do Writing do C1 Advanced, cerca de 250 palavras (meu nível: B2, meta C1). Dê nota de 0 a 5 em conteúdo, adequação ao gênero, organização e língua. Depois liste: erros de gramática, colocações pouco naturais e cada palavra genérica que poderia ser mais precisa. Uma linha por item; não reescreva o texto inteiro.\n\n[cole o texto aqui]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-04-04",
+      "label": "Dom",
+      "title": "Domingo, 4 de abril",
+      "focus": "Leitura longa e check semanal",
+      "evaluation": true,
+      "blocks": [
+        {
+          "id": "long",
+          "when": "Leitura longa",
+          "minutes": 40,
+          "title": "Artigo longo e coleta de palavras",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Um texto de 2.000 palavras ou mais, por prazer. Leia inteiro antes de marcar. Colete até 5 itens."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Aeon",
+                  "url": "https://aeon.co/essays"
+                },
+                {
+                  "title": "The Guardian: The long read",
+                  "url": "https://www.theguardian.com/news/series/the-long-read"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en13-7x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Sem olhar, resuma o texto em 3 frases:"
+            },
+            {
+              "type": "write",
+              "id": "en13-7y",
+              "minWords": 40,
+              "placeholder": "The author argues that…",
+              "detect": true
+            }
+          ]
+        },
+        {
+          "id": "check",
+          "when": "Check semanal",
+          "minutes": 20,
+          "title": "Check da semana 13 (20 min, sem consulta)",
+          "parts": [
+            {
+              "type": "timer",
+              "id": "en13-7t",
+              "seconds": [
+                1200
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Uso: 15 itens da semana (6 min). Complete a frase."
+            },
+            {
+              "type": "fill",
+              "id": "en13-7g",
+              "items": [
+                {
+                  "prompt": "She has a firm g___ of the subject.",
+                  "answers": [
+                    "grasp"
+                  ]
+                },
+                {
+                  "prompt": "After months of talks, they have ___ little headway.",
+                  "answers": [
+                    "made"
+                  ]
+                },
+                {
+                  "prompt": "Rural areas lag ___ the cities in internet access.",
+                  "answers": [
+                    "behind"
+                  ]
+                },
+                {
+                  "prompt": "Their service sets the b___ for the whole industry.",
+                  "answers": [
+                    "benchmark"
+                  ]
+                },
+                {
+                  "prompt": "Prepositions are a stumbling b___ for many learners.",
+                  "answers": [
+                    "block"
+                  ]
+                },
+                {
+                  "prompt": "Checking the source is ___ nature to a good reporter.",
+                  "answers": [
+                    "second"
+                  ]
+                },
+                {
+                  "prompt": "The team c___ its lead with a second goal last night.",
+                  "answers": [
+                    "consolidated"
+                  ]
+                },
+                {
+                  "prompt": "I never got the ___ of parallel parking.",
+                  "answers": [
+                    "hang"
+                  ]
+                },
+                {
+                  "prompt": "The company struggles to r___ young employees.",
+                  "answers": [
+                    "retain"
+                  ]
+                },
+                {
+                  "prompt": "The first weeks are dull, but stick ___ it.",
+                  "answers": [
+                    "with"
+                  ]
+                },
+                {
+                  "prompt": "The survey was designed to g___ public opinion.",
+                  "answers": [
+                    "gauge"
+                  ]
+                },
+                {
+                  "prompt": "The course gives you a chance to h___ your writing.",
+                  "answers": [
+                    "hone"
+                  ]
+                },
+                {
+                  "prompt": "Sales grew for a year and then reached a p___.",
+                  "answers": [
+                    "plateau"
+                  ]
+                },
+                {
+                  "prompt": "Forgetting her name was an embarrassing memory l___.",
+                  "answers": [
+                    "lapse"
+                  ]
+                },
+                {
+                  "prompt": "She brushed ___ her statistics before the interview. (2 palavras)",
+                  "answers": [
+                    "up on"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Revisão espaçada: 5 itens de semanas antigas (2 min)"
+            },
+            {
+              "type": "fill",
+              "id": "en13-7s",
+              "items": [
+                {
+                  "prompt": "It's hard to stay ___ of everything when you manage five projects. (2 palavras)",
+                  "answers": [
+                    "on top"
+                  ]
+                },
+                {
+                  "prompt": "Less privacy in return for convenience: is it a fair t___?",
+                  "answers": [
+                    "trade-off",
+                    "tradeoff",
+                    "trade off"
+                  ]
+                },
+                {
+                  "prompt": "He was i___ proud of his daughter.",
+                  "answers": [
+                    "immensely"
+                  ]
+                },
+                {
+                  "prompt": "She is a t___ player who never gives up a ball.",
+                  "answers": [
+                    "tenacious"
+                  ]
+                },
+                {
+                  "prompt": "It was a useful, a___ expensive, lesson.",
+                  "answers": [
+                    "albeit"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Conversa de 3 min com a IA (5 min)"
+            },
+            {
+              "type": "text",
+              "html": "Use a voz. Peça a nota logo depois e anote de 0 a 5 em cada critério."
+            },
+            {
+              "type": "prompt",
+              "title": "Prompt da conversa avaliada",
+              "text": "Você é examinador do Cambridge C1 Advanced, parte Speaking. Converse comigo em inglês por 3 minutos sobre o que aprendi neste trimestre e os meus planos até junho. Uma pergunta de cada vez, com pelo menos uma que me peça para comparar e outra que me peça para especular. No fim, dê nota de 0 a 5 em: gramática, vocabulário, discurso, pronúncia e interação, com uma linha de justificativa e um exemplo meu para cada uma. Se não conseguir avaliar a pronúncia pelo áudio, diga isso em vez de dar nota."
+            },
+            {
+              "type": "timer",
+              "id": "en13-7f",
+              "seconds": [
+                180
+              ]
+            },
+            {
+              "type": "numbers",
+              "id": "en13-7n",
+              "fields": [
+                "Gramática (0 a 5)",
+                "Vocabulário (0 a 5)",
+                "Discurso (0 a 5)",
+                "Pronúncia (0 a 5)",
+                "Interação (0 a 5)"
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Teste de vocabulário: 100 itens do trimestre (25 min)"
+            },
+            {
+              "type": "text",
+              "html": "Pode ficar para mais tarde no domingo. Escolha o item que corresponde ao sentido. <b>O que este teste mede:</b> quanto do vocabulário deste trimestre ficou, só no reconhecimento. Ele <b>não</b> estima o tamanho total do seu vocabulário."
+            },
+            {
+              "type": "timer",
+              "id": "en13-7tv",
+              "seconds": [
+                1500
+              ]
+            },
+            {
+              "type": "choice",
+              "id": "en13-7r",
+              "items": [
+                {
+                  "prompt": "Remédio, solução",
+                  "options": [
+                    "getaway",
+                    "lapse",
+                    "remedy",
+                    "setback"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "Atrasar, segurar",
+                  "options": [
+                    "generate",
+                    "brush up on",
+                    "retain",
+                    "hold up"
+                  ],
+                  "answer": 3,
+                  "audio": null
+                },
+                {
+                  "prompt": "Espaçoso",
+                  "options": [
+                    "flawed",
+                    "spacious",
+                    "leisurely",
+                    "second-hand"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Realizar, executar",
+                  "options": [
+                    "consolidate",
+                    "carry out",
+                    "brush up on",
+                    "cut down on"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Recurso, característica",
+                  "options": [
+                    "feature",
+                    "benchmark",
+                    "lapse",
+                    "value for money"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Amplamente",
+                  "options": [
+                    "widely",
+                    "fiercely",
+                    "blatantly",
+                    "genuinely"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Tenaz, persistente",
+                  "options": [
+                    "tenacious",
+                    "flawed",
+                    "affordable",
+                    "sprawling"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Nitidamente",
+                  "options": [
+                    "widely",
+                    "profoundly",
+                    "distinctly",
+                    "heavily"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "Dado que",
+                  "options": [
+                    "given that",
+                    "by contrast",
+                    "notwithstanding",
+                    "to that end"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Na medida em que",
+                  "options": [
+                    "insofar as",
+                    "to that end",
+                    "whereas",
+                    "let alone"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Limitação, ponto fraco",
+                  "options": [
+                    "off-season",
+                    "shortcoming",
+                    "bargain",
+                    "lapse"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Enfrentar (um problema)",
+                  "options": [
+                    "generate",
+                    "retrieve",
+                    "tackle",
+                    "monitor"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "Substituir (alguém)",
+                  "options": [
+                    "carry out",
+                    "perform",
+                    "adjust",
+                    "fill in for"
+                  ],
+                  "answer": 3,
+                  "audio": null
+                },
+                {
+                  "prompt": "Viável",
+                  "options": [
+                    "feasible",
+                    "second-hand",
+                    "tenacious",
+                    "leisurely"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Esquentado, de pavio curto",
+                  "options": [
+                    "thorough",
+                    "numerous",
+                    "vast",
+                    "hot-headed"
+                  ],
+                  "answer": 3,
+                  "audio": null
+                },
+                {
+                  "prompt": "Monitorar",
+                  "options": [
+                    "tackle",
+                    "monitor",
+                    "cut down on",
+                    "fill in for"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Eliminar",
+                  "options": [
+                    "grasp",
+                    "eliminate",
+                    "step in",
+                    "narrow down"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Equilibrado, sensato",
+                  "options": [
+                    "leisurely",
+                    "level-headed",
+                    "mediocre",
+                    "significant"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "De primeira",
+                  "options": [
+                    "shrewd",
+                    "top-notch",
+                    "abrasive",
+                    "tenacious"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Não obstante",
+                  "options": [
+                    "given that",
+                    "hence",
+                    "notwithstanding",
+                    "on the grounds that"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "Troca, o que se perde para ganhar",
+                  "options": [
+                    "impulse buy",
+                    "lapse",
+                    "getaway",
+                    "trade-off"
+                  ],
+                  "answer": 3,
+                  "audio": null
+                },
+                {
+                  "prompt": "Firme, que se impõe com respeito",
+                  "options": [
+                    "vibrant",
+                    "rugged",
+                    "assertive",
+                    "flawed"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "Consolidar",
+                  "options": [
+                    "consolidate",
+                    "take over",
+                    "handle",
+                    "sort out"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Extrair",
+                  "options": [
+                    "stick with",
+                    "stock up on",
+                    "shop around",
+                    "extract"
+                  ],
+                  "answer": 3,
+                  "audio": null
+                },
+                {
+                  "prompt": "Estranhamente",
+                  "options": [
+                    "immensely",
+                    "oddly",
+                    "widely",
+                    "profoundly"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Fortemente (com verbos)",
+                  "options": [
+                    "barely",
+                    "oddly",
+                    "by far",
+                    "heavily"
+                  ],
+                  "answer": 3,
+                  "audio": null
+                },
+                {
+                  "prompt": "De longe",
+                  "options": [
+                    "by far",
+                    "roughly",
+                    "heavily",
+                    "wholly"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Tenso, desgastado (relação)",
+                  "options": [
+                    "feasible",
+                    "strained",
+                    "crucial",
+                    "well-crafted"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Permitir, possibilitar",
+                  "options": [
+                    "fall short of",
+                    "take over",
+                    "enable",
+                    "kick off"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "Intimidador, assustador (tarefa)",
+                  "options": [
+                    "a stone's throw from",
+                    "unspoiled",
+                    "daunting",
+                    "worth every penny"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "Assumir (cargo, controle)",
+                  "options": [
+                    "conduct",
+                    "shop around",
+                    "gather",
+                    "take over"
+                  ],
+                  "answer": 3,
+                  "audio": null
+                },
+                {
+                  "prompt": "Medíocre",
+                  "options": [
+                    "hot-headed",
+                    "feasible",
+                    "mediocre",
+                    "affordable"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "Escapada, viagem curta",
+                  "options": [
+                    "device",
+                    "second nature",
+                    "getaway",
+                    "root cause"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "Caro demais",
+                  "options": [
+                    "second-hand",
+                    "overpriced",
+                    "a stone's throw from",
+                    "feasible"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Excepcional",
+                  "options": [
+                    "daunting",
+                    "charismatic",
+                    "outstanding",
+                    "significant"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "Excepcionalmente",
+                  "options": [
+                    "exceptionally",
+                    "barely",
+                    "by far",
+                    "oddly"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Cumprir (promessa, plano)",
+                  "options": [
+                    "follow through on",
+                    "extract",
+                    "stock up on",
+                    "get the hang of"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Pegar o jeito de",
+                  "options": [
+                    "fill in for",
+                    "get the hang of",
+                    "kick off",
+                    "tackle"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Profundamente",
+                  "options": [
+                    "oddly",
+                    "distinctly",
+                    "profoundly",
+                    "vaguely"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "Que vale cada centavo",
+                  "options": [
+                    "charismatic",
+                    "level-headed",
+                    "worth every penny",
+                    "vibrant"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "Passar por (mudança, cirurgia, teste)",
+                  "options": [
+                    "kick off",
+                    "brush up on",
+                    "shop around",
+                    "undergo"
+                  ],
+                  "answer": 3,
+                  "audio": null
+                },
+                {
+                  "prompt": "Malfeito",
+                  "options": [
+                    "significant",
+                    "sprawling",
+                    "a stone's throw from",
+                    "shoddy"
+                  ],
+                  "answer": 3,
+                  "audio": null
+                },
+                {
+                  "prompt": "Franco, que fala o que pensa",
+                  "options": [
+                    "outspoken",
+                    "durable",
+                    "vast",
+                    "feasible"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Intervir, entrar para ajudar",
+                  "options": [
+                    "step in",
+                    "meet a deadline",
+                    "assemble",
+                    "hone"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Descaradamente",
+                  "options": [
+                    "roughly",
+                    "vividly",
+                    "by far",
+                    "blatantly"
+                  ],
+                  "answer": 3,
+                  "audio": null
+                },
+                {
+                  "prompt": "Avanço decisivo",
+                  "options": [
+                    "breakthrough",
+                    "plateau",
+                    "impulse buy",
+                    "stumbling block"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Salvaguarda, proteção",
+                  "options": [
+                    "benchmark",
+                    "hassle",
+                    "lapse",
+                    "safeguard"
+                  ],
+                  "answer": 3,
+                  "audio": null
+                },
+                {
+                  "prompt": "Realizar, desempenhar",
+                  "options": [
+                    "grasp",
+                    "perform",
+                    "make the most of",
+                    "run into"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Falha, defeito de origem",
+                  "options": [
+                    "flaw",
+                    "bargain",
+                    "benchmark",
+                    "value for money"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Significativo, considerável",
+                  "options": [
+                    "sprawling",
+                    "significant",
+                    "unspoiled",
+                    "worthwhile"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Com esse fim",
+                  "options": [
+                    "albeit",
+                    "to that end",
+                    "given that",
+                    "nonetheless"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "É verdade que (concessão)",
+                  "options": [
+                    "granted",
+                    "hence",
+                    "to that end",
+                    "owing to"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Levantar uma preocupação",
+                  "options": [
+                    "pull off",
+                    "raise a concern",
+                    "yield",
+                    "brush up on"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Compra por impulso",
+                  "options": [
+                    "feature",
+                    "drawback",
+                    "impulse buy",
+                    "device"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "Obstáculo, pedra no caminho",
+                  "options": [
+                    "root cause",
+                    "breakthrough",
+                    "flaw",
+                    "stumbling block"
+                  ],
+                  "answer": 3,
+                  "audio": null
+                },
+                {
+                  "prompt": "Reduzir (consumo)",
+                  "options": [
+                    "retrieve",
+                    "cut down on",
+                    "monitor",
+                    "gather"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Esbarrar em (problema, pessoa)",
+                  "options": [
+                    "gather",
+                    "extract",
+                    "raise a concern",
+                    "run into"
+                  ],
+                  "answer": 3,
+                  "audio": null
+                },
+                {
+                  "prompt": "Refrescar, relembrar",
+                  "options": [
+                    "stay on top of",
+                    "brush up on",
+                    "fill in for",
+                    "retrieve"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Ferozmente",
+                  "options": [
+                    "roughly",
+                    "widely",
+                    "fiercely",
+                    "bitterly"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "Expor, detalhar",
+                  "options": [
+                    "retrieve",
+                    "tackle",
+                    "make headway",
+                    "lay out"
+                  ],
+                  "answer": 3,
+                  "audio": null
+                },
+                {
+                  "prompt": "Simplesmente, francamente (ênfase em algo ruim)",
+                  "options": [
+                    "wholly",
+                    "exceptionally",
+                    "downright",
+                    "distinctly"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "Lapso, descuido",
+                  "options": [
+                    "lapse",
+                    "device",
+                    "safeguard",
+                    "value for money"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Que se espalha, imenso e sem ordem",
+                  "options": [
+                    "sprawling",
+                    "thorough",
+                    "disposable",
+                    "second-hand"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Reter, conservar",
+                  "options": [
+                    "raise a concern",
+                    "fall short of",
+                    "retain",
+                    "fill in for"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "Montar",
+                  "options": [
+                    "stay on top of",
+                    "assemble",
+                    "cut down on",
+                    "stick with"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Bem-feito",
+                  "options": [
+                    "shrewd",
+                    "considerate",
+                    "well-crafted",
+                    "charismatic"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "Reunir, coletar",
+                  "options": [
+                    "lag behind",
+                    "lay out",
+                    "raise a concern",
+                    "gather"
+                  ],
+                  "answer": 3,
+                  "audio": null
+                },
+                {
+                  "prompt": "Intocado, preservado",
+                  "options": [
+                    "thorough",
+                    "disposable",
+                    "crucial",
+                    "unspoiled"
+                  ],
+                  "answer": 3,
+                  "audio": null
+                },
+                {
+                  "prompt": "Ficar aquém de",
+                  "options": [
+                    "gauge",
+                    "undergo",
+                    "fall short of",
+                    "cut down on"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "Numerosos",
+                  "options": [
+                    "numerous",
+                    "assertive",
+                    "charismatic",
+                    "disposable"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Atencioso, que pensa nos outros",
+                  "options": [
+                    "considerate",
+                    "leisurely",
+                    "second-hand",
+                    "worth every penny"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Restrição, limitação",
+                  "options": [
+                    "impulse buy",
+                    "second nature",
+                    "constraint",
+                    "plateau"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "Garantir, assegurar",
+                  "options": [
+                    "retain",
+                    "ensure",
+                    "meet a deadline",
+                    "run into"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Aproximadamente",
+                  "options": [
+                    "blatantly",
+                    "wholly",
+                    "oddly",
+                    "roughly"
+                  ],
+                  "answer": 3,
+                  "audio": null
+                },
+                {
+                  "prompt": "Refinar, aperfeiçoar",
+                  "options": [
+                    "look into",
+                    "stock up on",
+                    "run into",
+                    "refine"
+                  ],
+                  "answer": 3,
+                  "audio": null
+                },
+                {
+                  "prompt": "Algo automático",
+                  "options": [
+                    "getaway",
+                    "second nature",
+                    "safeguard",
+                    "component"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Destacar",
+                  "options": [
+                    "extract",
+                    "adjust",
+                    "perform",
+                    "highlight"
+                  ],
+                  "answer": 3,
+                  "audio": null
+                },
+                {
+                  "prompt": "Pesquisar preços",
+                  "options": [
+                    "handle",
+                    "shop around",
+                    "stick with",
+                    "brush up on"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Que vale o esforço",
+                  "options": [
+                    "considerate",
+                    "worthwhile",
+                    "feasible",
+                    "heated"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Dito isso",
+                  "options": [
+                    "on the grounds that",
+                    "that said",
+                    "hence",
+                    "insofar as"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Embora, ainda que (antes de adjetivo ou frase curta)",
+                  "options": [
+                    "insofar as",
+                    "to that end",
+                    "hence",
+                    "albeit"
+                  ],
+                  "answer": 3,
+                  "audio": null
+                },
+                {
+                  "prompt": "Extenuante",
+                  "options": [
+                    "grueling",
+                    "vibrant",
+                    "disposable",
+                    "well-crafted"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Afiar, aprimorar",
+                  "options": [
+                    "generate",
+                    "hone",
+                    "trigger",
+                    "assemble"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Ajustar",
+                  "options": [
+                    "meet a deadline",
+                    "shop around",
+                    "adjust",
+                    "cut back on"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "Resolver, organizar",
+                  "options": [
+                    "conduct",
+                    "fall short of",
+                    "refine",
+                    "sort out"
+                  ],
+                  "answer": 3,
+                  "audio": null
+                },
+                {
+                  "prompt": "Ficar para trás",
+                  "options": [
+                    "lag behind",
+                    "stock up on",
+                    "look into",
+                    "pull off"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Submeter à opinião de",
+                  "options": [
+                    "generate",
+                    "run something by someone",
+                    "raise a concern",
+                    "get the hang of"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Salgado, pesado",
+                  "options": [
+                    "assertive",
+                    "hefty",
+                    "affordable",
+                    "considerate"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Devido a (+ substantivo)",
+                  "options": [
+                    "whereas",
+                    "that said",
+                    "owing to",
+                    "albeit"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "Contratempo, revés",
+                  "options": [
+                    "impulse buy",
+                    "lapse",
+                    "feature",
+                    "setback"
+                  ],
+                  "answer": 3,
+                  "audio": null
+                },
+                {
+                  "prompt": "Vagamente",
+                  "options": [
+                    "wildly",
+                    "widely",
+                    "vaguely",
+                    "wholly"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "Ainda assim",
+                  "options": [
+                    "provided that",
+                    "nonetheless",
+                    "on the grounds that",
+                    "to that end"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Quanto mais, muito menos",
+                  "options": [
+                    "let alone",
+                    "given that",
+                    "insofar as",
+                    "on the grounds that"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Desvantagem",
+                  "options": [
+                    "second nature",
+                    "lapse",
+                    "drawback",
+                    "off-season"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "Pechincha",
+                  "options": [
+                    "bargain",
+                    "hassle",
+                    "drawback",
+                    "flaw"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Sob a alegação de que",
+                  "options": [
+                    "whereas",
+                    "on the grounds that",
+                    "let alone",
+                    "nonetheless"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Crucial, decisivo",
+                  "options": [
+                    "mediocre",
+                    "abrasive",
+                    "crucial",
+                    "a stone's throw from"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "Conduzir, realizar (pesquisa, entrevista)",
+                  "options": [
+                    "conduct",
+                    "lay out",
+                    "take over",
+                    "make the most of"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Persistir em",
+                  "options": [
+                    "stay on top of",
+                    "pull off",
+                    "stick with",
+                    "stock up on"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "Vibrante, cheio de vida",
+                  "options": [
+                    "vibrant",
+                    "second-hand",
+                    "overpriced",
+                    "crucial"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Quer também uma estimativa do tamanho total? O Preply tem um teste gratuito, em inglês, de poucos minutos. Anote o número e repita em junho: a diferença diz mais do que o valor."
+            },
+            {
+              "type": "numbers",
+              "id": "en13-7vn",
+              "fields": [
+                "Acertos no teste (de 100)",
+                "Estimativa externa, se fez"
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Palavras genéricas no texto de sábado"
+            },
+            {
+              "type": "wordstats",
+              "source": "en13-6w"
+            },
+            {
+              "type": "summary",
+              "groups": [
+                {
+                  "label": "Uso do vocabulário",
+                  "ids": [
+                    "en13-7g",
+                    "en13-7s"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

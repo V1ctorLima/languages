@@ -1,0 +1,2445 @@
+{
+  "language": "de",
+  "week": 11,
+  "title": "Präteritum de sein, haben e modais; comparativo e superlativo",
+  "theme": "Tema: Escola, cursos, aprender. Prova da semana: Schreiben e Sprechen A2.",
+  "hours": "cerca de 9h",
+  "tts": "de-DE",
+  "start": "2027-03-15",
+  "materials": [
+    {
+      "title": "Nicos Weg B1, episódios 31 a 45, ou reouvir o A2",
+      "url": "https://learngerman.dw.com/de/nicos-weg/c-36519718"
+    },
+    {
+      "title": "Nicos Weg A2, para reouvir",
+      "url": "https://learngerman.dw.com/en/nicos-weg/c-36519797"
+    },
+    {
+      "title": "Goethe-Zertifikat A2, Wortliste (PDF): marque o que ainda não sabe, para revisar na quinta da semana 12",
+      "url": "https://www.goethe.de/pro/relaunch/prf/de/Goethe-Zertifikat_A2_Wortliste.pdf"
+    },
+    {
+      "title": "Pimsleur German I, Lesson 10, no seu STUDYDRIVE (opcional)",
+      "url": null
+    }
+  ],
+  "genericWords": [],
+  "targetWords": [],
+  "days": [
+    {
+      "date": "2027-03-15",
+      "label": "Seg",
+      "title": "Segunda, 15 de março",
+      "focus": "Präteritum de sein e haben: war, hatte",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "cafe",
+          "when": "Café",
+          "minutes": 5,
+          "title": "Revisão: cartões do dia",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Só as revisões de hoje. As palavras novas ficam para o intervalo entre séries."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        },
+        {
+          "id": "manha",
+          "when": "Bloco focado 1, manhã",
+          "minutes": 25,
+          "title": "Aquecimento: 5 itens da semana 10 e 5 da semana 8. Präteritum de sein e haben: war, hatte",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> uma frase com weil, uma com dass e uma que começa com Wenn."
+            },
+            {
+              "type": "text",
+              "html": "Para contar o passado, o alemão falado usa o Perfekt. Com <b>sein</b>, <b>haben</b> e os modais, porém, quase todo mundo usa o <b>Präteritum</b>, porque é mais curto:"
+            },
+            {
+              "type": "text",
+              "html": "<i>Ich bin müde gewesen</i> → <i>Ich <b>war</b> müde.</i> · <i>Ich habe Zeit gehabt</i> → <i>Ich <b>hatte</b> Zeit.</i>"
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "",
+                  "<b>sein</b>",
+                  "<b>haben</b>"
+                ],
+                [
+                  "ich, er/sie/es",
+                  "war",
+                  "hatte"
+                ],
+                [
+                  "du",
+                  "warst",
+                  "hattest"
+                ],
+                [
+                  "wir, sie/Sie",
+                  "waren",
+                  "hatten"
+                ],
+                [
+                  "ihr",
+                  "wart",
+                  "hattet"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>ich e er/sie/es são sempre iguais</b> no Präteritum, sem -t."
+            },
+            {
+              "type": "text",
+              "html": "<b>Existia, havia:</b> <i>es <b>gab</b></i> + acusativo. <i>Es gab keinen Computer.</i>"
+            },
+            {
+              "type": "text",
+              "html": "<b>Truque:</b> com sein e haben no passado, war/hatte. Com os outros verbos, Perfekt. Os dois convivem na mesma história: <i>Ich <b>war</b> krank und <b>bin</b> zu Hause <b>geblieben</b>.</i>"
+            },
+            {
+              "type": "fill",
+              "id": "de11-1w",
+              "items": [
+                {
+                  "prompt": "Junte com weil: Ich bleibe hier. Ich bin müde.",
+                  "answers": [
+                    "Ich bleibe hier, weil ich müde bin"
+                  ]
+                },
+                {
+                  "prompt": "Ich glaube, dass er heute ___. (kommen)",
+                  "answers": [
+                    "kommt"
+                  ]
+                },
+                {
+                  "prompt": "Wenn ich Zeit habe, ___ ich ein Buch. (lesen)",
+                  "answers": [
+                    "lese"
+                  ]
+                },
+                {
+                  "prompt": "Weil ou denn? Er geht, ___ er muss arbeiten.",
+                  "answers": [
+                    "denn"
+                  ]
+                },
+                {
+                  "prompt": "Corrija: Ich weiß, dass du hast recht.",
+                  "answers": [
+                    "Ich weiß, dass du recht hast"
+                  ]
+                },
+                {
+                  "prompt": "Perfekt: Wir ___ nach Wien geflogen.",
+                  "answers": [
+                    "sind"
+                  ]
+                },
+                {
+                  "prompt": "Particípio: umsteigen",
+                  "answers": [
+                    "umgestiegen"
+                  ]
+                },
+                {
+                  "prompt": "Der Zug ist zu spät ___. (abfahren)",
+                  "answers": [
+                    "abgefahren"
+                  ]
+                },
+                {
+                  "prompt": "Hast du die Fahrkarte schon ___? (kaufen)",
+                  "answers": [
+                    "gekauft"
+                  ]
+                },
+                {
+                  "prompt": "Wir haben im Hotel ___. (übernachten)",
+                  "answers": [
+                    "übernachtet"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "20 exercícios, sem consulta"
+            },
+            {
+              "type": "fill",
+              "id": "de11-1a",
+              "items": [
+                {
+                  "prompt": "Ich ___ gestern krank. (sein)",
+                  "answers": [
+                    "war"
+                  ]
+                },
+                {
+                  "prompt": "Wir ___ keine Zeit. (haben)",
+                  "answers": [
+                    "hatten"
+                  ]
+                },
+                {
+                  "prompt": "___ du am Montag in der Schule? (sein)",
+                  "answers": [
+                    "warst"
+                  ]
+                },
+                {
+                  "prompt": "Mein Lehrer ___ sehr streng. (sein)",
+                  "answers": [
+                    "war"
+                  ]
+                },
+                {
+                  "prompt": "Die Kinder ___ Hunger. (haben)",
+                  "answers": [
+                    "hatten"
+                  ]
+                },
+                {
+                  "prompt": "___ ihr im Urlaub? (sein)",
+                  "answers": [
+                    "wart"
+                  ]
+                },
+                {
+                  "prompt": "Er ___ früher lange Haare. (haben)",
+                  "answers": [
+                    "hatte"
+                  ]
+                },
+                {
+                  "prompt": "___ Sie schon einen Termin? (haben)",
+                  "answers": [
+                    "hatten"
+                  ]
+                },
+                {
+                  "prompt": "Du ___ recht. (haben)",
+                  "answers": [
+                    "hattest"
+                  ]
+                },
+                {
+                  "prompt": "Es ___ kein Internet. (havia)",
+                  "answers": [
+                    "gab"
+                  ]
+                },
+                {
+                  "prompt": "Passe para o passado: Ich bin zu Hause.",
+                  "answers": [
+                    "Ich war zu Hause"
+                  ]
+                },
+                {
+                  "prompt": "Passe para o passado: Sie (ela) hat Angst.",
+                  "answers": [
+                    "Sie hatte Angst"
+                  ]
+                },
+                {
+                  "prompt": "Passe para o passado: Wir sind müde.",
+                  "answers": [
+                    "Wir waren müde"
+                  ]
+                },
+                {
+                  "prompt": "Passe para o passado: Es gibt viele Fragen.",
+                  "answers": [
+                    "Es gab viele Fragen"
+                  ]
+                },
+                {
+                  "prompt": "Passe para o passado: Ich habe einen Hund.",
+                  "answers": [
+                    "Ich hatte einen Hund"
+                  ]
+                },
+                {
+                  "prompt": "Ich war krank, deshalb ___ ich zu Hause geblieben.",
+                  "answers": [
+                    "bin"
+                  ]
+                },
+                {
+                  "prompt": "Ich blieb nicht, weil ich keine Lust ___. (haben)",
+                  "answers": [
+                    "hatte"
+                  ]
+                },
+                {
+                  "prompt": "Perfekt ou Präteritum curto? Gestern ___ ich beim Arzt. (sein)",
+                  "answers": [
+                    "war"
+                  ]
+                },
+                {
+                  "prompt": "Corrija: Er wart gestern hier.",
+                  "answers": [
+                    "Er war gestern hier"
+                  ]
+                },
+                {
+                  "prompt": "Traduza: Eu estava na escola e tinha muitos amigos.",
+                  "answers": [
+                    "Ich war in der Schule und hatte viele Freunde",
+                    "ich war in der Schule und ich hatte viele Freunde"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Feche o ciclo:</b> toque em Refazer e acerte os que errou. Depois crie um cartão para cada erro que se repetiu."
+            },
+            {
+              "type": "addcards",
+              "hint": "Frente: a frase com lacuna. Verso: a resposta e a regra em 3 palavras."
+            }
+          ]
+        },
+        {
+          "id": "desloc",
+          "when": "Deslocamento e cardio",
+          "minutes": 30,
+          "title": "Áudio do dia: Meine Schulzeit",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Escuta leve. Na última vez, conte quantas vezes aparecem <i>war</i> e <i>hatte</i>."
+            },
+            {
+              "type": "audio",
+              "text": "Meine Grundschule war sehr klein. Es gab nur vier Klassenzimmer und einen großen Schulhof mit alten Bäumen. Meine Lehrerin war Frau Sommer. Sie war nett, aber auch streng. Wir hatten jeden Tag fünf Stunden Unterricht. Mein Lieblingsfach war Sport, und in Mathe hatte ich oft schlechte Noten. In der Pause waren wir immer draußen, auch im Winter. Mein bester Freund war Oskar. Wir hatten beide keine Lust auf Hausaufgaben, deshalb haben wir sie morgens im Bus gemacht. Heute ist Oskar Lehrer. Seine Schüler wissen das mit dem Bus nicht!",
+              "translation": "Minha escola primária era muito pequena. Havia só quatro salas de aula e um pátio grande com árvores antigas. Minha professora era a senhora Sommer. Ela era simpática, mas também rigorosa. Tínhamos cinco horas de aula por dia. Minha matéria preferida era educação física, e em matemática eu tirava muitas notas ruins. No recreio estávamos sempre do lado de fora, até no inverno. Meu melhor amigo era o Oskar. Nenhum dos dois tinha vontade de fazer lição, então fazíamos de manhã no ônibus. Hoje o Oskar é professor. Os alunos dele não sabem dessa história do ônibus!"
+            }
+          ]
+        },
+        {
+          "id": "series",
+          "when": "Entre séries",
+          "minutes": 10,
+          "title": "Palavras novas",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Passe pelos cartões uma vez, ouvindo cada palavra. Depois comece a revisão: as 13 entram no seu baralho e voltam nos dias certos."
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "die Grundschule, -n",
+                  "meaning": "escola primária"
+                },
+                {
+                  "term": "das Gymnasium, Gymnasien",
+                  "meaning": "escola secundária (até o Abitur)"
+                },
+                {
+                  "term": "das Klassenzimmer, -",
+                  "meaning": "sala de aula"
+                },
+                {
+                  "term": "der Schulhof, Schulhöfe",
+                  "meaning": "pátio da escola"
+                },
+                {
+                  "term": "der Unterricht",
+                  "meaning": "aula(s), ensino"
+                },
+                {
+                  "term": "das Fach, Fächer",
+                  "meaning": "matéria"
+                },
+                {
+                  "term": "die Note, -n",
+                  "meaning": "nota"
+                },
+                {
+                  "term": "die Klassenfahrt, -en",
+                  "meaning": "viagem da turma"
+                },
+                {
+                  "term": "der Schüler, - / die Schülerin, -nen",
+                  "meaning": "aluno(a)"
+                },
+                {
+                  "term": "die Tafel, -n",
+                  "meaning": "lousa"
+                },
+                {
+                  "term": "das Heft, -e",
+                  "meaning": "caderno"
+                },
+                {
+                  "term": "streng",
+                  "meaning": "rigoroso"
+                },
+                {
+                  "term": "früher",
+                  "meaning": "antigamente; mais cedo"
+                }
+              ]
+            },
+            {
+              "type": "review",
+              "newCards": true
+            }
+          ]
+        },
+        {
+          "id": "noite",
+          "when": "Bloco focado 2, noite",
+          "minutes": 20,
+          "title": "Nicos Weg B1 (ou reouvir o A2), episódios 31 a 33 + fala de 5 min",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> o que você aprendeu de manhã: escreva a regra e 3 frases."
+            },
+            {
+              "type": "text",
+              "html": "Siga o B1 se a escuta do mini-teste de fevereiro deu 80% ou mais. Se não deu, reouça os mesmos números do A2."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Nicos Weg B1: episódios 31 a 33, com os exercícios (12 min)",
+                  "url": "https://learngerman.dw.com/de/nicos-weg/c-36519718"
+                },
+                {
+                  "title": "Nicos Weg A2: episódios 31 a 33, para reouvir",
+                  "url": "https://learngerman.dw.com/en/nicos-weg/c-36519797"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>5 min falando sozinho:</b> a sua primeira escola: como era, o que havia, quem era o professor, quem eram os amigos. Só <i>war</i>, <i>hatte</i> e <i>es gab</i>."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-16",
+      "label": "Ter",
+      "title": "Terça, 16 de março",
+      "focus": "Präteritum dos modais: konnte, musste, wollte, durfte, sollte",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "cafe",
+          "when": "Café",
+          "minutes": 5,
+          "title": "Revisão: cartões do dia",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Só as revisões de hoje. As palavras novas ficam para o intervalo entre séries."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        },
+        {
+          "id": "manha",
+          "when": "Bloco focado 1, manhã",
+          "minutes": 25,
+          "title": "Präteritum dos modais: konnte, musste, wollte, durfte, sollte",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> war e hatte com todas as pessoas."
+            },
+            {
+              "type": "text",
+              "html": "Os modais no passado perdem o <b>trema</b> e ganham <b>-te</b>. O outro verbo continua no infinitivo, no fim."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "<b>modal</b>",
+                  "<b>ich, er/sie/es</b>",
+                  "<b>sentido no passado</b>"
+                ],
+                [
+                  "können",
+                  "konnte",
+                  "podia, conseguia"
+                ],
+                [
+                  "müssen",
+                  "musste",
+                  "tinha que"
+                ],
+                [
+                  "wollen",
+                  "wollte",
+                  "queria"
+                ],
+                [
+                  "dürfen",
+                  "durfte",
+                  "tinha permissão"
+                ],
+                [
+                  "sollen",
+                  "sollte",
+                  "devia (alguém mandou)"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Terminações: ich konn<b>te</b>, du konn<b>test</b>, er konn<b>te</b>, wir konn<b>ten</b>, ihr konn<b>tet</b>, sie/Sie konn<b>ten</b>."
+            },
+            {
+              "type": "text",
+              "html": "<i>Als Kind <b>musste</b> ich um acht ins Bett <b>gehen</b>.</i>"
+            },
+            {
+              "type": "text",
+              "html": "<b>ich wollte × ich möchte:</b> wollte é passado (eu queria). Para pedir com educação hoje, use <i>möchte</i>."
+            },
+            {
+              "type": "text",
+              "html": "<b>musste nicht × durfte nicht:</b> não precisava × não podia (era proibido)."
+            },
+            {
+              "type": "fill",
+              "id": "de11-2a",
+              "items": [
+                {
+                  "prompt": "Ich ___ nicht schlafen. (können)",
+                  "answers": [
+                    "konnte"
+                  ]
+                },
+                {
+                  "prompt": "Wir ___ viel lernen. (müssen)",
+                  "answers": [
+                    "mussten"
+                  ]
+                },
+                {
+                  "prompt": "Er ___ Pilot werden. (wollen)",
+                  "answers": [
+                    "wollte"
+                  ]
+                },
+                {
+                  "prompt": "Du ___ nicht fernsehen. (dürfen)",
+                  "answers": [
+                    "durftest"
+                  ]
+                },
+                {
+                  "prompt": "Die Kinder ___ still sein. (sollen)",
+                  "answers": [
+                    "sollten"
+                  ]
+                },
+                {
+                  "prompt": "___ ihr gestern nicht kommen? (können)",
+                  "answers": [
+                    "konntet"
+                  ]
+                },
+                {
+                  "prompt": "Sie (ela) ___ früh aufstehen. (müssen)",
+                  "answers": [
+                    "musste"
+                  ]
+                },
+                {
+                  "prompt": "___ Sie mich sprechen? (wollen)",
+                  "answers": [
+                    "wollten"
+                  ]
+                },
+                {
+                  "prompt": "Ich ___ als Kind keinen Kaffee trinken. (era proibido)",
+                  "answers": [
+                    "durfte"
+                  ]
+                },
+                {
+                  "prompt": "Am Sonntag ___ ich nicht arbeiten. (não precisava)",
+                  "answers": [
+                    "musste"
+                  ]
+                },
+                {
+                  "prompt": "Passe para o passado: Ich kann nicht kommen.",
+                  "answers": [
+                    "Ich konnte nicht kommen"
+                  ]
+                },
+                {
+                  "prompt": "Passe para o passado: Wir müssen warten.",
+                  "answers": [
+                    "Wir mussten warten"
+                  ]
+                },
+                {
+                  "prompt": "Passe para o passado: Er will nicht mitspielen.",
+                  "answers": [
+                    "Er wollte nicht mitspielen"
+                  ]
+                },
+                {
+                  "prompt": "Passe para o passado: Darfst du ausgehen?",
+                  "answers": [
+                    "Durftest du ausgehen"
+                  ]
+                },
+                {
+                  "prompt": "Passe para o passado: Sie sollen anrufen. (eles)",
+                  "answers": [
+                    "Sie sollten anrufen"
+                  ]
+                },
+                {
+                  "prompt": "Er kam nicht, weil er arbeiten ___. (müssen)",
+                  "answers": [
+                    "musste"
+                  ]
+                },
+                {
+                  "prompt": "Ordene: als Kind / ich / wollte / Ärztin / werden",
+                  "answers": [
+                    "Als Kind wollte ich Ärztin werden",
+                    "Ich wollte als Kind Ärztin werden"
+                  ]
+                },
+                {
+                  "prompt": "Corrija: Ich könnte gestern nicht kommen.",
+                  "answers": [
+                    "Ich konnte gestern nicht kommen"
+                  ]
+                },
+                {
+                  "prompt": "Corrija: Er wolltet nach Hause gehen.",
+                  "answers": [
+                    "Er wollte nach Hause gehen"
+                  ]
+                },
+                {
+                  "prompt": "Traduza: Eu tinha que ajudar em casa.",
+                  "answers": [
+                    "Ich musste zu Hause helfen"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Feche o ciclo:</b> toque em Refazer e acerte os que errou. Depois crie um cartão para cada erro que se repetiu."
+            },
+            {
+              "type": "addcards",
+              "hint": "Frente: a frase com lacuna. Verso: a resposta e a regra em 3 palavras."
+            }
+          ]
+        },
+        {
+          "id": "desloc",
+          "when": "Deslocamento e cardio",
+          "minutes": 30,
+          "title": "Áudio do dia: Als Kind",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Dia ativo:</b> depois de cada pergunta da neta, pause e responda por você."
+            },
+            {
+              "type": "audio",
+              "text": "Opa, was durftest du als Kind nicht machen? — Oh, vieles! Ich durfte beim Essen nicht sprechen, und ich musste immer den Teller leer essen. — Auch wenn es nicht geschmeckt hat? — Auch dann. — Konntest du schon mit fünf schwimmen? — Nein, das konnte ich erst mit zehn. Mein Bruder sollte es mir zeigen, aber er hatte keine Geduld. — Und was wolltest du werden? — Ich wollte Lokführer werden, wie alle Jungen. — Und warum bist du Koch geworden? — Weil ich den Teller immer leer essen musste. Da habe ich gedacht: Das kann ich besser!",
+              "translation": "Vovô, o que você não podia fazer quando criança? — Ah, muita coisa! Eu não podia falar durante a refeição e sempre tinha que limpar o prato. — Mesmo quando não estava gostoso? — Mesmo assim. — Você já sabia nadar com cinco anos? — Não, só consegui com dez. Meu irmão devia me ensinar, mas não tinha paciência. — E o que você queria ser? — Queria ser maquinista, como todos os meninos. — E por que virou cozinheiro? — Porque eu sempre tinha que limpar o prato. Aí pensei: eu consigo fazer melhor!"
+            }
+          ]
+        },
+        {
+          "id": "series",
+          "when": "Entre séries",
+          "minutes": 10,
+          "title": "Palavras novas",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Passe pelos cartões uma vez, ouvindo cada palavra. Depois comece a revisão: as 13 entram no seu baralho e voltam nos dias certos."
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "die Kindheit",
+                  "meaning": "infância"
+                },
+                {
+                  "term": "der Kindergarten, Kindergärten",
+                  "meaning": "jardim de infância"
+                },
+                {
+                  "term": "das Spielzeug, -e",
+                  "meaning": "brinquedo"
+                },
+                {
+                  "term": "die Puppe, -n",
+                  "meaning": "boneca"
+                },
+                {
+                  "term": "die Geduld",
+                  "meaning": "paciência"
+                },
+                {
+                  "term": "der Unsinn",
+                  "meaning": "bobagem"
+                },
+                {
+                  "term": "frech",
+                  "meaning": "atrevido, malcriado"
+                },
+                {
+                  "term": "brav",
+                  "meaning": "comportado"
+                },
+                {
+                  "term": "aufpassen, hat aufgepasst",
+                  "meaning": "prestar atenção; tomar conta"
+                },
+                {
+                  "term": "erlauben, hat erlaubt",
+                  "meaning": "permitir"
+                },
+                {
+                  "term": "verbieten, hat verboten",
+                  "meaning": "proibir"
+                },
+                {
+                  "term": "der Traum, Träume",
+                  "meaning": "sonho"
+                },
+                {
+                  "term": "aufwachsen, ist aufgewachsen",
+                  "meaning": "crescer (ser criado)"
+                }
+              ]
+            },
+            {
+              "type": "review",
+              "newCards": true
+            }
+          ]
+        },
+        {
+          "id": "noite",
+          "when": "Bloco focado 2, noite",
+          "minutes": 20,
+          "title": "Nicos Weg B1 (ou reouvir o A2), episódios 34 a 36 + fala de 5 min",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> o que você aprendeu de manhã: escreva a regra e 3 frases."
+            },
+            {
+              "type": "text",
+              "html": "Siga o B1 se a escuta do mini-teste de fevereiro deu 80% ou mais. Se não deu, reouça os mesmos números do A2."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Nicos Weg B1: episódios 34 a 36, com os exercícios (12 min)",
+                  "url": "https://learngerman.dw.com/de/nicos-weg/c-36519718"
+                },
+                {
+                  "title": "Nicos Weg A2: episódios 34 a 36, para reouvir",
+                  "url": "https://learngerman.dw.com/en/nicos-weg/c-36519797"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>5 min falando sozinho:</b> o que você podia, tinha que, queria e não podia fazer com 10 anos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-17",
+      "label": "Qua",
+      "title": "Quarta, 17 de março",
+      "focus": "Leitura: relato sobre a época de escola (formato Lesen A2); no fim, 2 posts reais do Reddit em alemão sobre o tema (até 8 palavras novas por post)",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "cafe",
+          "when": "Café",
+          "minutes": 5,
+          "title": "Revisão: cartões do dia",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Só as revisões de hoje. As palavras novas ficam para o intervalo entre séries."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        },
+        {
+          "id": "manha",
+          "when": "Bloco focado 1, manhã",
+          "minutes": 25,
+          "title": "Leitura: relato sobre a época de escola (formato Lesen A2); no fim, 2 posts reais do Reddit em alemão sobre o tema (até 8 palavras novas por post)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> os cinco modais no passado, um em cada frase sobre a sua infância."
+            },
+            {
+              "type": "text",
+              "html": "Formato <b>Lesen A2, Teil 1</b>: um artigo e perguntas com três opções, na ordem do texto. Leia as perguntas antes."
+            },
+            {
+              "type": "choice",
+              "id": "de11-3v",
+              "items": [
+                {
+                  "prompt": "das Schuljahr",
+                  "options": [
+                    "o ano letivo",
+                    "a excursão da escola"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "sitzen bleiben",
+                  "options": [
+                    "repetir o ano",
+                    "ficar sentado no recreio"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Zwei Schulen, zwei Länder"
+            },
+            {
+              "type": "text",
+              "html": "Tiago Moreira ist elf, als seine Familie von Porto nach Hannover zieht. „Am ersten Schultag konnte ich nur drei Wörter: Hallo, danke und Fußball“, erzählt er heute, mit 29 Jahren. Alles war anders. In Portugal hatte er bis halb fünf Unterricht, in Hannover war die Schule schon um eins zu Ende. Die Kinder mussten sehr früh da sein, um Viertel vor acht. „Im Winter war es noch dunkel. Das war das Schlimmste.“<br>Sein Mathelehrer, Herr Brandt, konnte ein bisschen Spanisch und hat ihm nach dem Unterricht geholfen. In Mathe war Tiago bald der Beste, aber in Deutsch hatte er eine Fünf. Er musste das Schuljahr wiederholen. „Zuerst war ich traurig. Aber die neue Klasse war toll, und dort habe ich Finn kennengelernt.“ Finn hat jeden Nachmittag mit ihm Fußball gespielt, und auf dem Platz hat Tiago Deutsch gelernt.<br>Heute ist Tiago selbst Lehrer. In seiner Klasse sitzen Kinder aus neun Ländern. „Wenn ein Kind am ersten Tag nichts sagt, weiß ich genau, was es denkt“, sagt er. „Dann hole ich einen Ball.“"
+            },
+            {
+              "type": "choice",
+              "id": "de11-3a",
+              "items": [
+                {
+                  "prompt": "Was war für Tiago am Anfang am schlimmsten?",
+                  "options": [
+                    "Das Essen.",
+                    "Der frühe Schulbeginn im Dunkeln.",
+                    "Die langen Nachmittage."
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Wann war die Schule in Hannover zu Ende?",
+                  "options": [
+                    "Um halb fünf.",
+                    "Um ein Uhr.",
+                    "Um Viertel vor acht."
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Wer war Herr Brandt?",
+                  "options": [
+                    "Ein Lehrer.",
+                    "Ein Trainer.",
+                    "Ein Nachbar."
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Warum musste Tiago das Jahr wiederholen?",
+                  "options": [
+                    "Er war krank.",
+                    "Er war schlecht in Mathe.",
+                    "Er war schlecht in Deutsch."
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "Wo hat Tiago Deutsch gelernt?",
+                  "options": [
+                    "Nur im Kurs.",
+                    "Zu Hause mit den Eltern.",
+                    "Beim Fußballspielen mit Finn."
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "Was macht Tiago mit neuen, stillen Kindern?",
+                  "options": [
+                    "Er spricht Portugiesisch.",
+                    "Er spielt mit ihnen.",
+                    "Er ruft die Eltern an."
+                  ],
+                  "answer": 1,
+                  "audio": null
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Aushang der Schule"
+            },
+            {
+              "type": "text",
+              "html": "<b>Klassentreffen!</b> 20 Jahre nach dem Abitur: Der Jahrgang 2007 trifft sich am Samstag, 12. Juni, ab 18 Uhr in der alten Turnhalle. Wer alte Fotos hat, bringt sie bitte mit. Getränke bezahlen wir aus der Klassenkasse, etwas zu essen soll jeder selbst mitbringen. Partner sind herzlich willkommen, Kinder diesmal leider nicht. Anmeldung bis 1. Juni bei Jule."
+            },
+            {
+              "type": "choice",
+              "id": "de11-3b",
+              "items": [
+                {
+                  "prompt": "Das Treffen ist in der Turnhalle.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Das Essen ist kostenlos.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Man darf den Partner mitbringen.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Kinder können auch kommen.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                }
+              ]
+            },
+            {
+              "type": "fill",
+              "id": "de11-3c",
+              "items": [
+                {
+                  "prompt": "Tiago ___ nur drei Wörter Deutsch. (können)",
+                  "answers": [
+                    "konnte"
+                  ]
+                },
+                {
+                  "prompt": "Er ___ früh aufstehen. (müssen)",
+                  "answers": [
+                    "musste"
+                  ]
+                },
+                {
+                  "prompt": "Die neue Klasse ___ toll. (sein)",
+                  "answers": [
+                    "war"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Feche o ciclo:</b> toque em Refazer e acerte os que errou. Depois crie um cartão para cada erro que se repetiu."
+            },
+            {
+              "type": "addcards",
+              "hint": "Frente: a frase com lacuna. Verso: a resposta e a regra em 3 palavras."
+            },
+            {
+              "type": "heading",
+              "text": "Leitura real: 2 posts do tema"
+            },
+            {
+              "type": "reading",
+              "hint": "Dois posts curtos sobre escola, faculdade ou aprender alemão: r/German (em alemão), r/lehrerzimmer, r/studium ou r/fragreddit. Ler sem tradutor → escrever o palpite em português → só então traduzir e dar nota (0 a 3). No máximo <b>8 palavras</b> por post."
+            }
+          ]
+        },
+        {
+          "id": "desloc",
+          "when": "Deslocamento e cardio",
+          "minutes": 30,
+          "title": "Áudio do dia: Reouvir segunda e terça",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Reouça os áudios de segunda (Meine Schulzeit) e terça (Als Kind). Eles estão nas páginas desses dias."
+            },
+            {
+              "type": "text",
+              "html": "Hoje, repita cada frase no passado trocando a pessoa: <i>ich war</i> vira <i>wir waren</i>."
+            },
+            {
+              "type": "text",
+              "html": "Opção para variar: <i>Pimsleur German I</i>, Lesson 10 (cerca de 30 min), no lugar de reouvir."
+            }
+          ]
+        },
+        {
+          "id": "series",
+          "when": "Entre séries",
+          "minutes": 10,
+          "title": "Palavras novas",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Passe pelos cartões uma vez, ouvindo cada palavra. Depois comece a revisão: as 13 entram no seu baralho e voltam nos dias certos."
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "das Abitur",
+                  "meaning": "exame final do ensino médio"
+                },
+                {
+                  "term": "der Schulabschluss, Schulabschlüsse",
+                  "meaning": "diploma escolar"
+                },
+                {
+                  "term": "wiederholen, hat wiederholt",
+                  "meaning": "repetir"
+                },
+                {
+                  "term": "durchfallen, ist durchgefallen",
+                  "meaning": "ser reprovado"
+                },
+                {
+                  "term": "bestehen, hat bestanden",
+                  "meaning": "passar (em prova)"
+                },
+                {
+                  "term": "die Hochschule, -n",
+                  "meaning": "faculdade"
+                },
+                {
+                  "term": "das Studium",
+                  "meaning": "curso superior"
+                },
+                {
+                  "term": "die Vorlesung, -en",
+                  "meaning": "aula (na faculdade)"
+                },
+                {
+                  "term": "das Semester, -",
+                  "meaning": "semestre"
+                },
+                {
+                  "term": "das Klassentreffen, -",
+                  "meaning": "reencontro da turma"
+                },
+                {
+                  "term": "die Voraussetzung, -en",
+                  "meaning": "pré-requisito"
+                },
+                {
+                  "term": "schriftlich",
+                  "meaning": "por escrito"
+                },
+                {
+                  "term": "leicht",
+                  "meaning": "fácil; leve"
+                }
+              ]
+            },
+            {
+              "type": "review",
+              "newCards": true
+            }
+          ]
+        },
+        {
+          "id": "noite",
+          "when": "Bloco focado 2, noite",
+          "minutes": 30,
+          "title": "Nicos Weg B1 (ou reouvir o A2), episódios 37 a 39 + fala de 5 min + conversa de 10 min com a AI",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> o que você aprendeu de manhã: escreva a regra e 3 frases."
+            },
+            {
+              "type": "text",
+              "html": "Siga o B1 se a escuta do mini-teste de fevereiro deu 80% ou mais. Se não deu, reouça os mesmos números do A2."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Nicos Weg B1: episódios 37 a 39, com os exercícios (12 min)",
+                  "url": "https://learngerman.dw.com/de/nicos-weg/c-36519718"
+                },
+                {
+                  "title": "Nicos Weg A2: episódios 37 a 39, para reouvir",
+                  "url": "https://learngerman.dw.com/en/nicos-weg/c-36519797"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>5 min falando sozinho:</b> conte a história do Tiago com as suas palavras e compare com a sua escola."
+            },
+            {
+              "type": "prompt",
+              "title": "Conversa de 10 min por voz",
+              "text": "Converse comigo por voz em alemão, nível A2, por 10 minutos, devagar. Tema: escola, cursos e aprender (a minha escola, professores, o que era difícil, como eu aprendo alemão e o que ainda quero estudar). Faça uma pergunta de cada vez e espere a minha resposta. Se eu travar, dê a palavra em alemão e continue. No fim, em português, diga 3 coisas que eu acertei e 3 correções com a regra em uma linha."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-18",
+      "label": "Qui",
+      "title": "Quinta, 18 de março",
+      "focus": "Comparativo e superlativo: größer als, so groß wie, am größten; gut, besser, am besten",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "cafe",
+          "when": "Café",
+          "minutes": 5,
+          "title": "Revisão: cartões do dia",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Só as revisões de hoje. As palavras novas ficam para o intervalo entre séries."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        },
+        {
+          "id": "manha",
+          "when": "Bloco focado 1, manhã",
+          "minutes": 25,
+          "title": "Comparativo e superlativo: größer als, so groß wie, am größten; gut, besser, am besten",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> a história do Tiago em 5 frases no passado."
+            },
+            {
+              "type": "text",
+              "html": "<b>Comparativo:</b> adjetivo + <b>-er</b> + <b>als</b>. <i>Berlin ist größ<b>er als</b> Köln.</i> Nunca \"mehr groß\"."
+            },
+            {
+              "type": "text",
+              "html": "<b>Igualdade:</b> <b>so</b> + adjetivo + <b>wie</b>. <i>Ich bin <b>so</b> alt <b>wie</b> du.</i>"
+            },
+            {
+              "type": "text",
+              "html": "<b>Superlativo:</b> <b>am</b> + adjetivo + <b>-sten</b>. <i>Berlin ist <b>am größten</b>.</i> Antes do nome: <i>die größ<b>te</b> Stadt</i>."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "<b>adjetivo</b>",
+                  "<b>comparativo</b>",
+                  "<b>superlativo</b>"
+                ],
+                [
+                  "klein",
+                  "kleiner",
+                  "am kleinsten"
+                ],
+                [
+                  "alt, groß, jung (ganham trema)",
+                  "älter, größer, jünger",
+                  "am ältesten, größten, jüngsten"
+                ],
+                [
+                  "teuer",
+                  "teurer",
+                  "am teuersten"
+                ],
+                [
+                  "gut",
+                  "<b>besser</b>",
+                  "am <b>besten</b>"
+                ],
+                [
+                  "viel",
+                  "<b>mehr</b>",
+                  "am <b>meisten</b>"
+                ],
+                [
+                  "gern",
+                  "<b>lieber</b>",
+                  "am <b>liebsten</b>"
+                ],
+                [
+                  "hoch",
+                  "<b>höher</b>",
+                  "am <b>höchsten</b>"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>als × wie:</b> diferente, <b>als</b>; igual, <b>wie</b>. <i>besser als</i>, <i>so gut wie</i>."
+            },
+            {
+              "type": "fill",
+              "id": "de11-4a",
+              "items": [
+                {
+                  "prompt": "Mein Bruder ist ___ als ich. (alt)",
+                  "answers": [
+                    "älter"
+                  ]
+                },
+                {
+                  "prompt": "Der Zug ist ___ als der Bus. (schnell)",
+                  "answers": [
+                    "schneller"
+                  ]
+                },
+                {
+                  "prompt": "Deutsch ist ___ als Englisch. (schwer)",
+                  "answers": [
+                    "schwerer"
+                  ]
+                },
+                {
+                  "prompt": "Dieses Buch ist ___ als das andere. (gut)",
+                  "answers": [
+                    "besser"
+                  ]
+                },
+                {
+                  "prompt": "Ich trinke ___ Tee als Kaffee. (gern)",
+                  "answers": [
+                    "lieber"
+                  ]
+                },
+                {
+                  "prompt": "Sie verdient ___ als ihr Chef. (viel)",
+                  "answers": [
+                    "mehr"
+                  ]
+                },
+                {
+                  "prompt": "Im Sommer sind die Hotels ___. (teuer)",
+                  "answers": [
+                    "teurer"
+                  ]
+                },
+                {
+                  "prompt": "Ich bin so groß ___ mein Vater.",
+                  "answers": [
+                    "wie"
+                  ]
+                },
+                {
+                  "prompt": "Er spricht besser Deutsch ___ ich.",
+                  "answers": [
+                    "als"
+                  ]
+                },
+                {
+                  "prompt": "Der Kurs ist nicht so teuer ___ das Studium.",
+                  "answers": [
+                    "wie"
+                  ]
+                },
+                {
+                  "prompt": "Der Juli ist am ___. (warm)",
+                  "answers": [
+                    "wärmsten"
+                  ]
+                },
+                {
+                  "prompt": "Welcher Schüler lernt am ___? (viel)",
+                  "answers": [
+                    "meisten"
+                  ]
+                },
+                {
+                  "prompt": "Am ___ esse ich Pizza. (gern)",
+                  "answers": [
+                    "liebsten"
+                  ]
+                },
+                {
+                  "prompt": "Von allen Fächern war Mathe am ___. (interessant)",
+                  "answers": [
+                    "interessantesten"
+                  ]
+                },
+                {
+                  "prompt": "Die Zugspitze ist der ___ Berg in Deutschland. (hoch)",
+                  "answers": [
+                    "höchste"
+                  ]
+                },
+                {
+                  "prompt": "Compare com als: der Kurs / die Prüfung / kurz",
+                  "answers": [
+                    "Der Kurs ist kürzer als die Prüfung"
+                  ]
+                },
+                {
+                  "prompt": "Compare com so … wie: Anna / Ben / alt",
+                  "answers": [
+                    "Anna ist so alt wie Ben",
+                    "anna ist genauso alt wie ben"
+                  ]
+                },
+                {
+                  "prompt": "Corrija: Er ist mehr groß als ich.",
+                  "answers": [
+                    "Er ist größer als ich"
+                  ]
+                },
+                {
+                  "prompt": "Corrija: Sie ist jünger wie ihre Schwester.",
+                  "answers": [
+                    "Sie ist jünger als ihre Schwester"
+                  ]
+                },
+                {
+                  "prompt": "Traduza: Falar é mais difícil do que ler.",
+                  "answers": [
+                    "Sprechen ist schwerer als Lesen",
+                    "sprechen ist schwieriger als lesen"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Feche o ciclo:</b> toque em Refazer e acerte os que errou. Depois crie um cartão para cada erro que se repetiu."
+            },
+            {
+              "type": "addcards",
+              "hint": "Frente: a frase com lacuna. Verso: a resposta e a regra em 3 palavras."
+            }
+          ]
+        },
+        {
+          "id": "desloc",
+          "when": "Deslocamento e cardio",
+          "minutes": 30,
+          "title": "Áudio do dia: Der Deutschkurs",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Dia ativo:</b> shadowing. Depois compare dois cursos ou apps que você usa, com <i>als</i> e <i>so … wie</i>."
+            },
+            {
+              "type": "audio",
+              "text": "Entschuldigung, ich möchte einen Deutschkurs machen. Können Sie mich beraten? — Gern. Wir haben einen Abendkurs und einen Intensivkurs. Der Abendkurs ist billiger, aber er dauert länger: sechs Monate. — Und der Intensivkurs? — Der ist teurer, aber Sie lernen schneller. Sie haben jeden Tag vier Stunden Unterricht. — Welche Gruppe ist kleiner? — Beide sind gleich groß, höchstens zwölf Personen. — Hm. Ich arbeite bis fünf. — Dann ist der Abendkurs für Sie besser. — Welcher Lehrer ist am besten? — Alle sind gut! Aber die meisten Teilnehmer mögen Frau Yilmaz am liebsten. Sie ist geduldig und lustig. — Gut, dann melde ich mich an!",
+              "translation": "Com licença, eu queria fazer um curso de alemão. Pode me orientar? — Claro. Temos um curso noturno e um intensivo. O noturno é mais barato, mas dura mais: seis meses. — E o intensivo? — Esse é mais caro, mas você aprende mais rápido. São quatro horas de aula por dia. — Qual grupo é menor? — Os dois são do mesmo tamanho, no máximo doze pessoas. — Hum. Trabalho até as cinco. — Então o noturno é melhor para você. — Qual professor é o melhor? — Todos são bons! Mas a maioria dos participantes prefere a senhora Yilmaz. Ela é paciente e divertida. — Bom, então vou me inscrever!"
+            }
+          ]
+        },
+        {
+          "id": "series",
+          "when": "Entre séries",
+          "minutes": 10,
+          "title": "Palavras novas",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Passe pelos cartões uma vez, ouvindo cada palavra. Depois comece a revisão: as 13 entram no seu baralho e voltam nos dias certos."
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "der Intensivkurs, -e",
+                  "meaning": "curso intensivo"
+                },
+                {
+                  "term": "der Teilnehmer, - / die Teilnehmerin, -nen",
+                  "meaning": "participante"
+                },
+                {
+                  "term": "teilnehmen an, hat teilgenommen",
+                  "meaning": "participar de"
+                },
+                {
+                  "term": "beraten, hat beraten",
+                  "meaning": "orientar, aconselhar"
+                },
+                {
+                  "term": "das Niveau, -s",
+                  "meaning": "nível"
+                },
+                {
+                  "term": "die Übung, -en",
+                  "meaning": "exercício, prática"
+                },
+                {
+                  "term": "auswendig",
+                  "meaning": "de cor"
+                },
+                {
+                  "term": "die Aussprache",
+                  "meaning": "pronúncia"
+                },
+                {
+                  "term": "die Grammatik",
+                  "meaning": "gramática"
+                },
+                {
+                  "term": "die Fähigkeit, -en",
+                  "meaning": "habilidade"
+                },
+                {
+                  "term": "verbessern, hat verbessert",
+                  "meaning": "melhorar; corrigir"
+                },
+                {
+                  "term": "schwierig",
+                  "meaning": "difícil"
+                },
+                {
+                  "term": "geduldig",
+                  "meaning": "paciente"
+                }
+              ]
+            },
+            {
+              "type": "review",
+              "newCards": true
+            }
+          ]
+        },
+        {
+          "id": "noite",
+          "when": "Bloco focado 2, noite",
+          "minutes": 20,
+          "title": "Nicos Weg B1 (ou reouvir o A2), episódios 40 a 42 + fala de 5 min",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> o que você aprendeu de manhã: escreva a regra e 3 frases."
+            },
+            {
+              "type": "text",
+              "html": "Siga o B1 se a escuta do mini-teste de fevereiro deu 80% ou mais. Se não deu, reouça os mesmos números do A2."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Nicos Weg B1: episódios 40 a 42, com os exercícios (12 min)",
+                  "url": "https://learngerman.dw.com/de/nicos-weg/c-36519718"
+                },
+                {
+                  "title": "Nicos Weg A2: episódios 40 a 42, para reouvir",
+                  "url": "https://learngerman.dw.com/en/nicos-weg/c-36519797"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>5 min de fala, gravada (gravação da semana):</b> compare dois cursos, professores ou jeitos de aprender. Use pelo menos 6 comparações."
+            },
+            {
+              "type": "text",
+              "html": "Transcreva sem corrigir nada e guarde: a correção é no fim de semana."
+            },
+            {
+              "type": "write",
+              "id": "de11-4w",
+              "minWords": 40,
+              "placeholder": "",
+              "detect": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-19",
+      "label": "Sex",
+      "title": "Sexta, 19 de março",
+      "focus": "Revisão do trimestre: estruturas de janeiro a março misturadas",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "cafe",
+          "when": "Café",
+          "minutes": 5,
+          "title": "Revisão: cartões do dia",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Só as revisões de hoje. As palavras novas ficam para o intervalo entre séries."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        },
+        {
+          "id": "manha",
+          "when": "Bloco focado 1, manhã",
+          "minutes": 25,
+          "title": "Revisão do trimestre: estruturas de janeiro a março misturadas",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> para cada estrutura do trimestre, uma frase: Perfekt, dativo, wo/wohin, weil, war, besser als."
+            },
+            {
+              "type": "text",
+              "html": "Revisão do trimestre em 24 itens, 4 por estrutura. Anote em qual grupo você errou mais: é o que vai revisar primeiro na semana que vem."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "<b>Grupo</b>",
+                  "<b>Estrutura</b>"
+                ],
+                [
+                  "1 a 4",
+                  "Presente, separáveis e modais (janeiro)"
+                ],
+                [
+                  "5 a 8",
+                  "Acusativo e dativo (fevereiro)"
+                ],
+                [
+                  "9 a 12",
+                  "Perfekt (fevereiro)"
+                ],
+                [
+                  "13 a 16",
+                  "Wo ou wohin (março)"
+                ],
+                [
+                  "17 a 20",
+                  "weil, dass, wenn (março)"
+                ],
+                [
+                  "21 a 24",
+                  "Präteritum e comparação (esta semana)"
+                ]
+              ]
+            },
+            {
+              "type": "fill",
+              "id": "de11-5a",
+              "items": [
+                {
+                  "prompt": "Du ___ sehr schnell. (sprechen)",
+                  "answers": [
+                    "sprichst"
+                  ]
+                },
+                {
+                  "prompt": "Ich ___ jeden Tag um sechs auf. (stehen, de aufstehen)",
+                  "answers": [
+                    "stehe"
+                  ]
+                },
+                {
+                  "prompt": "___ ich hier parken? (ter permissão)",
+                  "answers": [
+                    "darf"
+                  ]
+                },
+                {
+                  "prompt": "Er muss heute lange ___. (arbeiten)",
+                  "answers": [
+                    "arbeiten"
+                  ]
+                },
+                {
+                  "prompt": "Ich sehe ___ Mann da drüben. (o)",
+                  "answers": [
+                    "den"
+                  ]
+                },
+                {
+                  "prompt": "Wir fahren mit ___ Fahrrad. (o)",
+                  "answers": [
+                    "dem"
+                  ]
+                },
+                {
+                  "prompt": "Das Geschenk ist für ___ Mutter. (minha)",
+                  "answers": [
+                    "meine"
+                  ]
+                },
+                {
+                  "prompt": "Der Mantel steht ___ gut. (du)",
+                  "answers": [
+                    "dir"
+                  ]
+                },
+                {
+                  "prompt": "Wir ___ gestern spät angekommen.",
+                  "answers": [
+                    "sind"
+                  ]
+                },
+                {
+                  "prompt": "Sie hat ihre Tasche ___. (verlieren)",
+                  "answers": [
+                    "verloren"
+                  ]
+                },
+                {
+                  "prompt": "Habt ihr den Film ___? (verstehen)",
+                  "answers": [
+                    "verstanden"
+                  ]
+                },
+                {
+                  "prompt": "Passe para o Perfekt: Er fährt nach Hause.",
+                  "answers": [
+                    "Er ist nach Hause gefahren"
+                  ]
+                },
+                {
+                  "prompt": "Ich hänge die Jacke an ___ Tür. (die)",
+                  "answers": [
+                    "die"
+                  ]
+                },
+                {
+                  "prompt": "Die Jacke hängt an ___ Tür. (die)",
+                  "answers": [
+                    "der"
+                  ]
+                },
+                {
+                  "prompt": "Das Kind sitzt auf ___ Boden. (der)",
+                  "answers": [
+                    "dem"
+                  ]
+                },
+                {
+                  "prompt": "Wir gehen heute in ___ Museum.",
+                  "answers": [
+                    "das"
+                  ]
+                },
+                {
+                  "prompt": "Ich bleibe hier, ___ es regnet. (porque, verbo no fim)",
+                  "answers": [
+                    "weil"
+                  ]
+                },
+                {
+                  "prompt": "Er sagt, dass er morgen ___. (anrufen)",
+                  "answers": [
+                    "anruft"
+                  ]
+                },
+                {
+                  "prompt": "Wenn du Zeit hast, ___ wir ins Kino. (gehen)",
+                  "answers": [
+                    "gehen"
+                  ]
+                },
+                {
+                  "prompt": "Corrija: Weil ich bin krank, ich bleibe im Bett.",
+                  "answers": [
+                    "Weil ich krank bin, bleibe ich im Bett"
+                  ]
+                },
+                {
+                  "prompt": "Als Kind ___ ich keinen Fisch essen. (wollen)",
+                  "answers": [
+                    "wollte"
+                  ]
+                },
+                {
+                  "prompt": "Gestern ___ wir im Theater. (sein)",
+                  "answers": [
+                    "waren"
+                  ]
+                },
+                {
+                  "prompt": "Mein Zimmer ist ___ als deins. (klein)",
+                  "answers": [
+                    "kleiner"
+                  ]
+                },
+                {
+                  "prompt": "Im Winter ist es hier am ___. (schön)",
+                  "answers": [
+                    "schönsten"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "numbers",
+              "id": "de11-5n",
+              "fields": [
+                "Grupo com mais erros (1 a 6)",
+                "Total de acertos (de 24)"
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Feche o ciclo:</b> toque em Refazer e acerte os que errou. Depois crie um cartão para cada erro que se repetiu."
+            },
+            {
+              "type": "addcards",
+              "hint": "Frente: a frase com lacuna. Verso: a resposta e a regra em 3 palavras."
+            }
+          ]
+        },
+        {
+          "id": "desloc",
+          "when": "Deslocamento e cardio",
+          "minutes": 30,
+          "title": "Áudio do dia: Reouvir a semana",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Reouça os três áudios da semana: Meine Schulzeit, Als Kind e Der Deutschkurs estão nas páginas de segunda, terça e quinta."
+            },
+            {
+              "type": "text",
+              "html": "No último, pause no meio e continue a conversa por conta própria."
+            },
+            {
+              "type": "text",
+              "html": "Sobrou tempo? Escolha o áudio do trimestre de que você mais gostou e ouça sem ler."
+            }
+          ]
+        },
+        {
+          "id": "series",
+          "when": "Entre séries",
+          "minutes": 10,
+          "title": "Palavras novas",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Passe pelos cartões uma vez, ouvindo cada palavra. Depois comece a revisão: as 13 entram no seu baralho e voltam nos dias certos."
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "der Kugelschreiber, -",
+                  "meaning": "caneta"
+                },
+                {
+                  "term": "der Bleistift, -e",
+                  "meaning": "lápis"
+                },
+                {
+                  "term": "das Blatt, Blätter",
+                  "meaning": "folha (papel, planta)"
+                },
+                {
+                  "term": "die Schere, -n",
+                  "meaning": "tesoura"
+                },
+                {
+                  "term": "der Radiergummi, -s",
+                  "meaning": "borracha"
+                },
+                {
+                  "term": "der Stundenplan, Stundenpläne",
+                  "meaning": "grade de horários"
+                },
+                {
+                  "term": "die Kantine, -n",
+                  "meaning": "refeitório"
+                },
+                {
+                  "term": "der Taschenrechner, -",
+                  "meaning": "calculadora"
+                },
+                {
+                  "term": "die Fremdsprache, -n",
+                  "meaning": "língua estrangeira"
+                },
+                {
+                  "term": "die Erdkunde",
+                  "meaning": "geografia"
+                },
+                {
+                  "term": "die Naturwissenschaft, -en",
+                  "meaning": "ciência natural"
+                },
+                {
+                  "term": "das Wissen",
+                  "meaning": "conhecimento"
+                },
+                {
+                  "term": "die Bildung",
+                  "meaning": "educação, formação"
+                }
+              ]
+            },
+            {
+              "type": "review",
+              "newCards": true
+            }
+          ]
+        },
+        {
+          "id": "noite",
+          "when": "Bloco focado 2, noite",
+          "minutes": 20,
+          "title": "Nicos Weg B1 (ou reouvir o A2), episódios 43 a 45 + fala de 5 min",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> o que você aprendeu de manhã: escreva a regra e 3 frases."
+            },
+            {
+              "type": "text",
+              "html": "Siga o B1 se a escuta do mini-teste de fevereiro deu 80% ou mais. Se não deu, reouça os mesmos números do A2."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Nicos Weg B1: episódios 43 a 45, com os exercícios (12 min)",
+                  "url": "https://learngerman.dw.com/de/nicos-weg/c-36519718"
+                },
+                {
+                  "title": "Nicos Weg A2: episódios 43 a 45, para reouvir",
+                  "url": "https://learngerman.dw.com/en/nicos-weg/c-36519797"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>5 min falando sozinho:</b> o que você já consegue fazer em alemão hoje e não conseguia em janeiro (<i>Im Januar konnte ich nicht… Jetzt kann ich…</i>)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-20",
+      "label": "Sáb",
+      "title": "Sábado, 20 de março",
+      "focus": "Escrita, fala 4/3/2, leitura graduada e Sprechen",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "anki",
+          "when": "Café",
+          "minutes": 10,
+          "title": "Revisão: só os cartões do dia",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Hoje não entram palavras novas: só as revisões."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        },
+        {
+          "id": "esc",
+          "when": "Manhã, bloco 1",
+          "minutes": 25,
+          "title": "Escrita: e-mail sobre um curso que você quer fazer",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Sem tradutor e sem IA até terminar."
+            },
+            {
+              "type": "text",
+              "html": "<b>Aufgabe:</b> Sie möchten einen Kurs an der Volkshochschule machen. Schreiben Sie an Frau Yilmaz eine E-Mail (ca. 40 Wörter):<br>– Welchen Kurs möchten Sie machen und warum?<br>– Was haben Sie schon gelernt?<br>– Stellen Sie eine Frage zu Zeit oder Preis."
+            },
+            {
+              "type": "text",
+              "html": "<b>Antes de entregar, confira:</b> os três pontos, <b>weil</b> com o verbo no fim, um passado (<i>war, hatte, konnte</i> ou Perfekt), a pergunta com <b>Sie</b>."
+            },
+            {
+              "type": "write",
+              "id": "de11-6w",
+              "minWords": 40,
+              "placeholder": "Sehr geehrte Frau Yilmaz, …",
+              "detect": false
+            },
+            {
+              "type": "prompt",
+              "title": "Correção com a rubrica",
+              "text": "Corrija este texto em alemão (e-mail semiformal A2, cerca de 40 palavras; semana 11: Präteritum de sein, haben e modais; comparação). Rubrica: (1) gramática da semana, (2) vocabulário, (3) ordem da frase, (4) se dá para entender. Nota de 0 a 3 em cada. Liste os erros, explique em português em uma linha cada e NÃO me dê a versão corrigida inteira: eu vou reescrever as frases erradas sozinho.\n\n[cole o texto aqui]"
+            },
+            {
+              "type": "text",
+              "html": "Depois da correção, reescreva as frases erradas <b>sem olhar</b> a explicação:"
+            },
+            {
+              "type": "write",
+              "id": "de11-6r",
+              "minWords": 5,
+              "placeholder": "As frases corrigidas",
+              "detect": false
+            }
+          ]
+        },
+        {
+          "id": "fala",
+          "when": "Manhã, bloco 1",
+          "minutes": 20,
+          "title": "Fala 4/3/2: a minha escola ou faculdade",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Conte a mesma história três vezes, cada vez mais rápido: 2 min, depois 1:30, depois 1 min."
+            },
+            {
+              "type": "text",
+              "html": "<b>Roteiro:</b> onde era · como era o prédio (<i>es gab</i>) · um professor · o que você tinha que e não podia fazer · uma história · comparação com hoje (<i>besser als, nicht so … wie</i>)."
+            },
+            {
+              "type": "timer",
+              "id": "de11-6t",
+              "seconds": [
+                120,
+                90,
+                60
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Travou numa palavra? Anote em português e siga em frente. Procure só no fim."
+            }
+          ]
+        },
+        {
+          "id": "lei",
+          "when": "Tarde, bloco 2",
+          "minutes": 20,
+          "title": "Leitura real: 3 posts do Reddit em alemão do tema da semana",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 posts curtos</b> em <b>r/German</b> (posts em alemão), <b>r/studium</b> ou <b>r/fragreddit</b>. No app do Reddit, toque em Compartilhar e escolha <b>Guardar no Idiomas</b>, ou copie o texto e cole abaixo. Terminou um, toque em <b>Ler outro post</b>."
+            },
+            {
+              "type": "reading",
+              "hint": "Ler sem tradutor → escrever em 1 ou 2 frases em português o que acha que o post diz → só então traduzir e dar nota ao palpite (0 a 3). No máximo <b>8 palavras</b> por post; elas vão para o baralho com a frase."
+            },
+            {
+              "type": "text",
+              "html": "A leitura graduada agora fica no domingo à noite."
+            }
+          ]
+        },
+        {
+          "id": "spr",
+          "when": "Tarde, bloco 2",
+          "minutes": 25,
+          "title": "Sprechen A2, parte 3: planejar algo junto, com a AI",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Teil 3:</b> vocês planejam algo juntos e cada um tem uma agenda. A prova quer ver <b>sugestão, reação e acordo</b>:"
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "Wollen wir … ? Wie wäre es mit …?",
+                  "sugerir"
+                ],
+                [
+                  "Um zehn Uhr kann ich leider nicht, weil …",
+                  "recusar com motivo"
+                ],
+                [
+                  "Da habe ich Zeit. Das passt mir gut.",
+                  "aceitar"
+                ],
+                [
+                  "Geht es bei dir auch später?",
+                  "negociar"
+                ],
+                [
+                  "Gut, dann treffen wir uns am … um …",
+                  "fechar o acordo"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Converse por voz com a IA. Faça o role-play 2 ou 3 vezes seguidas."
+            },
+            {
+              "type": "prompt",
+              "title": "Prompt do role-play",
+              "text": "Vamos fazer o Teil 3 do Sprechen A2 em alemão, por voz. Situação: queremos comprar juntos um presente para a nossa professora de alemão, no sábado. A minha agenda: 9 Uhr einkaufen, 11 Uhr Arzt, 14 Uhr Sport, 17 Uhr Kaffee mit Oma. Invente a sua agenda com compromissos diferentes, sem me contar tudo de uma vez, e com só um horário livre em comum. Eu sugiro, você reage, e chegamos a um acordo sobre hora, lugar e presente. Repita com outra situação: um piquenique da turma. No fim, em português, me dê 3 correções e uma nota de 0 a 3 para interação, gramática e pronúncia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-21",
+      "label": "Dom",
+      "title": "Domingo, 21 de março",
+      "focus": "Avaliação: Schreiben e Sprechen A2 e check semanal",
+      "evaluation": true,
+      "blocks": [
+        {
+          "id": "prova",
+          "when": "Prova",
+          "minutes": 35,
+          "title": "Schreiben A2 (30 min) e Sprechen A2 (15 min) cronometrados",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Schreiben 30 min e Sprechen 15 min</b>, com tarefas próprias no formato A2: as oficiais ficam para o simulado de sábado. Se a prova inteira não couber, deixe o Sprechen para a tarde."
+            },
+            {
+              "type": "timer",
+              "id": "de11-7p",
+              "seconds": [
+                1800,
+                900
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Schreiben, Teil 1: SMS, 20 a 30 palavras"
+            },
+            {
+              "type": "text",
+              "html": "Sie sind auf dem Weg zum Deutschkurs. Der Bus ist kaputt. Schreiben Sie Ihrer Freundin Nadia eine SMS:<br>– Sagen Sie, dass Sie später kommen.<br>– Schreiben Sie, warum.<br>– Bitten Sie Nadia um etwas."
+            },
+            {
+              "type": "write",
+              "id": "de11-7w1",
+              "minWords": 20,
+              "placeholder": "",
+              "detect": false
+            },
+            {
+              "type": "heading",
+              "text": "Schreiben, Teil 2: e-mail, 30 a 40 palavras"
+            },
+            {
+              "type": "text",
+              "html": "Ihr Lehrer, Herr Fuchs, macht mit dem Kurs einen Ausflug und hat Sie eingeladen. Schreiben Sie Herrn Fuchs eine E-Mail:<br>– Bedanken Sie sich und sagen Sie, dass Sie kommen.<br>– Sagen Sie, dass Sie jemanden mitbringen möchten.<br>– Fragen Sie nach dem Treffpunkt."
+            },
+            {
+              "type": "write",
+              "id": "de11-7w2",
+              "minWords": 30,
+              "placeholder": "",
+              "detect": false
+            },
+            {
+              "type": "prompt",
+              "title": "Nota do Schreiben",
+              "text": "Você é avaliador do Goethe-Zertifikat A2. Avalie os meus dois textos, a SMS (20 a 30 palavras) e o e-mail formal (30 a 40 palavras), em cumprimento da tarefa (os três pontos, o registro, a extensão) e língua (vocabulário, gramática, ortografia). Dê uma nota estimada de 0 a 25 para o módulo, justifique em português e liste os erros sem reescrever o texto.\n\n[cole as tarefas e os textos aqui]"
+            },
+            {
+              "type": "heading",
+              "text": "Sprechen, com a IA"
+            },
+            {
+              "type": "prompt",
+              "title": "Examinador das 3 partes",
+              "text": "Você é examinador do Goethe-Zertifikat A2, Sprechen, e também o outro candidato. Fale só alemão, por voz. Teil 1: palavras-chave Sprachen, Schule, Familie, Wochenende; cada um pergunta e responde. Teil 2: dê-me o cartão 'Was lernen Sie gern? (Wo? Mit wem? Wie oft? Warum?)', ouça e faça duas perguntas. Teil 3: planejamos juntos uma festa de fim de curso; diga-me a minha agenda e invente a sua, com um só horário em comum. No fim, em português, estime uma nota de 0 a 25 e dê 3 correções. Se não conseguir avaliar a pronúncia, diga."
+            },
+            {
+              "type": "numbers",
+              "id": "de11-7n2",
+              "fields": [
+                "Schreiben: nota estimada (de 25)",
+                "Sprechen: nota estimada (de 25)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "check",
+          "when": "Check semanal",
+          "minutes": 20,
+          "title": "Check da semana 11 (20 min, sem consulta)",
+          "parts": [
+            {
+              "type": "timer",
+              "id": "de11-7t",
+              "seconds": [
+                1200
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Gramática: 10 itens (4 min)"
+            },
+            {
+              "type": "fill",
+              "id": "de11-7g",
+              "items": [
+                {
+                  "prompt": "Gestern ___ ich krank. (sein)",
+                  "answers": [
+                    "war"
+                  ]
+                },
+                {
+                  "prompt": "Wir ___ keine Zeit. (haben)",
+                  "answers": [
+                    "hatten"
+                  ]
+                },
+                {
+                  "prompt": "Als Kind ___ ich nicht schwimmen. (können)",
+                  "answers": [
+                    "konnte"
+                  ]
+                },
+                {
+                  "prompt": "Er ___ früh aufstehen. (müssen)",
+                  "answers": [
+                    "musste"
+                  ]
+                },
+                {
+                  "prompt": "Ihr ___ nicht mitkommen. (dürfen)",
+                  "answers": [
+                    "durftet"
+                  ]
+                },
+                {
+                  "prompt": "Es ___ keinen Computer in der Schule. (havia)",
+                  "answers": [
+                    "gab"
+                  ]
+                },
+                {
+                  "prompt": "Dieser Kurs ist ___ als der andere. (gut)",
+                  "answers": [
+                    "besser"
+                  ]
+                },
+                {
+                  "prompt": "Sie ist so alt ___ ich.",
+                  "answers": [
+                    "wie"
+                  ]
+                },
+                {
+                  "prompt": "Welches Fach war am ___? (leicht)",
+                  "answers": [
+                    "leichtesten"
+                  ]
+                },
+                {
+                  "prompt": "Corrija: Er ist mehr alt als ich.",
+                  "answers": [
+                    "Er ist älter als ich"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Revisão espaçada: 3 itens de semanas antigas (1 min)"
+            },
+            {
+              "type": "fill",
+              "id": "de11-7s",
+              "items": [
+                {
+                  "prompt": "Ich glaube, dass sie heute nicht ___. (kommen)",
+                  "answers": [
+                    "kommt"
+                  ]
+                },
+                {
+                  "prompt": "Das Heft liegt auf ___ Tisch.",
+                  "answers": [
+                    "dem"
+                  ]
+                },
+                {
+                  "prompt": "Wir ___ mit dem Zug gefahren.",
+                  "answers": [
+                    "sind"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Vocabulário: português → alemão, com artigo (4 min)"
+            },
+            {
+              "type": "fill",
+              "id": "de11-7v",
+              "items": [
+                {
+                  "prompt": "aula(s), ensino",
+                  "answers": [
+                    "der Unterricht"
+                  ]
+                },
+                {
+                  "prompt": "matéria",
+                  "answers": [
+                    "das Fach"
+                  ]
+                },
+                {
+                  "prompt": "nota",
+                  "answers": [
+                    "die Note"
+                  ]
+                },
+                {
+                  "prompt": "lousa",
+                  "answers": [
+                    "die Tafel"
+                  ]
+                },
+                {
+                  "prompt": "caderno",
+                  "answers": [
+                    "das Heft"
+                  ]
+                },
+                {
+                  "prompt": "infância",
+                  "answers": [
+                    "die Kindheit"
+                  ]
+                },
+                {
+                  "prompt": "brinquedo",
+                  "answers": [
+                    "das Spielzeug"
+                  ]
+                },
+                {
+                  "prompt": "paciência",
+                  "answers": [
+                    "die Geduld"
+                  ]
+                },
+                {
+                  "prompt": "sonho",
+                  "answers": [
+                    "der Traum"
+                  ]
+                },
+                {
+                  "prompt": "curso superior",
+                  "answers": [
+                    "das Studium"
+                  ]
+                },
+                {
+                  "prompt": "passar (em prova)",
+                  "answers": [
+                    "bestehen"
+                  ]
+                },
+                {
+                  "prompt": "exercício, prática",
+                  "answers": [
+                    "die Übung"
+                  ]
+                },
+                {
+                  "prompt": "pronúncia",
+                  "answers": [
+                    "die Aussprache"
+                  ]
+                },
+                {
+                  "prompt": "lápis",
+                  "answers": [
+                    "der Bleistift"
+                  ]
+                },
+                {
+                  "prompt": "tesoura",
+                  "answers": [
+                    "die Schere"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Habilidade da semana, Schreiben (4 min)"
+            },
+            {
+              "type": "text",
+              "html": "5 frases em 4 minutos, sem consulta: como era a sua escola e como é aprender hoje. Uma com <i>war</i>, uma com <i>musste</i>, uma com <i>durfte nicht</i>, uma com <i>als</i> e uma com <i>weil</i>."
+            },
+            {
+              "type": "write",
+              "id": "de11-7k",
+              "minWords": 30,
+              "placeholder": "Meine Schule war …",
+              "detect": false
+            },
+            {
+              "type": "summary",
+              "groups": [
+                {
+                  "label": "Gramática",
+                  "ids": [
+                    "de11-7g",
+                    "de11-7s"
+                  ]
+                },
+                {
+                  "label": "Vocabulário",
+                  "ids": [
+                    "de11-7v"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Correção da fala de quinta (7 min)"
+            },
+            {
+              "type": "text",
+              "html": "Copie a transcrição que você guardou na lição de quinta à noite e peça a correção. Reescreva só as frases erradas."
+            },
+            {
+              "type": "prompt",
+              "title": "Correção da gravação",
+              "text": "Esta é a transcrição da minha fala em alemão (nível A2, semana 11: Präteritum de sein, haben e modais, comparativo e superlativo). Rubrica: (1) gramática da semana, (2) vocabulário, (3) ordem da frase, (4) se dá para entender. Nota de 0 a 3 em cada. Liste os erros, explique em português em uma linha cada e NÃO me dê a versão corrigida inteira: eu vou reescrever as frases erradas sozinho.\n\n[cole a transcrição aqui]"
+            },
+            {
+              "type": "numbers",
+              "id": "de11-7f",
+              "fields": [
+                "Nota da fala (de 12)"
+              ]
+            },
+            {
+              "type": "readingstats",
+              "days": 7
+            }
+          ]
+        },
+        {
+          "id": "retro",
+          "when": "Retro",
+          "minutes": 5,
+          "title": "Retro da semana",
+          "parts": [
+            {
+              "type": "form",
+              "id": "de11-7r",
+              "fields": [
+                "O que falhou",
+                "O que funcionou",
+                "Uma coisa que muda na semana 12"
+              ]
+            },
+            {
+              "type": "text",
+              "html": "As próximas lições já estão prontas. Se algo precisa mudar nelas, mande estas respostas aqui no projeto."
+            }
+          ]
+        },
+        {
+          "id": "grad",
+          "when": "Noite",
+          "minutes": 15,
+          "title": "Leitura graduada (extensiva)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "15 min do seu livro A2, sem dicionário, só pelo prazer e pelo volume. Com <b>3 ou mais</b> desconhecidas nas primeiras 100 palavras, troque por um mais fácil."
+            },
+            {
+              "type": "numbers",
+              "id": "de11-7n",
+              "fields": [
+                "Desconhecidas nas primeiras 100",
+                "Minutos lidos"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1301 @@
+{
+  "language": "en",
+  "week": 10,
+  "title": "Conectores de causa e contraste (whereas, nonetheless, given that, owing to, albeit, hence)",
+  "theme": "Tema: Argumentar.",
+  "hours": "cerca de 5h",
+  "tts": "en-US",
+  "start": "2027-03-08",
+  "materials": [
+    {
+      "title": "3 editoriais (Leaders, da The Economist)",
+      "url": "https://www.economist.com/leaders"
+    },
+    {
+      "title": "2 episódios de podcast: The Intelligence ou Hidden Brain",
+      "url": "https://www.economist.com/podcasts"
+    },
+    {
+      "title": "Sábado: um debate em vídeo, com Language Reactor e YouGlish",
+      "url": "https://www.languagereactor.com/"
+    },
+    {
+      "title": "Banco de palavras: 16 itens novos na semana, na revisão do app",
+      "url": null
+    }
+  ],
+  "genericWords": [
+    "but",
+    "because",
+    "so",
+    "and also",
+    "very",
+    "really"
+  ],
+  "targetWords": [
+    "whereas",
+    "nonetheless",
+    "given that",
+    "owing to",
+    "albeit",
+    "hence",
+    "hencing",
+    "on the grounds that",
+    "provided that",
+    "by contrast",
+    "granted",
+    "as opposed to",
+    "let alone",
+    "to that end",
+    "insofar as",
+    "that said",
+    "notwithstanding"
+  ],
+  "days": [
+    {
+      "date": "2027-03-08",
+      "label": "Seg",
+      "title": "Segunda, 8 de março",
+      "focus": "Coletar 15–20 itens do tema e entender cada um",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Coletar 15–20 itens do tema e entender cada um",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>But, because, so</b> resolvem quase tudo na fala. Num texto C1, porém, quem lê espera ver <b>que tipo</b> de contraste ou de causa você tem na cabeça. São 16 conectores."
+            },
+            {
+              "type": "text",
+              "html": "O mais difícil não é o sentido, é <b>o que vem depois</b>: frase inteira ou só um substantivo?"
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "<b>depois vem uma frase (sujeito + verbo)</b>",
+                  "whereas, given that, provided that, on the grounds that, insofar as"
+                ],
+                [
+                  "<b>depois vem um substantivo</b>",
+                  "owing to, as opposed to, notwithstanding"
+                ],
+                [
+                  "<b>começa frase nova, com vírgula</b>",
+                  "nonetheless, by contrast, granted, to that end, that said"
+                ],
+                [
+                  "<b>liga um pedaço curto</b>",
+                  "albeit, hence, let alone"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Contraste"
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "whereas",
+                  "meaning": "ao passo que"
+                },
+                {
+                  "term": "nonetheless",
+                  "meaning": "ainda assim"
+                },
+                {
+                  "term": "by contrast",
+                  "meaning": "em contraste, já (no início da frase)"
+                },
+                {
+                  "term": "as opposed to",
+                  "meaning": "em vez de, em oposição a"
+                },
+                {
+                  "term": "albeit",
+                  "meaning": "embora, ainda que (antes de adjetivo ou frase curta)"
+                },
+                {
+                  "term": "notwithstanding",
+                  "meaning": "não obstante"
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Causa e condição"
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "given that",
+                  "meaning": "dado que"
+                },
+                {
+                  "term": "owing to",
+                  "meaning": "devido a (+ substantivo)"
+                },
+                {
+                  "term": "on the grounds that",
+                  "meaning": "sob a alegação de que"
+                },
+                {
+                  "term": "provided that",
+                  "meaning": "contanto que"
+                },
+                {
+                  "term": "insofar as",
+                  "meaning": "na medida em que"
+                },
+                {
+                  "term": "hence",
+                  "meaning": "daí, por isso (formal)"
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Conduzir o argumento"
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "granted",
+                  "meaning": "é verdade que (concessão)"
+                },
+                {
+                  "term": "that said",
+                  "meaning": "dito isso"
+                },
+                {
+                  "term": "to that end",
+                  "meaning": "com esse fim"
+                },
+                {
+                  "term": "let alone",
+                  "meaning": "quanto mais, muito menos"
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "id": "en10-1m",
+              "items": [
+                {
+                  "prompt": "The north is wealthy, ___ the south is still poor.",
+                  "options": [
+                    "whereas",
+                    "owing to",
+                    "hence"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "The flight was delayed ___ thick fog.",
+                  "options": [
+                    "given that",
+                    "owing to",
+                    "whereas"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "You may leave early, ___ you finish the report.",
+                  "options": [
+                    "albeit",
+                    "let alone",
+                    "provided that"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "The plan is risky. ___, it is the best one we have.",
+                  "options": [
+                    "Nonetheless",
+                    "Whereas",
+                    "Owing to"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "He can barely walk, ___ run a marathon.",
+                  "options": [
+                    "hence",
+                    "let alone",
+                    "granted"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "It was a victory, ___ a small one.",
+                  "options": [
+                    "albeit",
+                    "nonetheless",
+                    "given that"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "when": "Fim do dia",
+          "minutes": 20,
+          "title": "Artigo 1: Argumentar",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Artigo 1 de 3: um editorial.</b> Leia inteiro sem parar. Só depois marque o que você entende mas não diria, e mande tudo num lote só para a IA. Responda de memória: qual é a tese, quais são os 2 argumentos e que objeção o texto responde."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Economist: Leaders",
+                  "url": "https://www.economist.com/leaders"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Extraia até 5 itens com o filtro “eu usaria isso para defender uma opinião?”"
+            },
+            {
+              "type": "form",
+              "id": "en10-1x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-09",
+      "label": "Ter",
+      "title": "Terça, 9 de março",
+      "focus": "Registro, colocações e erro típico de quem fala português",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Registro, colocações e erro típico de quem fala português",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Registro:</b> dá para escrever num relatório ou só falar com um colega?"
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "<b>formal, texto escrito</b>",
+                  "albeit, hence, notwithstanding, insofar as, on the grounds that, to that end"
+                ],
+                [
+                  "<b>neutro, texto e fala cuidada</b>",
+                  "whereas, nonetheless, given that, owing to, by contrast, as opposed to, provided that"
+                ],
+                [
+                  "<b>ótimos na fala</b>",
+                  "granted, that said, let alone"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Colocações que andam juntas:</b> on the grounds that <b>it is unsafe</b> · given <b>the circumstances</b> · owing to <b>a lack of</b> funds · albeit <b>slowly</b> · hence <b>the need for</b> change · insofar as <b>possible</b> · as opposed to <b>the other way round</b> · that said, <b>there is room for improvement</b>"
+            },
+            {
+              "type": "text",
+              "html": "<b>Erros típicos de quem fala português</b> (o ✗ marca o erro):"
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "✗ Although it is expensive, but it works",
+                  "<b>Although</b> it is expensive, it works (um conector basta)"
+                ],
+                [
+                  "✗ owing to it rained",
+                  "owing to <b>the rain</b> / <b>because</b> it rained"
+                ],
+                [
+                  "✗ despite of the cost",
+                  "<b>despite</b> the cost / <b>in spite of</b> the cost"
+                ],
+                [
+                  "✗ On the other side, …",
+                  "On the other <b>hand</b>, …"
+                ],
+                [
+                  "✗ In the last years, …",
+                  "In <b>recent</b> years, …"
+                ],
+                [
+                  "✗ It is hot, however I like it",
+                  "It is hot<b>. However,</b> I like it (ponto antes, vírgula depois)"
+                ]
+              ]
+            },
+            {
+              "type": "choice",
+              "id": "en10-2m",
+              "items": [
+                {
+                  "prompt": "The match was cancelled owing to ___.",
+                  "options": [
+                    "it snowed",
+                    "heavy snow",
+                    "the snow fell"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "___ that demand is falling, we should wait.",
+                  "options": [
+                    "Given",
+                    "Owing",
+                    "Hence"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Although the hotel was cheap, ___ wonderful.",
+                  "options": [
+                    "but it was",
+                    "however it was",
+                    "it was"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "They objected on the ___ that it was illegal.",
+                  "options": [
+                    "reasons",
+                    "grounds",
+                    "bases"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "The first test failed. The second, by ___, went perfectly.",
+                  "options": [
+                    "contrast",
+                    "opposite",
+                    "difference"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "We measure results, as ___ to hours worked.",
+                  "options": [
+                    "contrasted",
+                    "different",
+                    "opposed"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "We want cleaner air. ___, we are banning old lorries.",
+                  "options": [
+                    "To that end",
+                    "Notwithstanding",
+                    "Albeit"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Texto formal: \"The costs were high, ___ the decision to stop.\"",
+                  "options": [
+                    "so that",
+                    "hence",
+                    "that said"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pod",
+          "when": "Deslocamento",
+          "minutes": 20,
+          "title": "Podcast sem legenda (The Intelligence ou Hidden Brain)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Sem legenda e sem pausar. Anote 2 expressões que alguém usa para discordar ou conceder um ponto."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Intelligence (The Economist: podcasts)",
+                  "url": "https://www.economist.com/podcasts"
+                },
+                {
+                  "title": "Hidden Brain",
+                  "url": "https://hiddenbrain.org/"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en10-2p",
+              "fields": [
+                "Expressão 1",
+                "Expressão 2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sha",
+          "when": "Quando sobrar",
+          "minutes": 10,
+          "title": "Shadowing",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Ouça uma vez. Depois fale junto com o áudio, imitando ritmo e entonação, 3 vezes."
+            },
+            {
+              "type": "audio",
+              "text": "Should cities ban cars from their centres? Granted, some people genuinely need them. Shops worry about losing customers, and I understand why. That said, look at the places that have tried it. The streets are quieter, the air is cleaner and, given that people on foot stop more often, many shops now sell more, not less. The fear is real. The evidence, by contrast, is encouraging.",
+              "translation": null
+            },
+            {
+              "type": "text",
+              "html": "Prefere áudio nativo? Use 1 min do podcast ou do vídeo da semana."
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-10",
+      "label": "Qua",
+      "title": "Quarta, 10 de março",
+      "focus": "2 frases suas com cada item",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "2 frases suas com cada item",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Escreva 2 frases com cada item, sobre um assunto em que você tem opinião. Em 10 minutos cabem uns 8 itens: comece pelos que você mais usaria. Os outros ficam para sexta."
+            },
+            {
+              "type": "text",
+              "html": "Uma frase boa tem os dois lados: <i>Remote work suits me, whereas my team misses the office.</i>"
+            },
+            {
+              "type": "write",
+              "id": "en10-3w",
+              "minWords": 80,
+              "placeholder": "Given that most people in my city drive…",
+              "detect": true
+            },
+            {
+              "type": "prompt",
+              "title": "Correção da naturalidade",
+              "text": "Sou B2 de inglês e quero chegar ao C1. Avalie a naturalidade destas frases (sobre um assunto em que você tem opinião): para cada uma, diga se um nativo diria assim, qual colocação soaria melhor e por quê, em uma linha. Não reescreva o texto inteiro.\n\n[cole as frases aqui]"
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "when": "Fim do dia",
+          "minutes": 20,
+          "title": "Artigo 2: Argumentar",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Artigo 2 de 3: um editorial de que você discorda.</b> Leia inteiro sem parar. Só depois marque o que você entende mas não diria, e mande tudo num lote só para a IA. Responda de memória: qual é a tese, onde está o ponto mais fraco e como você responderia em 2 frases."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Economist: Leaders",
+                  "url": "https://www.economist.com/leaders"
+                },
+                {
+                  "title": "The Guardian: Opinion",
+                  "url": "https://www.theguardian.com/commentisfree"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Extraia até 5 itens com o filtro “eu usaria isso para responder a uma objeção?”"
+            },
+            {
+              "type": "form",
+              "id": "en10-3x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-11",
+      "label": "Qui",
+      "title": "Quinta, 11 de março",
+      "focus": "Criar os seus cartões",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Criar os seus cartões",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Frente: o sentido em português. Verso: a <b>sua</b> frase de ontem, com lacuna no item novo. Nada entra no banco sem frase. Itens de sentido parecido não entram no mesmo dia, para não se confundirem."
+            },
+            {
+              "type": "text",
+              "html": "Exemplo: <b>Frente</b> “quanto mais, muito menos” · <b>Verso</b> “I can’t draw a circle, l_______ a face.”"
+            },
+            {
+              "type": "addcards",
+              "hint": "Frente: sentido em português. Verso: a sua frase com lacuna."
+            }
+          ]
+        },
+        {
+          "id": "pod",
+          "when": "Deslocamento",
+          "minutes": 20,
+          "title": "Podcast sem legenda (The Intelligence ou Hidden Brain)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Mesmo protocolo de terça: 2 expressões. Hoje, repare na pausa depois de <i>that said</i> e de <i>granted</i>."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Intelligence (The Economist: podcasts)",
+                  "url": "https://www.economist.com/podcasts"
+                },
+                {
+                  "title": "Hidden Brain",
+                  "url": "https://hiddenbrain.org/"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en10-4p",
+              "fields": [
+                "Expressão 1",
+                "Expressão 2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sha",
+          "when": "Quando sobrar",
+          "minutes": 10,
+          "title": "Shadowing",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Ouça uma vez. Depois fale junto com o áudio, imitando ritmo e entonação, 3 vezes."
+            },
+            {
+              "type": "audio",
+              "text": "My brother and I disagree about everything. He plans, whereas I improvise. He saves; I travel. He thinks I’m irresponsible, on the grounds that I once missed my own birthday party. Nonetheless, when either of us has a real problem, we don’t call a friend, let alone a doctor. We call each other. And then, naturally, we disagree about that too.",
+              "translation": null
+            },
+            {
+              "type": "text",
+              "html": "Prefere áudio nativo? Use 1 min do podcast ou do vídeo da semana."
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-12",
+      "label": "Sex",
+      "title": "Sexta, 12 de março",
+      "focus": "Revisão do banco",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Revisão do banco",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões primeiro. Depois diga em voz alta uma frase nova com cada cartão que você errou, e complete as que faltaram na quarta."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            },
+            {
+              "type": "fill",
+              "id": "en10-5a",
+              "items": [
+                {
+                  "prompt": "The evidence is limited. It is, n___, hard to ignore.",
+                  "answers": [
+                    "nonetheless"
+                  ]
+                },
+                {
+                  "prompt": "They refused the permit on the g___ that the road was unsafe.",
+                  "answers": [
+                    "grounds"
+                  ]
+                },
+                {
+                  "prompt": "You can borrow it, p___ that you bring it back.",
+                  "answers": [
+                    "provided"
+                  ]
+                },
+                {
+                  "prompt": "G___, the system is slow, but it is reliable.",
+                  "answers": [
+                    "granted"
+                  ]
+                },
+                {
+                  "prompt": "I like mountains, w___ my wife prefers the sea.",
+                  "answers": [
+                    "whereas"
+                  ]
+                },
+                {
+                  "prompt": "The match was cancelled o___ to heavy rain.",
+                  "answers": [
+                    "owing"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "when": "Fim do dia",
+          "minutes": 20,
+          "title": "Artigo 3: Argumentar",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Artigo 3 de 3: um editorial sobre um tema que você não domina.</b> Leia inteiro sem parar. Só depois marque o que você entende mas não diria, e mande tudo num lote só para a IA. Responda de memória: o que está em jogo, quem perde com a proposta e o que o autor concede ao outro lado."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Economist: Leaders",
+                  "url": "https://www.economist.com/leaders"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Extraia até 5 itens com o filtro “eu usaria isso num texto de opinião?”"
+            },
+            {
+              "type": "form",
+              "id": "en10-5x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sha",
+          "when": "Quando sobrar",
+          "minutes": 10,
+          "title": "Shadowing",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Ouça uma vez. Depois fale junto com o áudio, imitando ritmo e entonação, 3 vezes."
+            },
+            {
+              "type": "audio",
+              "text": "The committee rejected the proposal, and I believe they were wrong. Their argument was cost. But cost compared to what? Owing to years of delay, we’re now paying twice: once for repairs, and once for the damage. A new bridge is expensive, hence the hesitation. An old bridge that closes every winter is more expensive still, albeit in ways that don’t appear on the bill.",
+              "translation": null
+            },
+            {
+              "type": "text",
+              "html": "Prefere áudio nativo? Use 1 min do podcast ou do vídeo da semana."
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-13",
+      "label": "Sáb",
+      "title": "Sábado, 13 de março",
+      "focus": "Vídeo, conversa com 8 itens e texto de 250 palavras",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "vid",
+          "when": "Bloco de 1h",
+          "minutes": 20,
+          "title": "Sessão de vídeo: um debate em vídeo",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Escolha um debate em vídeo, de 10 a 15 min, sobre um tema em que você está em dúvida. Teste: se você entende 60 a 80% dos 2 primeiros minutos sem legenda, é o nível certo. Assista primeiro sem legenda; depois com o Language Reactor, pausando no que não entendeu. Cada item novo vai para o YouGlish, para ouvir 3 nativos usando."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Language Reactor",
+                  "url": "https://www.languagereactor.com/"
+                },
+                {
+                  "title": "YouGlish",
+                  "url": "https://youglish.com/"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en10-6v",
+              "fields": [
+                "Item novo 1",
+                "Item novo 2",
+                "Item novo 3",
+                "Item novo 4"
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Feche com uma frase sua por item:"
+            },
+            {
+              "type": "write",
+              "id": "en10-6s",
+              "minWords": 20,
+              "placeholder": "",
+              "detect": true
+            }
+          ]
+        },
+        {
+          "id": "conv",
+          "when": "Bloco de 1h",
+          "minutes": 20,
+          "title": "Conversa por voz: defender uma opinião e responder a objeções, com 8 itens",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Escolha uma opinião sua que alguém inteligente contestaria e os 8 itens obrigatórios. Deixe a lista à vista."
+            },
+            {
+              "type": "form",
+              "id": "en10-6i",
+              "fields": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5",
+                "6",
+                "7",
+                "8"
+              ]
+            },
+            {
+              "type": "prompt",
+              "title": "Prompt da conversa",
+              "text": "Vamos debater em inglês por 10 minutos. Eu defendo uma opinião, e você defende o contrário, com argumentos fortes e educados. Dê uma objeção de cada vez e não aceite resposta vaga: pergunte 'why does that follow?'. Conceda um ponto quando eu merecer. Na metade, trocamos de lado. Eu preciso usar estes 8 itens: [cole os 8]. No fim, diga quais eu usei corretamente, quais soaram artificiais e quantas vezes eu disse palavras genéricas (but, because, so, very e really)."
+            },
+            {
+              "type": "numbers",
+              "id": "en10-6n",
+              "fields": [
+                "Itens usados corretamente (de 8)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "txt",
+          "when": "Bloco de 1h",
+          "minutes": 20,
+          "title": "Texto de 250 palavras: texto de opinião com contra-argumento",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Texto de opinião com contra-argumento:</b> escolha um tema de que você entende. Escreva sem IA. A página marca os itens da semana que você usou e as palavras genéricas que ainda aparecem."
+            },
+            {
+              "type": "text",
+              "html": "<b>Estrutura:</b> 1. a tese, clara, na primeira ou segunda frase · 2. o melhor argumento, com exemplo · 3. a objeção mais forte e a sua resposta (<i>Granted… That said…</i>) · 4. uma conclusão que vai um passo além."
+            },
+            {
+              "type": "write",
+              "id": "en10-6w",
+              "minWords": 250,
+              "placeholder": "Every winter, my city discusses the same question…",
+              "detect": true
+            },
+            {
+              "type": "prompt",
+              "title": "Correção com a rubrica",
+              "text": "Corrija este texto em inglês: texto de opinião com contra-argumento, cerca de 250 palavras (meu nível: B2, meta C1). Dê nota de 0 a 5 em conteúdo, adequação ao gênero, organização e língua. Depois liste: erros de gramática, colocações pouco naturais e cada palavra genérica que poderia ser mais precisa. Uma linha por item; não reescreva o texto inteiro.\n\n[cole o texto aqui]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-14",
+      "label": "Dom",
+      "title": "Domingo, 14 de março",
+      "focus": "Leitura longa e check semanal",
+      "evaluation": true,
+      "blocks": [
+        {
+          "id": "long",
+          "when": "Leitura longa",
+          "minutes": 40,
+          "title": "Artigo longo e coleta de palavras",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Um ensaio que defende uma tese incomum. Sublinhe só depois da primeira leitura. Leia inteiro antes de marcar. Colete até 5 itens."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Aeon",
+                  "url": "https://aeon.co/essays"
+                },
+                {
+                  "title": "The Guardian: The long read",
+                  "url": "https://www.theguardian.com/news/series/the-long-read"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en10-7x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Sem olhar, resuma o texto em 3 frases:"
+            },
+            {
+              "type": "write",
+              "id": "en10-7y",
+              "minWords": 40,
+              "placeholder": "The author argues that…",
+              "detect": true
+            }
+          ]
+        },
+        {
+          "id": "check",
+          "when": "Check semanal",
+          "minutes": 20,
+          "title": "Check da semana 10 (20 min, sem consulta)",
+          "parts": [
+            {
+              "type": "timer",
+              "id": "en10-7t",
+              "seconds": [
+                1200
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Uso: 15 itens da semana (6 min). Complete a frase."
+            },
+            {
+              "type": "fill",
+              "id": "en10-7g",
+              "items": [
+                {
+                  "prompt": "I support the reform. ___ said, it comes far too late.",
+                  "answers": [
+                    "that"
+                  ]
+                },
+                {
+                  "prompt": "Insofar ___ I can tell, nobody was informed.",
+                  "answers": [
+                    "as"
+                  ]
+                },
+                {
+                  "prompt": "Dogs are welcome provided ___ they are on a lead.",
+                  "answers": [
+                    "that"
+                  ]
+                },
+                {
+                  "prompt": "It was a useful, a___ expensive, lesson.",
+                  "answers": [
+                    "albeit"
+                  ]
+                },
+                {
+                  "prompt": "It measures quality as opposed ___ quantity.",
+                  "answers": [
+                    "to"
+                  ]
+                },
+                {
+                  "prompt": "Given ___ most staff work from home, do we need three floors?",
+                  "answers": [
+                    "that"
+                  ]
+                },
+                {
+                  "prompt": "Rents rose by 9%, w___ wages rose by only 2%.",
+                  "answers": [
+                    "whereas"
+                  ]
+                },
+                {
+                  "prompt": "The first half was dull. ___ contrast, the second was thrilling.",
+                  "answers": [
+                    "by"
+                  ]
+                },
+                {
+                  "prompt": "The weather n___, the event was a success.",
+                  "answers": [
+                    "notwithstanding"
+                  ]
+                },
+                {
+                  "prompt": "I don't have time to sleep, ___ alone watch series.",
+                  "answers": [
+                    "let"
+                  ]
+                },
+                {
+                  "prompt": "G___, not everyone can cycle to work, but many could.",
+                  "answers": [
+                    "granted"
+                  ]
+                },
+                {
+                  "prompt": "The film is far too long, but n___ worth seeing.",
+                  "answers": [
+                    "nonetheless"
+                  ]
+                },
+                {
+                  "prompt": "He appealed on the grounds ___ the trial was unfair.",
+                  "answers": [
+                    "that"
+                  ]
+                },
+                {
+                  "prompt": "Demand is falling, h___ the lower prices.",
+                  "answers": [
+                    "hence"
+                  ]
+                },
+                {
+                  "prompt": "The firm wants to be carbon neutral. To ___ end, it is buying electric vans.",
+                  "answers": [
+                    "that"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Revisão espaçada: 5 itens de semanas antigas (2 min)"
+            },
+            {
+              "type": "fill",
+              "id": "en10-7s",
+              "items": [
+                {
+                  "prompt": "Divers r___ the box from the bottom of the lake yesterday.",
+                  "answers": [
+                    "retrieved"
+                  ]
+                },
+                {
+                  "prompt": "We need to cut ___ on meetings and get more done.",
+                  "answers": [
+                    "back"
+                  ]
+                },
+                {
+                  "prompt": "A second signature is a simple s___ against fraud.",
+                  "answers": [
+                    "safeguard"
+                  ]
+                },
+                {
+                  "prompt": "The war p___ changed the way she wrote.",
+                  "answers": [
+                    "profoundly"
+                  ]
+                },
+                {
+                  "prompt": "A c___ neighbour warns you before a party.",
+                  "answers": [
+                    "considerate"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Conversa de 3 min com a IA (5 min)"
+            },
+            {
+              "type": "text",
+              "html": "Use a voz. Peça a nota logo depois e anote de 0 a 5 em cada critério."
+            },
+            {
+              "type": "prompt",
+              "title": "Prompt da conversa avaliada",
+              "text": "Você é examinador do Cambridge C1 Advanced, parte Speaking. Converse comigo em inglês por 3 minutos sobre questões em que as pessoas da minha cidade ou do meu trabalho discordam. Uma pergunta de cada vez, com pelo menos uma que me peça para comparar e outra que me peça para especular. No fim, dê nota de 0 a 5 em: gramática, vocabulário, discurso, pronúncia e interação, com uma linha de justificativa e um exemplo meu para cada uma. Se não conseguir avaliar a pronúncia pelo áudio, diga isso em vez de dar nota."
+            },
+            {
+              "type": "timer",
+              "id": "en10-7f",
+              "seconds": [
+                180
+              ]
+            },
+            {
+              "type": "numbers",
+              "id": "en10-7n",
+              "fields": [
+                "Gramática (0 a 5)",
+                "Vocabulário (0 a 5)",
+                "Discurso (0 a 5)",
+                "Pronúncia (0 a 5)",
+                "Interação (0 a 5)"
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Escuta: 3 min de podcast real (6 min)"
+            },
+            {
+              "type": "text",
+              "html": "Escolha um episódio que você ainda não ouviu e que tenha <b>transcrição</b>. Antes de ouvir, copie <b>sem ler</b> o trecho de 3 minutos e peça as perguntas. Ouça duas vezes, no máximo, e só então responda."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Hidden Brain",
+                  "url": "https://hiddenbrain.org/"
+                },
+                {
+                  "title": "NPR: podcasts com transcrição",
+                  "url": "https://www.npr.org/podcasts/"
+                }
+              ]
+            },
+            {
+              "type": "prompt",
+              "title": "Gerar as 5 perguntas",
+              "text": "Esta é a transcrição de um trecho de 3 minutos de podcast. Escreva 5 perguntas de compreensão em inglês no estilo do Cambridge C1 Listening, com 3 opções cada: uma sobre a ideia principal, duas sobre detalhes, uma sobre a opinião de quem fala e uma sobre o sentido de uma expressão. Não mostre o gabarito nem cite a transcrição. Espere as minhas respostas e só então corrija, com a frase que prova cada uma.\n\n[cole a transcrição aqui, sem ler]"
+            },
+            {
+              "type": "form",
+              "id": "en10-7l",
+              "fields": [
+                "Resposta 1",
+                "Resposta 2",
+                "Resposta 3",
+                "Resposta 4",
+                "Resposta 5"
+              ]
+            },
+            {
+              "type": "numbers",
+              "id": "en10-7ln",
+              "fields": [
+                "Escuta: acertos (de 5)"
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Palavras genéricas no texto de sábado"
+            },
+            {
+              "type": "wordstats",
+              "source": "en10-6w"
+            },
+            {
+              "type": "summary",
+              "groups": [
+                {
+                  "label": "Uso do vocabulário",
+                  "ids": [
+                    "en10-7g",
+                    "en10-7s"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

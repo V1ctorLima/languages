@@ -1,0 +1,1425 @@
+{
+  "language": "en",
+  "week": 5,
+  "title": "Phrasal verbs de trabalho",
+  "theme": "Tema: Status de projeto.",
+  "hours": "cerca de 5h",
+  "tts": "en-US",
+  "start": "2027-02-01",
+  "materials": [
+    {
+      "title": "3 artigos de negócios e gestão",
+      "url": "https://www.economist.com/business"
+    },
+    {
+      "title": "2 episódios de podcast: The Intelligence ou Hidden Brain",
+      "url": "https://www.economist.com/podcasts"
+    },
+    {
+      "title": "Sábado: uma entrevista com um fundador ou gestor, com Language Reactor e YouGlish",
+      "url": "https://www.languagereactor.com/"
+    },
+    {
+      "title": "Banco de palavras: 17 itens novos na semana, na revisão do app.",
+      "url": null
+    }
+  ],
+  "genericWords": [
+    "do",
+    "did",
+    "get",
+    "got",
+    "make",
+    "made",
+    "thing",
+    "things",
+    "very",
+    "really"
+  ],
+  "targetWords": [
+    "kick off",
+    "kicked off",
+    "kicks off",
+    "kicking off",
+    "look into",
+    "looked into",
+    "looks into",
+    "looking into",
+    "sort out",
+    "sorted out",
+    "sorts out",
+    "sorting out",
+    "run into",
+    "ran into",
+    "runed into",
+    "runs into",
+    "runing into",
+    "take over",
+    "took over",
+    "taking over",
+    "takeed over",
+    "takes over",
+    "takeing over",
+    "step in",
+    "stepped in",
+    "steped in",
+    "steps in",
+    "steping in",
+    "narrow down",
+    "narrowed down",
+    "narrows down",
+    "narrowing down",
+    "set aside",
+    "setting aside",
+    "seted aside",
+    "sets aside",
+    "seting aside",
+    "stay on top of",
+    "stayed on top of",
+    "stays on top of",
+    "staying on top of",
+    "weigh in",
+    "weighed in",
+    "weighs in",
+    "weighing in",
+    "lay out",
+    "laid out",
+    "layed out",
+    "lays out",
+    "laying out",
+    "follow through on",
+    "followed through on",
+    "follows through on",
+    "following through on",
+    "pull off",
+    "pulled off",
+    "pulls off",
+    "pulling off",
+    "cut back on",
+    "cutting back on",
+    "cuted back on",
+    "cuts back on",
+    "cuting back on",
+    "hold up",
+    "held up",
+    "holded up",
+    "holds up",
+    "holding up",
+    "fill in for",
+    "filled in for",
+    "fills in for",
+    "filling in for",
+    "run it by",
+    "run this by",
+    "ran it by",
+    "run an idea by",
+    "run that by"
+  ],
+  "days": [
+    {
+      "date": "2027-02-01",
+      "label": "Seg",
+      "title": "Segunda, 1 de fevereiro",
+      "focus": "Coletar 15–20 itens do tema e entender cada um",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Coletar 15–20 itens do tema e entender cada um",
+          "parts": [
+            {
+              "type": "text",
+              "html": "O inglês do trabalho corre em <b>phrasal verbs</b>. <i>We must investigate the matter</i> está certo, mas no corredor todo mundo diz <i>We need to look into it</i>. São 17 desta semana."
+            },
+            {
+              "type": "text",
+              "html": "Vire cada cartão e diga em voz alta uma situação do seu projeto atual que combine com ele."
+            },
+            {
+              "type": "heading",
+              "text": "Começar e organizar"
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "kick off",
+                  "meaning": "dar início a"
+                },
+                {
+                  "term": "lay out",
+                  "meaning": "expor, detalhar"
+                },
+                {
+                  "term": "set aside",
+                  "meaning": "reservar (tempo, dinheiro)"
+                },
+                {
+                  "term": "narrow down",
+                  "meaning": "restringir, afunilar"
+                },
+                {
+                  "term": "sort out",
+                  "meaning": "resolver, organizar"
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Pessoas e papéis"
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "take over",
+                  "meaning": "assumir (cargo, controle)"
+                },
+                {
+                  "term": "step in",
+                  "meaning": "intervir, entrar para ajudar"
+                },
+                {
+                  "term": "fill in for",
+                  "meaning": "substituir (alguém)"
+                },
+                {
+                  "term": "weigh in",
+                  "meaning": "dar a sua opinião"
+                },
+                {
+                  "term": "run something by someone",
+                  "meaning": "submeter à opinião de"
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Problemas e ritmo"
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "look into",
+                  "meaning": "investigar, averiguar"
+                },
+                {
+                  "term": "run into",
+                  "meaning": "esbarrar em (problema, pessoa)"
+                },
+                {
+                  "term": "hold up",
+                  "meaning": "atrasar, segurar"
+                },
+                {
+                  "term": "stay on top of",
+                  "meaning": "manter sob controle"
+                },
+                {
+                  "term": "cut back on",
+                  "meaning": "reduzir (gastos, atividade)"
+                },
+                {
+                  "term": "follow through on",
+                  "meaning": "cumprir (promessa, plano)"
+                },
+                {
+                  "term": "pull off",
+                  "meaning": "conseguir fazer (algo difícil)"
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "id": "en05-1m",
+              "items": [
+                {
+                  "prompt": "Our manager is ill, so Paula has ___ to lead the meeting.",
+                  "options": [
+                    "stepped in",
+                    "run into",
+                    "held up"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "We had forty ideas and ___ them down to three.",
+                  "options": [
+                    "laid",
+                    "narrowed",
+                    "followed"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Before I send the budget, let me ___ it by Finance.",
+                  "options": [
+                    "set",
+                    "look",
+                    "run"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "Heavy traffic ___ us up for an hour.",
+                  "options": [
+                    "held",
+                    "cut",
+                    "took"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "They promised to call back but never followed ___.",
+                  "options": [
+                    "into",
+                    "through",
+                    "aside"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "I don't know why the numbers differ. I'll look ___ it.",
+                  "options": [
+                    "into",
+                    "over",
+                    "out"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "when": "Fim do dia",
+          "minutes": 20,
+          "title": "Artigo 1: Status de projeto",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Artigo 1 de 3: por que projetos atrasam.</b> Leia inteiro sem parar. Só depois marque o que você entende mas não diria, e mande tudo num lote só para a IA. Responda de memória: qual é a causa principal, que exemplo o autor dá e o que ele recomenda."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Harvard Business Review",
+                  "url": "https://hbr.org/"
+                },
+                {
+                  "title": "The Economist: Business",
+                  "url": "https://www.economist.com/business"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Extraia até 5 itens com o filtro “eu usaria isso numa reunião de status?”"
+            },
+            {
+              "type": "form",
+              "id": "en05-1x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-02",
+      "label": "Ter",
+      "title": "Terça, 2 de fevereiro",
+      "focus": "Registro, colocações e erro típico de quem fala português",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Registro, colocações e erro típico de quem fala português",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Registro:</b> dá para escrever num relatório ou só falar com um colega?"
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "<b>no relatório</b>",
+                  "<b>na conversa e no chat</b>"
+                ],
+                [
+                  "investigate",
+                  "look into"
+                ],
+                [
+                  "resolve",
+                  "sort out"
+                ],
+                [
+                  "launch, begin",
+                  "kick off"
+                ],
+                [
+                  "encounter",
+                  "run into"
+                ],
+                [
+                  "delay",
+                  "hold up"
+                ],
+                [
+                  "reduce",
+                  "cut back on"
+                ],
+                [
+                  "replace temporarily",
+                  "fill in for"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Colocações que andam juntas:</b> kick off <b>a project</b> · look into <b>an issue</b> · sort out <b>a problem</b> · run into <b>trouble</b> · take over <b>as manager</b> · narrow down <b>the options</b> · set aside <b>time</b> · stay on top of <b>deadlines</b> · lay out <b>a plan</b> · follow through on <b>a promise</b> · pull off <b>a deal</b> · cut back on <b>costs</b>"
+            },
+            {
+              "type": "text",
+              "html": "<b>Erros típicos de quem fala português</b> (o ✗ marca o erro):"
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "✗ I'll look into and tell you",
+                  "I'll look into <b>it</b> and <b>let you know</b>"
+                ],
+                [
+                  "✗ sort out it",
+                  "sort <b>it</b> out (o pronome fica no meio)"
+                ],
+                [
+                  "✗ run by my boss the idea",
+                  "run <b>the idea by my boss</b>"
+                ],
+                [
+                  "✗ I have a doubt",
+                  "I have <b>a question</b>"
+                ],
+                [
+                  "✗ The project is late two weeks",
+                  "The project is <b>two weeks behind</b>"
+                ],
+                [
+                  "✗ We combined to meet",
+                  "We <b>arranged</b> to meet"
+                ]
+              ]
+            },
+            {
+              "type": "choice",
+              "id": "en05-2m",
+              "items": [
+                {
+                  "prompt": "The invoice is wrong. Can you ___?",
+                  "options": [
+                    "sort out it",
+                    "sort it out",
+                    "sort out"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Can I run ___ you?",
+                  "options": [
+                    "an idea by",
+                    "by an idea",
+                    "an idea for"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "She took ___ as director in May.",
+                  "options": [
+                    "in",
+                    "out",
+                    "over"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "Relatório formal: \"The team ___ technical difficulties.\"",
+                  "options": [
+                    "ran into",
+                    "encountered",
+                    "bumped into"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "I'm filling in ___ Marta this week.",
+                  "options": [
+                    "by",
+                    "for",
+                    "to"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "We set ___ some money for training.",
+                  "options": [
+                    "off",
+                    "up",
+                    "aside"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "It's hard to stay on top ___ all these messages.",
+                  "options": [
+                    "of",
+                    "from",
+                    "with"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Everyone wants to weigh ___ on the name.",
+                  "options": [
+                    "in",
+                    "on",
+                    "out"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pod",
+          "when": "Deslocamento",
+          "minutes": 20,
+          "title": "Podcast sem legenda (The Intelligence ou Hidden Brain)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Sem legenda e sem pausar. Anote 2 phrasal verbs que você ouvir, com a frase inteira."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Intelligence (The Economist: podcasts)",
+                  "url": "https://www.economist.com/podcasts"
+                },
+                {
+                  "title": "Hidden Brain",
+                  "url": "https://hiddenbrain.org/"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en05-2p",
+              "fields": [
+                "Expressão 1",
+                "Expressão 2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sha",
+          "when": "Quando sobrar",
+          "minutes": 10,
+          "title": "Shadowing",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Ouça uma vez. Depois fale junto com o áudio, imitando ritmo e entonação, 3 vezes."
+            },
+            {
+              "type": "audio",
+              "text": "Quick update from my side. We kicked off testing on Monday and ran into two problems. The first one is sorted out. The second is trickier: we’re still looking into it, and it may hold us up by a day or two. I’d rather tell you now than on Friday. If anyone wants to weigh in, I’ve set aside half an hour after lunch.",
+              "translation": null
+            },
+            {
+              "type": "text",
+              "html": "Prefere áudio nativo? Use 1 min do podcast ou do vídeo da semana."
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-03",
+      "label": "Qua",
+      "title": "Quarta, 3 de fevereiro",
+      "focus": "2 frases suas com cada item",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "2 frases suas com cada item",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Escreva 2 frases com cada item, sobre um projeto seu, de agora ou recente. Em 10 minutos cabem uns 8 itens: comece pelos que você mais usaria. Os outros ficam para sexta."
+            },
+            {
+              "type": "text",
+              "html": "Uma frase boa tem quem, o quê e quando: <i>I looked into the error on Tuesday, and it turned out to be a time zone issue.</i>"
+            },
+            {
+              "type": "write",
+              "id": "en05-3w",
+              "minWords": 80,
+              "placeholder": "We kicked off the project in…",
+              "detect": true
+            },
+            {
+              "type": "prompt",
+              "title": "Correção da naturalidade",
+              "text": "Sou B2 de inglês e quero chegar ao C1. Avalie a naturalidade destas frases (sobre um projeto seu, de agora ou recente): para cada uma, diga se um nativo diria assim, qual colocação soaria melhor e por quê, em uma linha. Não reescreva o texto inteiro.\n\n[cole as frases aqui]"
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "when": "Fim do dia",
+          "minutes": 20,
+          "title": "Artigo 2: Status de projeto",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Artigo 2 de 3: a história de uma empresa.</b> Leia inteiro sem parar. Só depois marque o que você entende mas não diria, e mande tudo num lote só para a IA. Responda de memória: o que deu errado ou certo, quem decidiu e o que mudou."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Economist: Business",
+                  "url": "https://www.economist.com/business"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Extraia até 5 itens com o filtro “eu usaria isso numa reunião de status?”"
+            },
+            {
+              "type": "form",
+              "id": "en05-3x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-04",
+      "label": "Qui",
+      "title": "Quinta, 4 de fevereiro",
+      "focus": "Criar os seus cartões",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Criar os seus cartões",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Frente: o sentido em português. Verso: a <b>sua</b> frase de ontem, com lacuna no item novo. Nada entra no banco sem frase. Itens de sentido parecido não entram no mesmo dia, para não se confundirem."
+            },
+            {
+              "type": "text",
+              "html": "Exemplo: <b>Frente</b> “atrasar, segurar” · <b>Verso</b> “The missing signature h___ us up for a week.”"
+            },
+            {
+              "type": "addcards",
+              "hint": "Frente: sentido em português. Verso: a sua frase com lacuna."
+            }
+          ]
+        },
+        {
+          "id": "pod",
+          "when": "Deslocamento",
+          "minutes": 20,
+          "title": "Podcast sem legenda (The Intelligence ou Hidden Brain)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Mesmo protocolo de terça: 2 expressões. Hoje, preste atenção em onde cai a força: no phrasal verb, ela costuma ir para a partícula (<i>sort it OUT</i>)."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Intelligence (The Economist: podcasts)",
+                  "url": "https://www.economist.com/podcasts"
+                },
+                {
+                  "title": "Hidden Brain",
+                  "url": "https://hiddenbrain.org/"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en05-4p",
+              "fields": [
+                "Expressão 1",
+                "Expressão 2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sha",
+          "when": "Quando sobrar",
+          "minutes": 10,
+          "title": "Shadowing",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Ouça uma vez. Depois fale junto com o áudio, imitando ritmo e entonação, 3 vezes."
+            },
+            {
+              "type": "audio",
+              "text": "When Rita went on leave, I was asked to fill in for her for two weeks. It turned into six months. I had never run a team before, and on day one I ran into the angriest customer of my life. But people stepped in, they laid out how things worked, and somehow we pulled it off. When Rita came back, she looked at my notes and said: do you want to keep it?",
+              "translation": null
+            },
+            {
+              "type": "text",
+              "html": "Prefere áudio nativo? Use 1 min do podcast ou do vídeo da semana."
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-05",
+      "label": "Sex",
+      "title": "Sexta, 5 de fevereiro",
+      "focus": "Revisão do banco",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Revisão do banco",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões primeiro. Depois diga em voz alta uma frase nova com cada cartão que você errou, e complete as que faltaram na quarta."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            },
+            {
+              "type": "fill",
+              "id": "en05-5a",
+              "items": [
+                {
+                  "prompt": "I use a list to s___ on top of my emails.",
+                  "answers": [
+                    "stay"
+                  ]
+                },
+                {
+                  "prompt": "They promised a refund but never f___ through on it.",
+                  "answers": [
+                    "followed"
+                  ]
+                },
+                {
+                  "prompt": "Nobody thought we could p___ it off in two weeks.",
+                  "answers": [
+                    "pull"
+                  ]
+                },
+                {
+                  "prompt": "Could you f___ in for me while I'm on holiday?",
+                  "answers": [
+                    "fill"
+                  ]
+                },
+                {
+                  "prompt": "The firm had to c___ back on travel this year.",
+                  "answers": [
+                    "cut"
+                  ]
+                },
+                {
+                  "prompt": "In her first slide, she l___ out the main risks.",
+                  "answers": [
+                    "laid"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "when": "Fim do dia",
+          "minutes": 20,
+          "title": "Artigo 3: Status de projeto",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Artigo 3 de 3: gestão de equipe.</b> Leia inteiro sem parar. Só depois marque o que você entende mas não diria, e mande tudo num lote só para a IA. Responda de memória: qual conselho o texto dá, em que caso ele não funciona e se você concorda."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Harvard Business Review",
+                  "url": "https://hbr.org/"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Extraia até 5 itens com o filtro “eu diria isso ao meu chefe?”"
+            },
+            {
+              "type": "form",
+              "id": "en05-5x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sha",
+          "when": "Quando sobrar",
+          "minutes": 10,
+          "title": "Shadowing",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Ouça uma vez. Depois fale junto com o áudio, imitando ritmo e entonação, 3 vezes."
+            },
+            {
+              "type": "audio",
+              "text": "Here’s the thing about big promises: anyone can make them. What matters is whether you follow through. My first boss had a simple rule. If you couldn’t do it by Thursday, you said so on Monday, not on Thursday night. It sounds obvious. And yet, in fifteen years, I’ve met maybe ten people who stay on top of it.",
+              "translation": null
+            },
+            {
+              "type": "text",
+              "html": "Prefere áudio nativo? Use 1 min do podcast ou do vídeo da semana."
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-06",
+      "label": "Sáb",
+      "title": "Sábado, 6 de fevereiro",
+      "focus": "Vídeo, conversa com 8 itens e texto de 250 palavras",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "vid",
+          "when": "Bloco de 1h",
+          "minutes": 20,
+          "title": "Sessão de vídeo: uma entrevista com um fundador ou gestor",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Escolha uma entrevista de 10 a 15 min com alguém que fundou ou dirige uma empresa. Teste: se você entende 60 a 80% dos 2 primeiros minutos sem legenda, é o nível certo. Assista primeiro sem legenda; depois com o Language Reactor, pausando no que não entendeu. Cada item novo vai para o YouGlish, para ouvir 3 nativos usando."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Language Reactor",
+                  "url": "https://www.languagereactor.com/"
+                },
+                {
+                  "title": "YouGlish",
+                  "url": "https://youglish.com/"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en05-6v",
+              "fields": [
+                "Item novo 1",
+                "Item novo 2",
+                "Item novo 3",
+                "Item novo 4"
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Feche com uma frase sua por item:"
+            },
+            {
+              "type": "write",
+              "id": "en05-6s",
+              "minWords": 20,
+              "placeholder": "",
+              "detect": true
+            }
+          ]
+        },
+        {
+          "id": "conv",
+          "when": "Bloco de 1h",
+          "minutes": 20,
+          "title": "Conversa por voz: status de um projeto, com 8 itens",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Escolha um projeto real e os 8 itens obrigatórios. Deixe a lista à vista."
+            },
+            {
+              "type": "form",
+              "id": "en05-6i",
+              "fields": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5",
+                "6",
+                "7",
+                "8"
+              ]
+            },
+            {
+              "type": "prompt",
+              "title": "Prompt da conversa",
+              "text": "Vamos simular em inglês, por 10 minutos, uma reunião de status. Você é o meu chefe: ocupado, simpático e atento a respostas vagas. Pergunte o que foi feito, o que está atrasado, por quê e de que ajuda eu preciso. Se eu disser 'soon' ou 'almost', peça uma data. No meio, anuncie uma mudança de prioridade e me pergunte o impacto. Eu preciso usar estes 8 itens: [cole os 8]. No fim, diga quais eu usei corretamente, quais soaram artificiais e quantas vezes eu disse palavras genéricas (do, make, get, thing, very e really)."
+            },
+            {
+              "type": "numbers",
+              "id": "en05-6n",
+              "fields": [
+                "Itens usados corretamente (de 8)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "txt",
+          "when": "Bloco de 1h",
+          "minutes": 20,
+          "title": "Texto de 250 palavras: atualização de projeto para o chefe",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Atualização de projeto para o chefe:</b> um e-mail que ele lê em um minuto. Escreva sem IA. A página marca os itens da semana que você usou e as palavras genéricas que ainda aparecem."
+            },
+            {
+              "type": "text",
+              "html": "<b>Estrutura:</b> 1. a situação em uma frase (no prazo, em risco ou atrasado) · 2. o que foi feito · 3. o problema, a causa e o que você já está fazendo · 4. o que você precisa dele, e até quando."
+            },
+            {
+              "type": "write",
+              "id": "en05-6w",
+              "minWords": 250,
+              "placeholder": "Hi Laura, In short: we are on track for the launch, with one risk…",
+              "detect": true
+            },
+            {
+              "type": "prompt",
+              "title": "Correção com a rubrica",
+              "text": "Corrija este texto em inglês: e-mail de atualização de projeto para o chefe, cerca de 250 palavras (meu nível: B2, meta C1). Dê nota de 0 a 5 em conteúdo, adequação ao gênero, organização e língua. Depois liste: erros de gramática, colocações pouco naturais e cada palavra genérica que poderia ser mais precisa. Uma linha por item; não reescreva o texto inteiro.\n\n[cole o texto aqui]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-07",
+      "label": "Dom",
+      "title": "Domingo, 7 de fevereiro",
+      "focus": "Leitura longa e check semanal",
+      "evaluation": true,
+      "blocks": [
+        {
+          "id": "long",
+          "when": "Leitura longa",
+          "minutes": 40,
+          "title": "Artigo longo e coleta de palavras",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Uma reportagem longa sobre uma empresa ou um projeto que deu errado, ou certo. Leia inteiro antes de marcar. Colete até 5 itens."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Economist: Business",
+                  "url": "https://www.economist.com/business"
+                },
+                {
+                  "title": "The Guardian: The long read",
+                  "url": "https://www.theguardian.com/news/series/the-long-read"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en05-7x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Sem olhar, resuma o texto em 3 frases:"
+            },
+            {
+              "type": "write",
+              "id": "en05-7y",
+              "minWords": 40,
+              "placeholder": "The author argues that…",
+              "detect": true
+            }
+          ]
+        },
+        {
+          "id": "check",
+          "when": "Check semanal",
+          "minutes": 20,
+          "title": "Check da semana 5 (20 min, sem consulta)",
+          "parts": [
+            {
+              "type": "timer",
+              "id": "en05-7t",
+              "seconds": [
+                1200
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Uso: 15 itens da semana (6 min). Complete a frase."
+            },
+            {
+              "type": "fill",
+              "id": "en05-7g",
+              "items": [
+                {
+                  "prompt": "Can I run an idea ___ you?",
+                  "answers": [
+                    "by"
+                  ]
+                },
+                {
+                  "prompt": "Let's kick ___ the meeting with a quick update.",
+                  "answers": [
+                    "off"
+                  ]
+                },
+                {
+                  "prompt": "We need to cut ___ on meetings and get more done.",
+                  "answers": [
+                    "back"
+                  ]
+                },
+                {
+                  "prompt": "Try to set ___ an hour a day for deep work.",
+                  "answers": [
+                    "aside"
+                  ]
+                },
+                {
+                  "prompt": "Somehow they pulled ___ the biggest deal of the year.",
+                  "answers": [
+                    "off"
+                  ]
+                },
+                {
+                  "prompt": "If you run ___ any difficulties, call me.",
+                  "answers": [
+                    "into"
+                  ]
+                },
+                {
+                  "prompt": "The document lays ___ who does what, and when.",
+                  "answers": [
+                    "out"
+                  ]
+                },
+                {
+                  "prompt": "Joana is filling ___ Pedro this week. (2 palavras)",
+                  "answers": [
+                    "in for"
+                  ]
+                },
+                {
+                  "prompt": "Can you sort ___ the access rights before Monday?",
+                  "answers": [
+                    "out"
+                  ]
+                },
+                {
+                  "prompt": "I'll look ___ it and let you know by Friday.",
+                  "answers": [
+                    "into"
+                  ]
+                },
+                {
+                  "prompt": "It's hard to stay ___ of everything when you manage five projects. (2 palavras)",
+                  "answers": [
+                    "on top"
+                  ]
+                },
+                {
+                  "prompt": "It's easy to make plans and hard to follow ___ on them.",
+                  "answers": [
+                    "through"
+                  ]
+                },
+                {
+                  "prompt": "Sorry I'm late: I was held ___ in traffic.",
+                  "answers": [
+                    "up"
+                  ]
+                },
+                {
+                  "prompt": "If the two teams can't agree, a manager will have to step ___.",
+                  "answers": [
+                    "in"
+                  ]
+                },
+                {
+                  "prompt": "Let's narrow ___ the options before we vote.",
+                  "answers": [
+                    "down"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Revisão espaçada: 5 itens de semanas antigas (2 min)"
+            },
+            {
+              "type": "fill",
+              "id": "en05-7s",
+              "items": [
+                {
+                  "prompt": "If we lose another day, we won't m___ the deadline.",
+                  "answers": [
+                    "meet"
+                  ]
+                },
+                {
+                  "prompt": "This mattress was worth e___ penny.",
+                  "answers": [
+                    "every"
+                  ]
+                },
+                {
+                  "prompt": "Months of negotiation finally y___ an agreement.",
+                  "answers": [
+                    "yielded"
+                  ]
+                },
+                {
+                  "prompt": "The new design e___ the need for batteries altogether.",
+                  "answers": [
+                    "eliminates",
+                    "eliminated"
+                  ]
+                },
+                {
+                  "prompt": "You can still find a b___ if you go to the market early.",
+                  "answers": [
+                    "bargain"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Conversa de 3 min com a IA (5 min)"
+            },
+            {
+              "type": "text",
+              "html": "Use a voz. Peça a nota logo depois e anote de 0 a 5 em cada critério."
+            },
+            {
+              "type": "prompt",
+              "title": "Prompt da conversa avaliada",
+              "text": "Você é examinador do Cambridge C1 Advanced, parte Speaking. Converse comigo em inglês por 3 minutos sobre projetos, prazos e trabalho em equipe. Uma pergunta de cada vez, com pelo menos uma que me peça para comparar e outra que me peça para especular. No fim, dê nota de 0 a 5 em: gramática, vocabulário, discurso, pronúncia e interação, com uma linha de justificativa e um exemplo meu para cada uma. Se não conseguir avaliar a pronúncia pelo áudio, diga isso em vez de dar nota."
+            },
+            {
+              "type": "timer",
+              "id": "en05-7f",
+              "seconds": [
+                180
+              ]
+            },
+            {
+              "type": "numbers",
+              "id": "en05-7n",
+              "fields": [
+                "Gramática (0 a 5)",
+                "Vocabulário (0 a 5)",
+                "Discurso (0 a 5)",
+                "Pronúncia (0 a 5)",
+                "Interação (0 a 5)"
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Leitura C1: 1 texto, 6 perguntas (6 min)"
+            },
+            {
+              "type": "text",
+              "html": "Every office has a project that is ninety percent finished. It was ninety percent finished in March, and it will be ninety percent finished at Christmas. Nobody is lying. The people who report the figure believe it, which is precisely what makes it so dangerous."
+            },
+            {
+              "type": "text",
+              "html": "The trouble lies in what we choose to count. Early on, progress is visible: documents are written, screens are designed, boxes are ticked. What remains at the end is everything that did not fit into a box. Two systems that work perfectly on their own refuse to speak to each other. A supplier who agreed to the plan turns out to have agreed to a different one. Such tasks are hard to estimate because they are, almost by definition, the ones nobody foresaw."
+            },
+            {
+              "type": "text",
+              "html": "Managers often respond by demanding more frequent reports. This tends to backfire. An engineer who has to account for herself every morning learns to describe her work in terms that sound like movement. The reports improve; the project does not. Meanwhile, the one sentence that might have helped, “I don’t know how to do this part”, goes unspoken, because there is no column for it in the spreadsheet."
+            },
+            {
+              "type": "text",
+              "html": "Some teams have found a humbler approach. Instead of asking how much has been done, they ask what could still surprise them. The question sounds almost childish, but it changes the conversation. A percentage invites reassurance, whereas a list of possible surprises invites candour. It also gives junior staff, who are often the first to notice that something is wrong, a respectable way to say so."
+            },
+            {
+              "type": "text",
+              "html": "None of this makes projects shorter. What it does is move the bad news forward, to a point at which something can be done about it. A delay announced in April is an inconvenience. The same delay announced the night before the launch is a scandal, even though not a single day more has been lost."
+            },
+            {
+              "type": "text",
+              "html": "So the next time someone assures you that a project is ninety percent complete, resist the urge to congratulate them. Ask, kindly, about the other ninety."
+            },
+            {
+              "type": "choice",
+              "id": "en05-7r",
+              "items": [
+                {
+                  "prompt": "Why does the writer call the ninety percent figure dangerous?",
+                  "options": [
+                    "Managers use it to mislead clients.",
+                    "The people reporting it sincerely believe it.",
+                    "It is usually calculated too late."
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "According to the text, what is left at the end of a project?",
+                  "options": [
+                    "The most boring tasks.",
+                    "Tasks that were deliberately postponed.",
+                    "Tasks that nobody had predicted."
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "\"This tends to backfire\" means that more reports",
+                  "options": [
+                    "produce the opposite of the intended effect",
+                    "take up too much of managers' time",
+                    "make engineers work harder"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Why does the question about surprises work better?",
+                  "options": [
+                    "It is quicker to answer.",
+                    "It encourages people to be honest.",
+                    "It keeps junior staff out of the discussion."
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "What is the point of the April example?",
+                  "options": [
+                    "Delays are shorter in spring.",
+                    "Launches should be held earlier.",
+                    "The same delay does less harm if it is known early."
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "What does the writer imply in the last sentence?",
+                  "options": [
+                    "There is probably far more work left than people say.",
+                    "The project will never be finished.",
+                    "People should not be congratulated at work."
+                  ],
+                  "answer": 0,
+                  "audio": null
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Palavras genéricas no texto de sábado"
+            },
+            {
+              "type": "wordstats",
+              "source": "en05-6w"
+            },
+            {
+              "type": "summary",
+              "groups": [
+                {
+                  "label": "Uso do vocabulário",
+                  "ids": [
+                    "en05-7g",
+                    "en05-7s"
+                  ]
+                },
+                {
+                  "label": "Leitura",
+                  "ids": [
+                    "en05-7r"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

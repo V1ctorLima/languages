@@ -1,0 +1,1052 @@
+{
+  "language": "en",
+  "week": 12,
+  "title": "Simulado trimestral C1",
+  "theme": "Tema: Simulado.",
+  "hours": "cerca de 7h, com o simulado",
+  "tts": "en-US",
+  "start": "2027-03-22",
+  "materials": [
+    {
+      "title": "Cambridge C1 Advanced: provas de amostra oficiais. Não abra antes do domingo",
+      "url": "https://www.cambridgeenglish.org/exams-and-tests/qualifications/advanced/preparation/"
+    },
+    {
+      "title": "Tabela oficial de conversão de notas (PDF)",
+      "url": "https://www.cambridgeenglish.org/images/210434-converting-practice-test-scores-to-cambridge-english-scale-scores.pdf"
+    },
+    {
+      "title": "2 episódios de podcast: The Intelligence ou Hidden Brain",
+      "url": "https://www.economist.com/podcasts"
+    },
+    {
+      "title": "Banco de palavras: nenhum item novo",
+      "url": null
+    }
+  ],
+  "genericWords": [
+    "good",
+    "bad",
+    "big",
+    "nice",
+    "very",
+    "really",
+    "thing",
+    "things",
+    "stuff",
+    "get",
+    "got",
+    "a lot of",
+    "important",
+    "problem"
+  ],
+  "targetWords": [
+    "kick off",
+    "kicked off",
+    "kicks off",
+    "kicking off",
+    "look into",
+    "looked into",
+    "looks into",
+    "looking into",
+    "sort out",
+    "sorted out",
+    "sorts out",
+    "sorting out",
+    "run into",
+    "ran into",
+    "runed into",
+    "runs into",
+    "runing into",
+    "take over",
+    "took over",
+    "taking over",
+    "takeed over",
+    "takes over",
+    "takeing over",
+    "step in",
+    "stepped in",
+    "steped in",
+    "steps in",
+    "steping in",
+    "narrow down",
+    "narrowed down",
+    "narrows down",
+    "narrowing down",
+    "set aside",
+    "setting aside",
+    "seted aside",
+    "sets aside",
+    "seting aside",
+    "stay on top of",
+    "stayed on top of",
+    "stays on top of",
+    "staying on top of",
+    "weigh in",
+    "weighed in",
+    "weighs in",
+    "weighing in",
+    "lay out",
+    "laid out",
+    "layed out",
+    "lays out",
+    "laying out",
+    "follow through on",
+    "followed through on",
+    "follows through on",
+    "following through on",
+    "pull off",
+    "pulled off",
+    "pulls off",
+    "pulling off",
+    "cut back on",
+    "cutting back on",
+    "cuted back on",
+    "cuts back on",
+    "cuting back on",
+    "hold up",
+    "held up",
+    "holded up",
+    "holds up",
+    "holding up",
+    "fill in for",
+    "filled in for",
+    "fills in for",
+    "filling in for",
+    "run it by",
+    "run this by",
+    "ran it by",
+    "run an idea by",
+    "run that by",
+    "glitch",
+    "flaw",
+    "root cause",
+    "bottleneck",
+    "workaround",
+    "remedy",
+    "drawback",
+    "shortcoming",
+    "loophole",
+    "loopholing",
+    "trade-off",
+    "trade off",
+    "breakthrough",
+    "device",
+    "devicing",
+    "feature",
+    "featuring",
+    "component",
+    "outage",
+    "outaging",
+    "safeguard",
+    "constraint",
+    "contingency plan",
+    "profoundly",
+    "bitterly",
+    "wildly",
+    "fiercely",
+    "exceptionally",
+    "immensely",
+    "wholly",
+    "downright",
+    "blatantly",
+    "genuinely",
+    "distinctly",
+    "vaguely",
+    "oddly",
+    "vividly",
+    "widely",
+    "barely",
+    "heavily",
+    "by far",
+    "meticulous",
+    "approachable",
+    "approachabling",
+    "assertive",
+    "assertiving",
+    "level-headed",
+    "level headed",
+    "shrewd",
+    "outspoken",
+    "considerate",
+    "considerating",
+    "tenacious",
+    "aloof",
+    "abrasive",
+    "abrasiving",
+    "hot-headed",
+    "hot headed",
+    "charismatic",
+    "daunting",
+    "rewarding",
+    "strained",
+    "heated",
+    "grueling",
+    "whereas",
+    "nonetheless",
+    "given that",
+    "owing to",
+    "albeit",
+    "hence",
+    "hencing",
+    "on the grounds that",
+    "provided that",
+    "by contrast",
+    "granted",
+    "as opposed to",
+    "let alone",
+    "to that end",
+    "insofar as",
+    "that said",
+    "notwithstanding"
+  ],
+  "days": [
+    {
+      "date": "2027-03-22",
+      "label": "Seg",
+      "title": "Segunda, 22 de março",
+      "focus": "Revisão leve do banco",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Revisão leve do banco",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Semana de simulado: revisão leve, nada de item novo."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            },
+            {
+              "type": "text",
+              "html": "<b>A prova em 30 segundos, Reading e Use of English:</b> 90 min, 8 partes, 56 questões. Partes 1 a 4: vocabulário e gramática. Partes 5 a 8: textos longos. Não passe de 30 minutos nas quatro primeiras."
+            },
+            {
+              "type": "fill",
+              "id": "en12-1m",
+              "items": [
+                {
+                  "prompt": "We tested the idea and then r___ it over several months.",
+                  "answers": [
+                    "refined"
+                  ]
+                },
+                {
+                  "prompt": "You can a___ the height of the chair.",
+                  "answers": [
+                    "adjust"
+                  ]
+                },
+                {
+                  "prompt": "The new seeds y___ twice as much grain.",
+                  "answers": [
+                    "yield"
+                  ]
+                },
+                {
+                  "prompt": "The café has stopped using d___ cups.",
+                  "answers": [
+                    "disposable"
+                  ]
+                },
+                {
+                  "prompt": "My doctor told me to c___ down on sugar.",
+                  "answers": [
+                    "cut"
+                  ]
+                },
+                {
+                  "prompt": "At half price, this coat was a real b___.",
+                  "answers": [
+                    "bargain"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "when": "Fim do dia",
+          "minutes": 20,
+          "title": "Artigo 1: Simulado",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Artigo 1 de 3: leitura com relógio.</b> Leia inteiro sem parar. Só depois marque o que você entende mas não diria, e mande tudo num lote só para a IA. Responda de memória: leia em 10 minutos. Qual é a tese e em que parágrafo o autor muda de direção?"
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Economist: Leaders",
+                  "url": "https://www.economist.com/leaders"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Extraia até 5 itens com o filtro “isto apareceria numa prova C1?”"
+            },
+            {
+              "type": "form",
+              "id": "en12-1x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-23",
+      "label": "Ter",
+      "title": "Terça, 23 de março",
+      "focus": "Revisão leve do banco",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Revisão leve do banco",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Semana de simulado: revisão leve, nada de item novo."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            },
+            {
+              "type": "text",
+              "html": "<b>A prova em 30 segundos, Writing:</b> 90 min, 2 textos de 220 a 260 palavras. O primeiro é sempre um essay sobre 2 dos 3 pontos dados. No segundo, você escolhe o gênero. Reserve 10 minutos por texto para planejar e 5 para revisar."
+            },
+            {
+              "type": "fill",
+              "id": "en12-2m",
+              "items": [
+                {
+                  "prompt": "They promised a refund but never f___ through on it.",
+                  "answers": [
+                    "followed"
+                  ]
+                },
+                {
+                  "prompt": "Could you f___ in for me while I'm on holiday?",
+                  "answers": [
+                    "fill"
+                  ]
+                },
+                {
+                  "prompt": "Ana will t___ over as team leader in June.",
+                  "answers": [
+                    "take"
+                  ]
+                },
+                {
+                  "prompt": "The hotel is basic. That s___, the staff are wonderful.",
+                  "answers": [
+                    "said"
+                  ]
+                },
+                {
+                  "prompt": "He can't boil an egg, let a___ cook dinner for ten.",
+                  "answers": [
+                    "alone"
+                  ]
+                },
+                {
+                  "prompt": "The plan is good i___ as it helps small firms.",
+                  "answers": [
+                    "insofar"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pod",
+          "when": "Deslocamento",
+          "minutes": 20,
+          "title": "Podcast sem legenda (The Intelligence ou Hidden Brain)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Sem legenda. Ouça 5 minutos duas vezes, como na prova: na primeira, a ideia geral; na segunda, os detalhes. Anote 2 expressões."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Intelligence (The Economist: podcasts)",
+                  "url": "https://www.economist.com/podcasts"
+                },
+                {
+                  "title": "Hidden Brain",
+                  "url": "https://hiddenbrain.org/"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en12-2p",
+              "fields": [
+                "Expressão 1",
+                "Expressão 2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sha",
+          "when": "Quando sobrar",
+          "minutes": 10,
+          "title": "Shadowing",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Ouça uma vez. Depois fale junto com o áudio, imitando ritmo e entonação, 3 vezes."
+            },
+            {
+              "type": "audio",
+              "text": "In the exam, you’ll hear each recording twice. So don’t panic if you miss something the first time. Read the questions, underline what matters, and listen for the idea, not the word. If the exact word from the question turns up in the recording, be suspicious: it’s often a trap. And if you’re stuck, choose something, and move on.",
+              "translation": null
+            },
+            {
+              "type": "text",
+              "html": "Prefere áudio nativo? Use 1 min do podcast ou do vídeo da semana."
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-24",
+      "label": "Qua",
+      "title": "Quarta, 24 de março",
+      "focus": "Revisão leve do banco",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Revisão leve do banco",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Semana de simulado: revisão leve, nada de item novo."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            },
+            {
+              "type": "text",
+              "html": "<b>A prova em 30 segundos, Listening:</b> cerca de 40 min, 4 partes, 30 questões. Tudo toca duas vezes. Leia as perguntas na pausa e escreva sempre alguma coisa: resposta errada não desconta."
+            },
+            {
+              "type": "fill",
+              "id": "en12-3m",
+              "items": [
+                {
+                  "prompt": "The book has one s___: it ignores Africa entirely.",
+                  "answers": [
+                    "shortcoming"
+                  ]
+                },
+                {
+                  "prompt": "A g___ in the app charged some users twice.",
+                  "answers": [
+                    "glitch"
+                  ]
+                },
+                {
+                  "prompt": "Until the bug is fixed, there is a simple w___.",
+                  "answers": [
+                    "workaround"
+                  ]
+                },
+                {
+                  "prompt": "Relations between the two brothers became s___.",
+                  "answers": [
+                    "strained"
+                  ]
+                },
+                {
+                  "prompt": "The c___ founder could fill any room.",
+                  "answers": [
+                    "charismatic"
+                  ]
+                },
+                {
+                  "prompt": "You need to be more a___ and say no sometimes.",
+                  "answers": [
+                    "assertive"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "when": "Fim do dia",
+          "minutes": 20,
+          "title": "Artigo 2: Simulado",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Artigo 2 de 3: leitura com relógio.</b> Leia inteiro sem parar. Só depois marque o que você entende mas não diria, e mande tudo num lote só para a IA. Responda de memória: leia em 10 minutos. Qual é a atitude do autor, e que palavras a entregam?"
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Guardian: The long read",
+                  "url": "https://www.theguardian.com/news/series/the-long-read"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Extraia até 5 itens com o filtro “isto apareceria numa prova C1?”"
+            },
+            {
+              "type": "form",
+              "id": "en12-3x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-25",
+      "label": "Qui",
+      "title": "Quinta, 25 de março",
+      "focus": "Revisão leve do banco",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Revisão leve do banco",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Semana de simulado: revisão leve, nada de item novo."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            },
+            {
+              "type": "text",
+              "html": "<b>A prova em 30 segundos, Speaking:</b> 15 min, 4 partes: entrevista, fala sozinho sobre fotos, decisão em dupla e discussão. Na foto, compare e especule: descrever o que se vê não basta."
+            },
+            {
+              "type": "fill",
+              "id": "en12-4m",
+              "items": [
+                {
+                  "prompt": "I d___ remember locking the door.",
+                  "answers": [
+                    "distinctly"
+                  ]
+                },
+                {
+                  "prompt": "The plot is w___ original: I've never seen anything like it.",
+                  "answers": [
+                    "wholly"
+                  ]
+                },
+                {
+                  "prompt": "Fans were b___ disappointed by the ending.",
+                  "answers": [
+                    "bitterly"
+                  ]
+                },
+                {
+                  "prompt": "The popcorn at the cinema is ridiculously o___.",
+                  "answers": [
+                    "overpriced"
+                  ]
+                },
+                {
+                  "prompt": "He got a h___ fine for parking there.",
+                  "answers": [
+                    "hefty"
+                  ]
+                },
+                {
+                  "prompt": "Volunteering there was a w___ experience.",
+                  "answers": [
+                    "worthwhile"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pod",
+          "when": "Deslocamento",
+          "minutes": 20,
+          "title": "Podcast sem legenda (The Intelligence ou Hidden Brain)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Mesmo protocolo de terça. Entre a primeira e a segunda vez, escreva uma pergunta que você ainda não sabe responder."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Intelligence (The Economist: podcasts)",
+                  "url": "https://www.economist.com/podcasts"
+                },
+                {
+                  "title": "Hidden Brain",
+                  "url": "https://hiddenbrain.org/"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en12-4p",
+              "fields": [
+                "Expressão 1",
+                "Expressão 2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sha",
+          "when": "Quando sobrar",
+          "minutes": 10,
+          "title": "Shadowing",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Ouça uma vez. Depois fale junto com o áudio, imitando ritmo e entonação, 3 vezes."
+            },
+            {
+              "type": "audio",
+              "text": "In the first picture, a man is repairing a bicycle, probably his own, whereas in the second, a group of people are working together in a kitchen. Both activities look demanding, albeit in different ways. He might be feeling frustrated, given that there are parts all over the floor. They, by contrast, seem to be enjoying themselves. I’d imagine it’s easier to be patient in good company.",
+              "translation": null
+            },
+            {
+              "type": "text",
+              "html": "Prefere áudio nativo? Use 1 min do podcast ou do vídeo da semana."
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-26",
+      "label": "Sex",
+      "title": "Sexta, 26 de março",
+      "focus": "Leve: só revisão",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Leve: só revisão",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Só as revisões. Depois, prepare o domingo: abra a página da prova, teste o áudio e escolha um lugar silencioso. <b>Não olhe as questões.</b>"
+            },
+            {
+              "type": "review",
+              "newCards": false
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "C1 Advanced: provas de amostra oficiais",
+                  "url": "https://www.cambridgeenglish.org/exams-and-tests/qualifications/advanced/preparation/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "when": "Fim do dia",
+          "minutes": 20,
+          "title": "Artigo 3: Simulado",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Artigo 3 de 3: leve, por prazer.</b> Leia inteiro sem parar. Só depois marque o que você entende mas não diria, e mande tudo num lote só para a IA. Responda de memória: o que ficou na sua cabeça? Hoje, se cansar, pare na metade."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Aeon",
+                  "url": "https://aeon.co/essays"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Extraia até 5 itens com o filtro “eu quero lembrar disto?”"
+            },
+            {
+              "type": "form",
+              "id": "en12-5x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sha",
+          "when": "Quando sobrar",
+          "minutes": 10,
+          "title": "Shadowing",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Ouça uma vez. Depois fale junto com o áudio, imitando ritmo e entonação, 3 vezes."
+            },
+            {
+              "type": "audio",
+              "text": "Personally, I’d say that’s an interesting point, although I’m not wholly convinced. What do you think? Right, so shall we narrow it down? We both agree that cost matters. Then again, if nobody uses the place, it doesn’t matter how cheap it is. So, are we going for the library? Great. I think we’ve made our decision.",
+              "translation": null
+            },
+            {
+              "type": "text",
+              "html": "Prefere áudio nativo? Use 1 min do podcast ou do vídeo da semana."
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-27",
+      "label": "Sáb",
+      "title": "Sábado, 27 de março",
+      "focus": "Sem inglês: simulado A2 de alemão",
+      "evaluation": false,
+      "blocks": []
+    },
+    {
+      "date": "2027-03-28",
+      "label": "Dom",
+      "title": "Domingo, 28 de março (Páscoa)",
+      "focus": "Simulado trimestral C1 (ou na segunda 29, se o domingo for em família)",
+      "evaluation": true,
+      "blocks": [
+        {
+          "id": "simulado",
+          "when": "Manhã",
+          "minutes": 200,
+          "title": "Simulado C1 Advanced: prova de amostra oficial do Cambridge",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Prova de amostra oficial do Cambridge C1 Advanced. Na página, abra a <b>Sample test 1</b>, no computador ou em papel, com o áudio. As respostas do Reading e do Listening têm gabarito oficial. Sem dicionário, celular em modo avião."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Página oficial: provas, áudio e gabaritos",
+                  "url": "https://www.cambridgeenglish.org/exams-and-tests/qualifications/advanced/preparation/"
+                },
+                {
+                  "title": "Gabarito: Reading e Use of English, Sample 1 (só depois)",
+                  "url": "https://www.cambridgeenglish.org/Images/697501-c1-advanced-reading-use-of-english-test-sample-1-answer-key.pdf"
+                },
+                {
+                  "title": "Gabarito: Listening, Sample 1 (só depois)",
+                  "url": "https://www.cambridgeenglish.org/Images/697499-c1-advanced-listening-sample-1-answer-key.pdf"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Tempo real:</b> com os tempos oficiais, a prova soma 3h55, mais do que cabe numa manhã. Ela pode ser dividida: Reading e Writing num dia, Listening e Speaking no outro. É domingo de Páscoa: se preferir, use o sábado, que está livre no inglês, mas lembre que de manhã é o simulado de alemão."
+            },
+            {
+              "type": "text",
+              "html": "Cronômetro: rodada 1, Reading e Use of English 90 min · rodada 2, Writing 90 · rodada 3, Listening 40 · rodada 4, Speaking 15."
+            },
+            {
+              "type": "timer",
+              "id": "en12-8t",
+              "seconds": [
+                5400,
+                5400,
+                2400,
+                900
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "1. Reading and Use of English (90 min)"
+            },
+            {
+              "type": "text",
+              "html": "Marque as respostas no papel ou na própria prova digital."
+            },
+            {
+              "type": "heading",
+              "text": "2. Writing (90 min)"
+            },
+            {
+              "type": "text",
+              "html": "Escreva a parte 1 e uma opção da parte 2, de 220 a 260 palavras cada."
+            },
+            {
+              "type": "write",
+              "id": "en12-8w1",
+              "minWords": 220,
+              "placeholder": "Part 1: essay",
+              "detect": true
+            },
+            {
+              "type": "write",
+              "id": "en12-8w2",
+              "minWords": 220,
+              "placeholder": "Part 2",
+              "detect": true
+            },
+            {
+              "type": "prompt",
+              "title": "Nota do Writing",
+              "text": "Você é examinador do Cambridge C1 Advanced. Avalie os meus dois textos do Writing com a escala oficial: Content, Communicative Achievement, Organisation e Language, de 0 a 5 cada, por texto (total de 0 a 40). Seja severo: 3 é um C1 satisfatório. Justifique cada nota em uma linha, com um exemplo, e liste os erros sem reescrever.\n\n[cole as duas tarefas e os dois textos aqui]"
+            },
+            {
+              "type": "heading",
+              "text": "3. Listening (cerca de 40 min)"
+            },
+            {
+              "type": "text",
+              "html": "Não pare o áudio: ele já repete cada parte."
+            },
+            {
+              "type": "heading",
+              "text": "4. Speaking (15 min, gravado)"
+            },
+            {
+              "type": "prompt",
+              "title": "Examinador e parceiro",
+              "text": "Você é o examinador do Cambridge C1 Advanced, Speaking, e também o outro candidato. Faça a prova completa em inglês, por voz, em 15 minutos. Parte 1: perguntas pessoais. Parte 2: descreva em palavras três fotos de um mesmo tema, com duas perguntas; eu comparo duas delas por 1 minuto, sem interrupção. Depois o outro candidato faz a dele e eu respondo a uma pergunta curta. Parte 3: uma pergunta com cinco opções; discutimos por 2 minutos e decidimos em 1. Parte 4: discussão. Não me corrija durante a prova. No fim, dê de 0 a 5 em Grammatical Resource, Lexical Resource, Discourse Management, Pronunciation, Interactive Communication e Global Achievement, com um exemplo meu para cada uma. Se não conseguir avaliar a pronúncia pelo áudio, diga."
+            }
+          ]
+        },
+        {
+          "id": "notas",
+          "when": "Depois",
+          "minutes": 15,
+          "title": "Gravar as notas do simulado",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Corrija com os gabaritos e some os pontos de cada parte. Nas partes 5, 6 e 7 cada acerto vale 2; na parte 4, até 2; nas outras, 1. O <b>Reading</b> são as partes 1, 5, 6, 7 e 8; o <b>Use of English</b>, as partes 2, 3 e 4."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "<b>Habilidade</b>",
+                  "<b>Máx.</b>",
+                  "<b>160 (B2)</b>",
+                  "<b>180 (C1)</b>",
+                  "<b>200 (C2)</b>"
+                ],
+                [
+                  "Reading",
+                  "50",
+                  "23",
+                  "32",
+                  "43"
+                ],
+                [
+                  "Use of English",
+                  "28",
+                  "11",
+                  "16",
+                  "23"
+                ],
+                [
+                  "Writing",
+                  "40",
+                  "16",
+                  "24",
+                  "34"
+                ],
+                [
+                  "Listening",
+                  "30",
+                  "13",
+                  "18",
+                  "26"
+                ],
+                [
+                  "Speaking",
+                  "75",
+                  "30",
+                  "45",
+                  "66"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Speaking:</b> some os 5 primeiros critérios e multiplique por 2; depois some o Global Achievement × 5. A tabela é a de conversão oficial do Cambridge. A menos de 3 pontos de uma fronteira, considere o nível ainda em aberto."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Tabela oficial de conversão (PDF)",
+                  "url": "https://www.cambridgeenglish.org/images/210434-converting-practice-test-scores-to-cambridge-english-scale-scores.pdf"
+                }
+              ]
+            },
+            {
+              "type": "numbers",
+              "id": "en12-8n",
+              "fields": [
+                "Reading (de 50)",
+                "Use of English (de 28)",
+                "Writing (de 40)",
+                "Listening (de 30)",
+                "Speaking (de 75)"
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Mande as cinco notas aqui no projeto.</b> Leitura, escuta, escrita e fala entram no <b>notas.json</b> como simulado de março, com o nível estimado; o Use of English vai na observação. A correção dos erros é na semana que vem."
+            },
+            {
+              "type": "form",
+              "id": "en12-8r",
+              "fields": [
+                "A parte em que faltou tempo",
+                "Os 3 erros mais caros",
+                "O que surpreendeu, para melhor"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

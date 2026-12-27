@@ -1,0 +1,2631 @@
+{
+  "language": "de",
+  "week": 10,
+  "title": "Orações com weil, dass e wenn",
+  "theme": "Tema: Trabalho e profissões. Prova da semana: Lesen e Hören A2.",
+  "hours": "cerca de 9h",
+  "tts": "de-DE",
+  "start": "2027-03-08",
+  "materials": [
+    {
+      "title": "Nicos Weg B1, episódios 16 a 30, ou reouvir o A2",
+      "url": "https://learngerman.dw.com/de/nicos-weg/c-36519718"
+    },
+    {
+      "title": "Nicos Weg A2, para reouvir",
+      "url": "https://learngerman.dw.com/en/nicos-weg/c-36519797"
+    },
+    {
+      "title": "Lesen e Hören no formato A2, com textos próprios, no domingo",
+      "url": null
+    },
+    {
+      "title": "Fit fürs Goethe-Zertifikat A1, no seu STUDYDRIVE (páginas impressas; a partir da p. 28, a página do PDF é uma a menos)",
+      "url": null
+    },
+    {
+      "title": "Pimsleur German I, Lesson 09, no seu STUDYDRIVE (opcional)",
+      "url": null
+    }
+  ],
+  "genericWords": [],
+  "targetWords": [],
+  "days": [
+    {
+      "date": "2027-03-08",
+      "label": "Seg",
+      "title": "Segunda, 8 de março",
+      "focus": "weil e o verbo no fim; weil ou denn",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "cafe",
+          "when": "Café",
+          "minutes": 5,
+          "title": "Revisão: cartões do dia",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Só as revisões de hoje. As palavras novas ficam para o intervalo entre séries."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        },
+        {
+          "id": "manha",
+          "when": "Bloco focado 1, manhã",
+          "minutes": 25,
+          "title": "Aquecimento: 5 itens da semana 9 e 5 da semana 7. weil e o verbo no fim; weil ou denn",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> os pares stellen/stehen e legen/liegen, e 3 frases com <i>wo</i> e <i>wohin</i>."
+            },
+            {
+              "type": "text",
+              "html": "<b>weil</b> (porque) abre uma <b>oração subordinada</b>. Nela, o verbo conjugado vai para o <b>fim</b>:"
+            },
+            {
+              "type": "text",
+              "html": "<i>Ich lerne Deutsch, <b>weil</b> ich in Berlin <b>arbeite</b>.</i>"
+            },
+            {
+              "type": "text",
+              "html": "<b>denn</b> quer dizer o mesmo, mas não muda nada: <i>Ich lerne Deutsch, <b>denn</b> ich arbeite in Berlin.</i>"
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "<b>tipo de verbo</b>",
+                  "<b>o fim da frase com weil</b>"
+                ],
+                [
+                  "simples",
+                  "…, weil ich müde <b>bin</b>."
+                ],
+                [
+                  "modal",
+                  "…, weil ich arbeiten <b>muss</b>."
+                ],
+                [
+                  "separável (gruda de novo)",
+                  "…, weil ich früh <b>aufstehe</b>."
+                ],
+                [
+                  "Perfekt",
+                  "…, weil ich viel gearbeitet <b>habe</b>."
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Sempre com <b>vírgula</b> antes. Em resposta curta, weil pode começar: <i>Warum kommst du nicht? — <b>Weil</b> ich keine Zeit habe.</i>"
+            },
+            {
+              "type": "text",
+              "html": "<b>Erro típico:</b> <i>…, weil ich bin müde</i>. É a ordem do português: mande o verbo para o fim."
+            },
+            {
+              "type": "fill",
+              "id": "de10-1w",
+              "items": [
+                {
+                  "prompt": "Ich stelle die Tasse auf ___ Tisch.",
+                  "answers": [
+                    "den"
+                  ]
+                },
+                {
+                  "prompt": "Das Sofa steht in ___ Ecke. (die)",
+                  "answers": [
+                    "der"
+                  ]
+                },
+                {
+                  "prompt": "Ich gehe ___ Schlafzimmer. (in + das)",
+                  "answers": [
+                    "ins"
+                  ]
+                },
+                {
+                  "prompt": "Das Buch ___ auf dem Bett. (legen ou liegen)",
+                  "answers": [
+                    "liegt"
+                  ]
+                },
+                {
+                  "prompt": "Er sitzt zwischen ___ Eltern. (os, dativo)",
+                  "answers": [
+                    "den"
+                  ]
+                },
+                {
+                  "prompt": "Particípio: anrufen",
+                  "answers": [
+                    "angerufen"
+                  ]
+                },
+                {
+                  "prompt": "Particípio: verstehen",
+                  "answers": [
+                    "verstanden"
+                  ]
+                },
+                {
+                  "prompt": "Ich habe gestern viel ___. (arbeiten)",
+                  "answers": [
+                    "gearbeitet"
+                  ]
+                },
+                {
+                  "prompt": "Hast du gut ___? (schlafen)",
+                  "answers": [
+                    "geschlafen"
+                  ]
+                },
+                {
+                  "prompt": "Passe para o Perfekt: Wir essen Suppe.",
+                  "answers": [
+                    "Wir haben Suppe gegessen"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "20 exercícios, sem consulta"
+            },
+            {
+              "type": "fill",
+              "id": "de10-1a",
+              "items": [
+                {
+                  "prompt": "Junte com weil: Ich bleibe zu Hause. Ich bin krank.",
+                  "answers": [
+                    "Ich bleibe zu Hause, weil ich krank bin"
+                  ]
+                },
+                {
+                  "prompt": "Junte com weil: Er lernt viel. Er hat eine Prüfung.",
+                  "answers": [
+                    "Er lernt viel, weil er eine Prüfung hat"
+                  ]
+                },
+                {
+                  "prompt": "Junte com weil: Wir nehmen den Bus. Das Auto ist kaputt.",
+                  "answers": [
+                    "Wir nehmen den Bus, weil das Auto kaputt ist"
+                  ]
+                },
+                {
+                  "prompt": "Junte com weil: Ich komme später. Ich muss arbeiten.",
+                  "answers": [
+                    "Ich komme später, weil ich arbeiten muss"
+                  ]
+                },
+                {
+                  "prompt": "Junte com weil: Sie (ela) ist müde. Sie steht früh auf.",
+                  "answers": [
+                    "Sie ist müde, weil sie früh aufsteht"
+                  ]
+                },
+                {
+                  "prompt": "Junte com weil: Ich bin froh. Ich habe die Stelle bekommen.",
+                  "answers": [
+                    "Ich bin froh, weil ich die Stelle bekommen habe"
+                  ]
+                },
+                {
+                  "prompt": "Junte com denn: Ich gehe ins Bett. Ich bin müde.",
+                  "answers": [
+                    "Ich gehe ins Bett, denn ich bin müde"
+                  ]
+                },
+                {
+                  "prompt": "Weil ou denn? Er isst nichts, ___ er hat keinen Hunger.",
+                  "answers": [
+                    "denn"
+                  ]
+                },
+                {
+                  "prompt": "Weil ou denn? Er isst nichts, ___ er keinen Hunger hat.",
+                  "answers": [
+                    "weil"
+                  ]
+                },
+                {
+                  "prompt": "Weil ou denn? Ich spare, ___ ich ein Auto kaufen will.",
+                  "answers": [
+                    "weil"
+                  ]
+                },
+                {
+                  "prompt": "Weil ou denn? Wir gehen, ___ es ist spät.",
+                  "answers": [
+                    "denn"
+                  ]
+                },
+                {
+                  "prompt": "Ich mag meinen Beruf, weil ich mit Menschen ___. (arbeiten)",
+                  "answers": [
+                    "arbeite"
+                  ]
+                },
+                {
+                  "prompt": "Sie sucht eine neue Stelle, weil sie zu wenig ___. (verdienen)",
+                  "answers": [
+                    "verdient"
+                  ]
+                },
+                {
+                  "prompt": "Er kommt nicht, weil er seine Mutter ___. (abholen)",
+                  "answers": [
+                    "abholt"
+                  ]
+                },
+                {
+                  "prompt": "Ich habe keine Zeit, weil ich einkaufen ___. (müssen)",
+                  "answers": [
+                    "muss"
+                  ]
+                },
+                {
+                  "prompt": "Wir sind spät, weil wir den Zug verpasst ___.",
+                  "answers": [
+                    "haben"
+                  ]
+                },
+                {
+                  "prompt": "Responda com weil: Warum lernst du? (ich / die Prüfung / machen / wollen)",
+                  "answers": [
+                    "Weil ich die Prüfung machen will"
+                  ]
+                },
+                {
+                  "prompt": "Responda com weil: Warum fährst du Rad? (es / gesund / sein)",
+                  "answers": [
+                    "Weil es gesund ist"
+                  ]
+                },
+                {
+                  "prompt": "Corrija: Ich gehe, weil ich bin müde.",
+                  "answers": [
+                    "Ich gehe, weil ich müde bin"
+                  ]
+                },
+                {
+                  "prompt": "Corrija: Er lernt, weil er will arbeiten hier.",
+                  "answers": [
+                    "Er lernt, weil er hier arbeiten will"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Feche o ciclo:</b> toque em Refazer e acerte os que errou. Depois crie um cartão para cada erro que se repetiu."
+            },
+            {
+              "type": "addcards",
+              "hint": "Frente: a frase com lacuna. Verso: a resposta e a regra em 3 palavras."
+            }
+          ]
+        },
+        {
+          "id": "desloc",
+          "when": "Deslocamento e cardio",
+          "minutes": 30,
+          "title": "Áudio do dia: Mein Beruf",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Escuta leve. Na última vez, anote os três motivos que a Miriam dá para gostar do trabalho."
+            },
+            {
+              "type": "audio",
+              "text": "Ich heiße Miriam und bin Krankenpflegerin von Beruf. Ich arbeite seit acht Jahren in einem großen Krankenhaus in Leipzig. Ich habe diesen Beruf gewählt, weil ich gern mit Menschen arbeite. Die Arbeit ist anstrengend, weil wir oft Schichten haben: Manchmal arbeite ich nachts und schlafe am Tag. Aber ich mag meinen Beruf, weil mein Team toll ist und weil die Patienten oft Danke sagen. Ich verdiene nicht so viel, aber die Stelle ist sicher. Nächstes Jahr möchte ich in Teilzeit arbeiten, weil ich mehr Zeit für meine Kinder haben will.",
+              "translation": "Eu me chamo Miriam e sou enfermeira. Trabalho há oito anos num grande hospital em Leipzig. Escolhi esta profissão porque gosto de trabalhar com pessoas. O trabalho é cansativo porque temos muitos turnos: às vezes trabalho de madrugada e durmo de dia. Mas gosto da minha profissão porque minha equipe é ótima e porque os pacientes muitas vezes agradecem. Não ganho muito, mas o emprego é seguro. No ano que vem quero trabalhar meio período, porque quero ter mais tempo para os meus filhos."
+            }
+          ]
+        },
+        {
+          "id": "series",
+          "when": "Entre séries",
+          "minutes": 10,
+          "title": "Palavras novas",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Passe pelos cartões uma vez, ouvindo cada palavra. Depois comece a revisão: as 13 entram no seu baralho e voltam nos dias certos."
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "die Stelle, -n",
+                  "meaning": "vaga, emprego"
+                },
+                {
+                  "term": "der Job, -s",
+                  "meaning": "trabalho (informal)"
+                },
+                {
+                  "term": "das Gehalt, Gehälter",
+                  "meaning": "salário"
+                },
+                {
+                  "term": "verdienen, hat verdient",
+                  "meaning": "ganhar (dinheiro)"
+                },
+                {
+                  "term": "die Ausbildung, -en",
+                  "meaning": "formação profissional"
+                },
+                {
+                  "term": "selbstständig",
+                  "meaning": "autônomo; independente"
+                },
+                {
+                  "term": "arbeitslos",
+                  "meaning": "desempregado"
+                },
+                {
+                  "term": "die Überstunde, -n",
+                  "meaning": "hora extra"
+                },
+                {
+                  "term": "die Teilzeit",
+                  "meaning": "meio período"
+                },
+                {
+                  "term": "die Vollzeit",
+                  "meaning": "tempo integral"
+                },
+                {
+                  "term": "die Schicht, -en",
+                  "meaning": "turno"
+                },
+                {
+                  "term": "der Mitarbeiter, - / die Mitarbeiterin, -nen",
+                  "meaning": "funcionário(a)"
+                },
+                {
+                  "term": "anstrengend",
+                  "meaning": "cansativo"
+                }
+              ]
+            },
+            {
+              "type": "review",
+              "newCards": true
+            }
+          ]
+        },
+        {
+          "id": "noite",
+          "when": "Bloco focado 2, noite",
+          "minutes": 20,
+          "title": "Nicos Weg B1 (ou reouvir o A2), episódios 16 a 18 + fala de 5 min",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> o que você aprendeu de manhã: escreva a regra e 3 frases."
+            },
+            {
+              "type": "text",
+              "html": "Siga o B1 se a escuta do mini-teste de fevereiro deu 80% ou mais. Se não deu, reouça os mesmos números do A2."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Nicos Weg B1: episódios 16 a 18, com os exercícios (12 min)",
+                  "url": "https://learngerman.dw.com/de/nicos-weg/c-36519718"
+                },
+                {
+                  "title": "Nicos Weg A2: episódios 16 a 18, para reouvir",
+                  "url": "https://learngerman.dw.com/en/nicos-weg/c-36519797"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>5 min falando sozinho:</b> por que você escolheu a sua profissão, do que gosta e do que não gosta. Cada frase com um motivo (<i>…, weil …</i>)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-09",
+      "label": "Ter",
+      "title": "Terça, 9 de março",
+      "focus": "dass: ich glaube, dass…; ich finde, dass…",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "cafe",
+          "when": "Café",
+          "minutes": 5,
+          "title": "Revisão: cartões do dia",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Só as revisões de hoje. As palavras novas ficam para o intervalo entre séries."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        },
+        {
+          "id": "manha",
+          "when": "Bloco focado 1, manhã",
+          "minutes": 25,
+          "title": "dass: ich glaube, dass…; ich finde, dass…",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> weil com verbo simples, com modal e com Perfekt."
+            },
+            {
+              "type": "text",
+              "html": "<b>dass</b> (que) também manda o verbo para o fim. Vem depois de verbos de opinião, saber e sentir:"
+            },
+            {
+              "type": "text",
+              "html": "<i>Ich glaube, <b>dass</b> er heute nicht <b>kommt</b>.</i>"
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "Ich glaube, dass …",
+                  "Acho (creio) que …"
+                ],
+                [
+                  "Ich finde, dass …",
+                  "Acho (na minha opinião) que …"
+                ],
+                [
+                  "Ich weiß, dass …",
+                  "Sei que …"
+                ],
+                [
+                  "Ich hoffe, dass …",
+                  "Espero que …"
+                ],
+                [
+                  "Es ist wichtig, dass …",
+                  "É importante que …"
+                ],
+                [
+                  "Er sagt, dass …",
+                  "Ele diz que …"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "html": "O alemão não troca o verbo, como faz o português em \"espero que ele <b>venha</b>\": <i>Ich hoffe, dass er <b>kommt</b>.</i>"
+            },
+            {
+              "type": "text",
+              "html": "O português também não deixa o \"que\" cair, mas o alemão permite, e aí a ordem volta ao normal: <i>Ich glaube, er kommt heute.</i>"
+            },
+            {
+              "type": "text",
+              "html": "<b>das ou dass?</b> Se dá para trocar por <i>dieses</i>, é <b>das</b>. Se não, <b>dass</b>."
+            },
+            {
+              "type": "fill",
+              "id": "de10-2a",
+              "items": [
+                {
+                  "prompt": "Junte com dass: Ich glaube. Er ist im Büro.",
+                  "answers": [
+                    "Ich glaube, dass er im Büro ist"
+                  ]
+                },
+                {
+                  "prompt": "Junte com dass: Ich weiß. Du hast viel Arbeit.",
+                  "answers": [
+                    "Ich weiß, dass du viel Arbeit hast"
+                  ]
+                },
+                {
+                  "prompt": "Junte com dass: Sie (ela) sagt. Sie kommt später.",
+                  "answers": [
+                    "Sie sagt, dass sie später kommt"
+                  ]
+                },
+                {
+                  "prompt": "Junte com dass: Ich finde. Das Gehalt ist zu niedrig.",
+                  "answers": [
+                    "Ich finde, dass das Gehalt zu niedrig ist"
+                  ]
+                },
+                {
+                  "prompt": "Junte com dass: Wir hoffen. Du kannst kommen.",
+                  "answers": [
+                    "Wir hoffen, dass du kommen kannst"
+                  ]
+                },
+                {
+                  "prompt": "Junte com dass: Es ist gut. Er hat angerufen.",
+                  "answers": [
+                    "Es ist gut, dass er angerufen hat"
+                  ]
+                },
+                {
+                  "prompt": "Junte com dass: Der Chef will. Wir fangen um acht an.",
+                  "answers": [
+                    "Der Chef will, dass wir um acht anfangen"
+                  ]
+                },
+                {
+                  "prompt": "Das ou dass? Ich weiß, ___ du müde bist.",
+                  "answers": [
+                    "dass"
+                  ]
+                },
+                {
+                  "prompt": "Das ou dass? ___ weiß ich nicht.",
+                  "answers": [
+                    "das"
+                  ]
+                },
+                {
+                  "prompt": "Das ou dass? Ich glaube, ___ er recht hat.",
+                  "answers": [
+                    "dass"
+                  ]
+                },
+                {
+                  "prompt": "Dass ou weil? Ich bin froh, ___ du da bist. (que)",
+                  "answers": [
+                    "dass"
+                  ]
+                },
+                {
+                  "prompt": "Dass ou weil? Ich bin müde, ___ ich schlecht geschlafen habe.",
+                  "answers": [
+                    "weil"
+                  ]
+                },
+                {
+                  "prompt": "Ich denke, dass der Drucker kaputt ___. (sein)",
+                  "answers": [
+                    "ist"
+                  ]
+                },
+                {
+                  "prompt": "Er sagt, dass er dich morgen ___. (anrufen)",
+                  "answers": [
+                    "anruft"
+                  ]
+                },
+                {
+                  "prompt": "Ich finde, dass man hier gut arbeiten ___. (können)",
+                  "answers": [
+                    "kann"
+                  ]
+                },
+                {
+                  "prompt": "Ich hoffe, dass du die Datei gespeichert ___.",
+                  "answers": [
+                    "hast"
+                  ]
+                },
+                {
+                  "prompt": "Tire o dass: Ich glaube, dass sie krank ist.",
+                  "answers": [
+                    "Ich glaube, sie ist krank"
+                  ]
+                },
+                {
+                  "prompt": "Corrija: Ich glaube, dass er hat Zeit.",
+                  "answers": [
+                    "Ich glaube, dass er Zeit hat"
+                  ]
+                },
+                {
+                  "prompt": "Corrija: Ich weiß, das du recht hast.",
+                  "answers": [
+                    "Ich weiß, dass du recht hast"
+                  ]
+                },
+                {
+                  "prompt": "Traduza: Espero que você tenha tempo. (du)",
+                  "answers": [
+                    "Ich hoffe, dass du Zeit hast"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Feche o ciclo:</b> toque em Refazer e acerte os que errou. Depois crie um cartão para cada erro que se repetiu."
+            },
+            {
+              "type": "addcards",
+              "hint": "Frente: a frase com lacuna. Verso: a resposta e a regra em 3 palavras."
+            }
+          ]
+        },
+        {
+          "id": "desloc",
+          "when": "Deslocamento e cardio",
+          "minutes": 30,
+          "title": "Áudio do dia: Im Büro",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Dia ativo:</b> pause depois de cada opinião e responda com <i>Ich finde auch, dass…</i> ou <i>Ich glaube nicht, dass…</i>"
+            },
+            {
+              "type": "audio",
+              "text": "Morgen, Jens! Hast du kurz Zeit? — Klar, was gibt es? — Der Drucker funktioniert nicht, und ich muss das Protokoll drucken. — Ich glaube, dass kein Papier mehr da ist. — Doch, Papier ist da. Ich denke, dass er wirklich kaputt ist. — Dann schick mir die Datei. Ich drucke sie im zweiten Stock. — Super, danke! Weißt du, dass die Besprechung heute schon um zehn ist? — Was? Ich habe gedacht, dass sie um elf ist! — Nein, der Chef hat gestern eine E-Mail geschrieben. — Oh je. Ich hoffe, dass ich bis dann fertig bin. — Ich helfe dir. Ich finde, dass wir ein gutes Team sind!",
+              "translation": "Bom dia, Jens! Tem um minuto? — Claro, o que foi? — A impressora não funciona e preciso imprimir a ata. — Acho que não tem mais papel. — Tem, sim. Acho que ela quebrou mesmo. — Então me mande o arquivo. Imprimo no segundo andar. — Ótimo, obrigada! Você sabe que a reunião hoje já é às dez? — O quê? Pensei que fosse às onze! — Não, o chefe escreveu um e-mail ontem. — Ai, ai. Espero estar pronto até lá. — Eu te ajudo. Acho que somos uma boa equipe!"
+            }
+          ]
+        },
+        {
+          "id": "series",
+          "when": "Entre séries",
+          "minutes": 10,
+          "title": "Palavras novas",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Passe pelos cartões uma vez, ouvindo cada palavra. Depois comece a revisão: as 13 entram no seu baralho e voltam nos dias certos."
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "der Computer, -",
+                  "meaning": "computador"
+                },
+                {
+                  "term": "der Drucker, -",
+                  "meaning": "impressora"
+                },
+                {
+                  "term": "drucken, hat gedruckt",
+                  "meaning": "imprimir"
+                },
+                {
+                  "term": "die Datei, -en",
+                  "meaning": "arquivo (digital)"
+                },
+                {
+                  "term": "speichern, hat gespeichert",
+                  "meaning": "salvar (arquivo)"
+                },
+                {
+                  "term": "das Dokument, -e",
+                  "meaning": "documento"
+                },
+                {
+                  "term": "der Bildschirm, -e",
+                  "meaning": "tela"
+                },
+                {
+                  "term": "das Projekt, -e",
+                  "meaning": "projeto"
+                },
+                {
+                  "term": "die Aufgabe, -n",
+                  "meaning": "tarefa"
+                },
+                {
+                  "term": "erledigen, hat erledigt",
+                  "meaning": "resolver, concluir"
+                },
+                {
+                  "term": "das Protokoll, -e",
+                  "meaning": "ata"
+                },
+                {
+                  "term": "hoffen, hat gehofft",
+                  "meaning": "esperar (ter esperança)"
+                },
+                {
+                  "term": "meinen, hat gemeint",
+                  "meaning": "achar, querer dizer"
+                }
+              ]
+            },
+            {
+              "type": "review",
+              "newCards": true
+            }
+          ]
+        },
+        {
+          "id": "noite",
+          "when": "Bloco focado 2, noite",
+          "minutes": 20,
+          "title": "Nicos Weg B1 (ou reouvir o A2), episódios 19 a 21 + fala de 5 min",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> o que você aprendeu de manhã: escreva a regra e 3 frases."
+            },
+            {
+              "type": "text",
+              "html": "Siga o B1 se a escuta do mini-teste de fevereiro deu 80% ou mais. Se não deu, reouça os mesmos números do A2."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Nicos Weg B1: episódios 19 a 21, com os exercícios (12 min)",
+                  "url": "https://learngerman.dw.com/de/nicos-weg/c-36519718"
+                },
+                {
+                  "title": "Nicos Weg A2: episódios 19 a 21, para reouvir",
+                  "url": "https://learngerman.dw.com/en/nicos-weg/c-36519797"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>5 min falando sozinho:</b> cinco opiniões sobre home office, reuniões e e-mails (<i>Ich finde, dass… Ich glaube, dass…</i>), cada uma com um motivo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-10",
+      "label": "Qua",
+      "title": "Quarta, 10 de março",
+      "focus": "Leitura: anúncios de emprego e um e-mail de candidatura (formato Lesen A2); no fim, 2 posts reais do Reddit em alemão sobre o tema (até 8 palavras novas por post)",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "cafe",
+          "when": "Café",
+          "minutes": 5,
+          "title": "Revisão: cartões do dia",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Só as revisões de hoje. As palavras novas ficam para o intervalo entre séries."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        },
+        {
+          "id": "manha",
+          "when": "Bloco focado 1, manhã",
+          "minutes": 25,
+          "title": "Leitura: anúncios de emprego e um e-mail de candidatura (formato Lesen A2); no fim, 2 posts reais do Reddit em alemão sobre o tema (até 8 palavras novas por post)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> 3 opiniões com dass e um motivo com weil para cada uma."
+            },
+            {
+              "type": "text",
+              "html": "Formato <b>Lesen A2, Teil 4</b>: pessoas procuram algo, e você liga cada uma ao anúncio certo. Para uma delas <b>não há anúncio</b>. Marque primeiro o que elimina: horário, idioma, experiência."
+            },
+            {
+              "type": "text",
+              "html": "Quer mais vocabulário? <i>Fit fürs Goethe-Zertifikat A1</i>, p. 72 a 74 (trabalho, profissão e escola)."
+            },
+            {
+              "type": "choice",
+              "id": "de10-3v",
+              "items": [
+                {
+                  "prompt": "Minijob",
+                  "options": [
+                    "trabalho de poucas horas",
+                    "trabalho para crianças"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Berufserfahrung",
+                  "options": [
+                    "experiência profissional",
+                    "formação escolar"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Anúncios de emprego"
+            },
+            {
+              "type": "text",
+              "html": "<b>A</b> Hotel am Park sucht Mitarbeiter für die Rezeption. Vollzeit, auch am Wochenende. Sehr gutes Englisch und Deutsch.<br><b>B</b> Bäckerei Kröger: Verkäuferin oder Verkäufer in Teilzeit, Montag bis Freitag 6 bis 10 Uhr. Keine Erfahrung nötig.<br><b>C</b> Wir suchen einen Fahrer mit Führerschein für unser Restaurant. Freitag- und Samstagabend. 14 Euro pro Stunde.<br><b>D</b> Kita Sonnenblume sucht ab August Auszubildende. Sie mögen Kinder und haben einen Schulabschluss? Schreiben Sie uns!<br><b>E</b> IT-Firma sucht Programmiererin oder Programmierer, 3 Jahre Berufserfahrung, Arbeit zu Hause möglich."
+            },
+            {
+              "type": "choice",
+              "id": "de10-3a",
+              "items": [
+                {
+                  "prompt": "Selma hat morgens Zeit, bis ihre Kinder um elf aus der Schule kommen.",
+                  "options": [
+                    "Anzeige A",
+                    "Anzeige B",
+                    "Anzeige D"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Igor studiert und möchte nur am Wochenende arbeiten. Er fährt gern Auto.",
+                  "options": [
+                    "Anzeige C",
+                    "Anzeige A",
+                    "Anzeige E"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Lina ist mit der Schule fertig und möchte einen Beruf lernen.",
+                  "options": [
+                    "Anzeige B",
+                    "Anzeige D",
+                    "Anzeige E"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Herr Costa programmiert seit zehn Jahren und will nicht jeden Tag ins Büro fahren.",
+                  "options": [
+                    "Anzeige A",
+                    "Anzeige C",
+                    "Anzeige E"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "Petra ist Ärztin und sucht eine Stelle im Krankenhaus.",
+                  "options": [
+                    "Anzeige D",
+                    "Anzeige A",
+                    "keine Anzeige passt"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Um e-mail de candidatura"
+            },
+            {
+              "type": "text",
+              "html": "Sehr geehrte Frau Kröger,<br>ich habe Ihre Anzeige gelesen und möchte mich um die Stelle als Verkäuferin bewerben. Ich bin 34 Jahre alt und wohne seit zwei Jahren in Bremen. In Rumänien habe ich fünf Jahre in einem Supermarkt gearbeitet, deshalb kenne ich die Arbeit an der Kasse gut. Ich spreche Deutsch auf dem Niveau A2 und besuche abends einen Kurs, weil ich besser sprechen möchte. Frühes Aufstehen ist für mich kein Problem. Ich kann ab dem 1. April anfangen. Meinen Lebenslauf schicke ich mit.<br>Ich freue mich auf Ihre Antwort.<br>Mit freundlichen Grüßen<br>Elena Popescu"
+            },
+            {
+              "type": "choice",
+              "id": "de10-3b",
+              "items": [
+                {
+                  "prompt": "Elena hat noch nie in einem Geschäft gearbeitet.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Sie lernt am Abend Deutsch.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Sie steht nicht gern früh auf.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Sie kann im April anfangen.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Der Lebenslauf kommt später.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                }
+              ]
+            },
+            {
+              "type": "fill",
+              "id": "de10-3c",
+              "items": [
+                {
+                  "prompt": "Elena schreibt, weil sie eine Stelle ___. (suchen)",
+                  "answers": [
+                    "sucht"
+                  ]
+                },
+                {
+                  "prompt": "Sie sagt, dass sie die Arbeit gut ___. (kennen)",
+                  "answers": [
+                    "kennt"
+                  ]
+                },
+                {
+                  "prompt": "Sie besucht einen Kurs, ___ sie besser sprechen möchte.",
+                  "answers": [
+                    "weil"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Feche o ciclo:</b> toque em Refazer e acerte os que errou. Depois crie um cartão para cada erro que se repetiu."
+            },
+            {
+              "type": "addcards",
+              "hint": "Frente: a frase com lacuna. Verso: a resposta e a regra em 3 palavras."
+            },
+            {
+              "type": "heading",
+              "text": "Leitura real: 2 posts do tema"
+            },
+            {
+              "type": "reading",
+              "hint": "Dois posts curtos sobre trabalho: r/arbeitsleben, r/de ou r/fragreddit. Ler sem tradutor → escrever o palpite em português → só então traduzir e dar nota (0 a 3). No máximo <b>8 palavras</b> por post."
+            }
+          ]
+        },
+        {
+          "id": "desloc",
+          "when": "Deslocamento e cardio",
+          "minutes": 30,
+          "title": "Áudio do dia: Reouvir segunda e terça",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Reouça os áudios de segunda (Mein Beruf) e terça (Im Büro). Eles estão nas páginas desses dias."
+            },
+            {
+              "type": "text",
+              "html": "Hoje, depois de cada frase com <b>weil</b>, refaça com <b>denn</b> em voz alta."
+            },
+            {
+              "type": "text",
+              "html": "Opção para variar: <i>Pimsleur German I</i>, Lesson 09 (cerca de 30 min), no lugar de reouvir."
+            }
+          ]
+        },
+        {
+          "id": "series",
+          "when": "Entre séries",
+          "minutes": 10,
+          "title": "Palavras novas",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Passe pelos cartões uma vez, ouvindo cada palavra. Depois comece a revisão: as 13 entram no seu baralho e voltam nos dias certos."
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "sich bewerben um",
+                  "meaning": "candidatar-se a"
+                },
+                {
+                  "term": "die Bewerbung, -en",
+                  "meaning": "candidatura"
+                },
+                {
+                  "term": "der Lebenslauf, Lebensläufe",
+                  "meaning": "currículo"
+                },
+                {
+                  "term": "das Zeugnis, -se",
+                  "meaning": "certificado, boletim"
+                },
+                {
+                  "term": "die Stellenanzeige, -n",
+                  "meaning": "anúncio de emprego"
+                },
+                {
+                  "term": "der Arbeitgeber, -",
+                  "meaning": "empregador"
+                },
+                {
+                  "term": "die Kenntnisse (Pl.)",
+                  "meaning": "conhecimentos"
+                },
+                {
+                  "term": "der Führerschein, -e",
+                  "meaning": "carteira de motorista"
+                },
+                {
+                  "term": "das Team, -s",
+                  "meaning": "equipe"
+                },
+                {
+                  "term": "flexibel",
+                  "meaning": "flexível"
+                },
+                {
+                  "term": "zuverlässig",
+                  "meaning": "confiável"
+                },
+                {
+                  "term": "nötig",
+                  "meaning": "necessário"
+                },
+                {
+                  "term": "der Auszubildende, -n (Azubi)",
+                  "meaning": "aprendiz"
+                }
+              ]
+            },
+            {
+              "type": "review",
+              "newCards": true
+            }
+          ]
+        },
+        {
+          "id": "noite",
+          "when": "Bloco focado 2, noite",
+          "minutes": 30,
+          "title": "Nicos Weg B1 (ou reouvir o A2), episódios 22 a 24 + fala de 5 min + conversa de 10 min com a AI",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> o que você aprendeu de manhã: escreva a regra e 3 frases."
+            },
+            {
+              "type": "text",
+              "html": "Siga o B1 se a escuta do mini-teste de fevereiro deu 80% ou mais. Se não deu, reouça os mesmos números do A2."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Nicos Weg B1: episódios 22 a 24, com os exercícios (12 min)",
+                  "url": "https://learngerman.dw.com/de/nicos-weg/c-36519718"
+                },
+                {
+                  "title": "Nicos Weg A2: episódios 22 a 24, para reouvir",
+                  "url": "https://learngerman.dw.com/en/nicos-weg/c-36519797"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>5 min falando sozinho:</b> apresente-se para uma das vagas: quem você é, o que já fez, por que quer a vaga e quando pode começar."
+            },
+            {
+              "type": "prompt",
+              "title": "Conversa de 10 min por voz",
+              "text": "Converse comigo por voz em alemão, nível A2, por 10 minutos, devagar. Tema: trabalho e profissões (a minha profissão, um dia de trabalho, colegas, home office e o emprego dos sonhos). Faça uma pergunta de cada vez e espere a minha resposta. Se eu travar, dê a palavra em alemão e continue. No fim, em português, diga 3 coisas que eu acertei e 3 correções com a regra em uma linha."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-11",
+      "label": "Qui",
+      "title": "Quinta, 11 de março",
+      "focus": "wenn: condição e repetição; subordinada primeiro (Wenn…, dann verbo)",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "cafe",
+          "when": "Café",
+          "minutes": 5,
+          "title": "Revisão: cartões do dia",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Só as revisões de hoje. As palavras novas ficam para o intervalo entre séries."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        },
+        {
+          "id": "manha",
+          "when": "Bloco focado 1, manhã",
+          "minutes": 25,
+          "title": "wenn: condição e repetição; subordinada primeiro (Wenn…, dann verbo)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> o e-mail da Elena em 5 frases, uma delas com weil."
+            },
+            {
+              "type": "text",
+              "html": "<b>wenn</b> quer dizer <b>se</b> (condição) ou <b>quando / sempre que</b> (repetição, presente ou futuro). Verbo no fim:"
+            },
+            {
+              "type": "text",
+              "html": "<i>Ich helfe dir, <b>wenn</b> ich Zeit <b>habe</b>.</i>"
+            },
+            {
+              "type": "text",
+              "html": "A subordinada pode vir <b>primeiro</b>. Ela inteira ocupa a posição 1, então o verbo principal vem <b>logo depois da vírgula</b>:"
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "<b>posição 1</b>",
+                  "<b>2</b>",
+                  "<b>resto</b>"
+                ],
+                [
+                  "Wenn ich Zeit habe,",
+                  "helfe",
+                  "ich dir."
+                ],
+                [
+                  "Wenn ich müde bin,",
+                  "(dann) gehe",
+                  "ich ins Bett."
+                ],
+                [
+                  "Weil ich krank bin,",
+                  "bleibe",
+                  "ich zu Hause."
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "html": "O encontro dos verbos é a marca certa: <i>…<b>habe</b>, <b>helfe</b>…</i> Verbo, vírgula, verbo."
+            },
+            {
+              "type": "text",
+              "html": "Para uma vez só no passado, \"quando\" não é wenn, é <b>als</b>. Fica para depois."
+            },
+            {
+              "type": "fill",
+              "id": "de10-4a",
+              "items": [
+                {
+                  "prompt": "Junte com wenn: Ich rufe dich an. Ich bin fertig.",
+                  "answers": [
+                    "Ich rufe dich an, wenn ich fertig bin"
+                  ]
+                },
+                {
+                  "prompt": "Junte com wenn: Wir gehen spazieren. Die Sonne scheint.",
+                  "answers": [
+                    "Wir gehen spazieren, wenn die Sonne scheint"
+                  ]
+                },
+                {
+                  "prompt": "Junte com wenn: Du kannst gehen. Du hast die Aufgabe erledigt.",
+                  "answers": [
+                    "Du kannst gehen, wenn du die Aufgabe erledigt hast"
+                  ]
+                },
+                {
+                  "prompt": "Comece com Wenn: ich / Zeit haben → ich / kochen",
+                  "answers": [
+                    "Wenn ich Zeit habe, koche ich",
+                    "wenn ich Zeit habe, dann koche ich"
+                  ]
+                },
+                {
+                  "prompt": "Comece com Wenn: es / regnen → wir / zu Hause bleiben",
+                  "answers": [
+                    "Wenn es regnet, bleiben wir zu Hause",
+                    "wenn es regnet, dann bleiben wir zu Hause"
+                  ]
+                },
+                {
+                  "prompt": "Comece com Wenn: du / krank sein → du / nicht arbeiten müssen",
+                  "answers": [
+                    "Wenn du krank bist, musst du nicht arbeiten",
+                    "wenn du krank bist, dann musst du nicht arbeiten"
+                  ]
+                },
+                {
+                  "prompt": "Comece com Weil: ich / müde sein → ich / früh schlafen gehen",
+                  "answers": [
+                    "Weil ich müde bin, gehe ich früh schlafen"
+                  ]
+                },
+                {
+                  "prompt": "Wenn ich nervös ___, trinke ich Tee. (sein)",
+                  "answers": [
+                    "bin"
+                  ]
+                },
+                {
+                  "prompt": "Wenn er früh ___, frühstückt er in Ruhe. (aufstehen)",
+                  "answers": [
+                    "aufsteht"
+                  ]
+                },
+                {
+                  "prompt": "Wenn du mitkommen ___, ruf mich an. (wollen)",
+                  "answers": [
+                    "willst"
+                  ]
+                },
+                {
+                  "prompt": "Wenn ich Geld habe, ___ ich ein Auto. (kaufen)",
+                  "answers": [
+                    "kaufe"
+                  ]
+                },
+                {
+                  "prompt": "Wenn man viel übt, ___ man besser. (werden)",
+                  "answers": [
+                    "wird"
+                  ]
+                },
+                {
+                  "prompt": "Wenn, weil ou dass? Ich glaube, ___ sie den Job bekommt.",
+                  "answers": [
+                    "dass"
+                  ]
+                },
+                {
+                  "prompt": "Wenn, weil ou dass? Er ist froh, ___ er die Stelle bekommen hat. (porque)",
+                  "answers": [
+                    "weil"
+                  ]
+                },
+                {
+                  "prompt": "Wenn, weil ou dass? Ruf mich an, ___ du Fragen hast. (se)",
+                  "answers": [
+                    "wenn"
+                  ]
+                },
+                {
+                  "prompt": "Wenn, weil ou dass? ___ ich im Büro bin, trinke ich viel Kaffee. (sempre que)",
+                  "answers": [
+                    "wenn"
+                  ]
+                },
+                {
+                  "prompt": "Wenn, weil ou dass? Es ist wichtig, ___ man pünktlich ist.",
+                  "answers": [
+                    "dass"
+                  ]
+                },
+                {
+                  "prompt": "Corrija: Wenn ich habe Zeit, ich komme.",
+                  "answers": [
+                    "Wenn ich Zeit habe, komme ich"
+                  ]
+                },
+                {
+                  "prompt": "Corrija: Weil es regnet, wir nehmen den Bus.",
+                  "answers": [
+                    "Weil es regnet, nehmen wir den Bus"
+                  ]
+                },
+                {
+                  "prompt": "Traduza: Se você tiver tempo, me ligue. (du)",
+                  "answers": [
+                    "Wenn du Zeit hast, ruf mich an"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Feche o ciclo:</b> toque em Refazer e acerte os que errou. Depois crie um cartão para cada erro que se repetiu."
+            },
+            {
+              "type": "addcards",
+              "hint": "Frente: a frase com lacuna. Verso: a resposta e a regra em 3 palavras."
+            }
+          ]
+        },
+        {
+          "id": "desloc",
+          "when": "Deslocamento e cardio",
+          "minutes": 30,
+          "title": "Áudio do dia: Ein Vorstellungsgespräch",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Dia ativo:</b> você é o candidato. Pause depois de cada pergunta e responda com a sua própria história."
+            },
+            {
+              "type": "audio",
+              "text": "Guten Tag, Herr Ferreira. Schön, dass Sie da sind. Erzählen Sie bitte etwas über sich. — Gern. Ich bin 34 und komme aus Brasilien. Ich habe Informatik studiert und acht Jahre in einer Bank gearbeitet. — Warum möchten Sie bei uns arbeiten? — Weil Ihre Projekte sehr interessant sind und weil ich im Team arbeiten möchte. — Was sind Ihre Stärken? — Ich glaube, dass ich gut organisieren kann. Und wenn es Probleme gibt, bleibe ich ruhig. — Und Ihre Schwächen? — Manchmal arbeite ich zu lange. — Wann können Sie anfangen? — Wenn alles klappt, am ersten Mai. — Haben Sie noch Fragen? — Ja: Wie lange ist die Probezeit? — Sechs Monate.",
+              "translation": "Boa tarde, senhor Ferreira. Que bom que o senhor veio. Conte um pouco sobre si. — Com prazer. Tenho 34 anos e sou do Brasil. Estudei informática e trabalhei oito anos num banco. — Por que gostaria de trabalhar conosco? — Porque os seus projetos são muito interessantes e porque quero trabalhar em equipe. — Quais são os seus pontos fortes? — Acho que sei organizar bem. E, quando há problemas, fico calmo. — E os pontos fracos? — Às vezes trabalho demais. — Quando pode começar? — Se der tudo certo, em primeiro de maio. — Ainda tem perguntas? — Sim: quanto dura o período de experiência? — Seis meses."
+            }
+          ]
+        },
+        {
+          "id": "series",
+          "when": "Entre séries",
+          "minutes": 10,
+          "title": "Palavras novas",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Passe pelos cartões uma vez, ouvindo cada palavra. Depois comece a revisão: as 13 entram no seu baralho e voltam nos dias certos."
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "das Vorstellungsgespräch, -e",
+                  "meaning": "entrevista de emprego"
+                },
+                {
+                  "term": "sich vorstellen, hat sich vorgestellt",
+                  "meaning": "apresentar-se"
+                },
+                {
+                  "term": "die Frage, -n",
+                  "meaning": "pergunta"
+                },
+                {
+                  "term": "die Antwort, -en",
+                  "meaning": "resposta"
+                },
+                {
+                  "term": "die Stärke, -n",
+                  "meaning": "ponto forte"
+                },
+                {
+                  "term": "die Schwäche, -n",
+                  "meaning": "ponto fraco"
+                },
+                {
+                  "term": "die Probezeit, -en",
+                  "meaning": "período de experiência"
+                },
+                {
+                  "term": "nervös",
+                  "meaning": "nervoso"
+                },
+                {
+                  "term": "der Erfolg, -e",
+                  "meaning": "sucesso"
+                },
+                {
+                  "term": "erfolgreich",
+                  "meaning": "bem-sucedido"
+                },
+                {
+                  "term": "zufrieden",
+                  "meaning": "satisfeito"
+                },
+                {
+                  "term": "klappen, hat geklappt",
+                  "meaning": "dar certo"
+                },
+                {
+                  "term": "das Praktikum, Praktika",
+                  "meaning": "estágio"
+                }
+              ]
+            },
+            {
+              "type": "review",
+              "newCards": true
+            }
+          ]
+        },
+        {
+          "id": "noite",
+          "when": "Bloco focado 2, noite",
+          "minutes": 20,
+          "title": "Nicos Weg B1 (ou reouvir o A2), episódios 25 a 27 + fala de 5 min",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> o que você aprendeu de manhã: escreva a regra e 3 frases."
+            },
+            {
+              "type": "text",
+              "html": "Siga o B1 se a escuta do mini-teste de fevereiro deu 80% ou mais. Se não deu, reouça os mesmos números do A2."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Nicos Weg B1: episódios 25 a 27, com os exercícios (12 min)",
+                  "url": "https://learngerman.dw.com/de/nicos-weg/c-36519718"
+                },
+                {
+                  "title": "Nicos Weg A2: episódios 25 a 27, para reouvir",
+                  "url": "https://learngerman.dw.com/en/nicos-weg/c-36519797"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>5 min de fala, gravada (gravação da semana):</b> uma entrevista de emprego nos dois papéis: 5 perguntas e as suas respostas, com <i>weil</i>, <i>dass</i> e <i>wenn</i>."
+            },
+            {
+              "type": "text",
+              "html": "Transcreva sem corrigir nada e guarde: a correção é no fim de semana."
+            },
+            {
+              "type": "write",
+              "id": "de10-4w",
+              "minWords": 40,
+              "placeholder": "",
+              "detect": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-12",
+      "label": "Sex",
+      "title": "Sexta, 12 de março",
+      "focus": "Reforço: a segunda parte mais fraca do mini-teste de fevereiro",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "cafe",
+          "when": "Café",
+          "minutes": 5,
+          "title": "Revisão: cartões do dia",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Só as revisões de hoje. As palavras novas ficam para o intervalo entre séries."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        },
+        {
+          "id": "manha",
+          "when": "Bloco focado 1, manhã",
+          "minutes": 25,
+          "title": "Reforço: a segunda parte mais fraca do mini-teste de fevereiro",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Olhe as notas do mini-teste de fevereiro. Hoje você faz <b>só uma parte</b>: a segunda mais fraca. Se empatar, comece pela gramática. As outras ficam como treino extra."
+            },
+            {
+              "type": "text",
+              "html": "<b>Mais fraca na base (gramática)?</b> Faça o exercício A, o primeiro da prática. <b>Leitura?</b> Exercício B. <b>Escuta?</b> Exercício C. <b>Escrita?</b> Tarefa D. <b>Fala?</b> Tarefa E."
+            },
+            {
+              "type": "fill",
+              "id": "de10-5a",
+              "items": [
+                {
+                  "prompt": "Ich habe einen Tee ___. (trinken)",
+                  "answers": [
+                    "getrunken"
+                  ]
+                },
+                {
+                  "prompt": "Wir ___ um sechs aufgestanden.",
+                  "answers": [
+                    "sind"
+                  ]
+                },
+                {
+                  "prompt": "Der Computer steht auf ___ Schreibtisch.",
+                  "answers": [
+                    "dem"
+                  ]
+                },
+                {
+                  "prompt": "Ich fahre mit ___ U-Bahn zur Arbeit.",
+                  "answers": [
+                    "der"
+                  ]
+                },
+                {
+                  "prompt": "Er dankt ___ Kollegin. (sua, dele)",
+                  "answers": [
+                    "seiner"
+                  ]
+                },
+                {
+                  "prompt": "Die E-Mail ist für ___. (du)",
+                  "answers": [
+                    "dich"
+                  ]
+                },
+                {
+                  "prompt": "Ich lerne, weil ich die Prüfung machen ___. (wollen)",
+                  "answers": [
+                    "will"
+                  ]
+                },
+                {
+                  "prompt": "Ich hoffe, dass du gut ___. (schlafen, presente)",
+                  "answers": [
+                    "schläfst"
+                  ]
+                },
+                {
+                  "prompt": "Leg das Dokument in ___ Schublade! (die)",
+                  "answers": [
+                    "die"
+                  ]
+                },
+                {
+                  "prompt": "Particípio: vergessen",
+                  "answers": [
+                    "vergessen"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "B. Leitura"
+            },
+            {
+              "type": "text",
+              "html": "<b>Nachricht an alle Mitarbeiter</b><br>Ab Montag, 15. März, wird unsere Küche im dritten Stock renoviert. Das dauert zwei Wochen. In dieser Zeit können Sie die Küche im ersten Stock benutzen. Bitte holen Sie bis Freitag um 16 Uhr Ihre Lebensmittel aus dem Kühlschrank, weil wir ihn danach leer machen. Kaffee gibt es weiter kostenlos: Die Maschine steht dann neben dem Drucker im Flur. Wenn Sie Fragen haben, rufen Sie bitte Frau Albers an."
+            },
+            {
+              "type": "choice",
+              "id": "de10-5b",
+              "items": [
+                {
+                  "prompt": "Die Renovierung beginnt im März.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Die Küche im ersten Stock ist geschlossen.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Am Freitagabend ist der Kühlschrank leer.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Der Kaffee kostet jetzt etwas.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Die Kaffeemaschine steht im Flur.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "C. Escuta: cada áudio no máximo duas vezes"
+            },
+            {
+              "type": "choice",
+              "id": "de10-5c",
+              "items": [
+                {
+                  "prompt": "Was ist die Schwester jetzt?",
+                  "options": [
+                    "Lehrerin.",
+                    "Kellnerin.",
+                    "Sie hat ein Café."
+                  ],
+                  "answer": 2,
+                  "audio": "Was macht deine Schwester beruflich? — Sie war lange Lehrerin, aber jetzt hat sie ein kleines Café."
+                },
+                {
+                  "prompt": "Wann kann Frau Roth länger arbeiten?",
+                  "options": [
+                    "Heute.",
+                    "Morgen.",
+                    "Gar nicht."
+                  ],
+                  "answer": 1,
+                  "audio": "Frau Roth, können Sie heute länger bleiben? — Heute leider nicht, weil mein Sohn Geburtstag hat. Aber morgen geht es."
+                },
+                {
+                  "prompt": "Was soll man mitbringen?",
+                  "options": [
+                    "Den Ausweis.",
+                    "Ein Foto.",
+                    "Die Zeugnisse."
+                  ],
+                  "answer": 2,
+                  "audio": "Hier ist die Firma Keller. Ihr Vorstellungsgespräch ist am Donnerstag um vierzehn Uhr. Bitte bringen Sie Ihre Zeugnisse mit."
+                },
+                {
+                  "prompt": "Wann nimmt die Person den Bus?",
+                  "options": [
+                    "Immer.",
+                    "Bei Regen.",
+                    "Im Sommer."
+                  ],
+                  "answer": 1,
+                  "audio": "Wie kommst du zur Arbeit? — Wenn es regnet, mit dem Bus. Sonst fahre ich immer mit dem Rad."
+                },
+                {
+                  "prompt": "Warum ist die Person zufrieden?",
+                  "options": [
+                    "Sie verdient mehr.",
+                    "Der Weg ist kurz.",
+                    "Sie arbeitet weniger."
+                  ],
+                  "answer": 1,
+                  "audio": "Der neue Job ist super! Das Gehalt ist nicht höher, aber ich brauche nur noch zehn Minuten zur Arbeit."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "D. Escrita"
+            },
+            {
+              "type": "text",
+              "html": "<b>Aufgabe:</b> Ihr Kollege Martin hat ab morgen Urlaub. Schreiben Sie ihm eine Nachricht (20 bis 30 Wörter): Wünschen Sie ihm einen schönen Urlaub. Fragen Sie, wo eine wichtige Datei ist. Sagen Sie, wann Sie ihn anrufen können."
+            },
+            {
+              "type": "write",
+              "id": "de10-5d",
+              "minWords": 20,
+              "placeholder": "",
+              "detect": false
+            },
+            {
+              "type": "prompt",
+              "title": "Correção com a rubrica",
+              "text": "Corrija este texto em alemão (mensagem A2, Schreiben parte 1, 20 a 30 palavras). Rubrica: (1) gramática da semana, (2) vocabulário, (3) ordem da frase, (4) se dá para entender. Nota de 0 a 3 em cada. Liste os erros, explique em português em uma linha cada e NÃO me dê a versão corrigida inteira: eu vou reescrever as frases erradas sozinho.\n\n[cole o texto aqui]"
+            },
+            {
+              "type": "heading",
+              "text": "E. Fala"
+            },
+            {
+              "type": "prompt",
+              "title": "Prompt da fala",
+              "text": "Converse comigo em alemão, nível A2, por voz, por 5 minutos, sobre trabalho. Pergunte sempre 'Warum?' depois da minha resposta, para eu usar weil, e peça opiniões, para eu usar dass. No fim, em português, diga os 3 erros que mais atrapalham e dê nota de 0 a 3 para gramática, vocabulário e pronúncia."
+            }
+          ]
+        },
+        {
+          "id": "desloc",
+          "when": "Deslocamento e cardio",
+          "minutes": 30,
+          "title": "Áudio do dia: Reforço",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Áudio de reforço: ouça duas vezes sem ler, conte o que entendeu e só então ouça lendo. Procure as quatro orações subordinadas."
+            },
+            {
+              "type": "audio",
+              "text": "Mein Onkel Karl ist Polizist, und wenn er von seiner Arbeit erzählt, hören alle zu. Letzte Woche hat eine Frau angerufen, weil ein fremder Mann in ihrem Garten war. Karl ist sofort hingefahren. Er hat gedacht, dass es ein Dieb ist. Aber der Mann war der neue Briefträger! Er hat den Briefkasten gesucht und nicht gefunden, weil er hinter einem Baum hängt. Die Frau hat sich entschuldigt und beiden Männern Kaffee und Kuchen gegeben. Karl sagt, dass er seinen Beruf liebt, weil jeder Tag anders ist. Nur die Nachtschichten findet er anstrengend.",
+              "translation": "Meu tio Karl é policial, e quando ele conta do trabalho todos prestam atenção. Na semana passada uma mulher ligou porque havia um homem estranho no jardim dela. Karl foi para lá na hora. Ele pensou que fosse um ladrão. Mas o homem era o novo carteiro! Ele procurou a caixa de correio e não achou, porque ela fica pendurada atrás de uma árvore. A mulher pediu desculpas e deu café e bolo aos dois. Karl diz que ama a profissão porque cada dia é diferente. Só os turnos da noite ele acha cansativos."
+            }
+          ]
+        },
+        {
+          "id": "series",
+          "when": "Entre séries",
+          "minutes": 10,
+          "title": "Palavras novas",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Passe pelos cartões uma vez, ouvindo cada palavra. Depois comece a revisão: as 13 entram no seu baralho e voltam nos dias certos."
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "der Handwerker, -",
+                  "meaning": "trabalhador manual, técnico"
+                },
+                {
+                  "term": "der Elektriker, -",
+                  "meaning": "eletricista"
+                },
+                {
+                  "term": "der Mechaniker, -",
+                  "meaning": "mecânico"
+                },
+                {
+                  "term": "der Krankenpfleger, - / die Krankenpflegerin, -nen",
+                  "meaning": "enfermeiro(a)"
+                },
+                {
+                  "term": "der Rechtsanwalt, Rechtsanwälte",
+                  "meaning": "advogado"
+                },
+                {
+                  "term": "der Journalist, -en",
+                  "meaning": "jornalista"
+                },
+                {
+                  "term": "der Polizist, -en",
+                  "meaning": "policial"
+                },
+                {
+                  "term": "die Polizei",
+                  "meaning": "polícia"
+                },
+                {
+                  "term": "die Feuerwehr",
+                  "meaning": "bombeiros"
+                },
+                {
+                  "term": "der Briefträger, -",
+                  "meaning": "carteiro"
+                },
+                {
+                  "term": "die Fabrik, -en",
+                  "meaning": "fábrica"
+                },
+                {
+                  "term": "die Baustelle, -n",
+                  "meaning": "obra (construção)"
+                },
+                {
+                  "term": "der Dieb, -e",
+                  "meaning": "ladrão"
+                }
+              ]
+            },
+            {
+              "type": "review",
+              "newCards": true
+            }
+          ]
+        },
+        {
+          "id": "noite",
+          "when": "Bloco focado 2, noite",
+          "minutes": 20,
+          "title": "Nicos Weg B1 (ou reouvir o A2), episódios 28 a 30 + fala de 5 min",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> o que você aprendeu de manhã: escreva a regra e 3 frases."
+            },
+            {
+              "type": "text",
+              "html": "Siga o B1 se a escuta do mini-teste de fevereiro deu 80% ou mais. Se não deu, reouça os mesmos números do A2."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Nicos Weg B1: episódios 28 a 30, com os exercícios (12 min)",
+                  "url": "https://learngerman.dw.com/de/nicos-weg/c-36519718"
+                },
+                {
+                  "title": "Nicos Weg A2: episódios 28 a 30, para reouvir",
+                  "url": "https://learngerman.dw.com/en/nicos-weg/c-36519797"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>5 min falando sozinho:</b> três profissões que você não queria ter e três que queria, com motivos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-13",
+      "label": "Sáb",
+      "title": "Sábado, 13 de março",
+      "focus": "Escrita, fala 4/3/2, leitura graduada e Sprechen",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "anki",
+          "when": "Café",
+          "minutes": 10,
+          "title": "Revisão: só os cartões do dia",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Hoje não entram palavras novas: só as revisões."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        },
+        {
+          "id": "esc",
+          "when": "Manhã, bloco 1",
+          "minutes": 25,
+          "title": "Escrita: e-mail ao chefe pedindo um dia de folga, com weil e dass",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Sem tradutor e sem IA até terminar."
+            },
+            {
+              "type": "text",
+              "html": "<b>Aufgabe:</b> Sie möchten am Freitag nicht arbeiten. Schreiben Sie Ihrem Chef, Herrn Baumann, eine E-Mail (ca. 40 Wörter):<br>– Warum schreiben Sie?<br>– Warum brauchen Sie den freien Tag? (<b>weil</b>)<br>– Wer kann Ihre Arbeit machen? (<b>Ich denke, dass…</b>)"
+            },
+            {
+              "type": "text",
+              "html": "<b>Antes de entregar, confira:</b> pelo menos um <b>weil</b> e um <b>dass</b> com o verbo no fim, vírgula antes de cada um, <b>Sie/Ihnen</b> com maiúscula."
+            },
+            {
+              "type": "write",
+              "id": "de10-6w",
+              "minWords": 40,
+              "placeholder": "Sehr geehrter Herr Baumann, …",
+              "detect": false
+            },
+            {
+              "type": "prompt",
+              "title": "Correção com a rubrica",
+              "text": "Corrija este texto em alemão (e-mail semiformal A2, cerca de 40 palavras; semana 10: weil, dass e wenn). Rubrica: (1) gramática da semana, (2) vocabulário, (3) ordem da frase, (4) se dá para entender. Nota de 0 a 3 em cada. Liste os erros, explique em português em uma linha cada e NÃO me dê a versão corrigida inteira: eu vou reescrever as frases erradas sozinho.\n\n[cole o texto aqui]"
+            },
+            {
+              "type": "text",
+              "html": "Depois da correção, reescreva as frases erradas <b>sem olhar</b> a explicação:"
+            },
+            {
+              "type": "write",
+              "id": "de10-6r",
+              "minWords": 5,
+              "placeholder": "As frases corrigidas",
+              "detect": false
+            }
+          ]
+        },
+        {
+          "id": "fala",
+          "when": "Manhã, bloco 1",
+          "minutes": 20,
+          "title": "Fala 4/3/2: o meu trabalho",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Conte a mesma história três vezes, cada vez mais rápido: 2 min, depois 1:30, depois 1 min."
+            },
+            {
+              "type": "text",
+              "html": "<b>Roteiro:</b> o que você faz · desde quando · um dia normal · do que gosta e por quê (<i>weil</i>) · o que é difícil · o que você faz quando há problemas (<i>wenn</i>)."
+            },
+            {
+              "type": "timer",
+              "id": "de10-6t",
+              "seconds": [
+                120,
+                90,
+                60
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Travou numa palavra? Anote em português e siga em frente. Procure só no fim."
+            }
+          ]
+        },
+        {
+          "id": "lei",
+          "when": "Tarde, bloco 2",
+          "minutes": 20,
+          "title": "Leitura real: 3 posts do Reddit em alemão do tema da semana",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 posts curtos</b> em <b>r/arbeitsleben</b>, <b>r/de</b> ou <b>r/fragreddit</b>. No app do Reddit, toque em Compartilhar e escolha <b>Guardar no Idiomas</b>, ou copie o texto e cole abaixo. Terminou um, toque em <b>Ler outro post</b>."
+            },
+            {
+              "type": "reading",
+              "hint": "Ler sem tradutor → escrever em 1 ou 2 frases em português o que acha que o post diz → só então traduzir e dar nota ao palpite (0 a 3). No máximo <b>8 palavras</b> por post; elas vão para o baralho com a frase."
+            },
+            {
+              "type": "text",
+              "html": "A leitura graduada agora fica no domingo à noite."
+            }
+          ]
+        },
+        {
+          "id": "spr",
+          "when": "Tarde, bloco 2",
+          "minutes": 25,
+          "title": "Sprechen: falar da profissão e do dia de trabalho, com a AI",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Para falar mais do que uma frase:"
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "Ich arbeite als … bei …",
+                  "Trabalho como … na …"
+                ],
+                [
+                  "Mein Arbeitstag beginnt um …",
+                  "Meu dia de trabalho começa às …"
+                ],
+                [
+                  "Besonders gern mag ich …, weil …",
+                  "Gosto especialmente de …, porque …"
+                ],
+                [
+                  "Ich finde es schwierig, wenn …",
+                  "Acho difícil quando …"
+                ],
+                [
+                  "In fünf Jahren möchte ich …",
+                  "Daqui a cinco anos quero …"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Converse por voz com a IA. Faça o role-play 2 ou 3 vezes seguidas."
+            },
+            {
+              "type": "prompt",
+              "title": "Prompt do role-play",
+              "text": "Você acabou de me conhecer num curso de alemão e quer saber tudo sobre o meu trabalho. Fale só alemão, nível A2, por voz. Pergunte: profissão, empresa, horários, colegas, o que gosto e não gosto e por quê, e planos. Uma pergunta de cada vez, e reaja às respostas. Depois invente a sua profissão, e eu faço as perguntas até descobrir qual é. No fim, em português, me dê 3 correções e uma nota de 0 a 3 para conteúdo, gramática (weil, dass, wenn) e pronúncia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-14",
+      "label": "Dom",
+      "title": "Domingo, 14 de março",
+      "focus": "Avaliação: Lesen e Hören A2 e check semanal",
+      "evaluation": true,
+      "blocks": [
+        {
+          "id": "prova",
+          "when": "Prova",
+          "minutes": 35,
+          "title": "Lesen A2 (20 min) e Hören A2 (15 min) cronometrados",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Treino no formato A2, com textos próprios: as provas oficiais ficam para o simulado. <b>Lesen 20 min, Hören 15 min</b>, sem dicionário."
+            },
+            {
+              "type": "timer",
+              "id": "de10-7p",
+              "seconds": [
+                1200,
+                900
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Lesen 1: artigo"
+            },
+            {
+              "type": "text",
+              "html": "<b>Vom Büro in die Backstube</b><br>Zwölf Jahre hat Daniel Weiß bei einer Versicherung in Stuttgart gearbeitet. Er hat gut verdient, aber glücklich war er nicht. „Ich habe den ganzen Tag vor dem Bildschirm gesessen“, sagt er. Am Wochenende hat er für Freunde Brot gebacken, weil ihm das Spaß gemacht hat. Dann hat eine Freundin gesagt, dass er damit Geld verdienen kann. Mit 38 Jahren hat Daniel gekündigt und eine Ausbildung zum Bäcker angefangen. „Die anderen Azubis waren 17“, erzählt er und lacht. Heute hat er eine kleine Bäckerei. Er steht um drei Uhr auf und verdient weniger als früher. Aber wenn die Kunden am Morgen in den Laden kommen, weiß er, dass seine Entscheidung richtig war. Nächstes Jahr möchte er sein erstes Backbuch schreiben."
+            },
+            {
+              "type": "choice",
+              "id": "de10-7l1",
+              "items": [
+                {
+                  "prompt": "Warum war Daniel im Büro nicht glücklich?",
+                  "options": [
+                    "Er hat zu wenig verdient.",
+                    "Er hat nur am Computer gearbeitet.",
+                    "Die Kollegen waren nicht nett."
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Wer hat ihm die Idee gegeben?",
+                  "options": [
+                    "Eine Freundin.",
+                    "Sein Chef.",
+                    "Ein Bäcker."
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Was war in der Ausbildung besonders?",
+                  "options": [
+                    "Sie war sehr kurz.",
+                    "Sie war teuer.",
+                    "Die anderen waren viel jünger."
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "Wie ist es heute?",
+                  "options": [
+                    "Er verdient mehr.",
+                    "Er verdient weniger.",
+                    "Er arbeitet wieder im Büro."
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Was plant er?",
+                  "options": [
+                    "Eine zweite Bäckerei.",
+                    "Ein Buch.",
+                    "Einen Urlaub."
+                  ],
+                  "answer": 1,
+                  "audio": null
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Lesen 2: e-mail"
+            },
+            {
+              "type": "text",
+              "html": "Hallo Kira,<br>wie war dein erster Tag? Bei mir ist viel los: Ich habe jetzt drei neue Kollegen und muss ihnen alles erklären. Deshalb kann ich am Mittwoch nicht zum Sport kommen. Können wir das auf Donnerstag verschieben? Wenn du auch am Donnerstag keine Zeit hast, gehe ich allein. Noch etwas: Du hast doch gesagt, dass deine Firma eine Grafikerin sucht. Meine Cousine Ida ist mit dem Studium fertig und sucht eine Stelle. Kann sie dir ihren Lebenslauf schicken? Sie ist sehr zuverlässig.<br>Bis bald<br>Nele"
+            },
+            {
+              "type": "choice",
+              "id": "de10-7l2",
+              "items": [
+                {
+                  "prompt": "Was muss Nele machen?",
+                  "options": [
+                    "Eine neue Stelle suchen.",
+                    "Neuen Kollegen helfen.",
+                    "Einen Kurs besuchen."
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Wann möchte Nele Sport machen?",
+                  "options": [
+                    "Am Mittwoch.",
+                    "Am Donnerstag.",
+                    "Am Freitag."
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Was macht Nele, wenn Kira keine Zeit hat?",
+                  "options": [
+                    "Sie macht allein Sport.",
+                    "Sie macht keinen Sport.",
+                    "Sie fragt Ida."
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Was sucht Ida?",
+                  "options": [
+                    "Eine Wohnung.",
+                    "Ein Studium.",
+                    "Eine Stelle."
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "Was möchte Nele von Kira?",
+                  "options": [
+                    "Ida soll ihr den Lebenslauf schicken dürfen.",
+                    "Kira soll Ida anrufen.",
+                    "Kira soll kündigen."
+                  ],
+                  "answer": 0,
+                  "audio": null
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Hören: cada áudio no máximo duas vezes"
+            },
+            {
+              "type": "choice",
+              "id": "de10-7h",
+              "items": [
+                {
+                  "prompt": "Wie ist das Wetter morgen im Süden?",
+                  "options": [
+                    "Sonnig.",
+                    "Es regnet.",
+                    "Es schneit."
+                  ],
+                  "answer": 0,
+                  "audio": "Liebe Hörerinnen und Hörer, das Wetter für morgen: Im Norden regnet es den ganzen Tag, im Süden scheint die Sonne bei fünfzehn Grad."
+                },
+                {
+                  "prompt": "Warum kommt die Person später?",
+                  "options": [
+                    "Sie arbeitet länger.",
+                    "Der Zug fährt nicht.",
+                    "Der Bus ist weg."
+                  ],
+                  "answer": 1,
+                  "audio": "Hallo Mama, ich komme heute später, weil der Zug nicht fährt. Ich nehme den Bus und bin um halb acht zu Hause. Fangt ruhig schon an zu essen!"
+                },
+                {
+                  "prompt": "Was findet die Person nicht gut?",
+                  "options": [
+                    "Den Lehrer.",
+                    "Die Gruppe.",
+                    "Den Preis."
+                  ],
+                  "answer": 1,
+                  "audio": "Wie war dein Kurs? — Der Lehrer war gut, aber die Gruppe war zu groß. Ich glaube, dass ich lieber einen Onlinekurs mache."
+                },
+                {
+                  "prompt": "Was gibt es im dritten Stock?",
+                  "options": [
+                    "Ein Restaurant.",
+                    "Billige Jacken.",
+                    "Nichts, er ist geschlossen."
+                  ],
+                  "answer": 1,
+                  "audio": "Willkommen im Kaufhaus Berg. Heute bekommen Sie im dritten Stock alle Winterjacken zum halben Preis. Unser Restaurant im fünften Stock ist heute leider geschlossen."
+                },
+                {
+                  "prompt": "Wann ist der Umzug?",
+                  "options": [
+                    "Am Samstag.",
+                    "Am Sonntag.",
+                    "Am Montag."
+                  ],
+                  "answer": 1,
+                  "audio": "Kannst du mir am Samstag beim Umzug helfen? — Am Samstag muss ich arbeiten. Aber am Sonntag komme ich gern. — Super, dann machen wir es am Sonntag!"
+                },
+                {
+                  "prompt": "Was ist neu?",
+                  "options": [
+                    "Das Datum.",
+                    "Die Uhrzeit.",
+                    "Der Arzt."
+                  ],
+                  "answer": 0,
+                  "audio": "Guten Tag, hier ist die Zahnarztpraxis. Ihr Termin ist nicht am zwölften, sondern am zweiundzwanzigsten März. Die Uhrzeit bleibt gleich."
+                }
+              ]
+            },
+            {
+              "type": "numbers",
+              "id": "de10-7n2",
+              "fields": [
+                "Lesen: acertos (de 10)",
+                "Hören: acertos (de 6)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "check",
+          "when": "Check semanal",
+          "minutes": 20,
+          "title": "Check da semana 10 (20 min, sem consulta)",
+          "parts": [
+            {
+              "type": "timer",
+              "id": "de10-7t",
+              "seconds": [
+                1200
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Gramática: 10 itens (4 min)"
+            },
+            {
+              "type": "fill",
+              "id": "de10-7g",
+              "items": [
+                {
+                  "prompt": "Ich lerne, ___ ich in Berlin arbeiten möchte. (porque)",
+                  "answers": [
+                    "weil"
+                  ]
+                },
+                {
+                  "prompt": "Ich glaube, ___ er recht hat.",
+                  "answers": [
+                    "dass"
+                  ]
+                },
+                {
+                  "prompt": "Ruf mich an, ___ du fertig bist.",
+                  "answers": [
+                    "wenn"
+                  ]
+                },
+                {
+                  "prompt": "Er kommt nicht, weil er krank ___.",
+                  "answers": [
+                    "ist"
+                  ]
+                },
+                {
+                  "prompt": "Ich weiß, dass du viel gearbeitet ___.",
+                  "answers": [
+                    "hast"
+                  ]
+                },
+                {
+                  "prompt": "Wenn ich Zeit habe, ___ ich dich. (besuchen)",
+                  "answers": [
+                    "besuche"
+                  ]
+                },
+                {
+                  "prompt": "Junte com weil: Ich gehe. Ich muss einkaufen.",
+                  "answers": [
+                    "Ich gehe, weil ich einkaufen muss"
+                  ]
+                },
+                {
+                  "prompt": "Junte com dass: Ich hoffe. Du kommst mit.",
+                  "answers": [
+                    "Ich hoffe, dass du mitkommst"
+                  ]
+                },
+                {
+                  "prompt": "Weil ou denn? Ich bleibe hier, ___ es regnet stark.",
+                  "answers": [
+                    "denn"
+                  ]
+                },
+                {
+                  "prompt": "Corrija: Wenn es regnet, ich bleibe zu Hause.",
+                  "answers": [
+                    "Wenn es regnet, bleibe ich zu Hause"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Revisão espaçada: 3 itens de semanas antigas (1 min)"
+            },
+            {
+              "type": "fill",
+              "id": "de10-7s",
+              "items": [
+                {
+                  "prompt": "Das Bild hängt an ___ Wand.",
+                  "answers": [
+                    "der"
+                  ]
+                },
+                {
+                  "prompt": "Ich ___ gestern lange gearbeitet.",
+                  "answers": [
+                    "habe"
+                  ]
+                },
+                {
+                  "prompt": "Wir gehen ___ Bäcker. (zu + dem)",
+                  "answers": [
+                    "zum"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Vocabulário: português → alemão, com artigo (4 min)"
+            },
+            {
+              "type": "fill",
+              "id": "de10-7v",
+              "items": [
+                {
+                  "prompt": "vaga, emprego",
+                  "answers": [
+                    "die Stelle"
+                  ]
+                },
+                {
+                  "prompt": "salário",
+                  "answers": [
+                    "das Gehalt"
+                  ]
+                },
+                {
+                  "prompt": "formação profissional",
+                  "answers": [
+                    "die Ausbildung"
+                  ]
+                },
+                {
+                  "prompt": "hora extra",
+                  "answers": [
+                    "die Überstunde"
+                  ]
+                },
+                {
+                  "prompt": "impressora",
+                  "answers": [
+                    "der Drucker"
+                  ]
+                },
+                {
+                  "prompt": "tela",
+                  "answers": [
+                    "der Bildschirm"
+                  ]
+                },
+                {
+                  "prompt": "tarefa",
+                  "answers": [
+                    "die Aufgabe"
+                  ]
+                },
+                {
+                  "prompt": "currículo",
+                  "answers": [
+                    "der Lebenslauf"
+                  ]
+                },
+                {
+                  "prompt": "candidatura",
+                  "answers": [
+                    "die Bewerbung"
+                  ]
+                },
+                {
+                  "prompt": "carteira de motorista",
+                  "answers": [
+                    "der Führerschein"
+                  ]
+                },
+                {
+                  "prompt": "pergunta",
+                  "answers": [
+                    "die Frage"
+                  ]
+                },
+                {
+                  "prompt": "resposta",
+                  "answers": [
+                    "die Antwort"
+                  ]
+                },
+                {
+                  "prompt": "sucesso",
+                  "answers": [
+                    "der Erfolg"
+                  ]
+                },
+                {
+                  "prompt": "polícia",
+                  "answers": [
+                    "die Polizei"
+                  ]
+                },
+                {
+                  "prompt": "fábrica",
+                  "answers": [
+                    "die Fabrik"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Habilidade da semana, Lesen (4 min)"
+            },
+            {
+              "type": "text",
+              "html": "<b>Aushang</b> Liebe Kolleginnen und Kollegen, am Freitag gehe ich nach 30 Jahren in Rente! Deshalb möchte ich mit Ihnen feiern: ab 15 Uhr in der Kantine. Es gibt Kuchen und Musik. Wenn Sie keinen Kuchen mögen: Meine Frau macht auch Salate. Bitte bringen Sie keine Geschenke mit. Ich freue mich, wenn viele kommen! Ihr Horst Klein"
+            },
+            {
+              "type": "choice",
+              "id": "de10-7c",
+              "items": [
+                {
+                  "prompt": "Horst Klein hört am Freitag auf zu arbeiten.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Die Feier ist am Vormittag.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Es gibt nur Kuchen.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Man soll kein Geschenk mitbringen.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                }
+              ]
+            },
+            {
+              "type": "summary",
+              "groups": [
+                {
+                  "label": "Gramática",
+                  "ids": [
+                    "de10-7g",
+                    "de10-7s"
+                  ]
+                },
+                {
+                  "label": "Vocabulário",
+                  "ids": [
+                    "de10-7v"
+                  ]
+                },
+                {
+                  "label": "Leitura",
+                  "ids": [
+                    "de10-7c"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Correção da fala de quinta (7 min)"
+            },
+            {
+              "type": "text",
+              "html": "Copie a transcrição que você guardou na lição de quinta à noite e peça a correção. Reescreva só as frases erradas."
+            },
+            {
+              "type": "prompt",
+              "title": "Correção da gravação",
+              "text": "Esta é a transcrição da minha fala em alemão (nível A2, semana 10: weil, dass e wenn com o verbo no fim). Rubrica: (1) gramática da semana, (2) vocabulário, (3) ordem da frase, (4) se dá para entender. Nota de 0 a 3 em cada. Liste os erros, explique em português em uma linha cada e NÃO me dê a versão corrigida inteira: eu vou reescrever as frases erradas sozinho.\n\n[cole a transcrição aqui]"
+            },
+            {
+              "type": "numbers",
+              "id": "de10-7f",
+              "fields": [
+                "Nota da fala (de 12)"
+              ]
+            },
+            {
+              "type": "readingstats",
+              "days": 7
+            }
+          ]
+        },
+        {
+          "id": "retro",
+          "when": "Retro",
+          "minutes": 5,
+          "title": "Retro da semana",
+          "parts": [
+            {
+              "type": "form",
+              "id": "de10-7r",
+              "fields": [
+                "O que falhou",
+                "O que funcionou",
+                "Uma coisa que muda na semana 11"
+              ]
+            },
+            {
+              "type": "text",
+              "html": "As próximas lições já estão prontas. Se algo precisa mudar nelas, mande estas respostas aqui no projeto."
+            }
+          ]
+        },
+        {
+          "id": "grad",
+          "when": "Noite",
+          "minutes": 15,
+          "title": "Leitura graduada (extensiva)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "15 min do seu livro A2, sem dicionário, só pelo prazer e pelo volume. Com <b>3 ou mais</b> desconhecidas nas primeiras 100 palavras, troque por um mais fácil."
+            },
+            {
+              "type": "numbers",
+              "id": "de10-7n",
+              "fields": [
+                "Desconhecidas nas primeiras 100",
+                "Minutos lidos"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

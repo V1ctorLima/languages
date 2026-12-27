@@ -1,0 +1,1443 @@
+{
+  "language": "en",
+  "week": 11,
+  "title": "Revisão do trimestre: todos os itens de janeiro a março",
+  "theme": "Tema: Uso ativo do trimestre.",
+  "hours": "cerca de 5h",
+  "tts": "en-US",
+  "start": "2027-03-15",
+  "materials": [
+    {
+      "title": "2 artigos livres, mais a releitura de um artigo de janeiro",
+      "url": "https://www.economist.com/"
+    },
+    {
+      "title": "2 episódios de podcast: The Intelligence ou Hidden Brain",
+      "url": "https://www.economist.com/podcasts"
+    },
+    {
+      "title": "Sábado: um vídeo livre, com Language Reactor e YouGlish",
+      "url": "https://www.languagereactor.com/"
+    },
+    {
+      "title": "Banco de palavras: nenhum item novo, só uso ativo dos que já estão lá",
+      "url": null
+    }
+  ],
+  "genericWords": [
+    "good",
+    "bad",
+    "big",
+    "nice",
+    "very",
+    "really",
+    "thing",
+    "things",
+    "stuff",
+    "get",
+    "got",
+    "a lot of",
+    "important",
+    "problem"
+  ],
+  "targetWords": [
+    "carry out",
+    "significant",
+    "crucial",
+    "reveal",
+    "highlight",
+    "setback",
+    "flawed",
+    "numerous",
+    "handle",
+    "handling",
+    "meet a deadline",
+    "raise a concern",
+    "tackle",
+    "tackling",
+    "feasible",
+    "feasibling",
+    "thorough",
+    "roughly",
+    "outstanding",
+    "top-notch",
+    "top notch",
+    "well-crafted",
+    "well crafted",
+    "worthwhile",
+    "worthwhiling",
+    "worth every penny",
+    "live up to",
+    "mediocre",
+    "mediocring",
+    "underwhelming",
+    "shoddy",
+    "overpriced",
+    "fall short of",
+    "spacious",
+    "vast",
+    "hefty",
+    "charming",
+    "acquire",
+    "acquiring",
+    "retrieve",
+    "retrieving",
+    "gather",
+    "undergo",
+    "conduct",
+    "perform",
+    "monitor",
+    "ensure",
+    "ensuring",
+    "adjust",
+    "generate",
+    "generating",
+    "trigger",
+    "yield",
+    "assemble",
+    "assembling",
+    "convert",
+    "extract",
+    "refine",
+    "refining",
+    "enable",
+    "enabling",
+    "eliminate",
+    "eliminating",
+    "bargain",
+    "durable",
+    "durabling",
+    "disposable",
+    "disposabling",
+    "impulse buy",
+    "shop around",
+    "shoped around",
+    "shops around",
+    "shoping around",
+    "stock up on",
+    "stocked up on",
+    "stocks up on",
+    "stocking up on",
+    "cut down on",
+    "cutting down on",
+    "cuted down on",
+    "cuts down on",
+    "cuting down on",
+    "affordable",
+    "affordabling",
+    "value for money",
+    "second-hand",
+    "second hand",
+    "kick off",
+    "kicked off",
+    "kicks off",
+    "kicking off",
+    "look into",
+    "looked into",
+    "looks into",
+    "looking into",
+    "sort out",
+    "sorted out",
+    "sorts out",
+    "sorting out",
+    "run into",
+    "ran into",
+    "runed into",
+    "runs into",
+    "runing into",
+    "take over",
+    "took over",
+    "taking over",
+    "takeed over",
+    "takes over",
+    "takeing over",
+    "step in",
+    "stepped in",
+    "steped in",
+    "steps in",
+    "steping in",
+    "narrow down",
+    "narrowed down",
+    "narrows down",
+    "narrowing down",
+    "set aside",
+    "setting aside",
+    "seted aside",
+    "sets aside",
+    "seting aside",
+    "stay on top of",
+    "stayed on top of",
+    "stays on top of",
+    "staying on top of",
+    "weigh in",
+    "weighed in",
+    "weighs in",
+    "weighing in",
+    "lay out",
+    "laid out",
+    "layed out",
+    "lays out",
+    "laying out",
+    "follow through on",
+    "followed through on",
+    "follows through on",
+    "following through on",
+    "pull off",
+    "pulled off",
+    "pulls off",
+    "pulling off",
+    "cut back on",
+    "cutting back on",
+    "cuted back on",
+    "cuts back on",
+    "cuting back on",
+    "hold up",
+    "held up",
+    "holded up",
+    "holds up",
+    "holding up",
+    "fill in for",
+    "filled in for",
+    "fills in for",
+    "filling in for",
+    "run it by",
+    "run this by",
+    "ran it by",
+    "run an idea by",
+    "run that by",
+    "glitch",
+    "flaw",
+    "root cause",
+    "bottleneck",
+    "workaround",
+    "remedy",
+    "drawback",
+    "shortcoming",
+    "loophole",
+    "loopholing",
+    "trade-off",
+    "trade off",
+    "breakthrough",
+    "device",
+    "devicing",
+    "feature",
+    "featuring",
+    "component",
+    "outage",
+    "outaging",
+    "safeguard",
+    "constraint",
+    "contingency plan",
+    "profoundly",
+    "bitterly",
+    "wildly",
+    "fiercely",
+    "exceptionally",
+    "immensely",
+    "wholly",
+    "downright",
+    "blatantly",
+    "genuinely",
+    "distinctly",
+    "vaguely",
+    "oddly",
+    "vividly",
+    "widely",
+    "barely",
+    "heavily",
+    "by far",
+    "getaway",
+    "off-season",
+    "off season",
+    "hassle",
+    "hassling",
+    "unspoiled",
+    "sprawling",
+    "a stone's throw from",
+    "vibrant",
+    "leisurely",
+    "rugged",
+    "make the most of",
+    "made the most of",
+    "making the most of",
+    "makeed the most of",
+    "makes the most of",
+    "makeing the most of",
+    "meticulous",
+    "approachable",
+    "approachabling",
+    "assertive",
+    "assertiving",
+    "level-headed",
+    "level headed",
+    "shrewd",
+    "outspoken",
+    "considerate",
+    "considerating",
+    "tenacious",
+    "aloof",
+    "abrasive",
+    "abrasiving",
+    "hot-headed",
+    "hot headed",
+    "charismatic",
+    "daunting",
+    "rewarding",
+    "strained",
+    "heated",
+    "grueling",
+    "whereas",
+    "nonetheless",
+    "given that",
+    "owing to",
+    "albeit",
+    "hence",
+    "hencing",
+    "on the grounds that",
+    "provided that",
+    "by contrast",
+    "granted",
+    "as opposed to",
+    "let alone",
+    "to that end",
+    "insofar as",
+    "that said",
+    "notwithstanding"
+  ],
+  "days": [
+    {
+      "date": "2027-03-15",
+      "label": "Seg",
+      "title": "Segunda, 15 de março",
+      "focus": "Coletar 15–20 itens do tema e entender cada um",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Coletar 15–20 itens do tema e entender cada um",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Nesta semana não entra nada novo: o objetivo é <b>usar</b> o que já está no banco. Leia a lista e marque de 15 a 20 itens que você entende na hora, mas nunca diz. Eles são o seu tema da semana."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "<b>Semana</b>",
+                  "<b>Itens</b>"
+                ],
+                [
+                  "1",
+                  "carry out, significant, crucial, reveal, highlight, setback, flawed, numerous, handle, meet a deadline, raise a concern, tackle, feasible, thorough, roughly"
+                ],
+                [
+                  "2",
+                  "outstanding, top-notch, well-crafted, worthwhile, worth every penny, live up to, mediocre, underwhelming, shoddy, overpriced, fall short of, spacious, vast, hefty, charming"
+                ],
+                [
+                  "3",
+                  "acquire, retrieve, gather, undergo, conduct, perform, monitor, ensure, adjust, generate, trigger, yield, assemble, convert, extract, refine, enable, eliminate"
+                ],
+                [
+                  "4",
+                  "bargain, durable, disposable, impulse buy, shop around, stock up on, cut down on, affordable, value for money, second-hand"
+                ],
+                [
+                  "5",
+                  "kick off, look into, sort out, run into, take over, step in, narrow down, set aside, stay on top of, weigh in, lay out, follow through on, pull off, cut back on, hold up, fill in for, run something by someone"
+                ],
+                [
+                  "6",
+                  "glitch, flaw, root cause, bottleneck, workaround, remedy, drawback, shortcoming, loophole, trade-off, breakthrough, device, feature, component, outage, safeguard, constraint, contingency plan"
+                ],
+                [
+                  "7",
+                  "profoundly, bitterly, wildly, fiercely, exceptionally, immensely, wholly, downright, blatantly, genuinely, distinctly, vaguely, oddly, vividly, widely, barely, heavily, by far"
+                ],
+                [
+                  "8",
+                  "getaway, off-season, hassle, unspoiled, sprawling, a stone's throw from, vibrant, leisurely, rugged, make the most of"
+                ],
+                [
+                  "9",
+                  "meticulous, approachable, assertive, level-headed, shrewd, outspoken, considerate, tenacious, aloof, abrasive, hot-headed, charismatic, daunting, rewarding, strained, heated, grueling"
+                ],
+                [
+                  "10",
+                  "whereas, nonetheless, given that, owing to, albeit, hence, on the grounds that, provided that, by contrast, granted, as opposed to, let alone, to that end, insofar as, that said, notwithstanding"
+                ]
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en11-1i",
+              "fields": [
+                "Itens 1 a 5",
+                "Itens 6 a 10",
+                "Itens 11 a 15",
+                "Itens 16 a 20"
+              ]
+            },
+            {
+              "type": "fill",
+              "id": "en11-1m",
+              "items": [
+                {
+                  "prompt": "She has won n___ awards for her research.",
+                  "answers": [
+                    "numerous"
+                  ]
+                },
+                {
+                  "prompt": "The doctor gave me a t___ examination.",
+                  "answers": [
+                    "thorough"
+                  ]
+                },
+                {
+                  "prompt": "The bridge was closed because of s___ construction.",
+                  "answers": [
+                    "shoddy"
+                  ]
+                },
+                {
+                  "prompt": "He got a h___ fine for parking there.",
+                  "answers": [
+                    "hefty"
+                  ]
+                },
+                {
+                  "prompt": "The machine is used to e___ oil from seeds.",
+                  "answers": [
+                    "extract"
+                  ]
+                },
+                {
+                  "prompt": "Good planning can e___ most delays.",
+                  "answers": [
+                    "eliminate"
+                  ]
+                },
+                {
+                  "prompt": "The set lunch is excellent v___ for money.",
+                  "answers": [
+                    "value"
+                  ]
+                },
+                {
+                  "prompt": "The guitar was an i___ buy, and I've never played it.",
+                  "answers": [
+                    "impulse"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "when": "Fim do dia",
+          "minutes": 20,
+          "title": "Artigo 1: Uso ativo do trimestre",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Artigo 1 de 3: livre: um tema de que você gosta.</b> Leia inteiro sem parar. Só depois marque o que você entende mas não diria, e mande tudo num lote só para a IA. Responda de memória: qual é a tese, qual é o melhor argumento e quais itens do seu banco apareceram no texto."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Economist",
+                  "url": "https://www.economist.com/"
+                },
+                {
+                  "title": "The Guardian: The long read",
+                  "url": "https://www.theguardian.com/news/series/the-long-read"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Extraia até 5 itens com o filtro “eu usaria isso no texto de sábado?”"
+            },
+            {
+              "type": "form",
+              "id": "en11-1x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-16",
+      "label": "Ter",
+      "title": "Terça, 16 de março",
+      "focus": "Registro, colocações e erro típico de quem fala português",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Registro, colocações e erro típico de quem fala português",
+          "parts": [
+            {
+              "type": "text",
+              "html": "As trocas de registro e os erros do trimestre que mais voltam em textos de brasileiros. Cubra a coluna da direita e corrija de memória."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "✗ It worths the price",
+                  "It <b>is worth</b> the price"
+                ],
+                [
+                  "✗ It enables to save time",
+                  "It enables <b>us</b> to save time"
+                ],
+                [
+                  "✗ sort out it",
+                  "sort <b>it</b> out"
+                ],
+                [
+                  "✗ the solution of the problem",
+                  "the solution <b>to</b> the problem"
+                ],
+                [
+                  "✗ very excellent",
+                  "<b>absolutely</b> excellent"
+                ],
+                [
+                  "✗ a travel to Chile",
+                  "<b>a trip</b> to Chile"
+                ],
+                [
+                  "✗ How is she like?",
+                  "<b>What</b> is she like?"
+                ],
+                [
+                  "✗ Although it is late, but…",
+                  "<b>Although</b> it is late, …"
+                ]
+              ]
+            },
+            {
+              "type": "choice",
+              "id": "en11-2m",
+              "items": [
+                {
+                  "prompt": "The book is well worth ___.",
+                  "options": [
+                    "to read",
+                    "reading",
+                    "read"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "The course enabled ___ a better job.",
+                  "options": [
+                    "to find",
+                    "finding",
+                    "me to find"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "The router is broken. Can you sort ___?",
+                  "options": [
+                    "it out",
+                    "out it",
+                    "out"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "We need a remedy ___ this delay.",
+                  "options": [
+                    "of",
+                    "for",
+                    "from"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Owing to ___, the shop closed early.",
+                  "options": [
+                    "it was raining",
+                    "the rain",
+                    "rained"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "The food was ___ delicious.",
+                  "options": [
+                    "very much",
+                    "absolutely",
+                    "a lot"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "___ your new neighbour like?",
+                  "options": [
+                    "How is",
+                    "What is",
+                    "Who is"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Relatório: \"The team ___ the incident.\"",
+                  "options": [
+                    "looked at the thing in",
+                    "conducted an investigation into",
+                    "made a research about"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pod",
+          "when": "Deslocamento",
+          "minutes": 20,
+          "title": "Podcast sem legenda (The Intelligence ou Hidden Brain)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Sem legenda e sem pausar. Hoje a caça é outra: anote 2 itens <b>do seu banco</b> que você ouviu, com a frase."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Intelligence (The Economist: podcasts)",
+                  "url": "https://www.economist.com/podcasts"
+                },
+                {
+                  "title": "Hidden Brain",
+                  "url": "https://hiddenbrain.org/"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en11-2p",
+              "fields": [
+                "Expressão 1",
+                "Expressão 2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sha",
+          "when": "Quando sobrar",
+          "minutes": 10,
+          "title": "Shadowing",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Ouça uma vez. Depois fale junto com o áudio, imitando ritmo e entonação, 3 vezes."
+            },
+            {
+              "type": "audio",
+              "text": "Three months ago, I couldn’t explain my job in English without saying “thing” ten times. Yesterday, a new colleague asked what I do, and I heard myself say that I monitor a system, look into failures, and find the root cause. It took me twenty seconds. She nodded and asked a harder question. That, by the way, is how you know you’ve made progress: the questions get worse.",
+              "translation": null
+            },
+            {
+              "type": "text",
+              "html": "Prefere áudio nativo? Use 1 min do podcast ou do vídeo da semana."
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-17",
+      "label": "Qua",
+      "title": "Quarta, 17 de março",
+      "focus": "2 frases suas com cada item",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "2 frases suas com cada item",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Escreva 2 frases com cada um dos itens que você marcou na segunda. Em 10 minutos cabem uns 8. Tente juntar dois itens numa frase só, se soar natural."
+            },
+            {
+              "type": "text",
+              "html": "Por exemplo: <i>We narrowed the list down to two, and the cheaper one was by far the most durable.</i>"
+            },
+            {
+              "type": "write",
+              "id": "en11-3w",
+              "minWords": 80,
+              "placeholder": "Given that I use my phone all day…",
+              "detect": true
+            },
+            {
+              "type": "prompt",
+              "title": "Correção da naturalidade",
+              "text": "Sou B2 de inglês e quero chegar ao C1. Avalie a naturalidade destas frases: para cada uma, diga se um nativo diria assim, qual colocação soaria melhor e por quê, em uma linha. Aponte também onde forcei dois itens que não combinam. Não reescreva o texto inteiro.\n\n[cole as frases aqui]"
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "when": "Fim do dia",
+          "minutes": 20,
+          "title": "Artigo 2: Uso ativo do trimestre",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Artigo 2 de 3: livre: um tema que você evita.</b> Leia inteiro sem parar. Só depois marque o que você entende mas não diria, e mande tudo num lote só para a IA. Responda de memória: o que você não sabia, o que ficou confuso e como resumiria o texto a um amigo em 3 frases."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Aeon",
+                  "url": "https://aeon.co/essays"
+                },
+                {
+                  "title": "Quanta Magazine",
+                  "url": "https://www.quantamagazine.org/"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Extraia até 5 itens com o filtro “eu usaria isso no texto de sábado?”"
+            },
+            {
+              "type": "form",
+              "id": "en11-3x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-18",
+      "label": "Qui",
+      "title": "Quinta, 18 de março",
+      "focus": "Criar os seus cartões",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Criar os seus cartões",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Hoje os cartões são de <b>conserto</b>. Procure no banco os itens que você mais errou e troque a frase do cartão por uma sua, mais marcante. Cartão que falha cinco vezes tem frase ruim, não memória ruim."
+            },
+            {
+              "type": "addcards",
+              "hint": "Frente: sentido em português. Verso: a frase nova, com lacuna."
+            }
+          ]
+        },
+        {
+          "id": "pod",
+          "when": "Deslocamento",
+          "minutes": 20,
+          "title": "Podcast sem legenda (The Intelligence ou Hidden Brain)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Mesmo protocolo de terça. Compare com janeiro: quanto você entende sem voltar?"
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Intelligence (The Economist: podcasts)",
+                  "url": "https://www.economist.com/podcasts"
+                },
+                {
+                  "title": "Hidden Brain",
+                  "url": "https://hiddenbrain.org/"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en11-4p",
+              "fields": [
+                "Expressão 1",
+                "Expressão 2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sha",
+          "when": "Quando sobrar",
+          "minutes": 10,
+          "title": "Shadowing",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Ouça uma vez. Depois fale junto com o áudio, imitando ritmo e entonação, 3 vezes."
+            },
+            {
+              "type": "audio",
+              "text": "The flat was spacious, I’ll admit, and by far the most affordable on our list. That said, there were drawbacks. The kitchen had undergone what the agent called “a light renovation”, which turned out to be paint. The neighbours were having a heated argument. And the vibrant nightlife he’d promised was, quite literally, downstairs. We took it, of course. We’ve been oddly happy there.",
+              "translation": null
+            },
+            {
+              "type": "text",
+              "html": "Prefere áudio nativo? Use 1 min do podcast ou do vídeo da semana."
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-19",
+      "label": "Sex",
+      "title": "Sexta, 19 de março",
+      "focus": "Revisão do banco",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Revisão do banco",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões primeiro. Depois as frases abaixo, das semanas 5 a 10."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            },
+            {
+              "type": "fill",
+              "id": "en11-5a",
+              "items": [
+                {
+                  "prompt": "When the speaker fell ill, Marco s___ in at the last minute.",
+                  "answers": [
+                    "stepped"
+                  ]
+                },
+                {
+                  "prompt": "Because of budget c___, we cut two features.",
+                  "answers": [
+                    "constraints"
+                  ]
+                },
+                {
+                  "prompt": "The sound was so bad that I could b___ hear the actors.",
+                  "answers": [
+                    "barely"
+                  ]
+                },
+                {
+                  "prompt": "We only had one day, so we tried to m___ the most of it.",
+                  "answers": [
+                    "make"
+                  ]
+                },
+                {
+                  "prompt": "He has long been an o___ critic of the government.",
+                  "answers": [
+                    "outspoken"
+                  ]
+                },
+                {
+                  "prompt": "The match was cancelled o___ to heavy rain.",
+                  "answers": [
+                    "owing"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "when": "Fim do dia",
+          "minutes": 20,
+          "title": "Artigo 3: Uso ativo do trimestre",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Artigo 3 de 3: releitura.</b> Leia inteiro sem parar. Só depois marque o que você entende mas não diria, e mande tudo num lote só para a IA. Responda de memória: releia um artigo de janeiro. O que ficou mais fácil? Que itens você marcou naquela época e hoje já usa?"
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Economist explains",
+                  "url": "https://www.economist.com/the-economist-explains"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Extraia até 5 itens com o filtro “eu ainda não uso, mas deveria?”"
+            },
+            {
+              "type": "form",
+              "id": "en11-5x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sha",
+          "when": "Quando sobrar",
+          "minutes": 10,
+          "title": "Shadowing",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Ouça uma vez. Depois fale junto com o áudio, imitando ritmo e entonação, 3 vezes."
+            },
+            {
+              "type": "audio",
+              "text": "If I had to give one piece of advice, it’d be this: narrow it down. Don’t try to stay on top of everything. Pick one daunting task, set aside an hour, and follow through. Granted, it sounds obvious. Nonetheless, most people I know, myself included, would rather buy a new notebook than open the old one.",
+              "translation": null
+            },
+            {
+              "type": "text",
+              "html": "Prefere áudio nativo? Use 1 min do podcast ou do vídeo da semana."
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-20",
+      "label": "Sáb",
+      "title": "Sábado, 20 de março",
+      "focus": "Vídeo, conversa com 8 itens e texto de 250 palavras",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "vid",
+          "when": "Bloco de 1h",
+          "minutes": 20,
+          "title": "Sessão de vídeo: um vídeo livre",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Vídeo livre, de 10 a 15 min, do assunto que você quiser. Assista primeiro sem legenda; depois com o Language Reactor, pausando no que não entendeu. Hoje, em vez de coletar itens novos, procure os que já estão no seu banco e ouça no YouGlish os que você nunca disse em voz alta."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Language Reactor",
+                  "url": "https://www.languagereactor.com/"
+                },
+                {
+                  "title": "YouGlish",
+                  "url": "https://youglish.com/"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en11-6v",
+              "fields": [
+                "Item do banco 1",
+                "Item do banco 2",
+                "Item do banco 3",
+                "Item do banco 4"
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Feche com uma frase sua por item:"
+            },
+            {
+              "type": "write",
+              "id": "en11-6s",
+              "minWords": 20,
+              "placeholder": "",
+              "detect": true
+            }
+          ]
+        },
+        {
+          "id": "conv",
+          "when": "Bloco de 1h",
+          "minutes": 20,
+          "title": "Conversa por voz: conversa longa usando 15 itens do trimestre, com 8 itens",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Conversa mais longa e mais livre. Escolha <b>8 itens obrigatórios</b> e deixe outros 7 à vista: a meta é chegar a 15."
+            },
+            {
+              "type": "form",
+              "id": "en11-6i",
+              "fields": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5",
+                "6",
+                "7",
+                "8"
+              ]
+            },
+            {
+              "type": "prompt",
+              "title": "Prompt da conversa",
+              "text": "Vamos conversar em inglês por 15 minutos, sem roteiro: trabalho, um filme, uma viagem, uma opinião. Mude de assunto quando a conversa esfriar e faça perguntas que me obriguem a comparar, explicar e discordar. Eu preciso usar estes 8 itens e, se conseguir, estes outros 7: [cole os 15]. No fim, diga quais eu usei corretamente, quais soaram artificiais, quais palavras genéricas eu repeti e que nível (B2, B2+ ou C1) a conversa sugere, com exemplos."
+            },
+            {
+              "type": "numbers",
+              "id": "en11-6n",
+              "fields": [
+                "Itens usados corretamente (de 15)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "txt",
+          "when": "Bloco de 1h",
+          "minutes": 20,
+          "title": "Texto de 250 palavras: texto livre usando 10 itens do trimestre",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Texto livre usando 10 itens do trimestre.</b> Escreva sem IA. A página marca os itens que você usou, de todas as semanas. O texto vem primeiro: item que não cabe fica de fora."
+            },
+            {
+              "type": "text",
+              "html": "<b>Ideias:</b> algo que você mudou de opinião · um objeto que não jogaria fora · a decisão mais difícil do ano · uma carta a quem você era em janeiro."
+            },
+            {
+              "type": "write",
+              "id": "en11-6w",
+              "minWords": 250,
+              "placeholder": "In January, I was convinced that…",
+              "detect": true
+            },
+            {
+              "type": "prompt",
+              "title": "Correção com a rubrica",
+              "text": "Corrija este texto em inglês: texto livre, cerca de 250 palavras (meu nível: B2, meta C1). Dê nota de 0 a 5 em conteúdo, adequação ao gênero, organização e língua. Depois liste: erros de gramática, colocações pouco naturais e cada palavra genérica que poderia ser mais precisa. Uma linha por item; não reescreva o texto inteiro.\n\n[cole o texto aqui]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-21",
+      "label": "Dom",
+      "title": "Domingo, 21 de março",
+      "focus": "Leitura longa e check semanal",
+      "evaluation": true,
+      "blocks": [
+        {
+          "id": "long",
+          "when": "Leitura longa",
+          "minutes": 40,
+          "title": "Artigo longo e coleta de palavras",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Um texto de 2.000 palavras ou mais, de qualquer tema. Leia inteiro antes de marcar. Colete até 5 itens."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Aeon",
+                  "url": "https://aeon.co/essays"
+                },
+                {
+                  "title": "The Guardian: The long read",
+                  "url": "https://www.theguardian.com/news/series/the-long-read"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en11-7x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Sem olhar, resuma o texto em 3 frases:"
+            },
+            {
+              "type": "write",
+              "id": "en11-7y",
+              "minWords": 40,
+              "placeholder": "The author argues that…",
+              "detect": true
+            }
+          ]
+        },
+        {
+          "id": "check",
+          "when": "Check semanal",
+          "minutes": 20,
+          "title": "Check da semana 11 (20 min, sem consulta)",
+          "parts": [
+            {
+              "type": "timer",
+              "id": "en11-7t",
+              "seconds": [
+                1200
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Uso: 15 itens da semana (6 min). Complete a frase."
+            },
+            {
+              "type": "fill",
+              "id": "en11-7g",
+              "items": [
+                {
+                  "prompt": "Sorry I'm late: I was held ___ in traffic.",
+                  "answers": [
+                    "up"
+                  ]
+                },
+                {
+                  "prompt": "Everyone was invited to weigh ___ on the new logo.",
+                  "answers": [
+                    "in"
+                  ]
+                },
+                {
+                  "prompt": "Can you sort ___ the access rights before Monday?",
+                  "answers": [
+                    "out"
+                  ]
+                },
+                {
+                  "prompt": "We still don't know the root c___ of the failure.",
+                  "answers": [
+                    "cause"
+                  ]
+                },
+                {
+                  "prompt": "His plan has one obvious f___: there is no budget.",
+                  "answers": [
+                    "flaw"
+                  ]
+                },
+                {
+                  "prompt": "The update adds a new f___: automatic translation.",
+                  "answers": [
+                    "feature"
+                  ]
+                },
+                {
+                  "prompt": "The book has been w___ translated.",
+                  "answers": [
+                    "widely"
+                  ]
+                },
+                {
+                  "prompt": "He was i___ proud of his daughter.",
+                  "answers": [
+                    "immensely"
+                  ]
+                },
+                {
+                  "prompt": "The war p___ changed the way she wrote.",
+                  "answers": [
+                    "profoundly"
+                  ]
+                },
+                {
+                  "prompt": "You need good boots for such r___ terrain.",
+                  "answers": [
+                    "rugged"
+                  ]
+                },
+                {
+                  "prompt": "Being a___ is not the same as being aggressive.",
+                  "answers": [
+                    "assertive"
+                  ]
+                },
+                {
+                  "prompt": "Good managers are a___: people aren't afraid to ask.",
+                  "answers": [
+                    "approachable"
+                  ]
+                },
+                {
+                  "prompt": "The m___ planning paid off on the day.",
+                  "answers": [
+                    "meticulous"
+                  ]
+                },
+                {
+                  "prompt": "He appealed on the grounds ___ the trial was unfair.",
+                  "answers": [
+                    "that"
+                  ]
+                },
+                {
+                  "prompt": "I support the reform. ___ said, it comes far too late.",
+                  "answers": [
+                    "that"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Revisão espaçada: 5 itens de semanas antigas (2 min)"
+            },
+            {
+              "type": "fill",
+              "id": "en11-7s",
+              "items": [
+                {
+                  "prompt": "We made n___ attempts to contact them.",
+                  "answers": [
+                    "numerous"
+                  ]
+                },
+                {
+                  "prompt": "There is a h___ fee if you cancel late.",
+                  "answers": [
+                    "hefty"
+                  ]
+                },
+                {
+                  "prompt": "The new design e___ the need for batteries altogether.",
+                  "answers": [
+                    "eliminates",
+                    "eliminated"
+                  ]
+                },
+                {
+                  "prompt": "It is hard to e___ a clear answer from that report.",
+                  "answers": [
+                    "extract"
+                  ]
+                },
+                {
+                  "prompt": "Flights have become more a___ since the new airline arrived.",
+                  "answers": [
+                    "affordable"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Conversa de 3 min com a IA (5 min)"
+            },
+            {
+              "type": "text",
+              "html": "Use a voz. Peça a nota logo depois e anote de 0 a 5 em cada critério."
+            },
+            {
+              "type": "prompt",
+              "title": "Prompt da conversa avaliada",
+              "text": "Você é examinador do Cambridge C1 Advanced, parte Speaking. Converse comigo em inglês por 3 minutos sobre o que mudou na minha vida e no meu trabalho neste trimestre. Uma pergunta de cada vez, com pelo menos uma que me peça para comparar e outra que me peça para especular. No fim, dê nota de 0 a 5 em: gramática, vocabulário, discurso, pronúncia e interação, com uma linha de justificativa e um exemplo meu para cada uma. Se não conseguir avaliar a pronúncia pelo áudio, diga isso em vez de dar nota."
+            },
+            {
+              "type": "timer",
+              "id": "en11-7f",
+              "seconds": [
+                180
+              ]
+            },
+            {
+              "type": "numbers",
+              "id": "en11-7n",
+              "fields": [
+                "Gramática (0 a 5)",
+                "Vocabulário (0 a 5)",
+                "Discurso (0 a 5)",
+                "Pronúncia (0 a 5)",
+                "Interação (0 a 5)"
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Escrita: nota do texto de sábado (sem tempo extra)"
+            },
+            {
+              "type": "text",
+              "html": "Use a correção que você pediu ontem. Se ainda não pediu, o prompt está na lição de sábado. Anote as quatro notas:"
+            },
+            {
+              "type": "numbers",
+              "id": "en11-7w",
+              "fields": [
+                "Conteúdo (0 a 5)",
+                "Gênero (0 a 5)",
+                "Organização (0 a 5)",
+                "Língua (0 a 5)"
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Palavras genéricas no texto de sábado"
+            },
+            {
+              "type": "wordstats",
+              "source": "en11-6w"
+            },
+            {
+              "type": "summary",
+              "groups": [
+                {
+                  "label": "Uso do vocabulário",
+                  "ids": [
+                    "en11-7g",
+                    "en11-7s"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

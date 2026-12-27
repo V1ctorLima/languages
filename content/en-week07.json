@@ -1,0 +1,1278 @@
+{
+  "language": "en",
+  "week": 7,
+  "title": "Intensificadores no lugar de very",
+  "theme": "Tema: Opinião sobre filmes e livros.",
+  "hours": "cerca de 5h",
+  "tts": "en-US",
+  "start": "2027-02-15",
+  "materials": [
+    {
+      "title": "2 críticas de filme ou livro",
+      "url": "https://www.theguardian.com/film"
+    },
+    {
+      "title": "1 ensaio longo da Aeon, em duas partes: sexta e domingo",
+      "url": "https://aeon.co/essays"
+    },
+    {
+      "title": "2 episódios de podcast: The Intelligence ou Hidden Brain",
+      "url": "https://www.economist.com/podcasts"
+    },
+    {
+      "title": "Sábado: um vídeo de crítica de cinema, com Language Reactor e YouGlish",
+      "url": "https://www.languagereactor.com/"
+    },
+    {
+      "title": "Banco de palavras: 18 itens novos na semana, na revisão do app",
+      "url": null
+    }
+  ],
+  "genericWords": [
+    "very",
+    "really",
+    "so much",
+    "good",
+    "bad",
+    "great",
+    "amazing",
+    "interesting"
+  ],
+  "targetWords": [
+    "profoundly",
+    "bitterly",
+    "wildly",
+    "fiercely",
+    "exceptionally",
+    "immensely",
+    "wholly",
+    "downright",
+    "blatantly",
+    "genuinely",
+    "distinctly",
+    "vaguely",
+    "oddly",
+    "vividly",
+    "widely",
+    "barely",
+    "heavily",
+    "by far"
+  ],
+  "days": [
+    {
+      "date": "2027-02-15",
+      "label": "Seg",
+      "title": "Segunda, 15 de fevereiro",
+      "focus": "Coletar 15–20 itens do tema e entender cada um",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Coletar 15–20 itens do tema e entender cada um",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Very</b> serve para tudo e não pinta nada. Em inglês, cada adjetivo ou verbo tem os seus intensificadores preferidos: <i>bitterly disappointed</i>, <i>wildly popular</i>, <i>barely audible</i>. O segredo é guardar <b>o par</b>, não a palavra solta."
+            },
+            {
+              "type": "text",
+              "html": "São 18 nesta semana. Vire cada cartão e diga em voz alta um filme ou livro que combine com ele."
+            },
+            {
+              "type": "heading",
+              "text": "Muito, com emoção"
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "profoundly",
+                  "meaning": "profundamente"
+                },
+                {
+                  "term": "bitterly",
+                  "meaning": "amargamente"
+                },
+                {
+                  "term": "immensely",
+                  "meaning": "imensamente"
+                },
+                {
+                  "term": "genuinely",
+                  "meaning": "sinceramente, de verdade"
+                },
+                {
+                  "term": "fiercely",
+                  "meaning": "ferozmente"
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Muito, em grau"
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "exceptionally",
+                  "meaning": "excepcionalmente"
+                },
+                {
+                  "term": "wildly",
+                  "meaning": "extremamente, loucamente"
+                },
+                {
+                  "term": "widely",
+                  "meaning": "amplamente"
+                },
+                {
+                  "term": "heavily",
+                  "meaning": "fortemente (com verbos)"
+                },
+                {
+                  "term": "wholly",
+                  "meaning": "totalmente"
+                },
+                {
+                  "term": "by far",
+                  "meaning": "de longe"
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Com crítica ou estranheza"
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "downright",
+                  "meaning": "simplesmente, francamente (ênfase em algo ruim)"
+                },
+                {
+                  "term": "blatantly",
+                  "meaning": "descaradamente"
+                },
+                {
+                  "term": "oddly",
+                  "meaning": "estranhamente"
+                },
+                {
+                  "term": "distinctly",
+                  "meaning": "nitidamente"
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Memória e quase nada"
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "vividly",
+                  "meaning": "vividamente"
+                },
+                {
+                  "term": "vaguely",
+                  "meaning": "vagamente"
+                },
+                {
+                  "term": "barely",
+                  "meaning": "mal, quase não"
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "id": "en07-1m",
+              "items": [
+                {
+                  "prompt": "Critics were ___ disappointed by the sequel.",
+                  "options": [
+                    "bitterly",
+                    "widely",
+                    "vividly"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "The show is ___ popular with teenagers.",
+                  "options": [
+                    "barely",
+                    "wildly",
+                    "bitterly"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "I ___ remember the plot; I saw it as a child.",
+                  "options": [
+                    "fiercely",
+                    "heavily",
+                    "vaguely"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "The lights were so low that we could ___ see the stage.",
+                  "options": [
+                    "barely",
+                    "immensely",
+                    "wholly"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "She is ___ regarded as the finest actor of her generation.",
+                  "options": [
+                    "deeply",
+                    "widely",
+                    "downright"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "The manager wasn't just unhelpful, he was ___ rude.",
+                  "options": [
+                    "downright",
+                    "vividly",
+                    "by far"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "when": "Fim do dia",
+          "minutes": 20,
+          "title": "Artigo 1: Opinião sobre filmes e livros",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Artigo 1 de 3: uma crítica de filme.</b> Leia inteiro sem parar. Só depois marque o que você entende mas não diria, e mande tudo num lote só para a IA. Responda de memória: qual é o veredito, quais cenas ou aspectos o crítico cita e o que ele não perdoa."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Guardian: Film",
+                  "url": "https://www.theguardian.com/film"
+                },
+                {
+                  "title": "RogerEbert.com: Reviews",
+                  "url": "https://www.rogerebert.com/reviews"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Extraia até 5 itens com o filtro “eu usaria isso para dizer o quanto gostei?”"
+            },
+            {
+              "type": "form",
+              "id": "en07-1x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-16",
+      "label": "Ter",
+      "title": "Terça, 16 de fevereiro",
+      "focus": "Registro, colocações e erro típico de quem fala português",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Registro, colocações e erro típico de quem fala português",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Registro:</b> dá para escrever num relatório ou só falar com um colega?"
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "<b>crítica escrita</b>",
+                  "profoundly, wholly, widely, distinctly, exceptionally, heavily"
+                ],
+                [
+                  "<b>neutro</b>",
+                  "genuinely, immensely, vividly, vaguely, barely, by far, bitterly, fiercely"
+                ],
+                [
+                  "<b>com mais opinião</b>",
+                  "wildly, downright, blatantly, oddly"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Colocações que andam juntas:</b> profoundly <b>moving</b> · bitterly <b>disappointed</b> · wildly <b>popular</b> · fiercely <b>independent</b> · exceptionally <b>talented</b> · immensely <b>proud</b> · wholly <b>original</b> · downright <b>rude</b> · blatantly <b>obvious</b> · genuinely <b>surprised</b> · oddly <b>familiar</b> · remember <b>vividly</b> · widely <b>regarded as</b> · rely <b>heavily</b> on · <b>by far</b> the best"
+            },
+            {
+              "type": "text",
+              "html": "<b>Erros típicos de quem fala português</b> (o ✗ marca o erro):"
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "✗ I very liked the film",
+                  "I <b>really</b> liked the film / I liked the film <b>immensely</b>"
+                ],
+                [
+                  "✗ very excellent, very terrible",
+                  "<b>absolutely</b> excellent, <b>downright</b> terrible (extremos não aceitam very)"
+                ],
+                [
+                  "✗ by far a best film",
+                  "by far <b>the</b> best film"
+                ],
+                [
+                  "✗ I barely didn't understand",
+                  "I <b>barely understood</b> (barely já é negativo)"
+                ],
+                [
+                  "✗ I enjoyed very much the book",
+                  "I enjoyed the book <b>very much</b>"
+                ],
+                [
+                  "✗ He is actually my favourite (= atualmente)",
+                  "He is <b>currently</b> my favourite"
+                ]
+              ]
+            },
+            {
+              "type": "choice",
+              "id": "en07-2m",
+              "items": [
+                {
+                  "prompt": "I enjoyed ___.",
+                  "options": [
+                    "immensely the film",
+                    "the film immensely",
+                    "very the film"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "It's ___ film of the year.",
+                  "options": [
+                    "by far best",
+                    "by far a best",
+                    "by far the best"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "The song sounds ___ familiar.",
+                  "options": [
+                    "oddly",
+                    "bitterly",
+                    "fiercely"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "I could barely ___ the dialogue.",
+                  "options": [
+                    "hear",
+                    "not hear",
+                    "didn't hear"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "The script draws ___ on real events.",
+                  "options": [
+                    "widely",
+                    "heavily",
+                    "bitterly"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "He ___ regretted turning down the role.",
+                  "options": [
+                    "bitterly",
+                    "wildly",
+                    "downright"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Crítica formal: \"The second act is ___ predictable.\"",
+                  "options": [
+                    "super",
+                    "wholly",
+                    "so much"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "I ___ remember every detail of that night.",
+                  "options": [
+                    "barely",
+                    "vividly",
+                    "widely"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pod",
+          "when": "Deslocamento",
+          "minutes": 20,
+          "title": "Podcast sem legenda (The Intelligence ou Hidden Brain)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Sem legenda e sem pausar. Anote 2 intensificadores, sempre com a palavra que vem depois."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Intelligence (The Economist: podcasts)",
+                  "url": "https://www.economist.com/podcasts"
+                },
+                {
+                  "title": "Hidden Brain",
+                  "url": "https://hiddenbrain.org/"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en07-2p",
+              "fields": [
+                "Expressão 1",
+                "Expressão 2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sha",
+          "when": "Quando sobrar",
+          "minutes": 10,
+          "title": "Shadowing",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Ouça uma vez. Depois fale junto com o áudio, imitando ritmo e entonação, 3 vezes."
+            },
+            {
+              "type": "audio",
+              "text": "I went in expecting nothing, and I came out genuinely shaken. The story is simple: two sisters, one house, forty years of silence. The older actress is exceptionally good. She barely speaks, and yet you know exactly what she’s thinking. Is it slow? Distinctly. Is it depressing? Oddly, no. It’s by far the best thing I’ve seen this year.",
+              "translation": null
+            },
+            {
+              "type": "text",
+              "html": "Prefere áudio nativo? Use 1 min do podcast ou do vídeo da semana."
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-17",
+      "label": "Qua",
+      "title": "Quarta, 17 de fevereiro",
+      "focus": "2 frases suas com cada item",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "2 frases suas com cada item",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Escreva 2 frases com cada item, sobre filmes, séries e livros que você conhece. Em 10 minutos cabem uns 8 itens: comece pelos que você mais usaria. Os outros ficam para sexta."
+            },
+            {
+              "type": "text",
+              "html": "Uma frase boa explica o grau: <i>The film is profoundly sad, but I laughed twice.</i>"
+            },
+            {
+              "type": "write",
+              "id": "en07-3w",
+              "minWords": 80,
+              "placeholder": "The last book I read was genuinely…",
+              "detect": true
+            },
+            {
+              "type": "prompt",
+              "title": "Correção da naturalidade",
+              "text": "Sou B2 de inglês e quero chegar ao C1. Avalie a naturalidade destas frases (sobre filmes, séries e livros que você conhece): para cada uma, diga se um nativo diria assim, qual colocação soaria melhor e por quê, em uma linha. Não reescreva o texto inteiro.\n\n[cole as frases aqui]"
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "when": "Fim do dia",
+          "minutes": 20,
+          "title": "Artigo 2: Opinião sobre filmes e livros",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Artigo 2 de 3: uma crítica de livro.</b> Leia inteiro sem parar. Só depois marque o que você entende mas não diria, e mande tudo num lote só para a IA. Responda de memória: do que trata o livro, o que funciona e para quem o crítico o recomenda."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Economist: Culture",
+                  "url": "https://www.economist.com/culture"
+                },
+                {
+                  "title": "The Guardian: Books",
+                  "url": "https://www.theguardian.com/books"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Extraia até 5 itens com o filtro “eu usaria isso para dizer o quanto gostei?”"
+            },
+            {
+              "type": "form",
+              "id": "en07-3x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-18",
+      "label": "Qui",
+      "title": "Quinta, 18 de fevereiro",
+      "focus": "Criar os seus cartões",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Criar os seus cartões",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Frente: o sentido em português. Verso: a <b>sua</b> frase de ontem, com lacuna no item novo. Nada entra no banco sem frase. Itens de sentido parecido não entram no mesmo dia, para não se confundirem."
+            },
+            {
+              "type": "text",
+              "html": "Exemplo: <b>Frente</b> “de longe (o melhor)” · <b>Verso</b> “It was b_______ the funniest scene in the film.”"
+            },
+            {
+              "type": "addcards",
+              "hint": "Frente: sentido em português. Verso: a sua frase com lacuna."
+            }
+          ]
+        },
+        {
+          "id": "pod",
+          "when": "Deslocamento",
+          "minutes": 20,
+          "title": "Podcast sem legenda (The Intelligence ou Hidden Brain)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Mesmo protocolo de terça: 2 expressões. Hoje, repare em como a voz sobe no intensificador."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Intelligence (The Economist: podcasts)",
+                  "url": "https://www.economist.com/podcasts"
+                },
+                {
+                  "title": "Hidden Brain",
+                  "url": "https://hiddenbrain.org/"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en07-4p",
+              "fields": [
+                "Expressão 1",
+                "Expressão 2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sha",
+          "when": "Quando sobrar",
+          "minutes": 10,
+          "title": "Shadowing",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Ouça uma vez. Depois fale junto com o áudio, imitando ritmo e entonação, 3 vezes."
+            },
+            {
+              "type": "audio",
+              "text": "Everyone told me I’d love this book. It’s wildly popular, it’s been widely praised, and my own mother gave it to me. So I feel terrible saying this. The hero is downright irritating, the ending is blatantly borrowed from another novel, and I vaguely suspect that the author was bored too. I finished it, though. My mother asks questions.",
+              "translation": null
+            },
+            {
+              "type": "text",
+              "html": "Prefere áudio nativo? Use 1 min do podcast ou do vídeo da semana."
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-19",
+      "label": "Sex",
+      "title": "Sexta, 19 de fevereiro",
+      "focus": "Revisão do banco",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Revisão do banco",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões primeiro. Depois diga em voz alta uma frase nova com cada cartão que você errou, e complete as que faltaram na quarta."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            },
+            {
+              "type": "fill",
+              "id": "en07-5a",
+              "items": [
+                {
+                  "prompt": "I d___ remember locking the door.",
+                  "answers": [
+                    "distinctly"
+                  ]
+                },
+                {
+                  "prompt": "The lead actor is e___ talented.",
+                  "answers": [
+                    "exceptionally"
+                  ]
+                },
+                {
+                  "prompt": "The house was o___ quiet when I came in.",
+                  "answers": [
+                    "oddly"
+                  ]
+                },
+                {
+                  "prompt": "It is ___ the best book she has written. (2 palavras)",
+                  "answers": [
+                    "by far"
+                  ]
+                },
+                {
+                  "prompt": "It is a p___ moving film about grief.",
+                  "answers": [
+                    "profoundly"
+                  ]
+                },
+                {
+                  "prompt": "Fans were b___ disappointed by the ending.",
+                  "answers": [
+                    "bitterly"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "when": "Fim do dia",
+          "minutes": 20,
+          "title": "Artigo 3: Opinião sobre filmes e livros",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Artigo 3 de 3: o começo de um ensaio longo (você termina no domingo).</b> Leia inteiro sem parar. Só depois marque o que você entende mas não diria, e mande tudo num lote só para a IA. Responda de memória: que pergunta o ensaio faz, por que ela importa e aonde você acha que ele vai chegar."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Aeon",
+                  "url": "https://aeon.co/essays"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Extraia até 5 itens com o filtro “eu usaria isso numa conversa sobre ideias?”"
+            },
+            {
+              "type": "form",
+              "id": "en07-5x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sha",
+          "when": "Quando sobrar",
+          "minutes": 10,
+          "title": "Shadowing",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Ouça uma vez. Depois fale junto com o áudio, imitando ritmo e entonação, 3 vezes."
+            },
+            {
+              "type": "audio",
+              "text": "I still vividly remember the first film that made me cry. I was nine, it was raining, and the dog didn’t come back. I was bitterly angry with my father for choosing it. Years later I watched it again, ready to laugh at myself. Same scene, same rain, same tears. Some films don’t rely on tricks. They just wait for you.",
+              "translation": null
+            },
+            {
+              "type": "text",
+              "html": "Prefere áudio nativo? Use 1 min do podcast ou do vídeo da semana."
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-20",
+      "label": "Sáb",
+      "title": "Sábado, 20 de fevereiro",
+      "focus": "Vídeo, conversa com 8 itens e texto de 250 palavras",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "vid",
+          "when": "Bloco de 1h",
+          "minutes": 20,
+          "title": "Sessão de vídeo: um vídeo de crítica de cinema",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Escolha um vídeo de crítica de cinema, de 10 a 15 min, sobre um filme que você já viu. Teste: se você entende 60 a 80% dos 2 primeiros minutos sem legenda, é o nível certo. Assista primeiro sem legenda; depois com o Language Reactor, pausando no que não entendeu. Cada item novo vai para o YouGlish, para ouvir 3 nativos usando."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Language Reactor",
+                  "url": "https://www.languagereactor.com/"
+                },
+                {
+                  "title": "YouGlish",
+                  "url": "https://youglish.com/"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en07-6v",
+              "fields": [
+                "Item novo 1",
+                "Item novo 2",
+                "Item novo 3",
+                "Item novo 4"
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Feche com uma frase sua por item:"
+            },
+            {
+              "type": "write",
+              "id": "en07-6s",
+              "minWords": 20,
+              "placeholder": "",
+              "detect": true
+            }
+          ]
+        },
+        {
+          "id": "conv",
+          "when": "Bloco de 1h",
+          "minutes": 20,
+          "title": "Conversa por voz: opinião sobre um filme ou livro, com 8 itens",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Escolha um filme, série ou livro sobre o qual você tem opinião forte e os 8 itens obrigatórios. Deixe a lista à vista."
+            },
+            {
+              "type": "form",
+              "id": "en07-6i",
+              "fields": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5",
+                "6",
+                "7",
+                "8"
+              ]
+            },
+            {
+              "type": "prompt",
+              "title": "Prompt da conversa",
+              "text": "Vamos conversar em inglês por 10 minutos sobre um filme, série ou livro que eu escolhi. Você tem a opinião contrária à minha. Pergunte o que achei da história, dos personagens e do final, uma pergunta de cada vez, e defenda o seu lado com exemplos. Se eu disser 'very' mais de uma vez seguida, peça uma palavra mais forte. Eu preciso usar estes 8 itens: [cole os 8]. No fim, diga quais eu usei corretamente, quais soaram artificiais e quantas vezes eu disse palavras genéricas (very, really, good, bad, great e amazing)."
+            },
+            {
+              "type": "numbers",
+              "id": "en07-6n",
+              "fields": [
+                "Itens usados corretamente (de 8)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "txt",
+          "when": "Bloco de 1h",
+          "minutes": 20,
+          "title": "Texto de 250 palavras: recomendação de um lugar",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Recomendação de um lugar:</b> um texto para um site de viagens sobre um lugar que você conhece bem. Escreva sem IA. A página marca os itens da semana que você usou e as palavras genéricas que ainda aparecem."
+            },
+            {
+              "type": "text",
+              "html": "<b>Estrutura:</b> 1. uma cena que põe o leitor lá · 2. o que o lugar tem de único · 3. o defeito, com honestidade · 4. para quem é, quando ir e o que não perder."
+            },
+            {
+              "type": "write",
+              "id": "en07-6w",
+              "minWords": 250,
+              "placeholder": "The first thing you notice is the noise…",
+              "detect": true
+            },
+            {
+              "type": "prompt",
+              "title": "Correção com a rubrica",
+              "text": "Corrija este texto em inglês: recomendação de um lugar para um site de viagens, cerca de 250 palavras (meu nível: B2, meta C1). Dê nota de 0 a 5 em conteúdo, adequação ao gênero, organização e língua. Depois liste: erros de gramática, colocações pouco naturais e cada palavra genérica que poderia ser mais precisa. Uma linha por item; não reescreva o texto inteiro.\n\n[cole o texto aqui]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-21",
+      "label": "Dom",
+      "title": "Domingo, 21 de fevereiro",
+      "focus": "Leitura longa e check semanal",
+      "evaluation": true,
+      "blocks": [
+        {
+          "id": "long",
+          "when": "Leitura longa",
+          "minutes": 40,
+          "title": "Artigo longo e coleta de palavras",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Termine o ensaio que você começou na sexta. Leia inteiro antes de marcar. Colete até 5 itens."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Aeon",
+                  "url": "https://aeon.co/essays"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en07-7x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Sem olhar, resuma o texto em 3 frases:"
+            },
+            {
+              "type": "write",
+              "id": "en07-7y",
+              "minWords": 40,
+              "placeholder": "The author argues that…",
+              "detect": true
+            }
+          ]
+        },
+        {
+          "id": "check",
+          "when": "Check semanal",
+          "minutes": 20,
+          "title": "Check da semana 7 (20 min, sem consulta)",
+          "parts": [
+            {
+              "type": "timer",
+              "id": "en07-7t",
+              "seconds": [
+                1200
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Uso: 15 itens da semana (6 min). Complete a frase."
+            },
+            {
+              "type": "fill",
+              "id": "en07-7g",
+              "items": [
+                {
+                  "prompt": "Of the three endings, the last is by f___ the weakest.",
+                  "answers": [
+                    "far"
+                  ]
+                },
+                {
+                  "prompt": "The two studios compete f___ for the same actors.",
+                  "answers": [
+                    "fiercely"
+                  ]
+                },
+                {
+                  "prompt": "I v___ remember reading it at school.",
+                  "answers": [
+                    "vaguely"
+                  ]
+                },
+                {
+                  "prompt": "She seems g___ interested in her readers.",
+                  "answers": [
+                    "genuinely"
+                  ]
+                },
+                {
+                  "prompt": "The war p___ changed the way she wrote.",
+                  "answers": [
+                    "profoundly"
+                  ]
+                },
+                {
+                  "prompt": "That's b___ untrue, and he knows it.",
+                  "answers": [
+                    "blatantly"
+                  ]
+                },
+                {
+                  "prompt": "Small cinemas rely h___ on popcorn sales.",
+                  "answers": [
+                    "heavily"
+                  ]
+                },
+                {
+                  "prompt": "I still remember that day v___.",
+                  "answers": [
+                    "vividly"
+                  ]
+                },
+                {
+                  "prompt": "He b___ regretted selling the house.",
+                  "answers": [
+                    "bitterly"
+                  ]
+                },
+                {
+                  "prompt": "I'm not w___ convinced by the second half.",
+                  "answers": [
+                    "wholly"
+                  ]
+                },
+                {
+                  "prompt": "O___ enough, the worst scene is the most famous one.",
+                  "answers": [
+                    "oddly"
+                  ]
+                },
+                {
+                  "prompt": "There was something d___ odd about his smile.",
+                  "answers": [
+                    "distinctly"
+                  ]
+                },
+                {
+                  "prompt": "The book has been w___ translated.",
+                  "answers": [
+                    "widely"
+                  ]
+                },
+                {
+                  "prompt": "Some of the dialogue is d___ embarrassing.",
+                  "answers": [
+                    "downright"
+                  ]
+                },
+                {
+                  "prompt": "We had b___ sat down when the lights went out.",
+                  "answers": [
+                    "barely"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Revisão espaçada: 5 itens de semanas antigas (2 min)"
+            },
+            {
+              "type": "fill",
+              "id": "en07-7s",
+              "items": [
+                {
+                  "prompt": "Few sequels live ___ the original. (2 palavras)",
+                  "answers": [
+                    "up to"
+                  ]
+                },
+                {
+                  "prompt": "The university will c___ a study on sleep.",
+                  "answers": [
+                    "conduct"
+                  ]
+                },
+                {
+                  "prompt": "We're trying to cut ___ plastic at home. (2 palavras)",
+                  "answers": [
+                    "down on"
+                  ]
+                },
+                {
+                  "prompt": "I'll look ___ it and let you know by Friday.",
+                  "answers": [
+                    "into"
+                  ]
+                },
+                {
+                  "prompt": "We still don't know the root c___ of the failure.",
+                  "answers": [
+                    "cause"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Conversa de 3 min com a IA (5 min)"
+            },
+            {
+              "type": "text",
+              "html": "Use a voz. Peça a nota logo depois e anote de 0 a 5 em cada critério."
+            },
+            {
+              "type": "prompt",
+              "title": "Prompt da conversa avaliada",
+              "text": "Você é examinador do Cambridge C1 Advanced, parte Speaking. Converse comigo em inglês por 3 minutos sobre filmes, livros e séries de que eu gostei ou não. Uma pergunta de cada vez, com pelo menos uma que me peça para comparar e outra que me peça para especular. No fim, dê nota de 0 a 5 em: gramática, vocabulário, discurso, pronúncia e interação, com uma linha de justificativa e um exemplo meu para cada uma. Se não conseguir avaliar a pronúncia pelo áudio, diga isso em vez de dar nota."
+            },
+            {
+              "type": "timer",
+              "id": "en07-7f",
+              "seconds": [
+                180
+              ]
+            },
+            {
+              "type": "numbers",
+              "id": "en07-7n",
+              "fields": [
+                "Gramática (0 a 5)",
+                "Vocabulário (0 a 5)",
+                "Discurso (0 a 5)",
+                "Pronúncia (0 a 5)",
+                "Interação (0 a 5)"
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Escrita: nota do texto de sábado (sem tempo extra)"
+            },
+            {
+              "type": "text",
+              "html": "Use a correção que você pediu ontem. Se ainda não pediu, o prompt está na lição de sábado. Anote as quatro notas:"
+            },
+            {
+              "type": "numbers",
+              "id": "en07-7w",
+              "fields": [
+                "Conteúdo (0 a 5)",
+                "Gênero (0 a 5)",
+                "Organização (0 a 5)",
+                "Língua (0 a 5)"
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Palavras genéricas no texto de sábado"
+            },
+            {
+              "type": "wordstats",
+              "source": "en07-6w"
+            },
+            {
+              "type": "summary",
+              "groups": [
+                {
+                  "label": "Uso do vocabulário",
+                  "ids": [
+                    "en07-7g",
+                    "en07-7s"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2235 @@
+{
+  "language": "de",
+  "week": 8,
+  "title": "Perfekt com sein e mini-teste de fevereiro",
+  "theme": "Tema: Transporte e viagem. Prova da semana: Mini-teste de fevereiro.",
+  "hours": "cerca de 9h",
+  "tts": "de-DE",
+  "start": "2027-02-22",
+  "materials": [
+    {
+      "title": "Nicos Weg A2, episódios 58 a 76",
+      "url": "https://learngerman.dw.com/en/nicos-weg/c-36519797"
+    },
+    {
+      "title": "Guardado para o simulado de março: Modellsatz oficial do A2 (Prüfungstraining 1)",
+      "url": null
+    },
+    {
+      "title": "Fit fürs Goethe-Zertifikat A1, no seu STUDYDRIVE (páginas impressas; a partir da p. 28, a página do PDF é uma a menos)",
+      "url": null
+    },
+    {
+      "title": "Pimsleur German I, Lesson 07, no seu STUDYDRIVE (opcional)",
+      "url": null
+    },
+    {
+      "title": "Baralho do tema: Transporte e viagem",
+      "url": null
+    }
+  ],
+  "genericWords": [],
+  "targetWords": [],
+  "days": [
+    {
+      "date": "2027-02-22",
+      "label": "Seg",
+      "title": "Segunda, 22 de fevereiro",
+      "focus": "Perfekt com sein: movimento, mudança de estado, bleiben, passieren",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "cafe",
+          "when": "Café",
+          "minutes": 5,
+          "title": "Revisão: cartões do dia",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Só as revisões de hoje. As palavras novas ficam para o intervalo entre séries."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        },
+        {
+          "id": "manha",
+          "when": "Bloco focado 1, manhã",
+          "minutes": 25,
+          "title": "Aquecimento: 5 itens da semana 7 e 5 da semana 5. Perfekt com sein: movimento, mudança de estado, bleiben, passieren",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> 10 particípios: 4 regulares, 4 irregulares e 2 sem ge-."
+            },
+            {
+              "type": "text",
+              "html": "Alguns verbos fazem o Perfekt com <b>sein</b>, não com haben. São os que mostram:"
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "<b>movimento de A para B</b>",
+                  "gehen → ist gegangen · fahren → ist gefahren · fliegen → ist geflogen · kommen → ist gekommen · laufen → ist gelaufen"
+                ],
+                [
+                  "<b>mudança de estado</b>",
+                  "aufstehen → ist aufgestanden · einschlafen → ist eingeschlafen · werden → ist geworden · sterben → ist gestorben"
+                ],
+                [
+                  "<b>três para decorar</b>",
+                  "sein → ist gewesen · bleiben → ist geblieben · passieren → ist passiert"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<i>Ich <b>bin</b> nach Rom <b>geflogen</b>. · Er <b>ist</b> zu Hause <b>geblieben</b>. · Was <b>ist</b> <b>passiert</b>?</i>"
+            },
+            {
+              "type": "text",
+              "html": "<b>Com objeto direto, volta o haben:</b> <i>Ich <b>habe</b> das Auto gefahren.</i>"
+            },
+            {
+              "type": "text",
+              "html": "<b>Dormir e levantar:</b> schlafen <b>hat</b> geschlafen (estado que dura), mas einschlafen <b>ist</b> eingeschlafen (mudou de estado)."
+            },
+            {
+              "type": "fill",
+              "id": "de08-1w",
+              "items": [
+                {
+                  "prompt": "Ich habe gestern ___. (arbeiten)",
+                  "answers": [
+                    "gearbeitet"
+                  ]
+                },
+                {
+                  "prompt": "Hast du ihn ___? (anrufen)",
+                  "answers": [
+                    "angerufen"
+                  ]
+                },
+                {
+                  "prompt": "Wir ___ Kuchen gegessen.",
+                  "answers": [
+                    "haben"
+                  ]
+                },
+                {
+                  "prompt": "Er hat seine Brille ___. (verlieren)",
+                  "answers": [
+                    "verloren"
+                  ]
+                },
+                {
+                  "prompt": "Passe para o Perfekt: Ich kaufe Brot.",
+                  "answers": [
+                    "Ich habe Brot gekauft"
+                  ]
+                },
+                {
+                  "prompt": "Ich helfe ___ Mann. (o)",
+                  "answers": [
+                    "dem"
+                  ]
+                },
+                {
+                  "prompt": "Das Buch gehört ___. (ich)",
+                  "answers": [
+                    "mir"
+                  ]
+                },
+                {
+                  "prompt": "Sie schenkt ___ Kind einen Ball. (a criança)",
+                  "answers": [
+                    "dem"
+                  ]
+                },
+                {
+                  "prompt": "Wie geht es ___? (ihr)",
+                  "answers": [
+                    "euch"
+                  ]
+                },
+                {
+                  "prompt": "Die Schuhe ___ mir. (gefallen)",
+                  "answers": [
+                    "gefallen"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "20 exercícios, sem consulta"
+            },
+            {
+              "type": "fill",
+              "id": "de08-1a",
+              "items": [
+                {
+                  "prompt": "Ich ___ nach Berlin gefahren.",
+                  "answers": [
+                    "bin"
+                  ]
+                },
+                {
+                  "prompt": "Er ___ einen Film gesehen.",
+                  "answers": [
+                    "hat"
+                  ]
+                },
+                {
+                  "prompt": "Wir ___ zu Fuß gegangen.",
+                  "answers": [
+                    "sind"
+                  ]
+                },
+                {
+                  "prompt": "___ du gestern zu Hause geblieben?",
+                  "answers": [
+                    "bist"
+                  ]
+                },
+                {
+                  "prompt": "Sie (ela) ___ um sechs aufgestanden.",
+                  "answers": [
+                    "ist"
+                  ]
+                },
+                {
+                  "prompt": "Ihr ___ viel getanzt.",
+                  "answers": [
+                    "habt"
+                  ]
+                },
+                {
+                  "prompt": "Was ___ passiert?",
+                  "answers": [
+                    "ist"
+                  ]
+                },
+                {
+                  "prompt": "Die Kinder ___ schnell eingeschlafen.",
+                  "answers": [
+                    "sind"
+                  ]
+                },
+                {
+                  "prompt": "Ich ___ sehr gut geschlafen.",
+                  "answers": [
+                    "habe"
+                  ]
+                },
+                {
+                  "prompt": "___ ihr mit dem Zug gekommen?",
+                  "answers": [
+                    "seid"
+                  ]
+                },
+                {
+                  "prompt": "Particípio: gehen",
+                  "answers": [
+                    "gegangen"
+                  ]
+                },
+                {
+                  "prompt": "Particípio: fliegen",
+                  "answers": [
+                    "geflogen"
+                  ]
+                },
+                {
+                  "prompt": "Particípio: bleiben",
+                  "answers": [
+                    "geblieben"
+                  ]
+                },
+                {
+                  "prompt": "Particípio: sein",
+                  "answers": [
+                    "gewesen"
+                  ]
+                },
+                {
+                  "prompt": "Particípio: ankommen",
+                  "answers": [
+                    "angekommen"
+                  ]
+                },
+                {
+                  "prompt": "Passe para o Perfekt: Ich fahre nach Wien.",
+                  "answers": [
+                    "Ich bin nach Wien gefahren"
+                  ]
+                },
+                {
+                  "prompt": "Passe para o Perfekt: Der Zug kommt an.",
+                  "answers": [
+                    "Der Zug ist angekommen"
+                  ]
+                },
+                {
+                  "prompt": "Passe para o Perfekt: Wir bleiben zwei Tage.",
+                  "answers": [
+                    "Wir sind zwei Tage geblieben"
+                  ]
+                },
+                {
+                  "prompt": "Corrija: Ich habe nach Hause gegangen.",
+                  "answers": [
+                    "Ich bin nach Hause gegangen"
+                  ]
+                },
+                {
+                  "prompt": "Corrija: Er ist eine Pizza gegessen.",
+                  "answers": [
+                    "Er hat eine Pizza gegessen"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Feche o ciclo:</b> toque em Refazer e acerte os que errou. Depois crie um cartão para cada erro que se repetiu."
+            },
+            {
+              "type": "addcards",
+              "hint": "Frente: a frase com lacuna. Verso: a resposta e a regra em 3 palavras."
+            }
+          ]
+        },
+        {
+          "id": "desloc",
+          "when": "Deslocamento e cardio",
+          "minutes": 30,
+          "title": "Áudio do dia: Am Flughafen",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Escuta leve. Na última vez, anote cada verbo com <b>sein</b>."
+            },
+            {
+              "type": "audio",
+              "text": "Gestern bin ich nach Lissabon geflogen, und es war ein Chaos! Ich bin um vier Uhr aufgestanden und mit dem Taxi zum Flughafen gefahren. Am Schalter habe ich meinen Pass gesucht. Er war nicht in der Tasche! Zum Glück ist meine Frau noch zu Hause gewesen. Sie hat den Pass gefunden und ist sofort losgefahren. Ich habe eine Stunde gewartet. Sie ist zehn Minuten vor dem Ende angekommen. Dann bin ich zur Sicherheitskontrolle gelaufen und habe das Flugzeug noch bekommen. Im Flugzeug bin ich sofort eingeschlafen.",
+              "translation": "Ontem voei para Lisboa e foi um caos! Levantei às quatro e fui de táxi ao aeroporto. No balcão procurei meu passaporte. Ele não estava na bolsa! Por sorte minha mulher ainda estava em casa. Ela achou o passaporte e saiu na hora. Esperei uma hora. Ela chegou dez minutos antes do fim. Então corri para o controle de segurança e ainda peguei o avião. No avião, dormi na hora."
+            }
+          ]
+        },
+        {
+          "id": "series",
+          "when": "Entre séries",
+          "minutes": 10,
+          "title": "Palavras novas",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Passe pelos cartões uma vez, ouvindo cada palavra. Depois comece a revisão: as 15 entram no seu baralho e voltam nos dias certos."
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "der Schalter, -",
+                  "meaning": "balcão, guichê; interruptor"
+                },
+                {
+                  "term": "das Handgepäck",
+                  "meaning": "bagagem de mão"
+                },
+                {
+                  "term": "die Sicherheitskontrolle, -n",
+                  "meaning": "controle de segurança"
+                },
+                {
+                  "term": "die Bordkarte, -n",
+                  "meaning": "cartão de embarque"
+                },
+                {
+                  "term": "der Passagier, -e",
+                  "meaning": "passageiro (avião, navio)"
+                },
+                {
+                  "term": "der Pilot, -en / die Pilotin, -nen",
+                  "meaning": "piloto"
+                },
+                {
+                  "term": "der Zoll",
+                  "meaning": "alfândega"
+                },
+                {
+                  "term": "das Visum, Visa",
+                  "meaning": "visto"
+                },
+                {
+                  "term": "das Reisebüro, -s",
+                  "meaning": "agência de viagens"
+                },
+                {
+                  "term": "das Taxi, -s",
+                  "meaning": "táxi"
+                },
+                {
+                  "term": "einchecken, hat eingecheckt",
+                  "meaning": "fazer check-in"
+                },
+                {
+                  "term": "starten, ist gestartet",
+                  "meaning": "decolar, partir"
+                },
+                {
+                  "term": "sofort",
+                  "meaning": "imediatamente"
+                },
+                {
+                  "term": "werden, ist geworden",
+                  "meaning": "tornar-se, ficar"
+                },
+                {
+                  "term": "das Chaos",
+                  "meaning": "caos"
+                }
+              ]
+            },
+            {
+              "type": "review",
+              "newCards": true
+            }
+          ]
+        },
+        {
+          "id": "noite",
+          "when": "Bloco focado 2, noite",
+          "minutes": 20,
+          "title": "Nicos Weg A2, episódios 58 a 61 + fala de 5 min",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> o que você aprendeu de manhã: escreva a regra e 3 frases."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Nicos Weg A2: episódios 58 a 61, com os exercícios (12 min)",
+                  "url": "https://learngerman.dw.com/en/nicos-weg/c-36519797"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>5 min falando sozinho:</b> uma viagem que começou mal: o que aconteceu, para onde você foi, como chegou. Use 5 verbos com <i>sein</i> e 5 com <i>haben</i>."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-23",
+      "label": "Ter",
+      "title": "Terça, 23 de fevereiro",
+      "focus": "Os 30 particípios irregulares mais comuns",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "cafe",
+          "when": "Café",
+          "minutes": 5,
+          "title": "Revisão: cartões do dia",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Só as revisões de hoje. As palavras novas ficam para o intervalo entre séries."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        },
+        {
+          "id": "manha",
+          "when": "Bloco focado 1, manhã",
+          "minutes": 25,
+          "title": "Os 30 particípios irregulares mais comuns",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> os três grupos de verbos com sein, com dois exemplos de cada."
+            },
+            {
+              "type": "text",
+              "html": "Os 30 mais usados. Leia em voz alta, coluna por coluna, e cubra a segunda com a mão."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "essen, trinken, schlafen",
+                  "gegessen, getrunken, geschlafen"
+                ],
+                [
+                  "sehen, lesen, schreiben",
+                  "gesehen, gelesen, geschrieben"
+                ],
+                [
+                  "sprechen, helfen, treffen",
+                  "gesprochen, geholfen, getroffen"
+                ],
+                [
+                  "geben, nehmen, bringen",
+                  "gegeben, genommen, gebracht"
+                ],
+                [
+                  "finden, verlieren, vergessen",
+                  "gefunden, verloren, vergessen"
+                ],
+                [
+                  "denken, wissen, kennen",
+                  "gedacht, gewusst, gekannt"
+                ],
+                [
+                  "waschen, tragen, einladen",
+                  "gewaschen, getragen, eingeladen"
+                ],
+                [
+                  "verstehen, beginnen, gewinnen",
+                  "verstanden, begonnen, gewonnen"
+                ],
+                [
+                  "<b>ist:</b> gehen, kommen, fahren",
+                  "gegangen, gekommen, gefahren"
+                ],
+                [
+                  "<b>ist:</b> fliegen, bleiben, laufen",
+                  "geflogen, geblieben, gelaufen"
+                ]
+              ]
+            },
+            {
+              "type": "fill",
+              "id": "de08-2a",
+              "items": [
+                {
+                  "prompt": "bin ou habe? Ich ___ gelaufen.",
+                  "answers": [
+                    "bin"
+                  ]
+                },
+                {
+                  "prompt": "bin ou habe? Ich ___ gewonnen.",
+                  "answers": [
+                    "habe"
+                  ]
+                },
+                {
+                  "prompt": "bin ou habe? Ich ___ geblieben.",
+                  "answers": [
+                    "bin"
+                  ]
+                },
+                {
+                  "prompt": "Particípio: geben",
+                  "answers": [
+                    "gegeben"
+                  ]
+                },
+                {
+                  "prompt": "Particípio: nehmen",
+                  "answers": [
+                    "genommen"
+                  ]
+                },
+                {
+                  "prompt": "Particípio: denken",
+                  "answers": [
+                    "gedacht"
+                  ]
+                },
+                {
+                  "prompt": "Particípio: beginnen",
+                  "answers": [
+                    "begonnen"
+                  ]
+                },
+                {
+                  "prompt": "Particípio: gewinnen",
+                  "answers": [
+                    "gewonnen"
+                  ]
+                },
+                {
+                  "prompt": "Particípio: tragen",
+                  "answers": [
+                    "getragen"
+                  ]
+                },
+                {
+                  "prompt": "Particípio: waschen",
+                  "answers": [
+                    "gewaschen"
+                  ]
+                },
+                {
+                  "prompt": "Particípio: laufen",
+                  "answers": [
+                    "gelaufen"
+                  ]
+                },
+                {
+                  "prompt": "Particípio: kommen",
+                  "answers": [
+                    "gekommen"
+                  ]
+                },
+                {
+                  "prompt": "Der Film hat um acht ___. (beginnen)",
+                  "answers": [
+                    "begonnen"
+                  ]
+                },
+                {
+                  "prompt": "Ich habe an dich ___. (denken)",
+                  "answers": [
+                    "gedacht"
+                  ]
+                },
+                {
+                  "prompt": "Wer hat das Spiel ___? (gewinnen)",
+                  "answers": [
+                    "gewonnen"
+                  ]
+                },
+                {
+                  "prompt": "Wir sind bis Mitternacht ___. (bleiben)",
+                  "answers": [
+                    "geblieben"
+                  ]
+                },
+                {
+                  "prompt": "Hast du die Hose ___? (waschen)",
+                  "answers": [
+                    "gewaschen"
+                  ]
+                },
+                {
+                  "prompt": "Sie hat einen roten Mantel ___. (tragen)",
+                  "answers": [
+                    "getragen"
+                  ]
+                },
+                {
+                  "prompt": "Pergunta no Perfekt: wann / du / nach Hause / kommen",
+                  "answers": [
+                    "Wann bist du nach Hause gekommen"
+                  ]
+                },
+                {
+                  "prompt": "Traduza no Perfekt: Nós fomos ao cinema. (gehen)",
+                  "answers": [
+                    "Wir sind ins Kino gegangen"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Feche o ciclo:</b> toque em Refazer e acerte os que errou. Depois crie um cartão para cada erro que se repetiu."
+            },
+            {
+              "type": "addcards",
+              "hint": "Frente: a frase com lacuna. Verso: a resposta e a regra em 3 palavras."
+            }
+          ]
+        },
+        {
+          "id": "desloc",
+          "when": "Deslocamento e cardio",
+          "minutes": 30,
+          "title": "Áudio do dia: Eine Reise",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Dia ativo:</b> shadowing. Depois, conte a viagem da Hanna em 5 frases, começando com <i>Sie ist…</i> e <i>Sie hat…</i>."
+            },
+            {
+              "type": "audio",
+              "text": "Letzten Sommer bin ich allein durch Norwegen gereist. Zuerst bin ich nach Oslo geflogen und dort drei Tage geblieben. Dann habe ich ein Auto gemietet und bin an die Küste gefahren. Ich habe auf Campingplätzen übernachtet, denn die Hotels sind sehr teuer. Einmal ist nachts ein Elch zu meinem Zelt gekommen! Ich habe nicht mehr geschlafen. In Bergen habe ich zwei Frauen aus Chile getroffen. Wir sind zusammen gewandert und sind Freundinnen geworden. Das Wetter war schlecht, aber die Reise hat mir sehr gut gefallen.",
+              "translation": "No verão passado viajei sozinha pela Noruega. Primeiro voei para Oslo e fiquei três dias lá. Depois aluguei um carro e fui para o litoral. Dormi em campings, porque os hotéis são muito caros. Uma vez um alce veio de madrugada até a minha barraca! Não dormi mais. Em Bergen encontrei duas mulheres do Chile. Fizemos trilha juntas e ficamos amigas. O tempo estava ruim, mas gostei muito da viagem."
+            }
+          ]
+        },
+        {
+          "id": "series",
+          "when": "Entre séries",
+          "minutes": 10,
+          "title": "Palavras novas",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Passe pelos cartões uma vez, ouvindo cada palavra. Depois comece a revisão: as 15 entram no seu baralho e voltam nos dias certos."
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "das Hotel, -s",
+                  "meaning": "hotel"
+                },
+                {
+                  "term": "die Rezeption, -en",
+                  "meaning": "recepção"
+                },
+                {
+                  "term": "übernachten, hat übernachtet",
+                  "meaning": "pernoitar"
+                },
+                {
+                  "term": "die Übernachtung, -en",
+                  "meaning": "pernoite, diária"
+                },
+                {
+                  "term": "buchen, hat gebucht",
+                  "meaning": "reservar (viagem)"
+                },
+                {
+                  "term": "stornieren, hat storniert",
+                  "meaning": "cancelar (reserva)"
+                },
+                {
+                  "term": "die Jugendherberge, -n",
+                  "meaning": "albergue"
+                },
+                {
+                  "term": "der Campingplatz, Campingplätze",
+                  "meaning": "camping"
+                },
+                {
+                  "term": "das Meer, -e",
+                  "meaning": "mar"
+                },
+                {
+                  "term": "die Küste, -n",
+                  "meaning": "litoral"
+                },
+                {
+                  "term": "der Sand",
+                  "meaning": "areia"
+                },
+                {
+                  "term": "die Sonnencreme, -s",
+                  "meaning": "protetor solar"
+                },
+                {
+                  "term": "die Sonnenbrille, -n",
+                  "meaning": "óculos de sol"
+                },
+                {
+                  "term": "der Reiseführer, -",
+                  "meaning": "guia de viagem"
+                },
+                {
+                  "term": "packen, hat gepackt",
+                  "meaning": "fazer a mala"
+                }
+              ]
+            },
+            {
+              "type": "review",
+              "newCards": true
+            }
+          ]
+        },
+        {
+          "id": "noite",
+          "when": "Bloco focado 2, noite",
+          "minutes": 20,
+          "title": "Nicos Weg A2, episódios 62 a 65 + fala de 5 min",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> o que você aprendeu de manhã: escreva a regra e 3 frases."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Nicos Weg A2: episódios 62 a 65, com os exercícios (12 min)",
+                  "url": "https://learngerman.dw.com/en/nicos-weg/c-36519797"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>5 min falando sozinho:</b> a melhor viagem da sua vida: para onde foi, como, com quem, onde dormiu, o que viu e o que aconteceu de engraçado."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-24",
+      "label": "Qua",
+      "title": "Quarta, 24 de fevereiro",
+      "focus": "Leitura: relato de viagem",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "cafe",
+          "when": "Café",
+          "minutes": 5,
+          "title": "Revisão: cartões do dia",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Só as revisões de hoje. As palavras novas ficam para o intervalo entre séries."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        },
+        {
+          "id": "manha",
+          "when": "Bloco focado 1, manhã",
+          "minutes": 25,
+          "title": "Leitura: relato de viagem",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> 15 dos 30 particípios, com o verbo auxiliar certo."
+            },
+            {
+              "type": "text",
+              "html": "Num relato longo, faça uma <b>linha do tempo</b> na margem: dia 1, dia 2, dia 3. As perguntas do Lesen seguem a ordem do texto."
+            },
+            {
+              "type": "text",
+              "html": "Quer mais vocabulário? <i>Fit fürs Goethe-Zertifikat A1</i>, p. 11 a 15 (viagem)."
+            },
+            {
+              "type": "fill",
+              "id": "de08-3w",
+              "items": [
+                {
+                  "prompt": "Wir ___ drei Tage geblieben.",
+                  "answers": [
+                    "sind"
+                  ]
+                },
+                {
+                  "prompt": "Ich ___ viele Fotos gemacht.",
+                  "answers": [
+                    "habe"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Relato: Drei Tage in den Alpen"
+            },
+            {
+              "type": "text",
+              "html": "Im Oktober sind mein Bruder Felix und ich für drei Tage in die Alpen gefahren. Eigentlich wollen wir immer mit dem Auto fahren, aber dieses Mal haben wir den Zug genommen. Das war billiger, und Felix hat im Zug für seine Prüfung gelernt.<br><b>Am ersten Tag</b> sind wir mittags angekommen. Das Hotel hat unsere Buchung nicht gefunden! Die Frau an der Rezeption hat lange telefoniert. Dann haben wir ein Zimmer in einer Pension bekommen, sogar mit Blick auf die Berge und ohne Extrakosten.<br><b>Am zweiten Tag</b> sind wir um sechs Uhr aufgestanden und sechs Stunden gewandert. Oben auf dem Gipfel hat es geschneit. Felix hat seine Jacke vergessen und meinen Pullover getragen. Danach haben wir in einer Hütte Suppe gegessen. Ich habe noch nie so eine gute Suppe gegessen!<br><b>Am dritten Tag</b> ist Felix krank geworden. Er ist im Bett geblieben, und ich bin allein ins Dorf gegangen und habe Souvenirs gekauft. Am Abend sind wir mit dem letzten Zug zurückgefahren. Nächstes Jahr fahren wir wieder, aber im Sommer!"
+            },
+            {
+              "type": "choice",
+              "id": "de08-3a",
+              "items": [
+                {
+                  "prompt": "Wie sind die Brüder gereist?",
+                  "options": [
+                    "Mit dem Auto.",
+                    "Mit dem Zug.",
+                    "Mit dem Bus."
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Was war im Hotel das Problem?",
+                  "options": [
+                    "Es war zu teuer.",
+                    "Es hat die Buchung nicht gefunden.",
+                    "Es war geschlossen."
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Was haben sie für die Pension extra bezahlt?",
+                  "options": [
+                    "Nichts.",
+                    "Ein bisschen.",
+                    "Sehr viel."
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Was hat Felix vergessen?",
+                  "options": [
+                    "Seinen Pullover.",
+                    "Seine Jacke.",
+                    "Seine Bücher."
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Wo haben sie die Suppe gegessen?",
+                  "options": [
+                    "In der Pension.",
+                    "In einer Hütte.",
+                    "Im Zug."
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Was hat Felix am dritten Tag gemacht?",
+                  "options": [
+                    "Souvenirs gekauft.",
+                    "Gewandert.",
+                    "Im Bett gelegen."
+                  ],
+                  "answer": 2,
+                  "audio": null
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "id": "de08-3b",
+              "items": [
+                {
+                  "prompt": "Felix hat im Zug gelernt.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Auf dem Gipfel war es warm.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Die Brüder sind mit dem letzten Zug gefahren.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Sie wollen nächstes Jahr im Winter fahren.",
+                  "options": [
+                    "richtig",
+                    "falsch"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                }
+              ]
+            },
+            {
+              "type": "fill",
+              "id": "de08-3c",
+              "items": [
+                {
+                  "prompt": "Sie ___ um sechs Uhr aufgestanden.",
+                  "answers": [
+                    "sind"
+                  ]
+                },
+                {
+                  "prompt": "Es hat ___. (schneien)",
+                  "answers": [
+                    "geschneit"
+                  ]
+                },
+                {
+                  "prompt": "Felix ist krank ___. (werden)",
+                  "answers": [
+                    "geworden"
+                  ]
+                },
+                {
+                  "prompt": "Er hat meinen Pullover ___. (tragen)",
+                  "answers": [
+                    "getragen"
+                  ]
+                },
+                {
+                  "prompt": "Sie sind in die Alpen ___. (fahren)",
+                  "answers": [
+                    "gefahren"
+                  ]
+                },
+                {
+                  "prompt": "Ich bin allein ins Dorf ___. (gehen)",
+                  "answers": [
+                    "gegangen"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Feche o ciclo:</b> toque em Refazer e acerte os que errou. Depois crie um cartão para cada erro que se repetiu."
+            },
+            {
+              "type": "addcards",
+              "hint": "Frente: a frase com lacuna. Verso: a resposta e a regra em 3 palavras."
+            }
+          ]
+        },
+        {
+          "id": "desloc",
+          "when": "Deslocamento e cardio",
+          "minutes": 30,
+          "title": "Áudio do dia: Reouvir segunda e terça",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Reouça os áudios de segunda (Am Flughafen) e terça (Eine Reise). Eles estão nas páginas desses dias."
+            },
+            {
+              "type": "text",
+              "html": "Hoje, transforme cada frase com <b>ich</b> em <b>wir</b>: <i>Wir sind geflogen. Wir haben gewartet.</i>"
+            },
+            {
+              "type": "text",
+              "html": "Opção para variar: <i>Pimsleur German I</i>, Lesson 07 (cerca de 30 min), no lugar de reouvir."
+            }
+          ]
+        },
+        {
+          "id": "series",
+          "when": "Entre séries",
+          "minutes": 10,
+          "title": "Palavras novas",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Passe pelos cartões uma vez, ouvindo cada palavra. Depois comece a revisão: as 15 entram no seu baralho e voltam nos dias certos."
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "die Landschaft, -en",
+                  "meaning": "paisagem"
+                },
+                {
+                  "term": "der Gipfel, -",
+                  "meaning": "cume"
+                },
+                {
+                  "term": "die Hütte, -n",
+                  "meaning": "cabana"
+                },
+                {
+                  "term": "die Pension, -en",
+                  "meaning": "pousada"
+                },
+                {
+                  "term": "der Blick, -e",
+                  "meaning": "vista, olhar"
+                },
+                {
+                  "term": "das Souvenir, -s",
+                  "meaning": "lembrança (objeto)"
+                },
+                {
+                  "term": "die Postkarte, -n",
+                  "meaning": "cartão-postal"
+                },
+                {
+                  "term": "der Schnee",
+                  "meaning": "neve"
+                },
+                {
+                  "term": "schneien, hat geschneit",
+                  "meaning": "nevar"
+                },
+                {
+                  "term": "regnen, hat geregnet",
+                  "meaning": "chover"
+                },
+                {
+                  "term": "der Wind, -e",
+                  "meaning": "vento"
+                },
+                {
+                  "term": "das Gewitter, -",
+                  "meaning": "trovoada"
+                },
+                {
+                  "term": "sonnig",
+                  "meaning": "ensolarado"
+                },
+                {
+                  "term": "bewölkt",
+                  "meaning": "nublado"
+                },
+                {
+                  "term": "die Jacke, -n",
+                  "meaning": "jaqueta"
+                }
+              ]
+            },
+            {
+              "type": "review",
+              "newCards": true
+            }
+          ]
+        },
+        {
+          "id": "noite",
+          "when": "Bloco focado 2, noite",
+          "minutes": 30,
+          "title": "Nicos Weg A2, episódios 66 a 69 + fala de 5 min + conversa de 10 min com a AI",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> o que você aprendeu de manhã: escreva a regra e 3 frases."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Nicos Weg A2: episódios 66 a 69, com os exercícios (12 min)",
+                  "url": "https://learngerman.dw.com/en/nicos-weg/c-36519797"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>5 min falando sozinho:</b> reconte os três dias nos Alpes, um dia por minuto, no papel do Felix (<i>Ich bin krank geworden…</i>)."
+            },
+            {
+              "type": "prompt",
+              "title": "Conversa de 10 min por voz",
+              "text": "Converse comigo por voz em alemão, nível A2, por 10 minutos, devagar. Tema: viagens (a última viagem, o que deu errado, praia ou montanha, avião ou trem, e a viagem que quero fazer). Faça uma pergunta de cada vez e espere a minha resposta. Se eu travar, dê a palavra em alemão e continue. No fim, em português, diga 3 coisas que eu acertei e 3 correções com a regra em uma linha."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-25",
+      "label": "Qui",
+      "title": "Quinta, 25 de fevereiro",
+      "focus": "Revisão do mês: dativo, preposições e Perfekt",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "cafe",
+          "when": "Café",
+          "minutes": 5,
+          "title": "Revisão: cartões do dia",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Só as revisões de hoje. As palavras novas ficam para o intervalo entre séries."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        },
+        {
+          "id": "manha",
+          "when": "Bloco focado 1, manhã",
+          "minutes": 25,
+          "title": "Revisão do mês: dativo, preposições e Perfekt",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> o relato dos Alpes em 5 frases, com sein e haben."
+            },
+            {
+              "type": "text",
+              "html": "Revisão do mês em três blocos. Antes de cada resposta, diga em voz alta <b>qual é a regra</b>."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "<b>dativo</b>",
+                  "quem recebe; helfen, gefallen, gehören; mir, dir, ihm, ihr"
+                ],
+                [
+                  "<b>sempre dativo</b>",
+                  "aus, bei, mit, nach, seit, von, zu"
+                ],
+                [
+                  "<b>sempre acusativo</b>",
+                  "durch, für, gegen, ohne, um"
+                ],
+                [
+                  "<b>Perfekt com sein</b>",
+                  "movimento, mudança de estado, sein, bleiben, passieren"
+                ],
+                [
+                  "<b>Perfekt com haben</b>",
+                  "todo o resto"
+                ]
+              ]
+            },
+            {
+              "type": "fill",
+              "id": "de08-4a",
+              "items": [
+                {
+                  "prompt": "Ich danke ___ für die Hilfe. (Sie)",
+                  "answers": [
+                    "Ihnen"
+                  ]
+                },
+                {
+                  "prompt": "Gefällt ___ das Hotel? (du)",
+                  "answers": [
+                    "dir"
+                  ]
+                },
+                {
+                  "prompt": "Wir helfen ___ Touristen. (os, plural)",
+                  "answers": [
+                    "den"
+                  ]
+                },
+                {
+                  "prompt": "Er zeigt ___ Frau den Weg. (a)",
+                  "answers": [
+                    "der"
+                  ]
+                },
+                {
+                  "prompt": "Ich schicke ___ eine Postkarte. (er)",
+                  "answers": [
+                    "ihm"
+                  ]
+                },
+                {
+                  "prompt": "Ich fahre ___ dem Taxi.",
+                  "answers": [
+                    "mit"
+                  ]
+                },
+                {
+                  "prompt": "Wir fliegen ___ Spanien.",
+                  "answers": [
+                    "nach"
+                  ]
+                },
+                {
+                  "prompt": "Er kommt gerade ___ Hotel. (von + dem)",
+                  "answers": [
+                    "vom"
+                  ]
+                },
+                {
+                  "prompt": "Das Ticket ist für ___. (sie, ela)",
+                  "answers": [
+                    "sie"
+                  ]
+                },
+                {
+                  "prompt": "Wir reisen ohne ___ Kinder. (as)",
+                  "answers": [
+                    "die"
+                  ]
+                },
+                {
+                  "prompt": "Der Zug fährt durch ___ Wald. (a floresta)",
+                  "answers": [
+                    "den"
+                  ]
+                },
+                {
+                  "prompt": "Seit ___ Woche regnet es. (uma)",
+                  "answers": [
+                    "einer"
+                  ]
+                },
+                {
+                  "prompt": "Ich ___ gestern früh eingeschlafen.",
+                  "answers": [
+                    "bin"
+                  ]
+                },
+                {
+                  "prompt": "Er ___ die Rechnung bezahlt.",
+                  "answers": [
+                    "hat"
+                  ]
+                },
+                {
+                  "prompt": "Wir sind um neun Uhr ___. (ankommen)",
+                  "answers": [
+                    "angekommen"
+                  ]
+                },
+                {
+                  "prompt": "Hast du das Zimmer schon ___? (buchen)",
+                  "answers": [
+                    "gebucht"
+                  ]
+                },
+                {
+                  "prompt": "Passe para o Perfekt: Sie fährt mit dem Bus. (ela)",
+                  "answers": [
+                    "Sie ist mit dem Bus gefahren"
+                  ]
+                },
+                {
+                  "prompt": "Passe para o Perfekt: Ich verstehe die Durchsage nicht.",
+                  "answers": [
+                    "Ich habe die Durchsage nicht verstanden"
+                  ]
+                },
+                {
+                  "prompt": "Corrija: Ich bin mit mein Freund gereist.",
+                  "answers": [
+                    "Ich bin mit meinem Freund gereist"
+                  ]
+                },
+                {
+                  "prompt": "Corrija: Wir haben zum Strand gegangen.",
+                  "answers": [
+                    "Wir sind zum Strand gegangen"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Feche o ciclo:</b> toque em Refazer e acerte os que errou. Depois crie um cartão para cada erro que se repetiu."
+            },
+            {
+              "type": "addcards",
+              "hint": "Frente: a frase com lacuna. Verso: a resposta e a regra em 3 palavras."
+            }
+          ]
+        },
+        {
+          "id": "desloc",
+          "when": "Deslocamento e cardio",
+          "minutes": 30,
+          "title": "Áudio do dia: Im Zug",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Dia ativo:</b> você é o passageiro. Pause depois de cada fala do fiscal e responda antes dele."
+            },
+            {
+              "type": "audio",
+              "text": "Guten Tag, die Fahrscheine bitte! — Einen Moment. Hier, bitte. — Danke. Sie fahren nach Dresden? Dann müssen Sie in Leipzig umsteigen. — Ja, ich weiß. Bekomme ich meinen Anschluss noch? Wir haben zwanzig Minuten Verspätung. — Leider nicht. Der Zug nach Dresden ist schon weg. Aber der nächste fährt um siebzehn Uhr zehn von Gleis neun. — Muss ich dafür ein neues Ticket kaufen? — Nein, Ihr Ticket ist gültig. — Und meine Reservierung? — Die ist leider nur für den ersten Zug. — Schade. Gibt es im Zug etwas zu essen? — Ja, der Speisewagen ist in der Mitte.",
+              "translation": "Bom dia, as passagens, por favor! — Um momento. Aqui está. — Obrigado. O senhor vai para Dresden? Então tem que trocar em Leipzig. — Sim, eu sei. Ainda pego a minha conexão? Estamos com vinte minutos de atraso. — Infelizmente não. O trem para Dresden já saiu. Mas o próximo parte às 17h10 da plataforma nove. — Preciso comprar outra passagem para isso? — Não, a sua passagem vale. — E a minha reserva? — Essa, infelizmente, é só para o primeiro trem. — Que pena. Há algo para comer no trem? — Sim, o vagão-restaurante fica no meio."
+            }
+          ]
+        },
+        {
+          "id": "series",
+          "when": "Entre séries",
+          "minutes": 10,
+          "title": "Palavras novas",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Passe pelos cartões uma vez, ouvindo cada palavra. Depois comece a revisão: as 15 entram no seu baralho e voltam nos dias certos."
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "der Wagen, -",
+                  "meaning": "vagão; carro"
+                },
+                {
+                  "term": "der Speisewagen, -",
+                  "meaning": "vagão-restaurante"
+                },
+                {
+                  "term": "der Fensterplatz, Fensterplätze",
+                  "meaning": "lugar na janela"
+                },
+                {
+                  "term": "der Schaffner, - / die Schaffnerin, -nen",
+                  "meaning": "fiscal de trem"
+                },
+                {
+                  "term": "der Fahrschein, -e",
+                  "meaning": "bilhete de transporte"
+                },
+                {
+                  "term": "die Reservierung, -en",
+                  "meaning": "reserva"
+                },
+                {
+                  "term": "die Verbindung, -en",
+                  "meaning": "conexão, ligação"
+                },
+                {
+                  "term": "die Strecke, -n",
+                  "meaning": "trajeto, trecho"
+                },
+                {
+                  "term": "der Bahnsteig, -e",
+                  "meaning": "plataforma"
+                },
+                {
+                  "term": "das Ziel, -e",
+                  "meaning": "destino; objetivo"
+                },
+                {
+                  "term": "die Auskunft, Auskünfte",
+                  "meaning": "informação (balcão)"
+                },
+                {
+                  "term": "die Ermäßigung, -en",
+                  "meaning": "desconto (tarifa)"
+                },
+                {
+                  "term": "gültig",
+                  "meaning": "válido"
+                },
+                {
+                  "term": "schade",
+                  "meaning": "que pena"
+                },
+                {
+                  "term": "einfache Fahrt",
+                  "meaning": "só ida"
+                }
+              ]
+            },
+            {
+              "type": "review",
+              "newCards": true
+            }
+          ]
+        },
+        {
+          "id": "noite",
+          "when": "Bloco focado 2, noite",
+          "minutes": 20,
+          "title": "Nicos Weg A2, episódios 70 a 73 + fala de 5 min",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> o que você aprendeu de manhã: escreva a regra e 3 frases."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Nicos Weg A2: episódios 70 a 73, com os exercícios (12 min)",
+                  "url": "https://learngerman.dw.com/en/nicos-weg/c-36519797"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>5 min de fala, gravada (gravação da semana):</b> fevereiro em revista: o que você fez, aonde foi, com quem falou alemão, o que aprendeu. É também treino para o mini-teste de sábado."
+            },
+            {
+              "type": "text",
+              "html": "Transcreva sem corrigir nada e guarde: a correção é no fim de semana."
+            },
+            {
+              "type": "write",
+              "id": "de08-4w",
+              "minWords": 40,
+              "placeholder": "",
+              "detect": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-26",
+      "label": "Sex",
+      "title": "Sexta, 26 de fevereiro",
+      "focus": "Leve: só revisão de cartões",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "cafe",
+          "when": "Café",
+          "minutes": 5,
+          "title": "Revisão: cartões do dia",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Só as revisões de hoje. As palavras novas ficam para o intervalo entre séries."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        },
+        {
+          "id": "manha",
+          "when": "Bloco focado 1, manhã",
+          "minutes": 25,
+          "title": "Leve: só revisão de cartões",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Hoje é leve, porque amanhã é dia de mini-teste. Faça a revisão de cartões até zerar ou até dar 15 minutos."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            },
+            {
+              "type": "text",
+              "html": "Se sobrar tempo, um aquecimento curto:"
+            },
+            {
+              "type": "fill",
+              "id": "de08-5a",
+              "items": [
+                {
+                  "prompt": "Ich ___ gestern spät nach Hause gekommen.",
+                  "answers": [
+                    "bin"
+                  ]
+                },
+                {
+                  "prompt": "Kannst du ___ helfen? (wir)",
+                  "answers": [
+                    "uns"
+                  ]
+                },
+                {
+                  "prompt": "Wir gehen heute ___ Zahnarzt. (zu + dem)",
+                  "answers": [
+                    "zum"
+                  ]
+                },
+                {
+                  "prompt": "Er hat uns eine Geschichte ___. (erzählen)",
+                  "answers": [
+                    "erzählt"
+                  ]
+                },
+                {
+                  "prompt": "Das ist ein Geschenk für ___ Mann. (meu)",
+                  "answers": [
+                    "meinen"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "desloc",
+          "when": "Deslocamento e cardio",
+          "minutes": 30,
+          "title": "Áudio do dia: Reouvir episódios do mês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Sem texto novo hoje. Reouça os três áudios do mês de que você menos gostou: costumam ser os mais difíceis."
+            },
+            {
+              "type": "text",
+              "html": "Ouça sem ler, uma vez cada, como na prova."
+            }
+          ]
+        },
+        {
+          "id": "series",
+          "when": "Entre séries",
+          "minutes": 10,
+          "title": "Palavras novas",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Passe pelos cartões uma vez, ouvindo cada palavra. Depois comece a revisão: as 15 entram no seu baralho e voltam nos dias certos."
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "die Welt, -en",
+                  "meaning": "mundo"
+                },
+                {
+                  "term": "die Heimat",
+                  "meaning": "terra natal"
+                },
+                {
+                  "term": "das Heimweh",
+                  "meaning": "saudade de casa"
+                },
+                {
+                  "term": "die Erfahrung, -en",
+                  "meaning": "experiência"
+                },
+                {
+                  "term": "die Erinnerung, -en",
+                  "meaning": "lembrança"
+                },
+                {
+                  "term": "das Erlebnis, -se",
+                  "meaning": "vivência marcante"
+                },
+                {
+                  "term": "das Reiseziel, -e",
+                  "meaning": "destino de viagem"
+                },
+                {
+                  "term": "der Hinflug, Hinflüge",
+                  "meaning": "voo de ida"
+                },
+                {
+                  "term": "der Rückflug, Rückflüge",
+                  "meaning": "voo de volta"
+                },
+                {
+                  "term": "zum ersten Mal",
+                  "meaning": "pela primeira vez"
+                },
+                {
+                  "term": "allein",
+                  "meaning": "sozinho"
+                },
+                {
+                  "term": "gefährlich",
+                  "meaning": "perigoso"
+                },
+                {
+                  "term": "sicher",
+                  "meaning": "seguro; com certeza"
+                },
+                {
+                  "term": "der Frühling",
+                  "meaning": "primavera"
+                },
+                {
+                  "term": "der Sommer, -",
+                  "meaning": "verão"
+                }
+              ]
+            },
+            {
+              "type": "review",
+              "newCards": true
+            }
+          ]
+        },
+        {
+          "id": "noite",
+          "when": "Bloco focado 2, noite",
+          "minutes": 20,
+          "title": "Nicos Weg A2, episódios 74 a 76 + fala de 5 min",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>3 min sem olhar:</b> o que você aprendeu de manhã: escreva a regra e 3 frases."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Nicos Weg A2: episódios 74 a 76, com os exercícios (12 min)",
+                  "url": "https://learngerman.dw.com/en/nicos-weg/c-36519797"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>5 min falando sozinho:</b> 5 frases sobre você no Perfekt e 5 com dativo. Pouco, com calma: o descanso também conta."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-27",
+      "label": "Sáb",
+      "title": "Sábado, 27 de fevereiro",
+      "focus": "Mini-teste de fevereiro, nível A2",
+      "evaluation": true,
+      "blocks": [
+        {
+          "id": "mini",
+          "when": "Manhã",
+          "minutes": 90,
+          "title": "Mini-teste de fevereiro (4 habilidades, cronometrado)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Condições de prova: de manhã, sem dicionário e sem consulta. Nível A2. Só corrija a escrita e a fala depois de terminar tudo. O Modellsatz oficial fica guardado para o simulado de março: não abra ainda."
+            },
+            {
+              "type": "timer",
+              "id": "de08-8t",
+              "seconds": [
+                1200,
+                900,
+                1500,
+                600,
+                900
+              ]
+            },
+            {
+              "type": "text",
+              "html": "O cronômetro tem 5 rodadas: leitura 20 min, escuta 15, escrita 25, fala 10 e base 15."
+            },
+            {
+              "type": "heading",
+              "text": "1. Leitura (20 min)"
+            },
+            {
+              "type": "text",
+              "html": "<b>Texto 1: um artigo</b><br><b>Mit 70 Jahren um die Welt</b><br>Ingrid Maurer aus Kassel hat 40 Jahre in einer Bäckerei gearbeitet und fast nie Urlaub gemacht. Vor zwei Jahren hat sie aufgehört, ihre Wohnung vermietet und einen Rucksack gekauft. „Meine Kinder haben zuerst gelacht“, erzählt sie. „Dann haben sie mir beim Packen geholfen.“ Sie ist mit dem Zug bis nach Istanbul gefahren und später nach Indien geflogen. Dort ist sie krank geworden und zwei Wochen im Krankenhaus geblieben. Angst hat sie nicht gehabt: „Die Menschen sind sehr nett zu mir gewesen.“ In einem Dorf hat sie sogar in einer Bäckerei geholfen. Jetzt ist sie wieder in Kassel, aber nur bis Mai. Dann möchte sie mit ihrer Enkelin durch Portugal wandern."
+            },
+            {
+              "type": "choice",
+              "id": "de08-8l1",
+              "items": [
+                {
+                  "prompt": "Was hat Ingrid früher gemacht?",
+                  "options": [
+                    "Sie ist viel gereist.",
+                    "Sie hat in einer Bäckerei gearbeitet.",
+                    "Sie hat Wohnungen vermietet."
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Was haben ihre Kinder gemacht?",
+                  "options": [
+                    "Sie haben ihr geholfen.",
+                    "Sie sind mitgefahren.",
+                    "Sie haben geweint."
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Wie ist Ingrid nach Istanbul gekommen?",
+                  "options": [
+                    "Mit dem Flugzeug.",
+                    "Mit dem Zug.",
+                    "Zu Fuß."
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Warum ist sie im Krankenhaus gewesen?",
+                  "options": [
+                    "Sie hat dort gearbeitet.",
+                    "Sie hat jemanden besucht.",
+                    "Sie ist krank geworden."
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "Was macht sie im Mai?",
+                  "options": [
+                    "Sie bleibt in Kassel.",
+                    "Sie reist mit ihrer Enkelin.",
+                    "Sie arbeitet wieder."
+                  ],
+                  "answer": 1,
+                  "audio": null
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Texto 2: um e-mail</b><br>Liebe Frau Santos,<br>Sie haben bei uns vom 12. bis 15. März ein Doppelzimmer gebucht. Leider ist im Zimmer das Bad kaputt. Wir können Ihnen aber zwei Einzelzimmer zum gleichen Preis geben oder ein Doppelzimmer in unserem Haus am Hafen. Von dort sind Sie in zehn Minuten mit der Straßenbahn im Zentrum. Das Frühstück ist in beiden Hotels inklusive. Bitte antworten Sie uns bis Freitag. Sie möchten lieber stornieren? Auch das ist bis Freitag kostenlos.<br>Mit freundlichen Grüßen<br>Hotel Seeblick"
+            },
+            {
+              "type": "choice",
+              "id": "de08-8l2",
+              "items": [
+                {
+                  "prompt": "Was ist das Problem?",
+                  "options": [
+                    "Das Hotel ist geschlossen.",
+                    "Im Zimmer funktioniert das Bad nicht.",
+                    "Der Preis ist falsch."
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Was kosten die zwei Einzelzimmer?",
+                  "options": [
+                    "Mehr als das Doppelzimmer.",
+                    "So viel wie das Doppelzimmer.",
+                    "Weniger."
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "Wo liegt das andere Haus?",
+                  "options": [
+                    "Am Hafen.",
+                    "Im Zentrum.",
+                    "Am Bahnhof."
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Was gilt für das Frühstück?",
+                  "options": [
+                    "Es kostet extra.",
+                    "Es gibt keins am Hafen.",
+                    "Es ist im Preis."
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "Bis wann kann Frau Santos kostenlos stornieren?",
+                  "options": [
+                    "Bis Freitag.",
+                    "Bis 12. März.",
+                    "Bis 15. März."
+                  ],
+                  "answer": 0,
+                  "audio": null
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "2. Escuta (15 min): cada áudio no máximo duas vezes"
+            },
+            {
+              "type": "choice",
+              "id": "de08-8h",
+              "items": [
+                {
+                  "prompt": "Um wie viel Uhr soll Herr Lopes am Flughafen sein?",
+                  "options": [
+                    "9:15",
+                    "9:40",
+                    "11:40"
+                  ],
+                  "answer": 1,
+                  "audio": "Hier ist das Reisebüro Sonnenschein. Herr Lopes, Ihr Flug am dritten März ist nicht mehr um neun Uhr fünfzehn, sondern um elf Uhr vierzig. Bitte seien Sie zwei Stunden früher am Flughafen."
+                },
+                {
+                  "prompt": "Was hat der Person nicht gefallen?",
+                  "options": [
+                    "Das Hotel.",
+                    "Das Essen.",
+                    "Das Wetter."
+                  ],
+                  "answer": 2,
+                  "audio": "Wie war dein Urlaub? — Das Hotel war schön, und das Essen war gut. Aber es hat jeden Tag geregnet!"
+                },
+                {
+                  "prompt": "Von welchem Gleis fährt der Zug?",
+                  "options": [
+                    "Gleis 7",
+                    "Gleis 12",
+                    "Gleis 1"
+                  ],
+                  "answer": 0,
+                  "audio": "Achtung, eine Durchsage: Der ICE nach Hamburg fährt heute von Gleis sieben, nicht von Gleis zwölf. Die Wagen der ersten Klasse halten vorne."
+                },
+                {
+                  "prompt": "Was soll die Person machen?",
+                  "options": [
+                    "Zum Arzt gehen.",
+                    "Zu Hause bleiben.",
+                    "Eis essen."
+                  ],
+                  "answer": 1,
+                  "audio": "Mir geht es seit gestern schlecht. Ich habe zu viel Eis gegessen, und jetzt habe ich Bauchschmerzen. — Dann trink einen Tee und bleib heute zu Hause!"
+                },
+                {
+                  "prompt": "Wo ist die Touristeninformation?",
+                  "options": [
+                    "Im Museum.",
+                    "Gegenüber vom Museum.",
+                    "In der Fußgängerzone, am Anfang."
+                  ],
+                  "answer": 1,
+                  "audio": "Entschuldigung, wo ist die Touristeninformation? — Gehen Sie durch die Fußgängerzone bis zum Brunnen. Dort sehen Sie sie, gegenüber vom Museum."
+                },
+                {
+                  "prompt": "Was hat die Person am Abend gemacht?",
+                  "options": [
+                    "Sie ist ins Kino gegangen.",
+                    "Sie ist schwimmen gegangen.",
+                    "Sie hat geschlafen."
+                  ],
+                  "answer": 2,
+                  "audio": "Was hast du am Samstag gemacht? — Zuerst habe ich die Wohnung geputzt, dann bin ich schwimmen gegangen. Am Abend wollte ich ins Kino, aber ich bin eingeschlafen."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "3. Escrita (25 min)"
+            },
+            {
+              "type": "text",
+              "html": "<b>Aufgabe:</b> Sie waren am Wochenende in einer anderen Stadt. Schreiben Sie einer Freundin eine E-Mail (30 bis 40 Wörter):<br>– Wohin sind Sie gefahren und wie?<br>– Was haben Sie dort gemacht?<br>– Laden Sie Ihre Freundin zu einer Reise ein."
+            },
+            {
+              "type": "write",
+              "id": "de08-8w",
+              "minWords": 30,
+              "placeholder": "",
+              "detect": false
+            },
+            {
+              "type": "prompt",
+              "title": "Nota da escrita",
+              "text": "Você é avaliador do Goethe-Zertifikat A2, Schreiben Teil 2. A tarefa era um e-mail de 30 a 40 palavras com três pontos: para onde e como viajei, o que fiz lá, convite para uma viagem. Avalie o cumprimento da tarefa e a língua e dê uma nota de 0 a 100. Depois liste os erros de gramática, um por linha, com a regra em português.\n\n[cole o texto aqui]"
+            },
+            {
+              "type": "heading",
+              "text": "4. Fala (10 min, gravada)"
+            },
+            {
+              "type": "text",
+              "html": "Grave no celular enquanto conversa com a IA."
+            },
+            {
+              "type": "prompt",
+              "title": "Prompt da fala",
+              "text": "Você é examinador do Goethe-Zertifikat A2, Sprechen Teil 2: a pessoa fala de si a partir de um cartão. Fale só alemão, por voz. O tema do cartão é: Was machen Sie in Ihrem Urlaub? Mit wem? Wohin? Wie lange? Was hat Ihnen besonders gefallen? Dê-me um minuto para pensar, ouça por dois minutos sem interromper e depois faça duas perguntas. Em seguida, repita com um segundo cartão: Was haben Sie am letzten Wochenende gemacht? No fim, em português, dê uma nota de 0 a 100 com a justificativa em três partes (conteúdo, gramática, pronúncia) e liste os 3 erros que mais atrapalham."
+            },
+            {
+              "type": "heading",
+              "text": "5. Base (15 min): 5 itens por estrutura"
+            },
+            {
+              "type": "text",
+              "html": "<b>Dativo: artigos e pronomes</b>"
+            },
+            {
+              "type": "fill",
+              "id": "de08-8b1",
+              "items": [
+                {
+                  "prompt": "Ich helfe ___ Nachbarin. (a)",
+                  "answers": [
+                    "der"
+                  ]
+                },
+                {
+                  "prompt": "Er schenkt ___ Vater ein Buch. (seu, dele)",
+                  "answers": [
+                    "seinem"
+                  ]
+                },
+                {
+                  "prompt": "Wie gefällt ___ die Stadt, Frau Lima?",
+                  "answers": [
+                    "Ihnen"
+                  ]
+                },
+                {
+                  "prompt": "Die Tasche gehört ___. (ich)",
+                  "answers": [
+                    "mir"
+                  ]
+                },
+                {
+                  "prompt": "Sie zeigt ___ Kindern den Zoo. (as)",
+                  "answers": [
+                    "den"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Preposições</b>"
+            },
+            {
+              "type": "fill",
+              "id": "de08-8b2",
+              "items": [
+                {
+                  "prompt": "Wir fahren mit ___ Auto ans Meer. (o carro)",
+                  "answers": [
+                    "dem"
+                  ]
+                },
+                {
+                  "prompt": "Ich gehe ___ Post. (zu + der)",
+                  "answers": [
+                    "zur"
+                  ]
+                },
+                {
+                  "prompt": "Er lernt ___ zwei Jahren Deutsch.",
+                  "answers": [
+                    "seit"
+                  ]
+                },
+                {
+                  "prompt": "Das Paket ist für ___ Chefin. (minha)",
+                  "answers": [
+                    "meine"
+                  ]
+                },
+                {
+                  "prompt": "Gehen Sie durch ___ Tunnel. (o)",
+                  "answers": [
+                    "den"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Perfekt com haben</b>"
+            },
+            {
+              "type": "fill",
+              "id": "de08-8b3",
+              "items": [
+                {
+                  "prompt": "Was hast du gestern ___? (machen)",
+                  "answers": [
+                    "gemacht"
+                  ]
+                },
+                {
+                  "prompt": "Ich habe das Ticket ___. (vergessen)",
+                  "answers": [
+                    "vergessen"
+                  ]
+                },
+                {
+                  "prompt": "Wir ___ drei Stunden gewartet.",
+                  "answers": [
+                    "haben"
+                  ]
+                },
+                {
+                  "prompt": "Er hat mich ___. (einladen)",
+                  "answers": [
+                    "eingeladen"
+                  ]
+                },
+                {
+                  "prompt": "Passe para o Perfekt: Ich nehme ein Taxi.",
+                  "answers": [
+                    "Ich habe ein Taxi genommen"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Perfekt com sein</b>"
+            },
+            {
+              "type": "fill",
+              "id": "de08-8b4",
+              "items": [
+                {
+                  "prompt": "Sie (ela) ___ nach Prag geflogen.",
+                  "answers": [
+                    "ist"
+                  ]
+                },
+                {
+                  "prompt": "Wann ___ ihr aufgestanden?",
+                  "answers": [
+                    "seid"
+                  ]
+                },
+                {
+                  "prompt": "Ich bin im Hotel ___. (bleiben)",
+                  "answers": [
+                    "geblieben"
+                  ]
+                },
+                {
+                  "prompt": "Der Bus ist nicht ___. (kommen)",
+                  "answers": [
+                    "gekommen"
+                  ]
+                },
+                {
+                  "prompt": "Passe para o Perfekt: Wir gehen zum Strand.",
+                  "answers": [
+                    "Wir sind zum Strand gegangen"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Estruturas de janeiro</b>"
+            },
+            {
+              "type": "fill",
+              "id": "de08-8b5",
+              "items": [
+                {
+                  "prompt": "Hier ___ man nicht schwimmen. (dürfen)",
+                  "answers": [
+                    "darf"
+                  ]
+                },
+                {
+                  "prompt": "Ich habe ___ Koffer. (nenhum)",
+                  "answers": [
+                    "keinen"
+                  ]
+                },
+                {
+                  "prompt": "du: ___ mir bitte! (helfen)",
+                  "answers": [
+                    "hilf"
+                  ]
+                },
+                {
+                  "prompt": "Wir steigen in Köln ___. (umsteigen)",
+                  "answers": [
+                    "um"
+                  ]
+                },
+                {
+                  "prompt": "Comece com \"Morgen\": ich / müssen / früh aufstehen",
+                  "answers": [
+                    "Morgen muss ich früh aufstehen"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-28",
+      "label": "Dom",
+      "title": "Domingo, 28 de fevereiro",
+      "focus": "Notas e retro do mês",
+      "evaluation": true,
+      "blocks": [
+        {
+          "id": "notas",
+          "when": "Manhã",
+          "minutes": 15,
+          "title": "Gravar as notas do mini-teste",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Transforme cada parte em nota de 0 a 100 e anote:"
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "<b>parte</b>",
+                  "<b>conta</b>"
+                ],
+                [
+                  "Leitura",
+                  "acertos ÷ 10 × 100"
+                ],
+                [
+                  "Escuta",
+                  "acertos ÷ 6 × 100"
+                ],
+                [
+                  "Escrita",
+                  "a nota de 0 a 100 da IA"
+                ],
+                [
+                  "Fala",
+                  "a nota de 0 a 100 da IA"
+                ],
+                [
+                  "Base",
+                  "acertos ÷ 25 × 100"
+                ]
+              ]
+            },
+            {
+              "type": "numbers",
+              "id": "de08-8n",
+              "fields": [
+                "Leitura (0 a 100)",
+                "Escuta (0 a 100)",
+                "Escrita (0 a 100)",
+                "Fala (0 a 100)",
+                "Base (0 a 100)"
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Mande as cinco notas aqui no projeto.</b> Elas entram no <b>notas.json</b>, que o Goals for Life lê: leitura, escuta, escrita e fala viram linhas do mini-teste de fevereiro, e a base vai na observação."
+            },
+            {
+              "type": "text",
+              "html": "<b>A escuta decide o vídeo de março:</b> com 80% ou mais, siga para o Nicos Weg B1. Abaixo disso, reouça o A2."
+            }
+          ]
+        },
+        {
+          "id": "retro",
+          "when": "Retro",
+          "minutes": 10,
+          "title": "Retro do mês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Abaixo de 60%</b> numa parte: ela vira o reforço das sextas das 2 semanas seguintes. <b>80% ou mais</b>: suba o nível do material dessa habilidade. <b>Entre 60% e 80%</b>: mantenha."
+            },
+            {
+              "type": "form",
+              "id": "de08-8r",
+              "fields": [
+                "A parte mais fraca",
+                "A segunda mais fraca",
+                "3 erros que se repetem",
+                "O que funcionou no mês",
+                "Uma coisa que muda no mês que vem"
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Mande também estas respostas, se quiser que eu ajuste as lições seguintes, que já estão prontas."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

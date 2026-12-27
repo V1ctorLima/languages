@@ -1,0 +1,1296 @@
+{
+  "language": "en",
+  "week": 6,
+  "title": "Substantivos precisos no lugar de thing e stuff",
+  "theme": "Tema: Problema e solução.",
+  "hours": "cerca de 5h",
+  "tts": "en-US",
+  "start": "2027-02-08",
+  "materials": [
+    {
+      "title": "3 artigos da seção Science & technology da The Economist",
+      "url": "https://www.economist.com/science-and-technology"
+    },
+    {
+      "title": "2 episódios de podcast: The Intelligence ou Hidden Brain",
+      "url": "https://www.economist.com/podcasts"
+    },
+    {
+      "title": "Sábado: um vídeo de engenharia ou ciência, com Language Reactor e YouGlish",
+      "url": "https://www.languagereactor.com/"
+    },
+    {
+      "title": "Banco de palavras: 18 itens novos na semana, na revisão do app",
+      "url": null
+    }
+  ],
+  "genericWords": [
+    "thing",
+    "things",
+    "stuff",
+    "something",
+    "problem",
+    "problems",
+    "very",
+    "really"
+  ],
+  "targetWords": [
+    "glitch",
+    "flaw",
+    "root cause",
+    "bottleneck",
+    "workaround",
+    "remedy",
+    "drawback",
+    "shortcoming",
+    "loophole",
+    "loopholing",
+    "trade-off",
+    "trade off",
+    "breakthrough",
+    "device",
+    "devicing",
+    "feature",
+    "featuring",
+    "component",
+    "outage",
+    "outaging",
+    "safeguard",
+    "constraint",
+    "contingency plan"
+  ],
+  "days": [
+    {
+      "date": "2027-02-08",
+      "label": "Seg",
+      "title": "Segunda, 8 de fevereiro",
+      "focus": "Coletar 15–20 itens do tema e entender cada um",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Coletar 15–20 itens do tema e entender cada um",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Thing, stuff, problem.</b> Quem ouve precisa adivinhar o resto. Um substantivo exato economiza uma frase inteira: <i>There's a thing that slows everything down</i> vira <i>There's a bottleneck</i>."
+            },
+            {
+              "type": "text",
+              "html": "São 18 trocas. Vire cada cartão e pense num caso real, no trabalho ou em casa."
+            },
+            {
+              "type": "heading",
+              "text": "Que tipo de problem?"
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "glitch",
+                  "meaning": "falha pequena e passageira"
+                },
+                {
+                  "term": "flaw",
+                  "meaning": "falha, defeito de origem"
+                },
+                {
+                  "term": "outage",
+                  "meaning": "queda (de energia, de serviço)"
+                },
+                {
+                  "term": "bottleneck",
+                  "meaning": "gargalo"
+                },
+                {
+                  "term": "root cause",
+                  "meaning": "causa raiz"
+                },
+                {
+                  "term": "drawback",
+                  "meaning": "desvantagem"
+                },
+                {
+                  "term": "shortcoming",
+                  "meaning": "limitação, ponto fraco"
+                },
+                {
+                  "term": "constraint",
+                  "meaning": "restrição, limitação"
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Que tipo de solution?"
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "workaround",
+                  "meaning": "solução provisória, contorno"
+                },
+                {
+                  "term": "remedy",
+                  "meaning": "remédio, solução"
+                },
+                {
+                  "term": "safeguard",
+                  "meaning": "salvaguarda, proteção"
+                },
+                {
+                  "term": "contingency plan",
+                  "meaning": "plano de contingência"
+                },
+                {
+                  "term": "breakthrough",
+                  "meaning": "avanço decisivo"
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Em vez de thing"
+            },
+            {
+              "type": "vocab",
+              "items": [
+                {
+                  "term": "device",
+                  "meaning": "aparelho, dispositivo"
+                },
+                {
+                  "term": "feature",
+                  "meaning": "recurso, característica"
+                },
+                {
+                  "term": "component",
+                  "meaning": "componente"
+                },
+                {
+                  "term": "trade-off",
+                  "meaning": "troca, o que se perde para ganhar"
+                },
+                {
+                  "term": "loophole",
+                  "meaning": "brecha (na lei, na regra)"
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "id": "en06-1m",
+              "items": [
+                {
+                  "prompt": "Everything waits for one person's signature. She is the ___.",
+                  "options": [
+                    "glitch",
+                    "bottleneck",
+                    "device"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "It isn't a real fix, just a ___ until the update arrives.",
+                  "options": [
+                    "breakthrough",
+                    "loophole",
+                    "workaround"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "The site was offline for two hours. It was the longest ___ this year.",
+                  "options": [
+                    "outage",
+                    "trade-off",
+                    "feature"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "He pays no tax, thanks to a ___ in the law.",
+                  "options": [
+                    "remedy",
+                    "loophole",
+                    "component"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "You get speed but lose accuracy. That's the ___.",
+                  "options": [
+                    "trade-off",
+                    "root cause",
+                    "safeguard"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "The screen flickered once and was fine again: just a ___.",
+                  "options": [
+                    "shortcoming",
+                    "constraint",
+                    "glitch"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "when": "Fim do dia",
+          "minutes": 20,
+          "title": "Artigo 1: Problema e solução",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Artigo 1 de 3: uma falha e a sua causa.</b> Leia inteiro sem parar. Só depois marque o que você entende mas não diria, e mande tudo num lote só para a IA. Responda de memória: o que falhou, qual foi a causa raiz e o que mudou depois."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Economist: Science and technology",
+                  "url": "https://www.economist.com/science-and-technology"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Extraia até 5 itens com o filtro “eu usaria isso para descrever um problema?”"
+            },
+            {
+              "type": "form",
+              "id": "en06-1x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-09",
+      "label": "Ter",
+      "title": "Terça, 9 de fevereiro",
+      "focus": "Registro, colocações e erro típico de quem fala português",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Registro, colocações e erro típico de quem fala português",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Registro:</b> dá para escrever num relatório ou só falar com um colega?"
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "<b>relatório e apresentação</b>",
+                  "root cause, shortcoming, constraint, safeguard, contingency plan, component, remedy"
+                ],
+                [
+                  "<b>neutro</b>",
+                  "flaw, drawback, outage, bottleneck, trade-off, breakthrough, device, feature, loophole"
+                ],
+                [
+                  "<b>mais informal</b>",
+                  "glitch, workaround"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<b>Colocações que andam juntas:</b> a technical <b>glitch</b> · a fatal <b>flaw</b> · a power <b>outage</b> · identify the <b>root cause</b> · a major <b>drawback</b> · budget <b>constraints</b> · find a <b>workaround</b> · put <b>safeguards</b> in place · make a <b>breakthrough</b> · close a <b>loophole</b> · a key <b>component</b> · a <b>trade-off between</b> X and Y"
+            },
+            {
+              "type": "text",
+              "html": "<b>Erros típicos de quem fala português</b> (o ✗ marca o erro):"
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "✗ a resource of the app (= função)",
+                  "a <b>feature</b> of the app (resource = recurso material, dinheiro, gente)"
+                ],
+                [
+                  "✗ informations, equipments",
+                  "<b>information, equipment</b> (sem plural)"
+                ],
+                [
+                  "✗ the solution of the problem",
+                  "the solution <b>to</b> the problem"
+                ],
+                [
+                  "✗ the cause for the delay",
+                  "the cause <b>of</b> the delay"
+                ],
+                [
+                  "✗ a trade-off of cost and quality",
+                  "a trade-off <b>between</b> cost and quality"
+                ],
+                [
+                  "✗ an electronic equipment",
+                  "an electronic <b>device</b> / a <b>piece of</b> equipment"
+                ]
+              ]
+            },
+            {
+              "type": "choice",
+              "id": "en06-2m",
+              "items": [
+                {
+                  "prompt": "We found the root cause ___ the crash.",
+                  "options": [
+                    "for",
+                    "to",
+                    "of"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "There is no simple solution ___ this problem.",
+                  "options": [
+                    "to",
+                    "of",
+                    "from"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "The app's best ___ is offline mode.",
+                  "options": [
+                    "resource",
+                    "feature",
+                    "constraint"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "There is a trade-off ___ cost and comfort.",
+                  "options": [
+                    "of",
+                    "between",
+                    "from"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                },
+                {
+                  "prompt": "We bought three new ___.",
+                  "options": [
+                    "equipments",
+                    "equipment",
+                    "devices"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "The team finally made a ___ after two years.",
+                  "options": [
+                    "breakthrough",
+                    "bottleneck",
+                    "drawback"
+                  ],
+                  "answer": 0,
+                  "audio": null
+                },
+                {
+                  "prompt": "Our main budget ___ is travel.",
+                  "options": [
+                    "device",
+                    "safeguard",
+                    "constraint"
+                  ],
+                  "answer": 2,
+                  "audio": null
+                },
+                {
+                  "prompt": "Relatório formal: \"The investigation identified a ___ in the procedure.\"",
+                  "options": [
+                    "glitchy thing",
+                    "shortcoming",
+                    "bad thing"
+                  ],
+                  "answer": 1,
+                  "audio": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pod",
+          "when": "Deslocamento",
+          "minutes": 20,
+          "title": "Podcast sem legenda (The Intelligence ou Hidden Brain)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Sem legenda e sem pausar. Anote 2 substantivos que alguém usa no lugar de problem."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Intelligence (The Economist: podcasts)",
+                  "url": "https://www.economist.com/podcasts"
+                },
+                {
+                  "title": "Hidden Brain",
+                  "url": "https://hiddenbrain.org/"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en06-2p",
+              "fields": [
+                "Expressão 1",
+                "Expressão 2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sha",
+          "when": "Quando sobrar",
+          "minutes": 10,
+          "title": "Shadowing",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Ouça uma vez. Depois fale junto com o áudio, imitando ritmo e entonação, 3 vezes."
+            },
+            {
+              "type": "audio",
+              "text": "At nine fifteen, the whole system went down. Our first thought was a power outage, but the lights were on. Then someone suggested a glitch in the new software. It took us four hours to find the root cause, and it was almost funny: a cleaner had unplugged a cable to charge a phone. The remedy cost two euros. It’s a sticker that says: please don’t.",
+              "translation": null
+            },
+            {
+              "type": "text",
+              "html": "Prefere áudio nativo? Use 1 min do podcast ou do vídeo da semana."
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-10",
+      "label": "Qua",
+      "title": "Quarta, 10 de fevereiro",
+      "focus": "2 frases suas com cada item",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "2 frases suas com cada item",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Escreva 2 frases com cada item, sobre problemas que você já viu acontecer. Em 10 minutos cabem uns 8 itens: comece pelos que você mais usaria. Os outros ficam para sexta."
+            },
+            {
+              "type": "text",
+              "html": "Uma frase boa diz a consequência: <i>The booking system has a flaw: it lets two people reserve the same room.</i>"
+            },
+            {
+              "type": "write",
+              "id": "en06-3w",
+              "minWords": 80,
+              "placeholder": "The main bottleneck in my team is…",
+              "detect": true
+            },
+            {
+              "type": "prompt",
+              "title": "Correção da naturalidade",
+              "text": "Sou B2 de inglês e quero chegar ao C1. Avalie a naturalidade destas frases (sobre problemas que você já viu acontecer): para cada uma, diga se um nativo diria assim, qual colocação soaria melhor e por quê, em uma linha. Não reescreva o texto inteiro.\n\n[cole as frases aqui]"
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "when": "Fim do dia",
+          "minutes": 20,
+          "title": "Artigo 2: Problema e solução",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Artigo 2 de 3: uma tecnologia nova.</b> Leia inteiro sem parar. Só depois marque o que você entende mas não diria, e mande tudo num lote só para a IA. Responda de memória: que problema ela resolve, qual é a limitação e o que ainda falta."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Economist: Science and technology",
+                  "url": "https://www.economist.com/science-and-technology"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Extraia até 5 itens com o filtro “eu usaria isso para descrever uma solução?”"
+            },
+            {
+              "type": "form",
+              "id": "en06-3x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-11",
+      "label": "Qui",
+      "title": "Quinta, 11 de fevereiro",
+      "focus": "Criar os seus cartões",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Criar os seus cartões",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Frente: o sentido em português. Verso: a <b>sua</b> frase de ontem, com lacuna no item novo. Nada entra no banco sem frase. Itens de sentido parecido não entram no mesmo dia, para não se confundirem."
+            },
+            {
+              "type": "text",
+              "html": "Exemplo: <b>Frente</b> “solução provisória” · <b>Verso</b> “The scanner is broken, so the w_______ is to take a photo.”"
+            },
+            {
+              "type": "addcards",
+              "hint": "Frente: sentido em português. Verso: a sua frase com lacuna."
+            }
+          ]
+        },
+        {
+          "id": "pod",
+          "when": "Deslocamento",
+          "minutes": 20,
+          "title": "Podcast sem legenda (The Intelligence ou Hidden Brain)",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Mesmo protocolo de terça: 2 expressões. Hoje, conte quantas vezes alguém diz thing: nativos também dizem, só que não o tempo todo."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Intelligence (The Economist: podcasts)",
+                  "url": "https://www.economist.com/podcasts"
+                },
+                {
+                  "title": "Hidden Brain",
+                  "url": "https://hiddenbrain.org/"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en06-4p",
+              "fields": [
+                "Expressão 1",
+                "Expressão 2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sha",
+          "when": "Quando sobrar",
+          "minutes": 10,
+          "title": "Shadowing",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Ouça uma vez. Depois fale junto com o áudio, imitando ritmo e entonação, 3 vezes."
+            },
+            {
+              "type": "audio",
+              "text": "Every design is a trade-off. Make a laptop thinner, and the battery shrinks. Make it tougher, and it gets heavier. Good engineers don’t hide this; they decide which drawback you’ll forgive. So when an advert claims that a device has no shortcomings, I get suspicious. Either they haven’t found the flaw, or they’re hoping that you won’t.",
+              "translation": null
+            },
+            {
+              "type": "text",
+              "html": "Prefere áudio nativo? Use 1 min do podcast ou do vídeo da semana."
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-12",
+      "label": "Sex",
+      "title": "Sexta, 12 de fevereiro",
+      "focus": "Revisão do banco",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "alm",
+          "when": "Almoço",
+          "minutes": 10,
+          "title": "Revisão do banco",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões primeiro. Depois diga em voz alta uma frase nova com cada cartão que você errou, e complete as que faltaram na quarta."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            },
+            {
+              "type": "fill",
+              "id": "en06-5a",
+              "items": [
+                {
+                  "prompt": "Restarting helps, but it doesn't fix the r___ cause.",
+                  "answers": [
+                    "root"
+                  ]
+                },
+                {
+                  "prompt": "The law includes s___ against abuse.",
+                  "answers": [
+                    "safeguards"
+                  ]
+                },
+                {
+                  "prompt": "The company used a legal l___ to avoid the tax.",
+                  "answers": [
+                    "loophole"
+                  ]
+                },
+                {
+                  "prompt": "A g___ in the app charged some users twice.",
+                  "answers": [
+                    "glitch"
+                  ]
+                },
+                {
+                  "prompt": "The storm caused a power o___ in three districts.",
+                  "answers": [
+                    "outage"
+                  ]
+                },
+                {
+                  "prompt": "What is our c___ plan if the supplier fails?",
+                  "answers": [
+                    "contingency"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "when": "Fim do dia",
+          "minutes": 20,
+          "title": "Artigo 3: Problema e solução",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Artigo 3 de 3: uma solução inesperada.</b> Leia inteiro sem parar. Só depois marque o que você entende mas não diria, e mande tudo num lote só para a IA. Responda de memória: qual era o problema, por que as soluções óbvias falharam e o que funcionou."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Economist: Science and technology",
+                  "url": "https://www.economist.com/science-and-technology"
+                },
+                {
+                  "title": "BBC Future",
+                  "url": "https://www.bbc.com/future"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Extraia até 5 itens com o filtro “eu usaria isso num relatório?”"
+            },
+            {
+              "type": "form",
+              "id": "en06-5x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sha",
+          "when": "Quando sobrar",
+          "minutes": 10,
+          "title": "Shadowing",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Ouça uma vez. Depois fale junto com o áudio, imitando ritmo e entonação, 3 vezes."
+            },
+            {
+              "type": "audio",
+              "text": "We had a contingency plan for everything. Rain? Tents. No power? Generators. The singer gets ill? A second singer. What we didn’t have was a safeguard against success. Three thousand people turned up instead of eight hundred, and the single entrance became a bottleneck. We found a workaround: we took down the fence. Best decision of the night.",
+              "translation": null
+            },
+            {
+              "type": "text",
+              "html": "Prefere áudio nativo? Use 1 min do podcast ou do vídeo da semana."
+            }
+          ]
+        },
+        {
+          "id": "ank",
+          "when": "Antes de dormir",
+          "minutes": 5,
+          "title": "Revisão do banco de inglês",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Revisões do seu banco de inglês."
+            },
+            {
+              "type": "review",
+              "newCards": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-13",
+      "label": "Sáb",
+      "title": "Sábado, 13 de fevereiro",
+      "focus": "Vídeo, conversa com 8 itens e texto de 250 palavras",
+      "evaluation": false,
+      "blocks": [
+        {
+          "id": "vid",
+          "when": "Bloco de 1h",
+          "minutes": 20,
+          "title": "Sessão de vídeo: um vídeo de engenharia ou ciência",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Escolha um vídeo de engenharia ou ciência, de 10 a 15 min, sobre um acidente, uma falha ou um projeto difícil. Teste: se você entende 60 a 80% dos 2 primeiros minutos sem legenda, é o nível certo. Assista primeiro sem legenda; depois com o Language Reactor, pausando no que não entendeu. Cada item novo vai para o YouGlish, para ouvir 3 nativos usando."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Language Reactor",
+                  "url": "https://www.languagereactor.com/"
+                },
+                {
+                  "title": "YouGlish",
+                  "url": "https://youglish.com/"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en06-6v",
+              "fields": [
+                "Item novo 1",
+                "Item novo 2",
+                "Item novo 3",
+                "Item novo 4"
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Feche com uma frase sua por item:"
+            },
+            {
+              "type": "write",
+              "id": "en06-6s",
+              "minWords": 20,
+              "placeholder": "",
+              "detect": true
+            }
+          ]
+        },
+        {
+          "id": "conv",
+          "when": "Bloco de 1h",
+          "minutes": 20,
+          "title": "Conversa por voz: descrever um problema e a solução, com 8 itens",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Escolha um problema real que você ajudou a resolver e os 8 itens obrigatórios. Deixe a lista à vista."
+            },
+            {
+              "type": "form",
+              "id": "en06-6i",
+              "fields": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5",
+                "6",
+                "7",
+                "8"
+              ]
+            },
+            {
+              "type": "prompt",
+              "title": "Prompt da conversa",
+              "text": "Vamos conversar em inglês por 10 minutos. Você é um consultor externo que investiga um problema da minha equipe. Pergunte o que aconteceu, qual foi a causa raiz, que soluções tentamos, o que cada uma custou e como evitar que se repita. Se eu disser 'thing' ou 'stuff', interrompa e pergunte 'what exactly?'. Sugira uma solução ruim e me deixe explicar por que ela não serve. Eu preciso usar estes 8 itens: [cole os 8]. No fim, diga quais eu usei corretamente, quais soaram artificiais e quantas vezes eu disse palavras genéricas (thing, stuff, something, problem, very e really)."
+            },
+            {
+              "type": "numbers",
+              "id": "en06-6n",
+              "fields": [
+                "Itens usados corretamente (de 8)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "txt",
+          "when": "Bloco de 1h",
+          "minutes": 20,
+          "title": "Texto de 250 palavras: relatório curto de um incidente",
+          "parts": [
+            {
+              "type": "text",
+              "html": "<b>Relatório curto de um incidente:</b> uma falha no trabalho, em casa ou num evento, de verdade ou inventada. Escreva sem IA. A página marca os itens da semana que você usou e as palavras genéricas que ainda aparecem."
+            },
+            {
+              "type": "text",
+              "html": "<b>Estrutura:</b> 1. resumo: o que houve, quando e quem foi afetado · 2. a causa raiz · 3. o que foi feito na hora · 4. como evitar que se repita. Tom neutro, sem culpar ninguém."
+            },
+            {
+              "type": "write",
+              "id": "en06-6w",
+              "minWords": 250,
+              "placeholder": "On Tuesday 9 February, an outage affected…",
+              "detect": true
+            },
+            {
+              "type": "prompt",
+              "title": "Correção com a rubrica",
+              "text": "Corrija este texto em inglês: relatório curto de incidente, cerca de 250 palavras (meu nível: B2, meta C1). Dê nota de 0 a 5 em conteúdo, adequação ao gênero, organização e língua. Depois liste: erros de gramática, colocações pouco naturais e cada palavra genérica que poderia ser mais precisa. Uma linha por item; não reescreva o texto inteiro.\n\n[cole o texto aqui]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-14",
+      "label": "Dom",
+      "title": "Domingo, 14 de fevereiro",
+      "focus": "Leitura longa e check semanal",
+      "evaluation": true,
+      "blocks": [
+        {
+          "id": "long",
+          "when": "Leitura longa",
+          "minutes": 40,
+          "title": "Artigo longo e coleta de palavras",
+          "parts": [
+            {
+              "type": "text",
+              "html": "Uma reportagem longa sobre um acidente, uma falha ou uma descoberta. Leia inteiro antes de marcar. Colete até 5 itens."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "The Economist: Science and technology",
+                  "url": "https://www.economist.com/science-and-technology"
+                },
+                {
+                  "title": "Aeon",
+                  "url": "https://aeon.co/essays"
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "id": "en06-7x",
+              "fields": [
+                "Item 1 (com a frase do texto)",
+                "Item 2",
+                "Item 3",
+                "Item 4",
+                "Item 5"
+              ]
+            },
+            {
+              "type": "text",
+              "html": "Sem olhar, resuma o texto em 3 frases:"
+            },
+            {
+              "type": "write",
+              "id": "en06-7y",
+              "minWords": 40,
+              "placeholder": "The author argues that…",
+              "detect": true
+            }
+          ]
+        },
+        {
+          "id": "check",
+          "when": "Check semanal",
+          "minutes": 20,
+          "title": "Check da semana 6 (20 min, sem consulta)",
+          "parts": [
+            {
+              "type": "timer",
+              "id": "en06-7t",
+              "seconds": [
+                1200
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Uso: 15 itens da semana (6 min). Complete a frase."
+            },
+            {
+              "type": "fill",
+              "id": "en06-7g",
+              "items": [
+                {
+                  "prompt": "A second signature is a simple s___ against fraud.",
+                  "answers": [
+                    "safeguard"
+                  ]
+                },
+                {
+                  "prompt": "It's a small d___ that measures air quality.",
+                  "answers": [
+                    "device"
+                  ]
+                },
+                {
+                  "prompt": "After years of failure, the team made a b___.",
+                  "answers": [
+                    "breakthrough"
+                  ]
+                },
+                {
+                  "prompt": "The update adds a new f___: automatic translation.",
+                  "answers": [
+                    "feature"
+                  ]
+                },
+                {
+                  "prompt": "It was just a technical g___, fixed within minutes.",
+                  "answers": [
+                    "glitch"
+                  ]
+                },
+                {
+                  "prompt": "We couldn't open the file, but Leo found a w___.",
+                  "answers": [
+                    "workaround"
+                  ]
+                },
+                {
+                  "prompt": "For all its s___, the system still works.",
+                  "answers": [
+                    "shortcomings"
+                  ]
+                },
+                {
+                  "prompt": "The bridge is a b___, so traffic builds up every morning.",
+                  "answers": [
+                    "bottleneck"
+                  ]
+                },
+                {
+                  "prompt": "Electric vans are cheap to run; the d___ is the short range.",
+                  "answers": [
+                    "drawback"
+                  ]
+                },
+                {
+                  "prompt": "Lawmakers have finally closed the l___.",
+                  "answers": [
+                    "loophole"
+                  ]
+                },
+                {
+                  "prompt": "His plan has one obvious f___: there is no budget.",
+                  "answers": [
+                    "flaw"
+                  ]
+                },
+                {
+                  "prompt": "Time is the main c___: we only have a week.",
+                  "answers": [
+                    "constraint"
+                  ]
+                },
+                {
+                  "prompt": "Our website was down for an hour because of an o___.",
+                  "answers": [
+                    "outage"
+                  ]
+                },
+                {
+                  "prompt": "The simplest r___ is often a good night's sleep.",
+                  "answers": [
+                    "remedy"
+                  ]
+                },
+                {
+                  "prompt": "We still don't know the root c___ of the failure.",
+                  "answers": [
+                    "cause"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Revisão espaçada: 5 itens de semanas antigas (2 min)"
+            },
+            {
+              "type": "fill",
+              "id": "en06-7s",
+              "items": [
+                {
+                  "prompt": "A tunnel would be ideal, but it isn't financially f___.",
+                  "answers": [
+                    "feasible"
+                  ]
+                },
+                {
+                  "prompt": "Airport sandwiches are always o___.",
+                  "answers": [
+                    "overpriced"
+                  ]
+                },
+                {
+                  "prompt": "The researchers g___ samples from forty rivers last summer.",
+                  "answers": [
+                    "gathered"
+                  ]
+                },
+                {
+                  "prompt": "Flights have become more a___ since the new airline arrived.",
+                  "answers": [
+                    "affordable"
+                  ]
+                },
+                {
+                  "prompt": "It's hard to stay ___ of everything when you manage five projects. (2 palavras)",
+                  "answers": [
+                    "on top"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Conversa de 3 min com a IA (5 min)"
+            },
+            {
+              "type": "text",
+              "html": "Use a voz. Peça a nota logo depois e anote de 0 a 5 em cada critério."
+            },
+            {
+              "type": "prompt",
+              "title": "Prompt da conversa avaliada",
+              "text": "Você é examinador do Cambridge C1 Advanced, parte Speaking. Converse comigo em inglês por 3 minutos sobre problemas do dia a dia, no trabalho e na cidade, e as suas soluções. Uma pergunta de cada vez, com pelo menos uma que me peça para comparar e outra que me peça para especular. No fim, dê nota de 0 a 5 em: gramática, vocabulário, discurso, pronúncia e interação, com uma linha de justificativa e um exemplo meu para cada uma. Se não conseguir avaliar a pronúncia pelo áudio, diga isso em vez de dar nota."
+            },
+            {
+              "type": "timer",
+              "id": "en06-7f",
+              "seconds": [
+                180
+              ]
+            },
+            {
+              "type": "numbers",
+              "id": "en06-7n",
+              "fields": [
+                "Gramática (0 a 5)",
+                "Vocabulário (0 a 5)",
+                "Discurso (0 a 5)",
+                "Pronúncia (0 a 5)",
+                "Interação (0 a 5)"
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Escuta: 3 min de podcast real (6 min)"
+            },
+            {
+              "type": "text",
+              "html": "Escolha um episódio que você ainda não ouviu e que tenha <b>transcrição</b>. Antes de ouvir, copie <b>sem ler</b> o trecho de 3 minutos e peça as perguntas. Ouça duas vezes, no máximo, e só então responda."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "title": "Hidden Brain",
+                  "url": "https://hiddenbrain.org/"
+                },
+                {
+                  "title": "NPR: podcasts com transcrição",
+                  "url": "https://www.npr.org/podcasts/"
+                }
+              ]
+            },
+            {
+              "type": "prompt",
+              "title": "Gerar as 5 perguntas",
+              "text": "Esta é a transcrição de um trecho de 3 minutos de podcast. Escreva 5 perguntas de compreensão em inglês no estilo do Cambridge C1 Listening, com 3 opções cada: uma sobre a ideia principal, duas sobre detalhes, uma sobre a opinião de quem fala e uma sobre o sentido de uma expressão. Não mostre o gabarito nem cite a transcrição. Espere as minhas respostas e só então corrija, com a frase que prova cada uma.\n\n[cole a transcrição aqui, sem ler]"
+            },
+            {
+              "type": "form",
+              "id": "en06-7l",
+              "fields": [
+                "Resposta 1",
+                "Resposta 2",
+                "Resposta 3",
+                "Resposta 4",
+                "Resposta 5"
+              ]
+            },
+            {
+              "type": "numbers",
+              "id": "en06-7ln",
+              "fields": [
+                "Escuta: acertos (de 5)"
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Palavras genéricas no texto de sábado"
+            },
+            {
+              "type": "wordstats",
+              "source": "en06-6w"
+            },
+            {
+              "type": "summary",
+              "groups": [
+                {
+                  "label": "Uso do vocabulário",
+                  "ids": [
+                    "en06-7g",
+                    "en06-7s"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
