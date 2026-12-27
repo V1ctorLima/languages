@@ -1,0 +1,237 @@
+{
+ "id": "de-a2-semana08-viagem",
+ "language": "de",
+ "title": "Semana 8: transporte e viagem",
+ "description": "Viagem e particípios com sein, para fechar o Perfekt.",
+ "direction": "recognize",
+ "cards": [
+  {
+   "front": "fahren, ist gefahren",
+   "back": "ir (de veículo), foi",
+   "example": "Wir sind mit dem Zug nach Wien gefahren.",
+   "exampleTranslation": "Fomos de trem para Viena."
+  },
+  {
+   "front": "fliegen, ist geflogen",
+   "back": "voar, voou",
+   "example": "Bist du schon einmal nach Brasilien geflogen?",
+   "exampleTranslation": "Você já voou para o Brasil?"
+  },
+  {
+   "front": "gehen, ist gegangen",
+   "back": "ir (a pé), foi",
+   "example": "Ich bin früh ins Bett gegangen.",
+   "exampleTranslation": "Fui cedo para a cama."
+  },
+  {
+   "front": "kommen, ist gekommen",
+   "back": "vir, veio",
+   "example": "Der Zug ist pünktlich gekommen.",
+   "exampleTranslation": "O trem chegou na hora."
+  },
+  {
+   "front": "ankommen, ist angekommen",
+   "back": "chegar, chegou",
+   "example": "Wir sind um Mitternacht angekommen.",
+   "exampleTranslation": "Chegamos à meia-noite."
+  },
+  {
+   "front": "abfahren, ist abgefahren",
+   "back": "partir, partiu",
+   "example": "Der Bus ist schon abgefahren.",
+   "exampleTranslation": "O ônibus já partiu."
+  },
+  {
+   "front": "abfliegen, ist abgeflogen",
+   "back": "decolar, decolou",
+   "example": "Das Flugzeug ist mit Verspätung abgeflogen.",
+   "exampleTranslation": "O avião decolou com atraso."
+  },
+  {
+   "front": "landen, ist gelandet",
+   "back": "pousar, pousou",
+   "example": "Wir sind gerade in Berlin gelandet.",
+   "exampleTranslation": "Acabamos de pousar em Berlim."
+  },
+  {
+   "front": "bleiben, ist geblieben",
+   "back": "ficar, ficou",
+   "example": "Sie ist drei Tage in Rom geblieben.",
+   "exampleTranslation": "Ela ficou três dias em Roma."
+  },
+  {
+   "front": "passieren, ist passiert",
+   "back": "acontecer, aconteceu",
+   "example": "Was ist denn passiert?",
+   "exampleTranslation": "O que aconteceu?"
+  },
+  {
+   "front": "sein, ist gewesen",
+   "back": "ser/estar, foi/esteve",
+   "example": "Ich bin noch nie in Hamburg gewesen.",
+   "exampleTranslation": "Nunca estive em Hamburgo."
+  },
+  {
+   "front": "laufen, ist gelaufen",
+   "back": "correr, andar; andou",
+   "example": "Wir sind durch die ganze Stadt gelaufen.",
+   "exampleTranslation": "Andamos pela cidade inteira."
+  },
+  {
+   "front": "schwimmen, ist geschwommen",
+   "back": "nadar, nadou",
+   "example": "Er ist im Meer geschwommen.",
+   "exampleTranslation": "Ele nadou no mar."
+  },
+  {
+   "front": "aufstehen, ist aufgestanden",
+   "back": "levantar-se, levantou-se",
+   "example": "Heute bin ich um fünf Uhr aufgestanden.",
+   "exampleTranslation": "Hoje me levantei às cinco."
+  },
+  {
+   "front": "einschlafen, ist eingeschlafen",
+   "back": "adormecer, adormeceu",
+   "example": "Im Bus ist sie sofort eingeschlafen.",
+   "exampleTranslation": "No ônibus ela adormeceu na hora."
+  },
+  {
+   "front": "umziehen, ist umgezogen",
+   "back": "mudar-se, mudou-se",
+   "example": "Letztes Jahr bin ich nach Köln umgezogen.",
+   "exampleTranslation": "No ano passado me mudei para Colônia."
+  },
+  {
+   "front": "die Reise, -n",
+   "back": "a viagem",
+   "example": "Die Reise hat neun Stunden gedauert.",
+   "exampleTranslation": "A viagem durou nove horas."
+  },
+  {
+   "front": "der Urlaub, -e",
+   "back": "as férias (do trabalho)",
+   "example": "Im Urlaub sind wir viel gewandert.",
+   "exampleTranslation": "Nas férias fizemos muita trilha."
+  },
+  {
+   "front": "die Ferien (Pl.)",
+   "back": "as férias escolares",
+   "example": "In den Ferien sind die Züge voll.",
+   "exampleTranslation": "Nas férias escolares os trens ficam cheios."
+  },
+  {
+   "front": "der Koffer, -",
+   "back": "a mala",
+   "example": "Mein Koffer ist nicht angekommen.",
+   "exampleTranslation": "Minha mala não chegou."
+  },
+  {
+   "front": "der Rucksack, Rucksäcke",
+   "back": "a mochila",
+   "example": "Er ist nur mit einem Rucksack gereist.",
+   "exampleTranslation": "Ele viajou só com uma mochila."
+  },
+  {
+   "front": "das Gepäck",
+   "back": "a bagagem",
+   "example": "Wo kann ich das Gepäck abgeben?",
+   "exampleTranslation": "Onde posso despachar a bagagem?"
+  },
+  {
+   "front": "der Ausweis, -e",
+   "back": "o documento de identidade",
+   "example": "Ich habe meinen Ausweis verloren.",
+   "exampleTranslation": "Perdi meu documento."
+  },
+  {
+   "front": "der Pass, Pässe",
+   "back": "o passaporte",
+   "example": "Haben Sie Ihren Pass dabei?",
+   "exampleTranslation": "O senhor está com o passaporte?"
+  },
+  {
+   "front": "der Flug, Flüge",
+   "back": "o voo",
+   "example": "Der Flug ist leider ausgefallen.",
+   "exampleTranslation": "O voo infelizmente foi cancelado."
+  },
+  {
+   "front": "das Flugzeug, -e",
+   "back": "o avião",
+   "example": "Das Flugzeug ist noch nicht da.",
+   "exampleTranslation": "O avião ainda não chegou."
+  },
+  {
+   "front": "die Verspätung, -en",
+   "back": "o atraso",
+   "example": "Der ICE hat 40 Minuten Verspätung.",
+   "exampleTranslation": "O ICE está com 40 minutos de atraso."
+  },
+  {
+   "front": "der Anschluss, Anschlüsse",
+   "back": "a conexão",
+   "example": "Wir haben den Anschluss verpasst.",
+   "exampleTranslation": "Perdemos a conexão."
+  },
+  {
+   "front": "verpassen, hat verpasst",
+   "back": "perder (trem, voo), perdeu",
+   "example": "Beeil dich, sonst verpassen wir den Zug!",
+   "exampleTranslation": "Corra, senão perdemos o trem!"
+  },
+  {
+   "front": "die Ankunft, Ankünfte",
+   "back": "a chegada",
+   "example": "Die Ankunft ist um 14:20 Uhr.",
+   "exampleTranslation": "A chegada é às 14h20."
+  },
+  {
+   "front": "die Abfahrt, -en",
+   "back": "a partida",
+   "example": "Vor der Abfahrt kaufe ich noch Wasser.",
+   "exampleTranslation": "Antes da partida ainda compro água."
+  },
+  {
+   "front": "hin und zurück",
+   "back": "ida e volta",
+   "example": "Einmal München hin und zurück, bitte.",
+   "exampleTranslation": "Uma passagem de ida e volta para Munique, por favor."
+  },
+  {
+   "front": "die Unterkunft, Unterkünfte",
+   "back": "a hospedagem",
+   "example": "Wir haben eine billige Unterkunft gefunden.",
+   "exampleTranslation": "Achamos uma hospedagem barata."
+  },
+  {
+   "front": "das Einzelzimmer, -",
+   "back": "o quarto individual",
+   "example": "Ich habe ein Einzelzimmer reserviert.",
+   "exampleTranslation": "Reservei um quarto individual."
+  },
+  {
+   "front": "das Doppelzimmer, -",
+   "back": "o quarto de casal",
+   "example": "Das Doppelzimmer war sehr klein.",
+   "exampleTranslation": "O quarto de casal era muito pequeno."
+  },
+  {
+   "front": "die Grenze, -n",
+   "back": "a fronteira",
+   "example": "An der Grenze haben wir lange gewartet.",
+   "exampleTranslation": "Esperamos muito na fronteira."
+  },
+  {
+   "front": "das Ausland",
+   "back": "o exterior",
+   "example": "Sie hat zwei Jahre im Ausland gelebt.",
+   "exampleTranslation": "Ela morou dois anos no exterior."
+  },
+  {
+   "front": "unterwegs",
+   "back": "a caminho, viajando",
+   "example": "Wir sind schon unterwegs.",
+   "exampleTranslation": "Já estamos a caminho."
+  }
+ ]
+}

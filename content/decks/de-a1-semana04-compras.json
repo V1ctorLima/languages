@@ -1,0 +1,261 @@
+{
+ "id": "de-a1-semana04-compras",
+ "language": "de",
+ "title": "Semana 4: compras e comida",
+ "description": "Mercado, restaurante e receitas, para a semana dos verbos separáveis e do imperativo.",
+ "direction": "recognize",
+ "cards": [
+  {
+   "front": "einkaufen (kauft ein)",
+   "back": "fazer compras",
+   "example": "Ich kaufe am Samstag ein.",
+   "exampleTranslation": "Faço compras no sábado."
+  },
+  {
+   "front": "mitnehmen (nimmt mit)",
+   "back": "levar junto",
+   "example": "Nimm bitte eine Tasche mit!",
+   "exampleTranslation": "Leve uma sacola, por favor!"
+  },
+  {
+   "front": "mitbringen (bringt mit)",
+   "back": "trazer junto",
+   "example": "Kannst du Brot mitbringen?",
+   "exampleTranslation": "Você pode trazer pão?"
+  },
+  {
+   "front": "ausgeben (gibt aus)",
+   "back": "gastar (dinheiro)",
+   "example": "Er gibt viel Geld aus.",
+   "exampleTranslation": "Ele gasta muito dinheiro."
+  },
+  {
+   "front": "anbieten (bietet an)",
+   "back": "oferecer",
+   "example": "Der Markt bietet frisches Obst an.",
+   "exampleTranslation": "A feira oferece frutas frescas."
+  },
+  {
+   "front": "bestellen",
+   "back": "pedir, encomendar",
+   "example": "Wir möchten gern bestellen.",
+   "exampleTranslation": "Gostaríamos de pedir."
+  },
+  {
+   "front": "probieren",
+   "back": "provar, experimentar",
+   "example": "Probieren Sie den Käse!",
+   "exampleTranslation": "Prove o queijo!"
+  },
+  {
+   "front": "schmecken",
+   "back": "ter gosto (bom)",
+   "example": "Die Suppe schmeckt gut.",
+   "exampleTranslation": "A sopa está gostosa."
+  },
+  {
+   "front": "schneiden",
+   "back": "cortar",
+   "example": "Schneide die Tomaten klein!",
+   "exampleTranslation": "Corte os tomates em pedaços pequenos!"
+  },
+  {
+   "front": "der Markt, Märkte",
+   "back": "a feira, o mercado",
+   "example": "Der Markt macht um acht Uhr auf.",
+   "exampleTranslation": "A feira abre às oito."
+  },
+  {
+   "front": "die Kasse, -n",
+   "back": "o caixa",
+   "example": "Bezahlen Sie bitte an der Kasse!",
+   "exampleTranslation": "Pague no caixa, por favor!"
+  },
+  {
+   "front": "die Tüte, -n",
+   "back": "a sacola, o saquinho",
+   "example": "Brauchen Sie eine Tüte?",
+   "exampleTranslation": "O senhor precisa de uma sacola?"
+  },
+  {
+   "front": "die Flasche, -n",
+   "back": "a garrafa",
+   "example": "Bring bitte eine Flasche Wasser mit!",
+   "exampleTranslation": "Traga uma garrafa de água, por favor!"
+  },
+  {
+   "front": "die Dose, -n",
+   "back": "a lata",
+   "example": "Ich brauche zwei Dosen Tomaten.",
+   "exampleTranslation": "Preciso de duas latas de tomate."
+  },
+  {
+   "front": "die Packung, -en",
+   "back": "o pacote",
+   "example": "Eine Packung Nudeln, bitte.",
+   "exampleTranslation": "Um pacote de macarrão, por favor."
+  },
+  {
+   "front": "das Kilo, -s",
+   "back": "o quilo",
+   "example": "Ein Kilo Kartoffeln kostet zwei Euro.",
+   "exampleTranslation": "Um quilo de batatas custa dois euros."
+  },
+  {
+   "front": "das Pfund, -e",
+   "back": "meio quilo (500 g)",
+   "example": "Ich nehme ein Pfund Hackfleisch.",
+   "exampleTranslation": "Vou levar meio quilo de carne moída."
+  },
+  {
+   "front": "die Kartoffel, -n",
+   "back": "a batata",
+   "example": "Koch die Kartoffeln zwanzig Minuten!",
+   "exampleTranslation": "Cozinhe as batatas por vinte minutos!"
+  },
+  {
+   "front": "die Zwiebel, -n",
+   "back": "a cebola",
+   "example": "Schneiden Sie zuerst die Zwiebel!",
+   "exampleTranslation": "Corte primeiro a cebola!"
+  },
+  {
+   "front": "die Tomate, -n",
+   "back": "o tomate",
+   "example": "Die Tomaten sind noch grün.",
+   "exampleTranslation": "Os tomates ainda estão verdes."
+  },
+  {
+   "front": "der Reis",
+   "back": "o arroz",
+   "example": "Ich esse fast täglich Reis.",
+   "exampleTranslation": "Como arroz quase todo dia."
+  },
+  {
+   "front": "die Nudel, -n",
+   "back": "o macarrão",
+   "example": "Die Nudeln sind fertig.",
+   "exampleTranslation": "O macarrão está pronto."
+  },
+  {
+   "front": "das Hähnchen, -",
+   "back": "o frango",
+   "example": "Das Hähnchen ist sehr lecker.",
+   "exampleTranslation": "O frango está muito gostoso."
+  },
+  {
+   "front": "der Fisch, -e",
+   "back": "o peixe",
+   "example": "Freitags essen wir Fisch.",
+   "exampleTranslation": "Às sextas comemos peixe."
+  },
+  {
+   "front": "das Salz",
+   "back": "o sal",
+   "example": "Gib mir bitte das Salz!",
+   "exampleTranslation": "Me passe o sal, por favor!"
+  },
+  {
+   "front": "der Zucker",
+   "back": "o açúcar",
+   "example": "Trinkst du Kaffee mit Zucker?",
+   "exampleTranslation": "Você toma café com açúcar?"
+  },
+  {
+   "front": "die Butter",
+   "back": "a manteiga",
+   "example": "Ich kaufe Butter und Eier ein.",
+   "exampleTranslation": "Vou comprar manteiga e ovos."
+  },
+  {
+   "front": "der Kuchen, -",
+   "back": "o bolo",
+   "example": "Meine Mutter backt einen Kuchen.",
+   "exampleTranslation": "Minha mãe está fazendo um bolo."
+  },
+  {
+   "front": "der Saft, Säfte",
+   "back": "o suco",
+   "example": "Ich nehme einen Saft.",
+   "exampleTranslation": "Vou querer um suco."
+  },
+  {
+   "front": "die Speisekarte, -n",
+   "back": "o cardápio",
+   "example": "Bringen Sie bitte die Speisekarte!",
+   "exampleTranslation": "Traga o cardápio, por favor!"
+  },
+  {
+   "front": "das Trinkgeld, -er",
+   "back": "a gorjeta",
+   "example": "Gibst du immer Trinkgeld?",
+   "exampleTranslation": "Você sempre dá gorjeta?"
+  },
+  {
+   "front": "frisch",
+   "back": "fresco",
+   "example": "Ist der Fisch frisch?",
+   "exampleTranslation": "O peixe está fresco?"
+  },
+  {
+   "front": "lecker",
+   "back": "gostoso",
+   "example": "Das Essen ist wirklich lecker.",
+   "exampleTranslation": "A comida está gostosa mesmo."
+  },
+  {
+   "front": "satt",
+   "back": "satisfeito (sem fome)",
+   "example": "Danke, ich bin satt.",
+   "exampleTranslation": "Obrigado, estou satisfeito."
+  },
+  {
+   "front": "zusammen oder getrennt?",
+   "back": "junto ou separado? (a conta)",
+   "example": "Zahlen Sie zusammen oder getrennt?",
+   "exampleTranslation": "Vão pagar juntos ou separado?"
+  },
+  {
+   "front": "die Metzgerei, -en",
+   "back": "o açougue",
+   "example": "Die Metzgerei bietet heute Hähnchen an.",
+   "exampleTranslation": "O açougue está oferecendo frango hoje."
+  },
+  {
+   "front": "der Kunde, -n",
+   "back": "o cliente",
+   "example": "Der Kunde möchte bezahlen.",
+   "exampleTranslation": "O cliente quer pagar."
+  },
+  {
+   "front": "das Sonderangebot, -e",
+   "back": "a promoção",
+   "example": "Heute gibt es viele Sonderangebote.",
+   "exampleTranslation": "Hoje há muitas promoções."
+  },
+  {
+   "front": "der Teller, -",
+   "back": "o prato (louça)",
+   "example": "Bringen Sie uns bitte noch einen Teller!",
+   "exampleTranslation": "Traga mais um prato para nós, por favor!"
+  },
+  {
+   "front": "das Messer, -",
+   "back": "a faca",
+   "example": "Das Messer ist nicht scharf.",
+   "exampleTranslation": "A faca não está afiada."
+  },
+  {
+   "front": "die Gabel, -n",
+   "back": "o garfo",
+   "example": "Ich habe keine Gabel.",
+   "exampleTranslation": "Estou sem garfo."
+  },
+  {
+   "front": "der Löffel, -",
+   "back": "a colher",
+   "example": "Nimm einen Löffel Zucker!",
+   "exampleTranslation": "Pegue uma colher de açúcar!"
+  }
+ ]
+}

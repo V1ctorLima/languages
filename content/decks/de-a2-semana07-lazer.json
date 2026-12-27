@@ -1,0 +1,231 @@
+{
+ "id": "de-a2-semana07-lazer",
+ "language": "de",
+ "title": "Semana 7: fim de semana e lazer",
+ "description": "Lazer e particípios com haben, para a semana do Perfekt.",
+ "direction": "recognize",
+ "cards": [
+  {
+   "front": "machen, hat gemacht",
+   "back": "fazer, fez",
+   "example": "Was hast du am Wochenende gemacht?",
+   "exampleTranslation": "O que você fez no fim de semana?"
+  },
+  {
+   "front": "spielen, hat gespielt",
+   "back": "jogar, jogou; tocar, tocou",
+   "example": "Wir haben zwei Stunden Karten gespielt.",
+   "exampleTranslation": "Jogamos cartas por duas horas."
+  },
+  {
+   "front": "tanzen, hat getanzt",
+   "back": "dançar, dançou",
+   "example": "Sie hat die ganze Nacht getanzt.",
+   "exampleTranslation": "Ela dançou a noite toda."
+  },
+  {
+   "front": "feiern, hat gefeiert",
+   "back": "festejar, festejou",
+   "example": "Wir haben gestern Geburtstag gefeiert.",
+   "exampleTranslation": "Ontem comemoramos um aniversário."
+  },
+  {
+   "front": "wandern (ist gewandert)",
+   "back": "fazer trilha",
+   "example": "Im Sommer wandern wir gern.",
+   "exampleTranslation": "No verão gostamos de fazer trilha."
+  },
+  {
+   "front": "grillen, hat gegrillt",
+   "back": "fazer churrasco, fez churrasco",
+   "example": "Am Sonntag haben wir im Park gegrillt.",
+   "exampleTranslation": "No domingo fizemos churrasco no parque."
+  },
+  {
+   "front": "essen, hat gegessen",
+   "back": "comer, comeu",
+   "example": "Hast du schon gegessen?",
+   "exampleTranslation": "Você já comeu?"
+  },
+  {
+   "front": "trinken, hat getrunken",
+   "back": "beber, bebeu",
+   "example": "Ich habe zu viel Kaffee getrunken.",
+   "exampleTranslation": "Bebi café demais."
+  },
+  {
+   "front": "sehen, hat gesehen",
+   "back": "ver, viu",
+   "example": "Hast du den Film schon gesehen?",
+   "exampleTranslation": "Você já viu o filme?"
+  },
+  {
+   "front": "lesen, hat gelesen",
+   "back": "ler, leu",
+   "example": "Am Abend habe ich ein Buch gelesen.",
+   "exampleTranslation": "À noite li um livro."
+  },
+  {
+   "front": "schreiben, hat geschrieben",
+   "back": "escrever, escreveu",
+   "example": "Er hat mir eine Karte geschrieben.",
+   "exampleTranslation": "Ele me escreveu um cartão."
+  },
+  {
+   "front": "treffen, hat getroffen",
+   "back": "encontrar, encontrou",
+   "example": "Ich habe alte Freunde getroffen.",
+   "exampleTranslation": "Encontrei velhos amigos."
+  },
+  {
+   "front": "schlafen, hat geschlafen",
+   "back": "dormir, dormiu",
+   "example": "Ich habe bis zehn Uhr geschlafen.",
+   "exampleTranslation": "Dormi até as dez."
+  },
+  {
+   "front": "finden, hat gefunden",
+   "back": "achar, achou",
+   "example": "Wir haben ein tolles Café gefunden.",
+   "exampleTranslation": "Achamos um café ótimo."
+  },
+  {
+   "front": "sprechen, hat gesprochen",
+   "back": "falar, falou",
+   "example": "Wir haben nur Deutsch gesprochen.",
+   "exampleTranslation": "Falamos só alemão."
+  },
+  {
+   "front": "fernsehen, hat ferngesehen",
+   "back": "ver TV, viu TV",
+   "example": "Gestern habe ich nur ferngesehen.",
+   "exampleTranslation": "Ontem só vi TV."
+  },
+  {
+   "front": "einladen, hat eingeladen",
+   "back": "convidar, convidou",
+   "example": "Sie hat uns zum Essen eingeladen.",
+   "exampleTranslation": "Ela nos convidou para comer."
+  },
+  {
+   "front": "aufräumen, hat aufgeräumt",
+   "back": "arrumar, arrumou",
+   "example": "Ich habe endlich das Zimmer aufgeräumt.",
+   "exampleTranslation": "Finalmente arrumei o quarto."
+  },
+  {
+   "front": "besuchen, hat besucht",
+   "back": "visitar, visitou",
+   "example": "Am Samstag haben wir meine Eltern besucht.",
+   "exampleTranslation": "No sábado visitamos meus pais."
+  },
+  {
+   "front": "vergessen, hat vergessen",
+   "back": "esquecer, esqueceu",
+   "example": "Ich habe die Tickets vergessen!",
+   "exampleTranslation": "Esqueci os ingressos!"
+  },
+  {
+   "front": "fotografieren, hat fotografiert",
+   "back": "fotografar, fotografou",
+   "example": "Er hat den ganzen Tag fotografiert.",
+   "exampleTranslation": "Ele fotografou o dia todo."
+  },
+  {
+   "front": "das Kino, -s",
+   "back": "o cinema",
+   "example": "Das Kino war fast leer.",
+   "exampleTranslation": "O cinema estava quase vazio."
+  },
+  {
+   "front": "das Konzert, -e",
+   "back": "o show, o concerto",
+   "example": "Das Konzert hat um acht begonnen.",
+   "exampleTranslation": "O show começou às oito."
+  },
+  {
+   "front": "das Theater, -",
+   "back": "o teatro",
+   "example": "Wir haben Karten für das Theater gekauft.",
+   "exampleTranslation": "Compramos ingressos para o teatro."
+  },
+  {
+   "front": "die Eintrittskarte, -n",
+   "back": "o ingresso",
+   "example": "Die Eintrittskarte hat zwölf Euro gekostet.",
+   "exampleTranslation": "O ingresso custou doze euros."
+  },
+  {
+   "front": "die Veranstaltung, -en",
+   "back": "o evento",
+   "example": "Die Veranstaltung ist kostenlos.",
+   "exampleTranslation": "O evento é gratuito."
+  },
+  {
+   "front": "der Ausflug, Ausflüge",
+   "back": "o passeio, a excursão",
+   "example": "Wir haben einen Ausflug an den See gemacht.",
+   "exampleTranslation": "Fizemos um passeio ao lago."
+  },
+  {
+   "front": "der See, -n",
+   "back": "o lago",
+   "example": "Das Wasser im See war kalt.",
+   "exampleTranslation": "A água do lago estava fria."
+  },
+  {
+   "front": "der Strand, Strände",
+   "back": "a praia",
+   "example": "Am Strand habe ich nur gelesen.",
+   "exampleTranslation": "Na praia eu só li."
+  },
+  {
+   "front": "das Schwimmbad, Schwimmbäder",
+   "back": "a piscina (pública)",
+   "example": "Die Kinder wollen ins Schwimmbad.",
+   "exampleTranslation": "As crianças querem ir à piscina."
+  },
+  {
+   "front": "der Verein, -e",
+   "back": "o clube, a associação",
+   "example": "Sie spielt im Verein Handball.",
+   "exampleTranslation": "Ela joga handebol no clube."
+  },
+  {
+   "front": "die Mannschaft, -en",
+   "back": "o time",
+   "example": "Unsere Mannschaft hat gewonnen.",
+   "exampleTranslation": "Nosso time ganhou."
+  },
+  {
+   "front": "die Einladung, -en",
+   "back": "o convite",
+   "example": "Vielen Dank für die Einladung!",
+   "exampleTranslation": "Muito obrigado pelo convite!"
+  },
+  {
+   "front": "Spaß machen",
+   "back": "ser divertido",
+   "example": "Das hat großen Spaß gemacht.",
+   "exampleTranslation": "Foi muito divertido."
+  },
+  {
+   "front": "langweilig",
+   "back": "chato, entediante",
+   "example": "Der Film war leider langweilig.",
+   "exampleTranslation": "O filme infelizmente foi chato."
+  },
+  {
+   "front": "spannend",
+   "back": "emocionante",
+   "example": "Das Spiel war sehr spannend.",
+   "exampleTranslation": "O jogo foi muito emocionante."
+  },
+  {
+   "front": "letztes Wochenende",
+   "back": "no fim de semana passado",
+   "example": "Letztes Wochenende habe ich nichts gemacht.",
+   "exampleTranslation": "No fim de semana passado não fiz nada."
+  }
+ ]
+}

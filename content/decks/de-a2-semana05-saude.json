@@ -1,0 +1,237 @@
+{
+ "id": "de-a2-semana05-saude",
+ "language": "de",
+ "title": "Semana 5: corpo e saúde",
+ "description": "Corpo, sintomas, médico e farmácia, para a semana do dativo.",
+ "direction": "recognize",
+ "cards": [
+  {
+   "front": "der Kopf, Köpfe",
+   "back": "a cabeça",
+   "example": "Mir tut der Kopf weh.",
+   "exampleTranslation": "Minha cabeça dói."
+  },
+  {
+   "front": "das Auge, -n",
+   "back": "o olho",
+   "example": "Dem Kind tun die Augen weh.",
+   "exampleTranslation": "Os olhos da criança estão doendo."
+  },
+  {
+   "front": "das Ohr, -en",
+   "back": "a orelha, o ouvido",
+   "example": "Mein Ohr tut seit gestern weh.",
+   "exampleTranslation": "Meu ouvido dói desde ontem."
+  },
+  {
+   "front": "die Nase, -n",
+   "back": "o nariz",
+   "example": "Meine Nase ist zu.",
+   "exampleTranslation": "Meu nariz está entupido."
+  },
+  {
+   "front": "der Mund, Münder",
+   "back": "a boca",
+   "example": "Machen Sie bitte den Mund auf!",
+   "exampleTranslation": "Abra a boca, por favor!"
+  },
+  {
+   "front": "der Zahn, Zähne",
+   "back": "o dente",
+   "example": "Der Zahnarzt zeigt mir den Zahn.",
+   "exampleTranslation": "O dentista me mostra o dente."
+  },
+  {
+   "front": "der Hals, Hälse",
+   "back": "o pescoço, a garganta",
+   "example": "Mir tut der Hals weh.",
+   "exampleTranslation": "Minha garganta dói."
+  },
+  {
+   "front": "der Rücken, -",
+   "back": "as costas",
+   "example": "Nach der Arbeit tut ihm der Rücken weh.",
+   "exampleTranslation": "Depois do trabalho as costas dele doem."
+  },
+  {
+   "front": "der Bauch, Bäuche",
+   "back": "a barriga",
+   "example": "Sie hat Schmerzen im Bauch.",
+   "exampleTranslation": "Ela está com dor na barriga."
+  },
+  {
+   "front": "der Arm, -e",
+   "back": "o braço",
+   "example": "Der Arzt untersucht meinen Arm.",
+   "exampleTranslation": "O médico examina meu braço."
+  },
+  {
+   "front": "die Hand, Hände",
+   "back": "a mão",
+   "example": "Er gibt der Ärztin die Hand.",
+   "exampleTranslation": "Ele dá a mão à médica."
+  },
+  {
+   "front": "das Bein, -e",
+   "back": "a perna",
+   "example": "Mein Bein ist gebrochen.",
+   "exampleTranslation": "Minha perna está quebrada."
+  },
+  {
+   "front": "der Fuß, Füße",
+   "back": "o pé",
+   "example": "Mit dem Fuß kann ich nicht laufen.",
+   "exampleTranslation": "Com este pé não consigo andar."
+  },
+  {
+   "front": "das Knie, -",
+   "back": "o joelho",
+   "example": "Das Knie ist dick.",
+   "exampleTranslation": "O joelho está inchado."
+  },
+  {
+   "front": "das Herz, -en",
+   "back": "o coração",
+   "example": "Sport tut dem Herzen gut.",
+   "exampleTranslation": "Esporte faz bem ao coração."
+  },
+  {
+   "front": "der Schmerz, -en",
+   "back": "a dor",
+   "example": "Ich habe starke Schmerzen.",
+   "exampleTranslation": "Estou com muita dor."
+  },
+  {
+   "front": "die Kopfschmerzen (Pl.)",
+   "back": "a dor de cabeça",
+   "example": "Bei Kopfschmerzen trinke ich viel Wasser.",
+   "exampleTranslation": "Quando tenho dor de cabeça, bebo muita água."
+  },
+  {
+   "front": "wehtun (tut weh)",
+   "back": "doer",
+   "example": "Was tut Ihnen weh?",
+   "exampleTranslation": "O que está doendo no senhor?"
+  },
+  {
+   "front": "das Fieber",
+   "back": "a febre",
+   "example": "Sie hat 39 Grad Fieber.",
+   "exampleTranslation": "Ela está com 39 graus de febre."
+  },
+  {
+   "front": "der Husten",
+   "back": "a tosse",
+   "example": "Der Hustensaft hilft gegen Husten.",
+   "exampleTranslation": "O xarope ajuda contra a tosse."
+  },
+  {
+   "front": "der Schnupfen",
+   "back": "o resfriado com coriza",
+   "example": "Ich habe nur einen Schnupfen.",
+   "exampleTranslation": "Só estou com o nariz escorrendo."
+  },
+  {
+   "front": "erkältet sein",
+   "back": "estar resfriado",
+   "example": "Mein Bruder ist erkältet.",
+   "exampleTranslation": "Meu irmão está resfriado."
+  },
+  {
+   "front": "die Grippe",
+   "back": "a gripe",
+   "example": "Mit einer Grippe bleibt man im Bett.",
+   "exampleTranslation": "Com gripe a gente fica de cama."
+  },
+  {
+   "front": "die Praxis, Praxen",
+   "back": "o consultório",
+   "example": "Die Praxis ist am Mittwoch zu.",
+   "exampleTranslation": "O consultório fecha na quarta."
+  },
+  {
+   "front": "die Sprechstunde, -n",
+   "back": "o horário de atendimento",
+   "example": "Wann ist heute Sprechstunde?",
+   "exampleTranslation": "Qual é o horário de atendimento hoje?"
+  },
+  {
+   "front": "das Rezept, -e",
+   "back": "a receita",
+   "example": "Die Ärztin gibt mir ein Rezept.",
+   "exampleTranslation": "A médica me dá uma receita."
+  },
+  {
+   "front": "das Medikament, -e",
+   "back": "o medicamento",
+   "example": "Das Medikament hilft meiner Mutter.",
+   "exampleTranslation": "O medicamento ajuda minha mãe."
+  },
+  {
+   "front": "die Tablette, -n",
+   "back": "o comprimido",
+   "example": "Nehmen Sie die Tablette nach dem Essen!",
+   "exampleTranslation": "Tome o comprimido depois de comer!"
+  },
+  {
+   "front": "die Salbe, -n",
+   "back": "a pomada",
+   "example": "Die Salbe ist für das Knie.",
+   "exampleTranslation": "A pomada é para o joelho."
+  },
+  {
+   "front": "die Krankenkasse, -n",
+   "back": "o plano de saúde público alemão",
+   "example": "Die Krankenkasse bezahlt das Medikament.",
+   "exampleTranslation": "O plano de saúde paga o medicamento."
+  },
+  {
+   "front": "die Krankmeldung, -en",
+   "back": "o atestado médico",
+   "example": "Ich schicke dem Chef die Krankmeldung.",
+   "exampleTranslation": "Mando o atestado para o chefe."
+  },
+  {
+   "front": "Gute Besserung!",
+   "back": "Melhoras!",
+   "example": "Ich wünsche dir gute Besserung!",
+   "exampleTranslation": "Desejo melhoras a você!"
+  },
+  {
+   "front": "gesund",
+   "back": "saudável",
+   "example": "Obst ist gesund.",
+   "exampleTranslation": "Fruta é saudável."
+  },
+  {
+   "front": "Mir ist schlecht.",
+   "back": "Estou enjoado.",
+   "example": "Mir ist schlecht, ich kann nichts essen.",
+   "exampleTranslation": "Estou enjoado, não consigo comer nada."
+  },
+  {
+   "front": "fehlen + Dativ",
+   "back": "faltar; ter (um problema de saúde)",
+   "example": "Was fehlt Ihnen?",
+   "exampleTranslation": "O que o senhor tem?"
+  },
+  {
+   "front": "der Finger, -",
+   "back": "o dedo",
+   "example": "Ich habe mir in den Finger geschnitten.",
+   "exampleTranslation": "Cortei o dedo."
+  },
+  {
+   "front": "der Unfall, Unfälle",
+   "back": "o acidente",
+   "example": "Nach dem Unfall tut ihr das Bein weh.",
+   "exampleTranslation": "Depois do acidente a perna dela dói."
+  },
+  {
+   "front": "die Versicherungskarte, -n",
+   "back": "o cartão do plano de saúde",
+   "example": "Geben Sie mir bitte Ihre Versicherungskarte!",
+   "exampleTranslation": "Me dê seu cartão do plano de saúde, por favor!"
+  }
+ ]
+}
